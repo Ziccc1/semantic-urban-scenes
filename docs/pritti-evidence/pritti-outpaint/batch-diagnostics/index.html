@@ -1,0 +1,168 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PrITTI 批量接缝诊断</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#f4f6f8;color:#172d40;font:16px/1.55 system-ui,sans-serif}
+main{max-width:1100px;margin:auto;padding:38px 20px} h1{font-size:clamp(27px,5vw,44px);margin:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:12px;margin:24px 0}
+.cards div,details{background:white;border:1px solid #d9e2e9;border-radius:9px}
+.cards div{padding:15px} strong{display:block;font-size:30px} details{margin:8px 0}
+summary{cursor:pointer;padding:13px;display:grid;grid-template-columns:2.5fr 1fr .7fr .6fr;gap:8px}
+summary .sample{overflow-wrap:anywhere;font-weight:650} .body{padding:0 14px 14px}
+img{display:block;width:100%;image-rendering:pixelated} .axis{display:flex;justify-content:space-between}
+small{overflow-wrap:anywhere} select{padding:6px;background:white;color:inherit}
+@media(max-width:600px){summary{grid-template-columns:1fr 1fr} summary .sample{grid-column:span 2}}
+</style>
+<main><h1>PrITTI 批量接缝诊断</h1>
+<p>20 个验证街区 · +X 单步扩展 · 网格化前道路栅格</p>
+<div class="cards"><div><strong>2</strong>触发复核</div><div><strong>5</strong>短缺失</div><div><strong>8</strong>无缺失</div><div><strong>5</strong>无原侧道路</div></div>
+<p>每列宽 0.25 米。原侧有道路而新增侧同列缺路时计为缺失，连续至少 1 米触发人工复核。
+上半带是新增侧，下半带是原侧。蓝色为道路，橙色为缺失列，横线为接缝。
+相邻格高差包含自然坡度。筛查结果用于定位候选，依据它无法确认整条道路是否断开。</p>
+<label>筛选 <select id="status"><option value="">全部</option>
+<option>触发复核</option><option>短缺失</option><option>无缺失</option><option>无原侧道路</option>
+</select></label> <a href="seam_batch.csv">下载 CSV</a>
+<section aria-label="样例记录"><details data-status="触发复核">
+<summary><span class="sample">2013_05_28_drive_0000_sync/val/4733</span><span>触发复核</span>
+<span>1.25 m</span><span>7 列</span></summary>
+<div class="body"><p>原侧道路 27 列 · 两侧同为道路 20 列 · 道路高差 P95 0.461 m</p>
+<img src="evidence/screen-third-09.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） [5.00, 5.50), [6.75, 8.00)</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen-third\visualizations\seed_0\scene_9_step_1</small></div></details><details data-status="触发复核">
+<summary><span class="sample">2013_05_28_drive_0006_sync/val/4118</span><span>触发复核</span>
+<span>1.00 m</span><span>8 列</span></summary>
+<div class="body"><p>原侧道路 38 列 · 两侧同为道路 30 列 · 道路高差 P95 1.098 m</p>
+<img src="evidence/screen-third-03.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） [-9.50, -8.50), [28.50, 29.25), [31.75, 32.00)</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen-third\visualizations\seed_0\scene_3_step_1</small></div></details><details data-status="短缺失">
+<summary><span class="sample">2013_05_28_drive_0000_sync/val/4730</span><span>短缺失</span>
+<span>0.50 m</span><span>2 列</span></summary>
+<div class="body"><p>原侧道路 27 列 · 两侧同为道路 25 列 · 道路高差 P95 0.088 m</p>
+<img src="evidence/screen-third-02.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） [8.25, 8.75)</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen-third\visualizations\seed_0\scene_2_step_1</small></div></details><details data-status="短缺失">
+<summary><span class="sample">2013_05_28_drive_0004_sync/val/7060</span><span>短缺失</span>
+<span>0.50 m</span><span>2 列</span></summary>
+<div class="body"><p>原侧道路 18 列 · 两侧同为道路 16 列 · 道路高差 P95 0.330 m</p>
+<img src="evidence/screen-next-02.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） [2.50, 3.00)</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen-next\visualizations\seed_0\scene_2_step_1</small></div></details><details data-status="短缺失">
+<summary><span class="sample">2013_05_28_drive_0000_sync/val/1747</span><span>短缺失</span>
+<span>0.25 m</span><span>1 列</span></summary>
+<div class="body"><p>原侧道路 24 列 · 两侧同为道路 23 列 · 道路高差 P95 0.149 m</p>
+<img src="evidence/screen-next-00.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） [6.00, 6.25)</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen-next\visualizations\seed_0\scene_0_step_1</small></div></details><details data-status="短缺失">
+<summary><span class="sample">2013_05_28_drive_0007_sync/val/1970</span><span>短缺失</span>
+<span>0.25 m</span><span>1 列</span></summary>
+<div class="body"><p>原侧道路 84 列 · 两侧同为道路 83 列 · 道路高差 P95 0.178 m</p>
+<img src="evidence/screen-next-03.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） [-20.00, -19.75)</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen-next\visualizations\seed_0\scene_3_step_1</small></div></details><details data-status="短缺失">
+<summary><span class="sample">2013_05_28_drive_0009_sync/val/13760</span><span>短缺失</span>
+<span>0.25 m</span><span>1 列</span></summary>
+<div class="body"><p>原侧道路 33 列 · 两侧同为道路 32 列 · 道路高差 P95 0.242 m</p>
+<img src="evidence/screen-02.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） [-17.50, -17.25)</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen\visualizations\seed_0\scene_2_step_1</small></div></details><details data-status="无缺失">
+<summary><span class="sample">2013_05_28_drive_0000_sync/val/11227</span><span>无缺失</span>
+<span>0.00 m</span><span>0 列</span></summary>
+<div class="body"><p>原侧道路 45 列 · 两侧同为道路 45 列 · 道路高差 P95 0.154 m</p>
+<img src="evidence/screen-00.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） 无</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen\visualizations\seed_0\scene_0_step_1</small></div></details><details data-status="无缺失">
+<summary><span class="sample">2013_05_28_drive_0000_sync/val/11228</span><span>无缺失</span>
+<span>0.00 m</span><span>0 列</span></summary>
+<div class="body"><p>原侧道路 46 列 · 两侧同为道路 46 列 · 道路高差 P95 0.319 m</p>
+<img src="evidence/screen-third-05.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） 无</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen-third\visualizations\seed_0\scene_5_step_1</small></div></details><details data-status="无缺失">
+<summary><span class="sample">2013_05_28_drive_0000_sync/val/1753</span><span>无缺失</span>
+<span>0.00 m</span><span>0 列</span></summary>
+<div class="body"><p>原侧道路 24 列 · 两侧同为道路 24 列 · 道路高差 P95 0.156 m</p>
+<img src="evidence/screen-01.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） 无</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen\visualizations\seed_0\scene_1_step_1</small></div></details><details data-status="无缺失">
+<summary><span class="sample">2013_05_28_drive_0006_sync/val/1205</span><span>无缺失</span>
+<span>0.00 m</span><span>0 列</span></summary>
+<div class="body"><p>原侧道路 20 列 · 两侧同为道路 20 列 · 道路高差 P95 0.029 m</p>
+<img src="evidence/screen-third-04.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） 无</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen-third\visualizations\seed_0\scene_4_step_1</small></div></details><details data-status="无缺失">
+<summary><span class="sample">2013_05_28_drive_0006_sync/val/9512</span><span>无缺失</span>
+<span>0.00 m</span><span>0 列</span></summary>
+<div class="body"><p>原侧道路 24 列 · 两侧同为道路 24 列 · 道路高差 P95 0.305 m</p>
+<img src="evidence/screen-third-01.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） 无</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen-third\visualizations\seed_0\scene_1_step_1</small></div></details><details data-status="无缺失">
+<summary><span class="sample">2013_05_28_drive_0007_sync/val/1352</span><span>无缺失</span>
+<span>0.00 m</span><span>0 列</span></summary>
+<div class="body"><p>原侧道路 1 列 · 两侧同为道路 1 列 · 道路高差 P95 0.127 m</p>
+<img src="evidence/screen-third-08.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） 无</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen-third\visualizations\seed_0\scene_8_step_1</small></div></details><details data-status="无缺失">
+<summary><span class="sample">2013_05_28_drive_0009_sync/val/2253</span><span>无缺失</span>
+<span>0.00 m</span><span>0 列</span></summary>
+<div class="body"><p>原侧道路 22 列 · 两侧同为道路 22 列 · 道路高差 P95 0.392 m</p>
+<img src="evidence/screen-next-04.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） 无</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen-next\visualizations\seed_0\scene_4_step_1</small></div></details><details data-status="无缺失">
+<summary><span class="sample">2013_05_28_drive_0009_sync/val/6189</span><span>无缺失</span>
+<span>0.00 m</span><span>0 列</span></summary>
+<div class="body"><p>原侧道路 23 列 · 两侧同为道路 23 列 · 道路高差 P95 0.066 m</p>
+<img src="evidence/screen-third-06.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） 无</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen-third\visualizations\seed_0\scene_6_step_1</small></div></details><details data-status="无原侧道路">
+<summary><span class="sample">2013_05_28_drive_0002_sync/val/7112</span><span>无原侧道路</span>
+<span>0.00 m</span><span>0 列</span></summary>
+<div class="body"><p>原侧道路 0 列 · 两侧同为道路 0 列 · 道路高差 P95 无可比列</p>
+<img src="evidence/screen-04.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） 无</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen\visualizations\seed_0\scene_4_step_1</small></div></details><details data-status="无原侧道路">
+<summary><span class="sample">2013_05_28_drive_0002_sync/val/8451</span><span>无原侧道路</span>
+<span>0.00 m</span><span>0 列</span></summary>
+<div class="body"><p>原侧道路 0 列 · 两侧同为道路 0 列 · 道路高差 P95 无可比列</p>
+<img src="evidence/screen-third-07.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） 无</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen-third\visualizations\seed_0\scene_7_step_1</small></div></details><details data-status="无原侧道路">
+<summary><span class="sample">2013_05_28_drive_0002_sync/val/9400</span><span>无原侧道路</span>
+<span>0.00 m</span><span>0 列</span></summary>
+<div class="body"><p>原侧道路 0 列 · 两侧同为道路 0 列 · 道路高差 P95 无可比列</p>
+<img src="evidence/screen-next-01.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） 无</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen-next\visualizations\seed_0\scene_1_step_1</small></div></details><details data-status="无原侧道路">
+<summary><span class="sample">2013_05_28_drive_0004_sync/val/5926</span><span>无原侧道路</span>
+<span>0.00 m</span><span>0 列</span></summary>
+<div class="body"><p>原侧道路 0 列 · 两侧同为道路 0 列 · 道路高差 P95 无可比列</p>
+<img src="evidence/screen-03.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） 无</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen\visualizations\seed_0\scene_3_step_1</small></div></details><details data-status="无原侧道路">
+<summary><span class="sample">2013_05_28_drive_0006_sync/val/3316</span><span>无原侧道路</span>
+<span>0.00 m</span><span>0 列</span></summary>
+<div class="body"><p>原侧道路 0 列 · 两侧同为道路 0 列 · 道路高差 P95 无可比列</p>
+<img src="evidence/screen-third-00.png" alt="接缝上下两侧道路栅格，橙色为新增侧缺失位置" loading="lazy">
+<div class="axis"><span>Y = −32 m</span><span>Y = +32 m</span></div>
+<p>缺失区间 Y（米） 无</p>
+<small>semantic-urban-scenes-starter\outputs\pritti-outpaint\abc\screen-third\visualizations\seed_0\scene_0_step_1</small></div></details></section></main>
+<script>document.getElementById("status").addEventListener("change", function () {
+document.querySelectorAll("details").forEach(row => {row.hidden = !!this.value && row.dataset.status !== this.value;});
+});</script></html>

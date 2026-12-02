@@ -1,0 +1,9 @@
+{
+  "seed": 0,
+  "class_label": 0,
+  "steps": 250,
+  "denormalized": false,
+  "seconds": 10.302455330998782,
+  "peak_allocated_mib": 911.888671875,
+  "peak_reserved_mib": 1056.0
+}
