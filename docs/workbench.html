@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>接缝证据工作台｜三维语义城市场景生成</title>
+  <link rel="stylesheet" href="project-site/style.css">
+  <script defer src="project-site/cases.js?v=2"></script>
+  <script defer src="project-site/main.js?v=2"></script>
+  <script defer src="project-site/mesh-viewer.js"></script>
+  <script defer src="project-site/workbench.js?v=2"></script>
+</head>
+<body class="workbench">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>三维语义城市场景生成</a>
+      <nav aria-label="主导航"><a href="index.html#methods">复现</a><a href="index.html#seam">接缝实验</a><a href="index.html#resources">代码与结果</a></nav>
+      <a class="button button-outline header-action" href="index.html">返回项目</a>
+    </div>
+  </header>
+  <main class="shell workbench-body" id="main">
+    <header class="bench-heading"><h1>接缝证据工作台</h1><p>按帧复核网格、重生成候选与跨样例统计。</p></header>
+    <nav class="case-nav" aria-label="实验案例">
+      <a href="?case=11227">11227 网格</a><a href="?case=2905">2905</a><a href="?case=2964">2964</a><a href="?case=4142">4142</a><a href="?case=4733">4733 A/B/C</a><a href="?case=4118">4118 A/B/C</a><a href="?case=batch">百帧索引</a>
+    </nav>
+    <div id="bench" aria-live="off"></div>
+    <noscript><p>启用 JavaScript 可切换证据。<a href="pritti-evidence/pritti-outpaint/batch-100/summary.csv">查看百帧原始表</a>。</p></noscript>
+  </main>
+</body>
+</html>

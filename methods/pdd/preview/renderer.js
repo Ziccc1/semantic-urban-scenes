@@ -44,7 +44,7 @@ export function viewMatrix(camera, aspect) {
 }
 
 export class Renderer {
-  constructor(canvas) {
+  constructor(canvas, { shaded = false, background = [.984, .988, .996] } = {}) {
     this.canvas = canvas;
     const gl = canvas.getContext("webgl2", { antialias: true, alpha: false });
     if (!gl) throw new Error("浏览器无法启用 WebGL2，请在支持 WebGL2 的桌面浏览器打开");
@@ -57,13 +57,15 @@ export class Renderer {
       layout(location=1) in vec3 center;
       layout(location=2) in vec3 color;
       layout(location=3) in float label;
+      layout(location=4) in float faceShade;
       uniform mat4 matrix;
       uniform vec3 voxelSize;
+      uniform bool shaded;
       out vec3 vertexColor;
       flat out int labelId;
       void main() {
         gl_Position = matrix * vec4(center + corner * voxelSize, 1.0);
-        vertexColor = color;
+        vertexColor = shaded ? color * faceShade : color;
         labelId = int(label);
       }`;
     const fragment = `#version 300 es
@@ -94,6 +96,8 @@ export class Renderer {
     if (!gl.getProgramParameter(this.program, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(this.program));
     this.matrix = gl.getUniformLocation(this.program, "matrix");
     this.voxelSize = gl.getUniformLocation(this.program, "voxelSize");
+    gl.useProgram(this.program);
+    gl.uniform1i(gl.getUniformLocation(this.program, "shaded"), shaded);
     this.visibleLocation = gl.getUniformLocation(this.program, "visible[0]");
     this.vao = gl.createVertexArray();
     gl.bindVertexArray(this.vao);
@@ -101,12 +105,17 @@ export class Renderer {
     const corners = [[-.5, -.5, -.5], [.5, -.5, -.5], [.5, .5, -.5], [-.5, .5, -.5],
       [-.5, -.5, .5], [.5, -.5, .5], [.5, .5, .5], [-.5, .5, .5]];
     const faces = [[0, 1, 2, 3], [4, 5, 6, 7], [0, 1, 5, 4], [2, 3, 7, 6], [0, 3, 7, 4], [1, 2, 6, 5]];
-    for (const face of faces) for (const i of [0, 1, 2, 0, 2, 3]) vertices.push(...corners[face[i]]);
+    const faceShades = [.76, 1, .82, .82, .90, .90];
+    faces.forEach((face, faceIndex) => {
+      for (const i of [0, 1, 2, 0, 2, 3]) vertices.push(...corners[face[i]], faceShades[faceIndex]);
+    });
     this.cubeBuffer = gl.createBuffer();
     gl.bindBuffer(gl.ARRAY_BUFFER, this.cubeBuffer);
     gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(vertices), gl.STATIC_DRAW);
     gl.enableVertexAttribArray(0);
-    gl.vertexAttribPointer(0, 3, gl.FLOAT, false, 0, 0);
+    gl.vertexAttribPointer(0, 3, gl.FLOAT, false, 16, 0);
+    gl.enableVertexAttribArray(4);
+    gl.vertexAttribPointer(4, 1, gl.FLOAT, false, 16, 12);
     this.instanceBuffer = gl.createBuffer();
     gl.bindBuffer(gl.ARRAY_BUFFER, this.instanceBuffer);
     for (const [location, size, offset] of [[1, 3, 0], [2, 3, 12], [3, 1, 24]]) {
@@ -116,7 +125,7 @@ export class Renderer {
     }
     this.coverageBuffer = gl.createBuffer();
     gl.enable(gl.DEPTH_TEST);
-    gl.clearColor(.984, .988, .996, 1);
+    gl.clearColor(...background, 1);
   }
 
   setData(data) {

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="四种三维语义城市场景生成方法的复现，以及 PrITTI 道路接缝的诊断、修复和百帧验证。">
+  <title>三维语义城市场景生成与道路接缝修复</title>
+  <link rel="stylesheet" href="project-site/style.css?v=2">
+  <script defer src="project-site/cases.js?v=2"></script>
+  <script defer src="project-site/mesh-viewer.js"></script>
+  <script defer src="project-site/main.js?v=2"></script>
+  <script defer src="project-site/method-viewer.js?v=2"></script>
+</head>
+<body class="project-home">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="topbar" id="top">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#top">三维语义城市场景生成</a>
+      <nav aria-label="主导航">
+        <a href="#methods">交互演示</a>
+        <a href="#seam">接缝实验</a>
+        <a href="#resources">项目资料</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title"><span>三维语义城市场景生成</span><span>与道路接缝修复</span></h1>
+        <p>本项目复现代表性三维语义场景生成方法，并对 PrITTI 扩展中的道路接缝开展诊断、局部修复与跨样例验证。</p>
+        <div class="actions">
+          <a class="button button-primary" href="#methods">体验三维场景</a>
+          <button class="button button-outline" id="show-repair" type="button" aria-pressed="false">对照接缝修复</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <div class="plate">
+          <div class="hero-stage">
+            <img id="hero-image" class="hero-image" src="project-site/assets/11227-upright-original-oblique.webp" width="1400" height="900" alt="从路面上方斜视 11227 帧，建筑、植被和车辆位于地面上方">
+            <div class="hero-detail">
+              <img id="hero-detail" src="project-site/assets/11227-upright-original-close.webp" width="1100" height="730" alt="从路面上方观察原始白缝">
+            </div>
+          </div>
+        </div>
+        <figcaption id="hero-caption" aria-live="polite">PrITTI · 扩展后的路面仍有一条白缝。</figcaption>
+      </figure>
+    </section>
+    <section class="story shell" id="methods" aria-labelledby="methods-title">
+      <header class="section-heading">
+        <h2 id="methods-title">探索生成的街区</h2>
+      </header>
+      <div id="method-demo">
+        <div class="method-list" role="group" aria-label="选择场景生成方法">
+          <button type="button" data-method="ssd" aria-pressed="true">Scene-Scale Diffusion</button>
+          <button type="button" data-method="pdd" aria-pressed="false">PDD</button>
+          <button type="button" data-method="pritti" aria-pressed="false">PrITTI</button>
+          <button type="button" data-method="semcity" aria-pressed="false">SemCity</button>
+        </div>
+        <article class="method-result" id="method-result">
+          <p id="method-description">从随机噪声生成 CarlaSC 语义体素。切换种子，观察两份场景的道路线形。</p>
+          <div class="method-visual">
+            <img id="method-preview" src="project-site/assets/method-ssd.webp" alt="Scene-Scale Diffusion 种子 44 的语义体素视图" loading="lazy">
+            <canvas id="voxel-scene" tabindex="0" aria-label="语义体素。用方向键旋转，加减键缩放，Home 复位。" hidden></canvas>
+            <canvas id="primitive-scene" tabindex="0" aria-label="PrITTI 网格。用方向键旋转，加减键缩放，Home 回到街面正视。" hidden></canvas>
+            <div class="method-pending" hidden>
+              <h3>SemCity 样例待交付</h3>
+              <p>交付一例已跑通的补全或扩展，包含同坐标的输入、输出和操作区域。接入后可在同一视角对比。</p>
+              <a href="三维语义城市场景生成_平台接入规范.md">查看样例格式</a>
+            </div>
+          </div>
+          <div class="method-toolbar" hidden>
+            <div class="method-states" role="group" aria-label="选择场景状态"></div>
+            <div class="method-tools" role="group" aria-label="场景视图">
+              <button type="button" id="method-street" aria-pressed="false" hidden>街面正视</button>
+              <button type="button" id="method-oblique" aria-pressed="false" hidden>斜视</button>
+              <button type="button" id="method-top" aria-pressed="false">俯视</button>
+              <button type="button" id="method-play" aria-pressed="false">自动旋转</button>
+            </div>
+          </div>
+          <p id="method-status" class="method-status" role="status" hidden></p>
+          <div class="method-links" id="method-links"><a href="../examples/scene-scale-diffusion/carla-seed-44/manifest.json">样例清单</a></div>
+        </article>
+      </div>
+    </section>
+    <section class="diagnosis" id="seam" aria-labelledby="seam-title">
+      <div class="shell story">
+        <header class="section-heading">
+          <h2 id="seam-title">道路接上了，为什么仍有白缝？</h2>
+          <p>在 11227 帧，中心线穿过 X = 64 m 并到达 X = 96 m。局部剖面显示两侧高度有差，网格边缘之间还留着 0.25 m 的空带。</p>
+        </header>
+        <div class="inspection">
+          <div class="inspection-main">
+            <img class="close-preview" id="seam-image" src="project-site/assets/11227-upright-original-close.webp" width="1100" height="730" alt="接缝原始近景，红色虚线旁有一条白缝" loading="lazy">
+            <div class="switcher" data-seam-switch role="group" aria-label="11227 帧网格状态">
+              <button type="button" data-state="original" aria-pressed="true">原始</button>
+              <button type="button" data-state="height" aria-pressed="false">仅高度对齐</button>
+              <button type="button" data-state="stitched" aria-pressed="false">网格补接</button>
+            </div>
+            <p id="seam-note" class="result-note" aria-live="polite">两侧道路边缘有高度差，边界间缺少跨缝三角面。</p>
+          </div>
+          <div class="inspection-aside">
+            <figure><a href="project-site/assets/11227-centerline.webp"><img src="project-site/assets/11227-centerline.webp" alt="中心线穿过 X = 64 m 接缝，到达 X = 96 m" loading="lazy"></a><figcaption>道路中心线 · 路径跨过扩展边界</figcaption></figure>
+            <figure><a href="project-site/assets/11227-height-profile.webp"><img src="project-site/assets/11227-height-profile.webp" alt="Y = −12.25 m 处的对齐前后高程剖面" loading="lazy"></a><figcaption>局部高程 · Y = −12.25 m 剖面</figcaption></figure>
+          </div>
+        </div>
+        <a class="text-link" id="seam-workbench" href="workbench.html?case=11227&amp;state=original">打开 11227 帧证据与网格</a>
+      </div>
+    </section>
+    <section class="story shell" id="repair" aria-labelledby="repair-title">
+      <header class="section-heading">
+          <h2 id="repair-title">补上缺路，还要过高差这一关</h2>
+        <p>新增侧连续缺路至少 1 m 时触发修复。沿接缝开局部掩码，生成候选，再按道路高差与掩码外变化筛选。</p>
+      </header>
+      <div data-candidate-view></div>
+      <noscript><p>查看 <a href="pritti-evidence/pritti-outpaint/batch-100/repair-2905-annotated.png">2905 帧</a> 和 <a href="pritti-evidence/pritti-outpaint/batch-100/repair-4142-report.png">4142 帧</a> 的原始对照图。</p></noscript>
+      <details class="technical">
+        <summary>候选采用条件</summary>
+        <p>三档掩码各试三个种子。候选必须减少缺失列，道路高差 P95 较首次输出增加最多 0.05 m。掩码外类别变化率须不超过 2%，同类有效地面高差 P95 须不超过 0.15 m。全部候选未达标时保留首次输出。</p>
+      </details>
+    </section>
+    <section class="validation" id="validation" aria-labelledby="validation-title">
+      <div class="shell story">
+        <header class="section-heading">
+          <h2 id="validation-title">从一条缝到百帧筛查</h2>
+          <p>17 个触发帧中，13 帧在第一步采用了修复。</p>
+        </header>
+        <p class="validation-result"><strong>399 → 182</strong><span>第一步缺失道路列合计</span></p>
+        <div class="validation-links" aria-label="按结果打开工作台">
+          <a href="workbench.html?case=batch&amp;filter=all">100 帧筛查</a>
+          <a href="workbench.html?case=batch&amp;filter=evaluable">81 帧可评价</a>
+          <a href="workbench.html?case=batch&amp;filter=triggered">17 帧触发</a>
+          <a href="workbench.html?case=batch&amp;filter=adopted">13 帧采用</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer" id="resources">
+    <div>
+      <h2>项目资料</h2>
+      <p>百帧统计对应本轮 KITTI-360 筛查与修复实验。</p>
+    </div>
+    <div class="footer-links">
+      <a href="PrITTI复现与批量接缝修复报告.md">PrITTI 实验报告</a>
+      <a href="../methods/pritti/README.md">代码与复现配置</a>
+      <a href="../experiments/pritti-extension/README.md">A/B/C 实验说明</a>
+      <a href="三维语义城市场景生成_四人分工与验收.md">团队分工</a>
+      <a href="三维语义城市场景生成_平台接入规范.md">平台接入规范</a>
+      <a href="https://github.com/Ziccc1/semantic-urban-scenes/tree/method/pritti-reproduction">GitHub 项目入口</a>
+    </div>
+  </footer>
+</body>
+</html>
