@@ -1,0 +1,140 @@
+[
+  {
+    "strategy": "A",
+    "first_seed": 0,
+    "retry_seed": null,
+    "calls": 1,
+    "adopted_retry": false,
+    "first": {
+      "crossing_columns": 30,
+      "missing_columns": 8,
+      "longest_missing_run_m": 1.0,
+      "road_height_p95_m": 1.0983052253723142
+    },
+    "final": {
+      "crossing_columns": 30,
+      "missing_columns": 8,
+      "longest_missing_run_m": 1.0,
+      "road_height_p95_m": 1.0983052253723142
+    },
+    "seconds": 75.22213659397676,
+    "repair_kept_latent_max_delta": null,
+    "sample": "outputs/pritti-outpaint/abc/inputs/2013_05_28_drive_0006_sync_val_4118/2013_05_28_drive_0006_sync/val/4118",
+    "step": 1
+  },
+  {
+    "strategy": "A",
+    "first_seed": 1,
+    "retry_seed": null,
+    "calls": 1,
+    "adopted_retry": false,
+    "first": {
+      "crossing_columns": 22,
+      "missing_columns": 1,
+      "longest_missing_run_m": 0.25,
+      "road_height_p95_m": 0.3486786842346191
+    },
+    "final": {
+      "crossing_columns": 22,
+      "missing_columns": 1,
+      "longest_missing_run_m": 0.25,
+      "road_height_p95_m": 0.3486786842346191
+    },
+    "seconds": 75.13799576400197,
+    "repair_kept_latent_max_delta": null,
+    "sample": "outputs/pritti-outpaint/abc/inputs/2013_05_28_drive_0006_sync_val_4118/2013_05_28_drive_0006_sync/val/4118",
+    "step": 2
+  },
+  {
+    "strategy": "B",
+    "first_seed": 0,
+    "retry_seed": 10000,
+    "calls": 2,
+    "adopted_retry": false,
+    "first": {
+      "crossing_columns": 30,
+      "missing_columns": 8,
+      "longest_missing_run_m": 1.0,
+      "road_height_p95_m": 1.0982619762420653
+    },
+    "final": {
+      "crossing_columns": 30,
+      "missing_columns": 8,
+      "longest_missing_run_m": 1.0,
+      "road_height_p95_m": 1.0982619762420653
+    },
+    "seconds": 148.51846919598756,
+    "repair_kept_latent_max_delta": null,
+    "sample": "outputs/pritti-outpaint/abc/inputs/2013_05_28_drive_0006_sync_val_4118/2013_05_28_drive_0006_sync/val/4118",
+    "step": 1
+  },
+  {
+    "strategy": "B",
+    "first_seed": 1,
+    "retry_seed": null,
+    "calls": 1,
+    "adopted_retry": false,
+    "first": {
+      "crossing_columns": 22,
+      "missing_columns": 1,
+      "longest_missing_run_m": 0.25,
+      "road_height_p95_m": 0.34862070083618163
+    },
+    "final": {
+      "crossing_columns": 22,
+      "missing_columns": 1,
+      "longest_missing_run_m": 0.25,
+      "road_height_p95_m": 0.34862070083618163
+    },
+    "seconds": 75.23703255798318,
+    "repair_kept_latent_max_delta": null,
+    "sample": "outputs/pritti-outpaint/abc/inputs/2013_05_28_drive_0006_sync_val_4118/2013_05_28_drive_0006_sync/val/4118",
+    "step": 2
+  },
+  {
+    "strategy": "C",
+    "first_seed": 0,
+    "retry_seed": 10000,
+    "calls": 2,
+    "adopted_retry": true,
+    "first": {
+      "crossing_columns": 30,
+      "missing_columns": 8,
+      "longest_missing_run_m": 1.0,
+      "road_height_p95_m": 1.0981725215911864
+    },
+    "final": {
+      "crossing_columns": 31,
+      "missing_columns": 7,
+      "longest_missing_run_m": 0.75,
+      "road_height_p95_m": 1.091257095336914
+    },
+    "seconds": 256.33299775701016,
+    "repair_kept_latent_max_delta": 0.0,
+    "sample": "outputs/pritti-outpaint/abc/inputs/2013_05_28_drive_0006_sync_val_4118/2013_05_28_drive_0006_sync/val/4118",
+    "step": 1
+  },
+  {
+    "strategy": "C",
+    "first_seed": 1,
+    "retry_seed": null,
+    "calls": 1,
+    "adopted_retry": false,
+    "first": {
+      "crossing_columns": 22,
+      "missing_columns": 1,
+      "longest_missing_run_m": 0.25,
+      "road_height_p95_m": 0.34830660820007325
+    },
+    "final": {
+      "crossing_columns": 22,
+      "missing_columns": 1,
+      "longest_missing_run_m": 0.25,
+      "road_height_p95_m": 0.34830660820007325
+    },
+    "seconds": 179.33854826699826,
+    "repair_kept_latent_max_delta": null,
+    "sample": "outputs/pritti-outpaint/abc/inputs/2013_05_28_drive_0006_sync_val_4118/2013_05_28_drive_0006_sync/val/4118",
+    "step": 2
+  }
+]

@@ -1,0 +1,140 @@
+[
+  {
+    "strategy": "A",
+    "first_seed": 0,
+    "retry_seed": null,
+    "calls": 1,
+    "adopted_retry": false,
+    "first": {
+      "crossing_columns": 20,
+      "missing_columns": 7,
+      "longest_missing_run_m": 1.25,
+      "road_height_p95_m": 0.46141839027404785
+    },
+    "final": {
+      "crossing_columns": 20,
+      "missing_columns": 7,
+      "longest_missing_run_m": 1.25,
+      "road_height_p95_m": 0.46141839027404785
+    },
+    "seconds": 489.65156749699963,
+    "repair_kept_latent_max_delta": null,
+    "sample": "outputs/pritti-outpaint/abc/inputs/2013_05_28_drive_0000_sync_val_4733/2013_05_28_drive_0000_sync/val/4733",
+    "step": 1
+  },
+  {
+    "strategy": "A",
+    "first_seed": 1,
+    "retry_seed": null,
+    "calls": 1,
+    "adopted_retry": false,
+    "first": {
+      "crossing_columns": 5,
+      "missing_columns": 8,
+      "longest_missing_run_m": 1.25,
+      "road_height_p95_m": 0.23430709838867186
+    },
+    "final": {
+      "crossing_columns": 5,
+      "missing_columns": 8,
+      "longest_missing_run_m": 1.25,
+      "road_height_p95_m": 0.23430709838867186
+    },
+    "seconds": 488.84855509901536,
+    "repair_kept_latent_max_delta": null,
+    "sample": "outputs/pritti-outpaint/abc/inputs/2013_05_28_drive_0000_sync_val_4733/2013_05_28_drive_0000_sync/val/4733",
+    "step": 2
+  },
+  {
+    "strategy": "B",
+    "first_seed": 0,
+    "retry_seed": 10000,
+    "calls": 2,
+    "adopted_retry": true,
+    "first": {
+      "crossing_columns": 20,
+      "missing_columns": 7,
+      "longest_missing_run_m": 1.25,
+      "road_height_p95_m": 0.46141839027404785
+    },
+    "final": {
+      "crossing_columns": 27,
+      "missing_columns": 0,
+      "longest_missing_run_m": 0.0,
+      "road_height_p95_m": 0.30063753128051757
+    },
+    "seconds": 153.2540498219896,
+    "repair_kept_latent_max_delta": null,
+    "sample": "outputs/pritti-outpaint/abc/inputs/2013_05_28_drive_0000_sync_val_4733/2013_05_28_drive_0000_sync/val/4733",
+    "step": 1
+  },
+  {
+    "strategy": "B",
+    "first_seed": 1,
+    "retry_seed": 10001,
+    "calls": 2,
+    "adopted_retry": false,
+    "first": {
+      "crossing_columns": 80,
+      "missing_columns": 10,
+      "longest_missing_run_m": 1.25,
+      "road_height_p95_m": 0.3568136215209961
+    },
+    "final": {
+      "crossing_columns": 80,
+      "missing_columns": 10,
+      "longest_missing_run_m": 1.25,
+      "road_height_p95_m": 0.3568136215209961
+    },
+    "seconds": 156.50563458300894,
+    "repair_kept_latent_max_delta": null,
+    "sample": "outputs/pritti-outpaint/abc/inputs/2013_05_28_drive_0000_sync_val_4733/2013_05_28_drive_0000_sync/val/4733",
+    "step": 2
+  },
+  {
+    "strategy": "C",
+    "first_seed": 0,
+    "retry_seed": 10000,
+    "calls": 2,
+    "adopted_retry": true,
+    "first": {
+      "crossing_columns": 20,
+      "missing_columns": 7,
+      "longest_missing_run_m": 1.25,
+      "road_height_p95_m": 0.4616248607635498
+    },
+    "final": {
+      "crossing_columns": 21,
+      "missing_columns": 6,
+      "longest_missing_run_m": 1.0,
+      "road_height_p95_m": 0.45946788787841797
+    },
+    "seconds": 152.99515366498963,
+    "repair_kept_latent_max_delta": 0.0,
+    "sample": "outputs/pritti-outpaint/abc/inputs/2013_05_28_drive_0000_sync_val_4733/2013_05_28_drive_0000_sync/val/4733",
+    "step": 1
+  },
+  {
+    "strategy": "C",
+    "first_seed": 1,
+    "retry_seed": 10001,
+    "calls": 2,
+    "adopted_retry": false,
+    "first": {
+      "crossing_columns": 6,
+      "missing_columns": 7,
+      "longest_missing_run_m": 1.25,
+      "road_height_p95_m": 0.24019837379455566
+    },
+    "final": {
+      "crossing_columns": 6,
+      "missing_columns": 7,
+      "longest_missing_run_m": 1.25,
+      "road_height_p95_m": 0.24019837379455566
+    },
+    "seconds": 153.2343368389993,
+    "repair_kept_latent_max_delta": 0.0,
+    "sample": "outputs/pritti-outpaint/abc/inputs/2013_05_28_drive_0000_sync_val_4733/2013_05_28_drive_0000_sync/val/4733",
+    "step": 2
+  }
+]

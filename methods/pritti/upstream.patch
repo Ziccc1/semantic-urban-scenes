@@ -1,0 +1,209 @@
+diff --git a/pritti/autoencoder/experiments/latent_caching.py b/pritti/autoencoder/experiments/latent_caching.py
+index e5a7d39..4ac32a9 100644
+--- a/pritti/autoencoder/experiments/latent_caching.py
++++ b/pritti/autoencoder/experiments/latent_caching.py
+@@ -75,7 +75,11 @@ def run_latent_caching(cfg: DictConfig) -> None:
+             indices: Index = targets["index"]
+ 
+             latents: Latent = predictions["latent"]
+-            latents = latents.torch_to_numpy()
++            # Preserve the batch axis until unpack(), including singleton batches.
++            latents = Latent(
++                mu=latents.mu.detach().cpu().numpy(),
++                log_var=latents.log_var.detach().cpu().numpy(),
++            )
+ 
+             for latent, index in zip(latents.unpack(), indices.unpack()):
+                 sample_path = replace_cache_root(sample_paths[index.index[0]], latent_cache_path)
+diff --git a/pritti/diffusion/experiments/iterative_outpainting.py b/pritti/diffusion/experiments/iterative_outpainting.py
+index 7b6c74d..cdb58e1 100644
+--- a/pritti/diffusion/experiments/iterative_outpainting.py
++++ b/pritti/diffusion/experiments/iterative_outpainting.py
+@@ -3,6 +3,8 @@ import itertools
+ import numpy as np
+ import open3d as o3d
+ import pandas as pd
++import json
++import os
+ 
+ from pathlib import Path
+ from omegaconf import DictConfig
+@@ -191,6 +193,10 @@ def run_iterative_outpainting(cfg: DictConfig) -> None:
+ 
+     save_layout = cfg.outpainting.progressive.save_layout
+     direction = cfg.outpainting.progressive.direction
++    strategy = os.getenv("PRITTI_ABC_STRATEGY")
++    if strategy:
++        from abc_step import run_step
++        assert direction == "up" and strategy in ("A", "B", "C", "D", "E")
+     outpainting_label = cfg.outpainting.label
+     num_outpainting_examples = cfg.outpainting.outpainting_examples
+ 
+@@ -235,6 +241,15 @@ def run_iterative_outpainting(cfg: DictConfig) -> None:
+     target_paths_subset = np.random.choice(
+         target_paths, min(len(target_paths), num_outpainting_examples), replace=False
+     )
++    previous_screen = os.getenv("PRITTI_ABC_PREVIOUS_SCREEN")
++    if strategy == "A" and previous_screen:
++        seen = {
++            path
++            for csv_path in previous_screen.split(os.pathsep)
++            for path in pd.read_csv(csv_path)["target_path"]
++        }
++        remaining = [path for path in target_paths if path not in seen]
++        target_paths_subset = remaining[:num_outpainting_examples]
+ 
+     # Save to CSV
+     save_path = Path(cfg.output_dir) / "visualizations" / f"seed_{seed}"
+@@ -275,6 +290,12 @@ def run_iterative_outpainting(cfg: DictConfig) -> None:
+             lvae_config=lvae_config,
+         )
+         layout_dict["objs"] = layout["objs"]
++        if save_layout:
++            initial_mesh = o3d.geometry.TriangleMesh()
++            for mesh in original_meshes["all_meshes"]:
++                initial_mesh += mesh
++            if not o3d.io.write_triangle_mesh(str(save_path / f"initial_{scene_idx}.ply"), initial_mesh):
++                raise RuntimeError("Failed to save original scene mesh")
+ 
+         centerlines = extract_centerlines(
+             raster.road.mask,
+@@ -282,9 +303,10 @@ def run_iterative_outpainting(cfg: DictConfig) -> None:
+             direction,
+             offset_multiplier=0,
+         )  # (N, 3)
+-        if centerlines is None:
++        if centerlines is None and not strategy:
+             continue
+-        centerlines_list = [centerlines]
++        centerlines_list = [centerlines if centerlines is not None else np.empty((0, 3))]
++        previous_raster = raster
+ 
+         # Shifting of non-ground primitives in the 3D primitive space
+         translation_offset = find_translation_offset(direction, offset_multiplier=1)
+@@ -310,20 +332,69 @@ def run_iterative_outpainting(cfg: DictConfig) -> None:
+ 
+             offset_multiplier = num_outpainted_blocks + 1
+ 
+-            latents_outpainted, rasters_outpainted, vectors_outpainted = pipeline.inpaint(
+-                gt_latents=gt_latent,
+-                gt_masks=gt_mask,
+-                gt_labels=gt_label,
+-                guidance_scale=cfg.guidance_scale,
+-                num_inference_timesteps=cfg.num_inference_timesteps,
+-                scheduler_config=scheduler_config,
+-            )
++            if strategy:
++                step_path = save_path / f"scene_{scene_idx}_step_{offset_multiplier}"
++                step_path.mkdir(exist_ok=True)
++
++                def save_candidate(candidate_id, result, candidate_raster, mask):
++                    from candidate_selection import ground_layers
++
++                    folder = step_path / "candidates" / candidate_id
++                    folder.mkdir(parents=True, exist_ok=True)
++                    np.savez_compressed(
++                        folder / "evidence.npz",
++                        previous=ground_layers(previous_raster),
++                        candidate=ground_layers(candidate_raster),
++                        keep_mask=mask.detach().cpu().numpy() if mask is not None else np.empty(0),
++                    )
++                    _, _, candidate_layouts = get_outpainted_scenes(
++                        *result, [direction], lvae_config,
++                        offset_multiplier=offset_multiplier, extrude=extrude_meshes,
++                    )
++                    np.save(folder / "layout.npy", {"objs": [*layout_dict["objs"], *candidate_layouts[0]]})
++
++                result, accepted_raster, record, repair_mask = run_step(
++                    pipeline, gt_latent, gt_mask, gt_label, scheduler_config, cfg,
++                    previous_raster, strategy, int(cfg.seed) + num_outpainted_blocks,
++                    save_candidate=save_candidate if strategy in ("D", "E") else None,
++                )
++                latents_outpainted, rasters_outpainted, vectors_outpainted = result
++                record.update(sample=str(target_path.parent), step=offset_multiplier)
++                (step_path / "record.json").write_text(json.dumps(record, indent=2))
++                np.savez_compressed(
++                    step_path / "road.npz", previous=previous_raster.road.data,
++                    adopted=accepted_raster.road.data,
++                    repair_mask=repair_mask if repair_mask is not None else np.empty(0),
++                )
++                torch.save(latents_outpainted[0].detach().cpu(), step_path / "adopted_latent.pt")
++                previous_raster = accepted_raster
++            else:
++                latents_outpainted, rasters_outpainted, vectors_outpainted = pipeline.inpaint(
++                    gt_latents=gt_latent,
++                    gt_masks=gt_mask,
++                    gt_labels=gt_label,
++                    guidance_scale=cfg.guidance_scale,
++                    num_inference_timesteps=cfg.num_inference_timesteps,
++                    scheduler_config=scheduler_config,
++                )
+ 
+             assert len(latents_outpainted) == len(rasters_outpainted) == len(vectors_outpainted) == 1
+ 
+             raster_outpainted = (
+                 rasters_outpainted[0].torch_to_numpy(apply_sigmoid=True).denormalize(denormalize_minmax=True)
+             )
++            if save_layout and direction == "up" and offset_multiplier == 1:
++                def ground_layers(scene_raster):
++                    return np.stack([
++                        getattr(scene_raster, name).data
++                        for name in ("ground", "terrain", "sidewalk", "parking", "road")
++                    ])
++
++                np.savez_compressed(
++                    save_path / f"seam_rasters_{scene_idx}.npz",
++                    initial=ground_layers(raster),
++                    expanded=ground_layers(raster_outpainted),
++                )
+ 
+             centerlines = extract_centerlines(
+                 raster_outpainted.road.mask,
+@@ -331,10 +402,11 @@ def run_iterative_outpainting(cfg: DictConfig) -> None:
+                 direction,
+                 offset_multiplier,
+             )  # (N, 3)
+-            if centerlines is None:
++            if centerlines is None and not strategy:
+                 skip_scene = True
+                 break
+-            centerlines_list.append(centerlines)
++            if centerlines is not None:
++                centerlines_list.append(centerlines)
+ 
+             outpainted_latents, outpainted_meshes, outpainted_layouts = get_outpainted_scenes(
+                 latents_outpainted,
+@@ -353,6 +425,8 @@ def run_iterative_outpainting(cfg: DictConfig) -> None:
+ 
+             outpainted_layouts = outpainted_layouts[0]
+             layout_dict["objs"].extend(outpainted_layouts)
++            if strategy:
++                np.save(step_path / "layout.npy", layout_dict)
+ 
+             outpainted_latent = outpainted_latents[direction]
+             raster_latent, _ = torch.chunk(outpainted_latent, 2, dim=0)
+@@ -370,13 +444,22 @@ def run_iterative_outpainting(cfg: DictConfig) -> None:
+         outpainted_meshes_all = list(itertools.chain.from_iterable(outpainted_meshes_all))
+ 
+         centerline_points = np.vstack(centerlines_list)
+-        sampled_centerline_points = forward_dense_sampling(centerline_points)  # (N, 3)
++        sampled_centerline_points = (
++            forward_dense_sampling(centerline_points) if len(centerline_points) else np.empty((0, 3))
++        )
++        if save_layout:
++            np.savez(
++                save_path / f"centerlines_{scene_idx}.npz",
++                original=centerlines_list[0],
++                expanded=np.vstack(centerlines_list[1:]) if len(centerlines_list) > 1 else np.empty((0, 3)),
++                sampled=sampled_centerline_points,
++            )
+ 
+         if len(sampled_centerline_points) < 500:  # disconnected outpainted blocks
+             print(f"Skipping scene {scene_idx} due to too few sampled centerline points.")
+             # continue
+ 
+-        poses = compute_orientations(sampled_centerline_points)  # (N, 4)
++        poses = compute_orientations(sampled_centerline_points) if len(sampled_centerline_points) else []
+         pose_matrices = [
+             pose_to_matrix(x, y, z, yaw) for x, y, z, yaw in poses
+         ]  # list of len N with 4*4 sampled_pose_to_origin matrices
