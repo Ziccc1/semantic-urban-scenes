@@ -22,24 +22,6 @@
         id, {label: info.name, mesh: info.mesh},
       ])),
     },
-    semcity: {
-      description: "生成 SemanticKITTI 语义体素，并修补固定区域。切换状态，观察红框内的变化。",
-      cameraDistance: 68,
-      links: [
-        {href: "SemCity复现与平台接入报告.md", label: "完整复现报告"},
-        {href: "../methods/semcity/成果与交接.md", label: "指标与结果图"},
-        {href: "../reproduction/semcity/SemCity-repro/repro/README.md", label: "复现控制与证据"},
-      ],
-      states: {
-        generation: {label: "生成 seed 0", folder: "semcity/semkitti-generation-seed-0000", id: "seed-0000", preview: "method-semcity-generation.webp"},
-        condition: {label: "修补条件", folder: "semcity/semkitti-00-001335-inpaint", id: "condition", preview: "method-semcity-condition.webp"},
-        inpaint0: {label: "修补 seed 0", folder: "semcity/semkitti-00-001335-inpaint", id: "output-seed-0000", preview: "method-semcity-inpaint0.webp"},
-        inpaint1: {label: "修补 seed 1", folder: "semcity/semkitti-00-001335-inpaint", id: "output-seed-0001", preview: "method-semcity-inpaint1.webp"},
-        inpaint2: {label: "修补 seed 2", folder: "semcity/semkitti-00-001335-inpaint", id: "output-seed-0002", preview: "method-semcity-inpaint2.webp"},
-        inpaint3: {label: "修补 seed 3", folder: "semcity/semkitti-00-001335-inpaint", id: "output-seed-0003", preview: "method-semcity-inpaint3.webp"},
-        inpaint4: {label: "修补 seed 4", folder: "semcity/semkitti-00-001335-inpaint", id: "output-seed-0004", preview: "method-semcity-inpaint4.webp"},
-      },
-    },
   };
   const methods = demo.querySelector(".method-list");
   const description = demo.querySelector("#method-description");
@@ -59,7 +41,7 @@
   const homeCamera = {azimuth: -1.02, elevation: .72, distance: 77, top: false};
   const camera = {...homeCamera};
   const carlaBounds = {grid_min_xyz: [-25.6, -25.6, -2], extent_xyz: [51.2, 51.2, 3]};
-  const selected = {ssd: "44", pdd: "coarse", pritti: "original", semcity: "generation"};
+  const selected = {ssd: "44", pdd: "coarse", pritti: "original"};
   const voxelCache = new Map();
   const manifestCache = new Map();
   let method = "ssd", request = 0, active = false, live = false, fromAbove = false;
@@ -113,7 +95,7 @@
       const labels = new Map(manifest.labels.map((label) => [label.id, label]));
       return prepareVoxels(data, labels, manifest.coordinates ?? carlaBounds);
     });
-    return {Renderer, prepared, regions: manifest.regions?.filter(region => region.role === "mask") ?? []};
+    return {Renderer, prepared};
   }
 
   function reflectTop(topView) {
@@ -129,11 +111,10 @@
   }
 
   function refreshPreview(item) {
-    const preview = item.mesh ? prittiPreview(selected.pritti, meshCamera ?? "street") : item.preview ? assets + item.preview : null;
+    const preview = item.mesh ? prittiPreview(selected.pritti, meshCamera ?? "street") : assets + item.preview;
     const description = item.mesh ? {street: "街面正视", oblique: "斜视", top: "俯视"}[meshCamera ?? "street"]
       : item.overhead ? "俯视图" : "场景预览";
-    if (preview) fallback.src = preview;
-    else fallback.removeAttribute("src");
+    fallback.src = preview;
     fallback.alt = methods.querySelector('[aria-pressed="true"]').textContent + " · " + item.label + " · " + description;
   }
 
@@ -168,15 +149,9 @@
     link.href = item.mesh ? "workbench.html?case=11227&state=" + selected[method] : new URL("manifest.json", sample(item));
     link.textContent = item.mesh ? "查看接缝证据" : "查看样例数据";
     links.append(link);
-    for (const extra of configurations[method].links ?? []) {
-      const evidence = document.createElement("a");
-      evidence.href = extra.href;
-      evidence.textContent = extra.label;
-      links.append(evidence);
-    }
     if (!active) return;
     if (location.protocol === "file:") {
-      showMedia(item.preview || item.mesh ? "image" : "pending");
+      showMedia("image");
       tell("通过本地静态服务打开页面可操作三维场景。");
       return;
     }
@@ -194,12 +169,10 @@
         showMedia("primitives");
         mesh.show(data);
       } else {
-        const {Renderer, prepared, regions} = await readVoxels(item);
+        const {Renderer, prepared} = await readVoxels(item);
         if (ticket !== request) return;
         renderer ??= new Renderer(voxels, {shaded: true, background: [.949, .963, .973]});
         renderer.setData(prepared);
-        renderer.setRegions(regions);
-        camera.target = prepared.center;
         showMedia("voxels");
         draw();
       }
@@ -208,8 +181,8 @@
     } catch (error) {
       if (ticket !== request) return;
       stop();
-      showMedia(item.preview || item.mesh ? "image" : "pending");
-      tell(`${item.preview || item.mesh ? "三维暂时无法加载，已显示该状态的预览。" : "真实结果包尚未安装。"}${error.message ? " " + error.message : ""}`);
+      showMedia("image");
+      tell(`三维暂时无法加载，已显示该状态的预览。${error.message ? " " + error.message : ""}`);
     } finally {
       if (ticket === request) panel.removeAttribute("aria-busy");
     }
@@ -218,21 +191,26 @@
   function selectMethod(id) {
     method = id;
     stop();
-    panel.dataset.method = id;
     setPressed(methods, "method", id);
     toolbar.hidden = !configurations[id];
+    if (id === "semcity") {
+      ++request;
+      description.hidden = true;
+      links.hidden = true;
+      panel.removeAttribute("aria-busy");
+      showMedia("pending");
+      tell("");
+      return;
+    }
     description.hidden = false;
     description.textContent = configurations[id].description;
     links.hidden = false;
     options.innerHTML = Object.entries(configurations[id].states).map(([key, item]) =>
       `<button type="button" data-state="${key}">${item.label}</button>`).join("");
-    showMedia(chosen().preview || chosen().mesh ? "image" : "pending");
+    showMedia("image");
     tell("");
     if (method === "pritti") setMeshCamera("street");
-    else {
-      Object.assign(camera, homeCamera, {distance: configurations[id].cameraDistance ?? homeCamera.distance});
-      changeCamera(false);
-    }
+    else changeCamera(false);
     renderScene();
   }
 
@@ -323,10 +301,7 @@
       ArrowLeft: () => rotate(-.12, 0), ArrowRight: () => rotate(.12, 0),
       ArrowUp: () => rotate(0, .1), ArrowDown: () => rotate(0, -.1),
       "+": () => zoom(.9), "=": () => zoom(.9), "-": () => zoom(1.11),
-      Home: () => {
-        Object.assign(camera, homeCamera, {distance: configurations[method].cameraDistance ?? homeCamera.distance});
-        changeCamera(false);
-      },
+      Home: () => { Object.assign(camera, homeCamera); changeCamera(false); },
     };
     const action = Object.hasOwn(actions, event.key) && actions[event.key];
     if (!action) return;

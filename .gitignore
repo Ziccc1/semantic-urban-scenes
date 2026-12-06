@@ -30,12 +30,3 @@ dist/
 build/
 .DS_Store
 Thumbs.db
-
-# Local delivery intake and disposable staging
-/transfer/
-/tmp/
-
-# Keep the portable SemCity control-and-evidence package, including its small
-# logs and reports, even though generic dataset/log patterns above are ignored.
-!/reproduction/
-!/reproduction/**

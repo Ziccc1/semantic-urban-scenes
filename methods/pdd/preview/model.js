@@ -59,6 +59,5 @@ export function prepareVoxels(data, labels, coordinates) {
       parseInt(color.slice(1, 3), 16) / 255, parseInt(color.slice(3, 5), 16) / 255,
       parseInt(color.slice(5, 7), 16) / 255, point[3]], index * 7);
   });
-  return { packed, counts, count: data.points.length, size: data.voxel_size_xyz,
-    center: coordinates.grid_min_xyz.map((value, axis) => value + coordinates.extent_xyz[axis] / 2) };
+  return { packed, counts, count: data.points.length, size: data.voxel_size_xyz };
 }
