@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "upstream_commit": "5d317202a662df312a8db8f919ae436e5573e03b",
+  "dataset": {
+    "train_frames": 19130,
+    "validation_frames": 815
+  },
+  "autoencoder": {
+    "checkpoint": "2_miou=80.351.pt",
+    "sha256": "f1a58fdc49815f4d7091e36686725ad5f8cb9ba89920454a7df85c8bea30cb3b",
+    "validation_miou_percent": 80.35139465332031
+  },
+  "triplanes": {
+    "count": 19945,
+    "shape": [16, 160, 160],
+    "all_finite": true
+  },
+  "diffusion": {
+    "checkpoint": "ema_0.9999_050000.pt",
+    "sha256": "f42f2aa5a9829107bc66e82c687ed34a39b9249ee63bfa876cc25792c2c1e0a0",
+    "optimizer_updates": 50000,
+    "global_batch": 18,
+    "precision": "fp32",
+    "diffusion_steps": 100
+  },
+  "generation": {
+    "sample_count": 815,
+    "unique_native_outputs": 815,
+    "full_19_class_union": true
+  },
+  "metrics": {
+    "sample_count_per_set": 815,
+    "resolution_hw": [1440, 2048],
+    "fid": 53.777365898815816,
+    "kid": 0.03700306399830641,
+    "is": 2.25062970279863,
+    "precision": 0.25153374671936035,
+    "recall": 0.3570552170276642,
+    "paper_table_1": {
+      "fid": 56.55,
+      "kid": 0.04,
+      "is": 3.25,
+      "precision": 0.39,
+      "recall": 0.32
+    },
+    "project_gate": {
+      "fid_max": 67.86,
+      "kid_max": 0.048,
+      "is_min": 2.6,
+      "precision_min": 0.312,
+      "recall_min": 0.256,
+      "source": "Predeclared 80 percent paper-value tolerance; lower-is-better metrics use a 120 percent upper bound."
+    },
+    "acceptance": {
+      "fid": true,
+      "kid": true,
+      "is": false,
+      "precision": false,
+      "recall": true
+    },
+    "camera_disclosure": "The paper does not publish camera parameters; metrics use the frozen project pyrender protocol."
+  },
+  "inpainting": {
+    "seeds": [0, 1, 2, 3, 4],
+    "mask_half_open_xyz": [[92, 127], [107, 126], [0, 32]],
+    "outside_changed_voxels": [0, 0, 0, 0, 0],
+    "inside_changed_voxels": [2106, 2210, 1948, 2167, 1961]
+  },
+  "environment": {
+    "os": "Linux 5.15.0-139-generic x86_64",
+    "python": "3.10.22",
+    "pytorch": "2.1.0+cu118",
+    "cuda_build": "11.8",
+    "gpu": "8 x NVIDIA GeForce RTX 4090 24564 MiB"
+  }
+}

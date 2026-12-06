@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "seed": 2024,
+  "dataset": {
+    "name": "SemanticKITTI",
+    "grid_shape_xyz": [256, 256, 32],
+    "voxel_size_m": 0.2,
+    "classes": 20,
+    "train_sequences": [0, 1, 2, 3, 4, 5, 6, 7, 9, 10],
+    "validation_sequence": 8,
+    "validation_frame_rule": "frame_id % 5 == 0",
+    "expected_train": 19130,
+    "expected_validation": 815,
+    "expected_triplanes": 19945
+  },
+  "autoencoder": {
+    "batch_size": 4,
+    "geo_feature_channels": 16,
+    "feature_channels": 64,
+    "mlp_hidden_channels": 128,
+    "mlp_hidden_layers": 4,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "losses": ["cross_entropy", "lovasz_softmax"],
+    "scheduler": {"type": "MultiStepLR", "milestones": [30, 40], "gamma": 0.5},
+    "acceptance_validation_miou_percent": 80.0
+  },
+  "triplane": {"spatial_size_hwd": [128, 128, 32], "feature_channels": 16},
+  "diffusion": {
+    "loss": "l2",
+    "steps": 100,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "schedule": "linear_decay",
+    "global_batch_size": 18,
+    "ema": 0.9999,
+    "optimizer_steps": 50000,
+    "precision": "fp32"
+  },
+  "generation_evaluation": {
+    "sample_count": 815,
+    "seeds": {"first": 0, "last": 814},
+    "render_resolution_hw": [1440, 2048],
+    "kid_subset_size": 815,
+    "kid_subsets": 100,
+    "metrics": ["fid", "kid", "inception_score", "precision", "recall"],
+    "paper": {"fid": 56.55, "kid": 0.04, "inception_score": 3.25, "precision": 0.39, "recall": 0.32},
+    "acceptance": {"fid_max": 67.86, "kid_max": 0.048, "inception_score_min": 2.6, "precision_min": 0.312, "recall_min": 0.256}
+  },
+  "inpainting": {
+    "condition": "00/001335.label",
+    "mask_half_open_xyz": [[92, 127], [107, 126], [0, 32]],
+    "seeds": [0, 1, 2, 3, 4],
+    "repaint_jump_size": 20,
+    "repaint_resamplings": 5
+  }
+}

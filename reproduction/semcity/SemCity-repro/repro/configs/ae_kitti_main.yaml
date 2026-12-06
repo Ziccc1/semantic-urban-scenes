@@ -1,0 +1,22 @@
+schema_version: 1
+dataset: kitti
+variant: full_triplane_positional_encoding
+global_batch_size: 4
+geo_feat_channels: 16
+feat_channel_up: 64
+mlp_hidden_layers: 4
+mlp_hidden_channels: 128
+triplane: true
+pos: true
+voxel_fea: false
+padding_mode: replicate
+optimizer: adam
+learning_rate: 0.001
+amp: upstream_behavior
+positional_encoding_formula: upstream_sin_cos_2pow_k_p
+selection_metric: validation_miou
+quality_gates:
+  require_actual_validation_metrics: true
+  require_convergence_review: true
+  require_no_minor_class_collapse: true
+  require_finite_loss_and_gradients: true

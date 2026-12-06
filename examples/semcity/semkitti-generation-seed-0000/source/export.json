@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "exporter": "methods/semcity/export_sample.py",
+  "exporter_sha256": "db150af5be8a7fe25310d5a5765d2ec0c9a59680297706e04a2a6e7ab1d7d7e3",
+  "max_display_points": 120000,
+  "states": {
+    "seed-0000": {
+      "source_point_count": 211169,
+      "exported_point_count": 120000,
+      "display_downsampled": true,
+      "native_retained_in_full": true
+    }
+  },
+  "note": "Display-only deterministic thinning does not affect the native label or formal metrics."
+}
