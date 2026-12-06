@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "upstream": "https://github.com/zoomin-lee/SemCity.git",
+  "upstream_commit": "5d317202a662df312a8db8f919ae436e5573e03b",
+  "paper": "SemCity: Semantic Scene Generation with Triplane Diffusion, CVPR 2024",
+  "parameter_source_priority": ["CVPR supplemental", "paper", "official source at locked commit"],
+  "intentional_source_corrections": [
+    "AE MLP hidden width 128 from the supplemental, replacing source default 256",
+    "diffusion learning rate 1e-4 and global batch 18 from the paper, replacing source defaults",
+    "paths injected through SEMCITY_* environment variables"
+  ],
+  "quality_policy": "No reductions to data, model capacity, queries, diffusion/sampling steps, optimizer steps, precision, or evaluation sample count."
+}

@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "method": "semcity",
+  "sample_id": "semkitti-generation-seed-0000",
+  "task": "generation",
+  "provenance": {
+    "dataset": "SemanticKITTI",
+    "code_version": "5d317202a662df312a8db8f919ae436e5573e03b",
+    "weights": {
+      "name": "ema_0.9999_050000.pt",
+      "sha256": "f42f2aa5a9829107bc66e82c687ed34a39b9249ee63bfa876cc25792c2c1e0a0"
+    },
+    "autoencoder": {
+      "name": "2_miou=80.351.pt",
+      "sha256": "f1a58fdc49815f4d7091e36686725ad5f8cb9ba89920454a7df85c8bea30cb3b"
+    },
+    "config_path": "source/semkitti-paper.json",
+    "log_path": "source/run.json"
+  },
+  "coordinates": {
+    "unit": "m",
+    "handedness": "right",
+    "up": "+Z",
+    "grid_min_xyz": [
+      0,
+      -25.6,
+      -2
+    ],
+    "extent_xyz": [
+      51.2,
+      51.2,
+      6.4
+    ],
+    "conversion": "center = grid_min + (index_xyz + 0.5) * 0.2"
+  },
+  "labels": [
+    {
+      "id": 0,
+      "name": "empty",
+      "color": "#FFFFFF",
+      "role": "empty"
+    },
+    {
+      "id": 1,
+      "name": "car",
+      "color": "#6496F5",
+      "role": "semantic"
+    },
+    {
+      "id": 2,
+      "name": "bicycle",
+      "color": "#64E6F5",
+      "role": "semantic"
+    },
+    {
+      "id": 3,
+      "name": "motorcycle",
+      "color": "#1E3C96",
+      "role": "semantic"
+    },
+    {
+      "id": 4,
+      "name": "truck",
+      "color": "#501EB4",
+      "role": "semantic"
+    },
+    {
+      "id": 5,
+      "name": "other-vehicle",
+      "color": "#0000FF",
+      "role": "semantic"
+    },
+    {
+      "id": 6,
+      "name": "person",
+      "color": "#FF1E1E",
+      "role": "semantic"
+    },
+    {
+      "id": 7,
+      "name": "bicyclist",
+      "color": "#FF28C8",
+      "role": "semantic"
+    },
+    {
+      "id": 8,
+      "name": "motorcyclist",
+      "color": "#961E5A",
+      "role": "semantic"
+    },
+    {
+      "id": 9,
+      "name": "road",
+      "color": "#FF00FF",
+      "role": "semantic"
+    },
+    {
+      "id": 10,
+      "name": "parking",
+      "color": "#FF96FF",
+      "role": "semantic"
+    },
+    {
+      "id": 11,
+      "name": "sidewalk",
+      "color": "#4B004B",
+      "role": "semantic"
+    },
+    {
+      "id": 12,
+      "name": "other-ground",
+      "color": "#AF004B",
+      "role": "semantic"
+    },
+    {
+      "id": 13,
+      "name": "building",
+      "color": "#FFC800",
+      "role": "semantic"
+    },
+    {
+      "id": 14,
+      "name": "fence",
+      "color": "#FF7832",
+      "role": "semantic"
+    },
+    {
+      "id": 15,
+      "name": "vegetation",
+      "color": "#00AF00",
+      "role": "semantic"
+    },
+    {
+      "id": 16,
+      "name": "trunk",
+      "color": "#873C00",
+      "role": "semantic"
+    },
+    {
+      "id": 17,
+      "name": "terrain",
+      "color": "#96F050",
+      "role": "semantic"
+    },
+    {
+      "id": 18,
+      "name": "pole",
+      "color": "#FFF096",
+      "role": "semantic"
+    },
+    {
+      "id": 19,
+      "name": "traffic-sign",
+      "color": "#FF0000",
+      "role": "semantic"
+    }
+  ],
+  "states": [
+    {
+      "id": "seed-0000",
+      "role": "output",
+      "format": "voxel_points_json",
+      "path": "display/seed-0000.json",
+      "native_path": "source/seed-0000.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "57cc67bb1b078c992b0c98cfa3f787b9f4c594adf2f23f2048f0ea9a6f114cf2"
+    }
+  ],
+  "regions": []
+}

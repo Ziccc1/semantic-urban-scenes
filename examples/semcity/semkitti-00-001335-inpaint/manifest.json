@@ -1,0 +1,305 @@
+{
+  "schema_version": "1.0",
+  "method": "semcity",
+  "sample_id": "semkitti-00-001335-inpaint",
+  "task": "inpainting",
+  "provenance": {
+    "dataset": "SemanticKITTI",
+    "code_version": "5d317202a662df312a8db8f919ae436e5573e03b",
+    "weights": {
+      "name": "ema_0.9999_050000.pt",
+      "sha256": "f42f2aa5a9829107bc66e82c687ed34a39b9249ee63bfa876cc25792c2c1e0a0"
+    },
+    "autoencoder": {
+      "name": "2_miou=80.351.pt",
+      "sha256": "f1a58fdc49815f4d7091e36686725ad5f8cb9ba89920454a7df85c8bea30cb3b"
+    },
+    "config_path": "source/semkitti-paper.json",
+    "log_path": "source/run.json"
+  },
+  "coordinates": {
+    "unit": "m",
+    "handedness": "right",
+    "up": "+Z",
+    "grid_min_xyz": [
+      0,
+      -25.6,
+      -2
+    ],
+    "extent_xyz": [
+      51.2,
+      51.2,
+      6.4
+    ],
+    "conversion": "center = grid_min + (index_xyz + 0.5) * 0.2"
+  },
+  "labels": [
+    {
+      "id": 0,
+      "name": "empty",
+      "color": "#FFFFFF",
+      "role": "empty"
+    },
+    {
+      "id": 1,
+      "name": "car",
+      "color": "#6496F5",
+      "role": "semantic"
+    },
+    {
+      "id": 2,
+      "name": "bicycle",
+      "color": "#64E6F5",
+      "role": "semantic"
+    },
+    {
+      "id": 3,
+      "name": "motorcycle",
+      "color": "#1E3C96",
+      "role": "semantic"
+    },
+    {
+      "id": 4,
+      "name": "truck",
+      "color": "#501EB4",
+      "role": "semantic"
+    },
+    {
+      "id": 5,
+      "name": "other-vehicle",
+      "color": "#0000FF",
+      "role": "semantic"
+    },
+    {
+      "id": 6,
+      "name": "person",
+      "color": "#FF1E1E",
+      "role": "semantic"
+    },
+    {
+      "id": 7,
+      "name": "bicyclist",
+      "color": "#FF28C8",
+      "role": "semantic"
+    },
+    {
+      "id": 8,
+      "name": "motorcyclist",
+      "color": "#961E5A",
+      "role": "semantic"
+    },
+    {
+      "id": 9,
+      "name": "road",
+      "color": "#FF00FF",
+      "role": "semantic"
+    },
+    {
+      "id": 10,
+      "name": "parking",
+      "color": "#FF96FF",
+      "role": "semantic"
+    },
+    {
+      "id": 11,
+      "name": "sidewalk",
+      "color": "#4B004B",
+      "role": "semantic"
+    },
+    {
+      "id": 12,
+      "name": "other-ground",
+      "color": "#AF004B",
+      "role": "semantic"
+    },
+    {
+      "id": 13,
+      "name": "building",
+      "color": "#FFC800",
+      "role": "semantic"
+    },
+    {
+      "id": 14,
+      "name": "fence",
+      "color": "#FF7832",
+      "role": "semantic"
+    },
+    {
+      "id": 15,
+      "name": "vegetation",
+      "color": "#00AF00",
+      "role": "semantic"
+    },
+    {
+      "id": 16,
+      "name": "trunk",
+      "color": "#873C00",
+      "role": "semantic"
+    },
+    {
+      "id": 17,
+      "name": "terrain",
+      "color": "#96F050",
+      "role": "semantic"
+    },
+    {
+      "id": 18,
+      "name": "pole",
+      "color": "#FFF096",
+      "role": "semantic"
+    },
+    {
+      "id": 19,
+      "name": "traffic-sign",
+      "color": "#FF0000",
+      "role": "semantic"
+    }
+  ],
+  "states": [
+    {
+      "id": "condition",
+      "role": "condition",
+      "format": "voxel_points_json",
+      "path": "display/condition.json",
+      "native_path": "source/condition.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "407aa7fbcbbb2351e0556958d4c7987f6c4ae6f5288c7e9d1d44032e7a36608f"
+    },
+    {
+      "id": "output-seed-0000",
+      "role": "output",
+      "format": "voxel_points_json",
+      "path": "display/output-seed-0000.json",
+      "native_path": "source/output-seed-0000.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "e7bd807f73e71f31bc6910907e3ed1d0a0b8d45c94930f412bb122ab355cee09"
+    },
+    {
+      "id": "output-seed-0001",
+      "role": "output",
+      "format": "voxel_points_json",
+      "path": "display/output-seed-0001.json",
+      "native_path": "source/output-seed-0001.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "1188df9af1c634d383a59a6bdb453ddb096fab8cd334650f0ecbc6bc14a85eb8"
+    },
+    {
+      "id": "output-seed-0002",
+      "role": "output",
+      "format": "voxel_points_json",
+      "path": "display/output-seed-0002.json",
+      "native_path": "source/output-seed-0002.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "8c898daa6f46b496284e630cb4e61a34740b4d72be63c2d95921ca28dd965d1b"
+    },
+    {
+      "id": "output-seed-0003",
+      "role": "output",
+      "format": "voxel_points_json",
+      "path": "display/output-seed-0003.json",
+      "native_path": "source/output-seed-0003.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "9a2d864b3be0f89a3b54bb6da48d9d4c340c5d64d04374dde3256acb78d1d0d4"
+    },
+    {
+      "id": "output-seed-0004",
+      "role": "output",
+      "format": "voxel_points_json",
+      "path": "display/output-seed-0004.json",
+      "native_path": "source/output-seed-0004.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "bb4b03f65b082a21daf34316de42a91c21bf8a06d7ae3c5c72305450f18e34b1"
+    }
+  ],
+  "regions": [
+    {
+      "id": "inpaint-mask",
+      "state_id": "condition",
+      "role": "mask",
+      "min_xyz": [
+        18.4,
+        -4.2,
+        -2.0
+      ],
+      "max_xyz": [
+        25.4,
+        -0.4,
+        4.4
+      ],
+      "native_bounds_half_open_xyz": [
+        [
+          92,
+          127
+        ],
+        [
+          107,
+          126
+        ],
+        [
+          0,
+          32
+        ]
+      ]
+    }
+  ]
+}

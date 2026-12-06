@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "exporter": "methods/semcity/export_sample.py",
+  "exporter_sha256": "db150af5be8a7fe25310d5a5765d2ec0c9a59680297706e04a2a6e7ab1d7d7e3",
+  "max_display_points": 120000,
+  "states": {
+    "condition": {"source_point_count": 100451, "exported_point_count": 100451, "display_downsampled": false},
+    "output-seed-0000": {"source_point_count": 102169, "exported_point_count": 102169, "display_downsampled": false},
+    "output-seed-0001": {"source_point_count": 101637, "exported_point_count": 101637, "display_downsampled": false},
+    "output-seed-0002": {"source_point_count": 100385, "exported_point_count": 100385, "display_downsampled": false},
+    "output-seed-0003": {"source_point_count": 101496, "exported_point_count": 101496, "display_downsampled": false},
+    "output-seed-0004": {"source_point_count": 100458, "exported_point_count": 100458, "display_downsampled": false}
+  },
+  "native_retained_in_full": true
+}

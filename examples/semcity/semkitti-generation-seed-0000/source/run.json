@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "task": "generation",
+  "sample_id": "semkitti-generation-seed-0000",
+  "seed": 0,
+  "formal_seed_range": [0, 814],
+  "formal_sample_count": 815,
+  "native_output": {
+    "path": "source/seed-0000.label",
+    "sha256": "57cc67bb1b078c992b0c98cfa3f787b9f4c594adf2f23f2048f0ea9a6f114cf2",
+    "elapsed_seconds": 2.2589030265808105
+  },
+  "diffusion": {
+    "timesteps": 100,
+    "checkpoint": "ema_0.9999_050000.pt",
+    "sha256": "f42f2aa5a9829107bc66e82c687ed34a39b9249ee63bfa876cc25792c2c1e0a0"
+  },
+  "autoencoder": {
+    "checkpoint": "2_miou=80.351.pt",
+    "sha256": "f1a58fdc49815f4d7091e36686725ad5f8cb9ba89920454a7df85c8bea30cb3b"
+  },
+  "command_template": "python repro/scripts/generate.py --data-root <sequences> --ae <ae.pt> --diffusion <ema.pt> --output <generation> --first-seed 0 --last-seed 814 --num-shards 7 --shard-index <0..6>",
+  "implementation": {
+    "upstream_commit": "5d317202a662df312a8db8f919ae436e5573e03b",
+    "entrypoint": "repro/scripts/generate.py",
+    "published_inference_entrypoint": "methods/semcity/run_generation.py",
+    "published_entrypoint_sha256": "1859203017971438277baa579f78b8ae235dcb3db69b2cceae3577c1aa66b0b2"
+  },
+  "environment": {
+    "os": "Linux 5.15.0-139-generic x86_64",
+    "python": "3.10.22",
+    "pytorch": "2.1.0+cu118",
+    "cuda_build": "11.8",
+    "gpu": "NVIDIA GeForce RTX 4090"
+  },
+  "exported_at": "2026-12-06T17:20:52+08:00"
+}
