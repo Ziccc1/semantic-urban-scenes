@@ -1,0 +1,11 @@
+{
+  "shard_index": 0,
+  "num_shards": 5,
+  "eligible_total": 19945,
+  "assigned": 3989,
+  "written": 3989,
+  "skipped": 0,
+  "checkpoint": "/mnt/sdb/yqf/semcity/SemCity-repro/repro/runs/ae-paper/2_miou=80.351.pt",
+  "checkpoint_sha256": "f1a58fdc49815f4d7091e36686725ad5f8cb9ba89920454a7df85c8bea30cb3b",
+  "elapsed_seconds": 520.0685102939606
+}

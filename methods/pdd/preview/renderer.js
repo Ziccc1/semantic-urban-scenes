@@ -19,7 +19,7 @@ function cross(a, b) {
 function dot(a, b) { return a.reduce((sum, value, i) => sum + value * b[i], 0); }
 
 export function viewMatrix(camera, aspect) {
-  const target = [0, 0, -1];
+  const target = camera.target ?? [0, 0, -1];
   const elevation = camera.top ? Math.PI / 2 - .0001 : camera.elevation;
   const azimuth = camera.top ? -Math.PI / 2 : camera.azimuth;
   const offset = [Math.cos(elevation) * Math.cos(azimuth),
@@ -49,7 +49,7 @@ export class Renderer {
     const gl = canvas.getContext("webgl2", { antialias: true, alpha: false });
     if (!gl) throw new Error("浏览器无法启用 WebGL2，请在支持 WebGL2 的桌面浏览器打开");
     this.gl = gl;
-    this.visible = new Float32Array(11).fill(1);
+    this.visible = new Float32Array(256).fill(1);
     this.count = 0;
     const vertex = `#version 300 es
       precision highp float;
@@ -72,7 +72,7 @@ export class Renderer {
       precision highp float;
       in vec3 vertexColor;
       flat in int labelId;
-      uniform float visible[11];
+      uniform float visible[256];
       out vec4 result;
       void main() {
         if (visible[labelId] < 0.5) discard;
@@ -124,6 +124,12 @@ export class Renderer {
       gl.vertexAttribDivisor(location, 1);
     }
     this.coverageBuffer = gl.createBuffer();
+    this.regionBuffer = gl.createBuffer();
+    this.regionLines = gl.createBuffer();
+    const edges = [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]];
+    gl.bindBuffer(gl.ARRAY_BUFFER, this.regionLines);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(edges.flatMap(edge => edge.flatMap(i => corners[i]))), gl.STATIC_DRAW);
+    this.regions = [];
     gl.enable(gl.DEPTH_TEST);
     gl.clearColor(...background, 1);
   }
@@ -133,6 +139,13 @@ export class Renderer {
     this.size = data.size;
     this.gl.bindBuffer(this.gl.ARRAY_BUFFER, this.instanceBuffer);
     this.gl.bufferData(this.gl.ARRAY_BUFFER, data.packed, this.gl.STATIC_DRAW);
+  }
+
+  setRegions(regions = []) {
+    this.regions = regions.map(region => ({
+      center: region.min_xyz.map((value, axis) => (value + region.max_xyz[axis]) / 2),
+      size: region.min_xyz.map((value, axis) => region.max_xyz[axis] - value),
+    }));
   }
 
   draw(camera, coverage) {
@@ -157,6 +170,27 @@ export class Renderer {
     }
     gl.uniform3fv(this.voxelSize, this.size);
     gl.drawArraysInstanced(gl.TRIANGLES, 0, 36, this.count);
+    if (this.regions.length) {
+      gl.disable(gl.DEPTH_TEST);
+      gl.bindBuffer(gl.ARRAY_BUFFER, this.regionLines);
+      gl.vertexAttribPointer(0, 3, gl.FLOAT, false, 12, 0);
+      gl.disableVertexAttribArray(4);
+      gl.vertexAttrib1f(4, 1);
+      for (const region of this.regions) {
+        gl.bindBuffer(gl.ARRAY_BUFFER, this.regionBuffer);
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([...region.center, 1, .12, .12, 0]), gl.STREAM_DRAW);
+        for (const [loc, size, offset] of [[1, 3, 0], [2, 3, 12], [3, 1, 24]]) {
+          gl.vertexAttribPointer(loc, size, gl.FLOAT, false, 28, offset);
+        }
+        gl.uniform3fv(this.voxelSize, region.size);
+        gl.drawArraysInstanced(gl.LINES, 0, 24, 1);
+      }
+      gl.enableVertexAttribArray(4);
+      gl.enable(gl.DEPTH_TEST);
+      gl.bindBuffer(gl.ARRAY_BUFFER, this.cubeBuffer);
+      gl.vertexAttribPointer(0, 3, gl.FLOAT, false, 16, 0);
+      gl.vertexAttribPointer(4, 1, gl.FLOAT, false, 16, 12);
+    }
     if (coverage) {
       gl.bindBuffer(gl.ARRAY_BUFFER, this.coverageBuffer);
       for (const [x, y, sx, sy] of [[24.8, 0, 1.6, 51.2], [-.8, -24.8, 49.6, 1.6]]) {
