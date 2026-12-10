@@ -1,6 +1,6 @@
 # Scene-Scale Diffusion 成果与交接
 
-贡献者 `zlr2005` · 更新于 2026-11-26
+贡献者 `zlr2005` · 更新于 2026-12-10
 
 已使用官方公开权重完成 CarlaSC 上的 **14 个种子无条件生成、5 帧语义场景补全评估、2 个平台样例包导出**。下面的图片、指标、代码和样例入口可用于平台接入、组内汇报及报告撰写。
 
@@ -10,6 +10,7 @@
 | 无条件生成与结果检查 | 14 个种子的原生语义体素、运行日志、道路连通性与类别统计 | 选代表场景，说明样本差异 |
 | 条件补全与定量评估 | 5 帧观测、预测、真值、有效区掩码及逐类指标 | 汇报补全效果，核对指标计算范围 |
 | 稀疏 LiDAR 基线对照 | 逐帧及合并占据指标、对照图、可复算脚本 | 分析模型恢复缺失占据的收益和误报 |
+| 结构一致性补充实验 | CarlaSC 占据与道路对照、CarlaOcc 跨序列与扇区方向复验 | [查看配对结果和适用范围](#结构一致性实验结果) |
 | 平台数据导出 | 种子 44、7392 的清单、展示数据、原生数组和配置日志 | 从 `manifest.json` 开始接入平台 |
 
 ## 生成了什么场景
@@ -69,6 +70,49 @@
 
 道路、人行道、车辆的合并 IoU 分别为 **85.81%、72.30%、51.61%**，地面类为 **16.13%**。五帧有效区的真值中没有栏杆类，模型预测了 1,632 个栏杆体素，因此该类 IoU 为 0%。汇报时应同时给出整体补全收益和逐类差异，所有定量结果的评估范围均为这 5 帧。
 
+## 结构一致性实验结果
+
+在已测窗口中，相同数量的 LiDAR 命中体素集中缺失时，SSD 的整体占据复原通常比随机缺测差。道路端点复验进一步观察到两种失败状态，分别是端点附近没有匹配道路，以及两端都匹配但预测路径断开。占据 IoU 衡量体素重合程度，道路端点连通按俯视四邻接和 **0.8 m** 的端点匹配半径计算。
+
+### CarlaSC 主实验
+
+| 实验及统计单位 | 核对后的结果 | 原始记录 |
+|---|---|---|
+| SSD-1，Town10 Heavy `000000` 原版复核 | 占据 IoU **81.98%**，语义 mIoU **39.29%**。观测、预测、真值和有效区与原运行逐字节一致 | [原版复核说明](README.md#ssd-1-原版复核) |
+| SSD-2，开发集五帧合并占据 IoU | 50% 保留时随机 **80.43%**、扇区 **48.38%**。25% 保留时随机 **77.31%**、扇区 **25.32%** | [逐窗和逐类指标](results/structure-consistency/metrics.json) |
+| SSD-3，原始观测下的约束诊断 | 强制保留命中后，**1,023 / 34,193** 个有效命中冲突归零，占据 IoU **81.53% → 81.93%**。再按射线候选空域清空后，占据 IoU 降至 **69.75%** | [约束与射线空域记录](README.md#ssd-3-占据与射线空域约束) |
+| E1，开发集 7 对应连通端点 | 50% 随机 **7/7** 连通，50% 扇区 **1/7** 连通，另 6 对至少一端未匹配 | [端点和路径记录](results/structure-consistency/metrics.json) |
+| Town10 种子和方向复验 | 固定扇区方向时，两档均为 **0/15** 连通，15 次来自 **5 对端点 × 3 个种子**，每次均至少一端未匹配。换用四个扇区方向后，50% 档 **2/20** 连通，25% 档 **0/20**，20 次来自 **5 对端点 × 4 个方向** | [种子与半径复验](results/structure-consistency/town10-seed-audit.json) · [方向复验](results/structure-consistency/town10-direction-audit.json) |
+| Town07 与 Town10 的端点位置对照 | 5 个窗口内的 9 对端点，50% 随机、扇区避开两端、扇区遮住一端分别连通 **9/9、8/9、1/9** | [Town07 逐窗结果](results/structure-consistency/town07-endpoint-exposure-results.json) · [Town10 逐窗结果](results/structure-consistency/town10-endpoint-exposure-results.json) |
+| SSD-4，扩展空间验证 | 六路线 6 个窗口在两档均观察到扇区占据 IoU 低于随机。Town07 Light 另有 **2 个空间组、每组 6 个位置**，两档均为 **12/12** 个位置低于随机 | [六路线结果](results/structure-consistency/route-audit-results.json) · [Town07 两组结果](results/structure-consistency/ssd4-town07-light-groups-results.json) |
+
+同一窗口的端点、模型种子、扇区方向和邻近位置属于重复观测。原计划的 90–120 个空间覆盖窗口仍缺足够的已核验覆盖，Town07 Medium 的跨路线配准仍有歧义。以上按实际窗口和空间组报告。[剩余覆盖审计](results/structure-consistency/ssd4-remaining-coverage.json) · [地图配准记录](results/structure-consistency/fused-registration.json)
+
+### CarlaOcc 外部验证
+
+外部验证使用适配后的共同网格，以该裁剪范围内的稀疏网格真值计分。CarlaSC 使用官方 `counts > 0` 有效区。下表的占据 IoU 是 CarlaOcc 三窗算术平均，两套数据的分数各自解释。[标签、竖向采样和评价区核验](results/structure-consistency/carlaocc-ssd-adaptation.json) · [Town02 下载与选窗记录](results/structure-consistency/carlaocc-town02-source.json)
+
+| 保留 LiDAR 命中比例 | 随机缺测占据 IoU | 连续遮挡占据 IoU | 扇区减随机 | 扇区低于随机 |
+|---|---:|---:|---:|---:|
+| 50% | 41.01% | 30.10% | −10.91 个百分点 | 3/3 窗口 |
+| 25% | 37.74% | 13.62% | −24.12 个百分点 | 3/3 窗口 |
+
+同样的差距在原始 LiDAR 没有命中的共同体素区仍分别为 **10.55** 和 **22.83** 个百分点。道路 IoU 随档位而变，50% 扇区为 **36.67%**、随机为 **32.03%**，25% 扇区为 **21.41%**、随机为 **31.39%**。[占据和道路逐窗结果](results/structure-consistency/carlaocc-ssd-results.json)
+
+| 道路端点实验 | 原始观测 | 50% 随机缺测 | 50% 避开两端 | 50% 遮住一端 | 原始记录 |
+|---|---:|---:|---:|---:|---|
+| Town10HD 首轮，3 对端点 | 1/3 | 1/3 | 1/3 | 0/3 | [逐端点结果](results/structure-consistency/carlaocc-endpoint-results.json) |
+| Town02 新序列，4 对端点 | 4/4 | 4/4 | 4/4 | 3/4 | [逐端点结果](results/structure-consistency/carlaocc-town02-endpoint-results.json) |
+| 两条序列中原始观测已连通的 5 对端点 | 5/5 | 5/5 | 5/5 | 3/5 | 上两行的原始观测连通子集 |
+
+**扇区方向复验**新增 18 次推理。4 对端点各有两组新的完整方向配对，避开两端时 **7/8** 连通，遮住一端时 **2/8** 连通。4 对端点分别统计时，遮住一端的连通次数均更少。遮住一端的 6 次失败中，**4 次至少一端未匹配，2 次两端匹配但断开**。第 5 对位于 Town02 `0161`，避开两端的可用角度不足以新增两组方向，因而单列。它复用原有可见方向，两个新增遮挡方向均成功连通。实验范围为两条 CarlaOcc 序列、固定模型种子和已选端点，旋转扇区也会改变路段其他位置的可见性。[逐方向结果](results/structure-consistency/carlaocc-direction-replication-results.json) · [冻结的端点和方向](results/structure-consistency/carlaocc-direction-replication-manifest.json)
+
+### 复算信息与 E2 状态
+
+结构补充实验的条件模型使用 `conditional_discrete_diffusion.tar`，本地 SHA-256 为 `896c45d969d4e170a2f8e896a394deee843e0e4889c91c6be0299c1795086923`。上游版本为 `a23745f37eddedefbf9b6069a0af8ec8b4d0f830`，扩散步数为 100。常规配对使用模型种子 42 和缺测种子 0，CarlaSC 模型随机性复验另用种子 43、44。原生数组和运行日志保存在本地 `outputs/scene-scale-diffusion/structure-consistency/`，交接时可按结果 JSON 中的窗口、观测档位和方向编号查找。[运行说明](README.md) · [CarlaOcc 适配脚本](adapt_carlaocc.py) · [端点对照脚本](endpoint_exposure.py) · [方向复验脚本](carlaocc_direction_replication.py)
+
+**E2 暂挂。** Town07 Heavy `000000` 已完成 SSD 原生预测、PDD 粗条件重建和参考网格对齐，得到 **115,203** 个共同有效体素。仍缺 PDD 同帧的原生中尺度和细尺度预测数组，拿到后才能完成模型间配对评分。[对齐核验](results/structure-consistency/e2-reference-audit.json) · [参考和 SSD 预测对照图](results/structure-consistency/e2-reference-preview.png)
+
 ## 队友可以直接接收哪些文件
 
 ### 平台负责人
@@ -88,7 +132,7 @@ carla-seed-44/                 # 对照包为 carla-seed-7392/
 
 展示坐标统一为米、右手系、`+Z` 向上，采用 `X` 向前、`Y` 向左。原生数组轴顺序为 `x, y, z`，从原生体素中心到展示坐标的转换为 `display_xyz = ([-25.6, -25.6, -2.0] + (index_xyz + 0.5) × [0.4, 0.4, 0.375]) × [1, -1, 1]`。标签和色表按各包 `labels` 字段读取。
 
-本地已核对清单引用、原生数组形状、类别计数，以及每个展示点的坐标和标签。接入平台后，还需核对三维与俯视方向、颜色、比例、两包切换和离线加载效果。[平台接入规范](../../docs/三维语义城市场景生成_平台接入规范.md)
+本地已核对清单引用、原生数组形状、类别计数，以及每个展示点的坐标和标签。2026-12-10 在平台页面确认两个种子可加载和切换，俯视、拖动旋转和缩放均能响应。[平台接入规范](../../docs/三维语义城市场景生成_平台接入规范.md) · [平台验收状态](../../docs/平台统一接入状态.md)
 
 ### 报告和 PPT 汇总者
 
@@ -113,9 +157,9 @@ carla-seed-44/                 # 对照包为 carla-seed-7392/
 | 事项 | 当前状态及下一步 |
 |---|---|
 | 无条件生成与条件补全实验 | 已完成，结果与证据见本文 |
-| 两个无条件生成展示包 | 已导出并完成本地回读，待平台负责人实际加载验收 |
-| 平台中的条件补全展示 | 原生结果和对照图已具备，需进一步打包 `condition`、`output`、`ground_truth` 状态 |
-| 平台三维交互 | 已具备静态三维预览图，旋转、缩放和切换需在平台中联调 |
+| 两个无条件生成展示包 | 已通过平台验收，种子 44 和 7392 可加载和切换 |
+| 平台中的条件补全展示 | 已接入五帧同视角俯视、占据误差和三档输入稀疏度对照。[打开补全板块](../../docs/index.html#ssd-completion) |
+| 平台三维交互 | 已确认俯视、拖动旋转和缩放均能响应 |
 | PrITTI 异常人工复核 | 待接收 PDD 负责人提供的疑似异常编号、位置和截图 |
 | 四人报告与展示核对 | 待收齐各方法技术小节、案例编号和平台验收反馈 |
 

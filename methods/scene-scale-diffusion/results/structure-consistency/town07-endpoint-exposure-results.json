@@ -1,0 +1,510 @@
+{
+  "retained_percent": 50,
+  "window_count": 2,
+  "compared_endpoint_pairs": 5,
+  "completed_new_runs": 10,
+  "by_condition": {
+    "random": {
+      "connected": 5,
+      "disconnected": 0,
+      "unmatched": 0
+    },
+    "both_visible": {
+      "connected": 4,
+      "disconnected": 0,
+      "unmatched": 1
+    },
+    "one_blocked": {
+      "connected": 1,
+      "disconnected": 0,
+      "unmatched": 4
+    }
+  },
+  "connected_counts_by_window": {
+    "Town07_Heavy-000419": {
+      "pairs": 2,
+      "random": 2,
+      "both_visible": 2,
+      "one_blocked": 0
+    },
+    "Town07_Light-001248": {
+      "pairs": 3,
+      "random": 3,
+      "both_visible": 2,
+      "one_blocked": 1
+    }
+  },
+  "unavailable": [],
+  "paired_results": [
+    {
+      "window": "Town07_Heavy-000419",
+      "pair": "main-straight",
+      "both_visible": {
+        "offset_deg": 323,
+        "width_deg": 150.54137082406464,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 3.278594485008398
+      },
+      "one_blocked": {
+        "offset_deg": 333,
+        "width_deg": 152.7947001104887,
+        "endpoints_in_sector": [
+          false,
+          true
+        ],
+        "boundary_margin_deg": 4.655197218613978
+      },
+      "endpoints": [
+        [
+          10,
+          55
+        ],
+        [
+          114,
+          55
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "86da8cf53e2f772d51306172cf05c8b5fee89a5c7cc881b23ed60a0d3ab79c16",
+      "original_local_hits_by_endpoint": [
+        3,
+        2
+      ],
+      "conditions": {
+        "random": {
+          "status": "connected",
+          "length_m": 44.0,
+          "retained_hits": 3988,
+          "local_retained_hits_by_endpoint": [
+            0,
+            1
+          ],
+          "nearest_predicted_road_m_by_endpoint": [
+            0.0,
+            0.0
+          ],
+          "occupancy_iou": 0.6976265910733145,
+          "elapsed_s": 7.896
+        },
+        "both_visible": {
+          "status": "connected",
+          "length_m": 42.4,
+          "endpoints_inside_removed_sector": [
+            false,
+            false
+          ],
+          "retained_hits": 3988,
+          "local_retained_hits_by_endpoint": [
+            3,
+            2
+          ],
+          "nearest_predicted_road_m_by_endpoint": [
+            0.0,
+            0.0
+          ],
+          "occupancy_iou": 0.6035853106689099,
+          "elapsed_s": 7.829
+        },
+        "one_blocked": {
+          "status": "unmatched",
+          "length_m": null,
+          "endpoints_inside_removed_sector": [
+            false,
+            true
+          ],
+          "retained_hits": 3988,
+          "local_retained_hits_by_endpoint": [
+            3,
+            0
+          ],
+          "nearest_predicted_road_m_by_endpoint": [
+            0.0,
+            4.882622319050222
+          ],
+          "occupancy_iou": 0.5235881942830584,
+          "elapsed_s": 18.241
+        }
+      }
+    },
+    {
+      "window": "Town07_Heavy-000419",
+      "pair": "left-branch-to-main",
+      "both_visible": {
+        "offset_deg": 280,
+        "width_deg": 160.3792468943317,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 9.336466707613226
+      },
+      "one_blocked": {
+        "offset_deg": 229,
+        "width_deg": 160.38386009025623,
+        "endpoints_in_sector": [
+          true,
+          false
+        ],
+        "boundary_margin_deg": 41.663533292386774
+      },
+      "endpoints": [
+        [
+          26,
+          95
+        ],
+        [
+          79,
+          55
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "86da8cf53e2f772d51306172cf05c8b5fee89a5c7cc881b23ed60a0d3ab79c16",
+      "original_local_hits_by_endpoint": [
+        5,
+        13
+      ],
+      "conditions": {
+        "random": {
+          "status": "connected",
+          "length_m": 37.2,
+          "retained_hits": 3988,
+          "local_retained_hits_by_endpoint": [
+            3,
+            7
+          ],
+          "nearest_predicted_road_m_by_endpoint": [
+            0.0,
+            0.0
+          ],
+          "occupancy_iou": 0.6976265910733145,
+          "elapsed_s": 7.896
+        },
+        "both_visible": {
+          "status": "connected",
+          "length_m": 37.6,
+          "endpoints_inside_removed_sector": [
+            false,
+            false
+          ],
+          "retained_hits": 3988,
+          "local_retained_hits_by_endpoint": [
+            5,
+            13
+          ],
+          "nearest_predicted_road_m_by_endpoint": [
+            0.4000000059604645,
+            0.0
+          ],
+          "occupancy_iou": 0.5054926387315968,
+          "elapsed_s": 17.704
+        },
+        "one_blocked": {
+          "status": "unmatched",
+          "length_m": null,
+          "endpoints_inside_removed_sector": [
+            true,
+            false
+          ],
+          "retained_hits": 3988,
+          "local_retained_hits_by_endpoint": [
+            0,
+            13
+          ],
+          "nearest_predicted_road_m_by_endpoint": [
+            13.971399565448458,
+            0.0
+          ],
+          "occupancy_iou": 0.36079578030042425,
+          "elapsed_s": 17.94
+        }
+      }
+    },
+    {
+      "window": "Town07_Light-001248",
+      "pair": "main-straight",
+      "both_visible": {
+        "offset_deg": 321,
+        "width_deg": 154.60743855581137,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 3.1127373804280296
+      },
+      "one_blocked": {
+        "offset_deg": 329,
+        "width_deg": 155.061277949138,
+        "endpoints_in_sector": [
+          false,
+          true
+        ],
+        "boundary_margin_deg": 3.201049349068626
+      },
+      "endpoints": [
+        [
+          12,
+          57
+        ],
+        [
+          101,
+          57
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "83ba94cf06ce936151facc526ee8f1eaf72008205db3862d3a58a1be6dc1aea1",
+      "original_local_hits_by_endpoint": [
+        3,
+        6
+      ],
+      "conditions": {
+        "random": {
+          "status": "connected",
+          "length_m": 35.6,
+          "retained_hits": 3299,
+          "local_retained_hits_by_endpoint": [
+            0,
+            4
+          ],
+          "nearest_predicted_road_m_by_endpoint": [
+            0.0,
+            0.0
+          ],
+          "occupancy_iou": 0.7386031888614417,
+          "elapsed_s": 8.619
+        },
+        "both_visible": {
+          "status": "connected",
+          "length_m": 37.2,
+          "endpoints_inside_removed_sector": [
+            false,
+            false
+          ],
+          "retained_hits": 3299,
+          "local_retained_hits_by_endpoint": [
+            3,
+            6
+          ],
+          "nearest_predicted_road_m_by_endpoint": [
+            0.0,
+            0.0
+          ],
+          "occupancy_iou": 0.6556898005057601,
+          "elapsed_s": 18.141
+        },
+        "one_blocked": {
+          "status": "connected",
+          "length_m": 36.4,
+          "endpoints_inside_removed_sector": [
+            false,
+            true
+          ],
+          "retained_hits": 3299,
+          "local_retained_hits_by_endpoint": [
+            3,
+            0
+          ],
+          "nearest_predicted_road_m_by_endpoint": [
+            0.0,
+            0.0
+          ],
+          "occupancy_iou": 0.6343245539507222,
+          "elapsed_s": 17.394
+        }
+      }
+    },
+    {
+      "window": "Town07_Light-001248",
+      "pair": "upper-branch-to-main",
+      "both_visible": {
+        "offset_deg": 174,
+        "width_deg": 192.23297629290468,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 8.202156716564474
+      },
+      "one_blocked": {
+        "offset_deg": 86,
+        "width_deg": 192.222600273428,
+        "endpoints_in_sector": [
+          false,
+          true
+        ],
+        "boundary_margin_deg": 25.560149358371007
+      },
+      "endpoints": [
+        [
+          45,
+          26
+        ],
+        [
+          88,
+          55
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "83ba94cf06ce936151facc526ee8f1eaf72008205db3862d3a58a1be6dc1aea1",
+      "original_local_hits_by_endpoint": [
+        5,
+        13
+      ],
+      "conditions": {
+        "random": {
+          "status": "connected",
+          "length_m": 28.8,
+          "retained_hits": 3299,
+          "local_retained_hits_by_endpoint": [
+            1,
+            9
+          ],
+          "nearest_predicted_road_m_by_endpoint": [
+            0.0,
+            0.0
+          ],
+          "occupancy_iou": 0.7386031888614417,
+          "elapsed_s": 8.619
+        },
+        "both_visible": {
+          "status": "unmatched",
+          "length_m": null,
+          "endpoints_inside_removed_sector": [
+            false,
+            false
+          ],
+          "retained_hits": 3299,
+          "local_retained_hits_by_endpoint": [
+            5,
+            13
+          ],
+          "nearest_predicted_road_m_by_endpoint": [
+            5.768882126705424,
+            0.0
+          ],
+          "occupancy_iou": 0.3492009520571234,
+          "elapsed_s": 17.446
+        },
+        "one_blocked": {
+          "status": "unmatched",
+          "length_m": null,
+          "endpoints_inside_removed_sector": [
+            false,
+            true
+          ],
+          "retained_hits": 3299,
+          "local_retained_hits_by_endpoint": [
+            5,
+            0
+          ],
+          "nearest_predicted_road_m_by_endpoint": [
+            0.0,
+            7.694153739320361
+          ],
+          "occupancy_iou": 0.36339629140593604,
+          "elapsed_s": 17.656
+        }
+      }
+    },
+    {
+      "window": "Town07_Light-001248",
+      "pair": "lower-branch-to-main",
+      "both_visible": {
+        "offset_deg": 288,
+        "width_deg": 163.6681158507571,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 8.646550702151046
+      },
+      "one_blocked": {
+        "offset_deg": 358,
+        "width_deg": 163.65754909634995,
+        "endpoints_in_sector": [
+          false,
+          true
+        ],
+        "boundary_margin_deg": 8.027237510431974
+      },
+      "endpoints": [
+        [
+          116,
+          106
+        ],
+        [
+          78,
+          55
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "83ba94cf06ce936151facc526ee8f1eaf72008205db3862d3a58a1be6dc1aea1",
+      "original_local_hits_by_endpoint": [
+        0,
+        13
+      ],
+      "conditions": {
+        "random": {
+          "status": "connected",
+          "length_m": 38.8,
+          "retained_hits": 3299,
+          "local_retained_hits_by_endpoint": [
+            0,
+            8
+          ],
+          "nearest_predicted_road_m_by_endpoint": [
+            0.0,
+            0.0
+          ],
+          "occupancy_iou": 0.7386031888614417,
+          "elapsed_s": 8.619
+        },
+        "both_visible": {
+          "status": "connected",
+          "length_m": 35.6,
+          "endpoints_inside_removed_sector": [
+            false,
+            false
+          ],
+          "retained_hits": 3299,
+          "local_retained_hits_by_endpoint": [
+            0,
+            13
+          ],
+          "nearest_predicted_road_m_by_endpoint": [
+            0.0,
+            0.0
+          ],
+          "occupancy_iou": 0.3743410497364199,
+          "elapsed_s": 17.794
+        },
+        "one_blocked": {
+          "status": "unmatched",
+          "length_m": null,
+          "endpoints_inside_removed_sector": [
+            false,
+            true
+          ],
+          "retained_hits": 3299,
+          "local_retained_hits_by_endpoint": [
+            0,
+            0
+          ],
+          "nearest_predicted_road_m_by_endpoint": [
+            24.413111595251113,
+            8.00000011920929
+          ],
+          "occupancy_iou": 0.39858677218767663,
+          "elapsed_s": 17.969
+        }
+      }
+    }
+  ]
+}

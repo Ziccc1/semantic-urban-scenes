@@ -1,0 +1,68 @@
+{
+  "Town07": {
+    "Heavy": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "5": 0
+    },
+    "Light": {
+      "0": 264,
+      "1": 254,
+      "2": 242,
+      "5": 196
+    }
+  },
+  "Town10": {
+    "Heavy": {
+      "0": 494,
+      "1": 0,
+      "2": 0,
+      "5": 0
+    },
+    "Medium": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "5": 0
+    },
+    "Light": {
+      "0": 12,
+      "1": 8,
+      "2": 5,
+      "5": 0
+    }
+  },
+  "Town07_Medium": "Common map registration unresolved; excluded from the candidate inventory.",
+  "Town07_exclusion": "Independent Heavy/Light transform plus three alternative Medium footprint projections.",
+  "Town07_maximum_separated_set": {
+    "gap_threshold_m": 5.0,
+    "candidate_frames": 196,
+    "maximum_windows": 2,
+    "example": [
+      {
+        "density": "Light",
+        "frame": "000366"
+      },
+      {
+        "density": "Light",
+        "frame": "001412"
+      }
+    ]
+  },
+  "Town07_Light_selected": [
+    {
+      "sequence": "Town07_Light",
+      "frame": "000397",
+      "split": "val",
+      "candidate_prior_gap_m": 11.45
+    },
+    {
+      "sequence": "Town07_Light",
+      "frame": "001424",
+      "split": "val",
+      "candidate_prior_gap_m": 11.855
+    }
+  ],
+  "Town07_Light_best_two_window_clearance_m": 11.45
+}

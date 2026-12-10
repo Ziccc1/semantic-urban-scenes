@@ -1,0 +1,155 @@
+{
+  "frame": {
+    "archive_url": "https://curly-dataset-public.s3.us-east-2.amazonaws.com/CARLA/val_cartesian.zip",
+    "archive_members": {
+      "velodyne.bin": "Cartesian/Val/Town07_Heavy/cartesian/velodyne/000000.bin",
+      "ground_truth.label": "Cartesian/Val/Town07_Heavy/cartesian/evaluation/000000.label",
+      "eval_counts.bin": "Cartesian/Val/Town07_Heavy/cartesian/evaluation/000000.bin",
+      "params.json": "Cartesian/Val/Town07_Heavy/cartesian/evaluation/params.json"
+    },
+    "scene": "Cartesian/Val/Town07_Heavy/cartesian",
+    "frame": "000000"
+  },
+  "pdd_input_policy": "Public PDD preprocessing: remap labels, then majority of nonzero labels.",
+  "origin_xyz_m": [
+    -25.600000381469727,
+    -25.600000381469727,
+    -2.0
+  ],
+  "maximum_xyz_m": [
+    25.600000381469727,
+    25.600000381469727,
+    1.0
+  ],
+  "ssd_voxel_size_xyz_m": [
+    0.4000000059604645,
+    0.4000000059604645,
+    0.375
+  ],
+  "pdd_voxel_size_xyz_m": [
+    0.20000000298023224,
+    0.20000000298023224,
+    0.1875
+  ],
+  "pdd_fine_reference_source": "https://curly-dataset-public.s3.us-east-2.amazonaws.com/CARLA/eval_fine.zip",
+  "native_reference_files": [
+    {
+      "name": "000000.label",
+      "sha256": "7df2f546e3af40f9cb78b84ea783bff29da980c943ba3d389509978e78c3d032"
+    },
+    {
+      "name": "000000.bin",
+      "sha256": "b0a532124b4faaf03d94546d31c1591b8df3734e0a7249cd16b0b16f73c9cebe"
+    }
+  ],
+  "arrays": {
+    "pdd-coarse-input": [
+      32,
+      32,
+      4
+    ],
+    "pdd-medium-reference": [
+      64,
+      64,
+      8
+    ],
+    "pdd-fine-reference": [
+      256,
+      256,
+      16
+    ],
+    "pdd-fine-valid": [
+      256,
+      256,
+      16
+    ],
+    "fine-reference-on-ssd-grid": [
+      128,
+      128,
+      8
+    ],
+    "shared-valid-on-ssd-grid": [
+      128,
+      128,
+      8
+    ],
+    "ssd-prediction": [
+      128,
+      128,
+      8
+    ]
+  },
+  "shared_valid_voxels_on_ssd_grid": 115203,
+  "ssd_valid_voxels": 115203,
+  "fine_supported_voxels_on_ssd_grid": 115203,
+  "native_ground_truth_agreement": {
+    "occupancy": {
+      "intersection": 15188,
+      "union": 16829,
+      "iou": 0.9024897498365916
+    },
+    "building": {
+      "intersection": 1048,
+      "union": 1114,
+      "iou": 0.940754039497307
+    },
+    "road": {
+      "intersection": 5130,
+      "union": 6195,
+      "iou": 0.8280871670702179
+    },
+    "sidewalk": {
+      "intersection": 1180,
+      "union": 1380,
+      "iou": 0.855072463768116
+    },
+    "vehicle": {
+      "intersection": 120,
+      "union": 180,
+      "iou": 0.6666666666666666
+    }
+  },
+  "ssd_prediction_vs_ssd_reference": {
+    "occupancy": {
+      "intersection": 13526,
+      "union": 16891,
+      "iou": 0.8007814812622106
+    },
+    "building": {
+      "intersection": 809,
+      "union": 1287,
+      "iou": 0.6285936285936286
+    },
+    "road": {
+      "intersection": 3712,
+      "union": 9077,
+      "iou": 0.40894568690095845
+    },
+    "sidewalk": {
+      "intersection": 1100,
+      "union": 4753,
+      "iou": 0.23143277929728592
+    },
+    "vehicle": {
+      "intersection": 109,
+      "union": 161,
+      "iou": 0.6770186335403726
+    }
+  },
+  "illustrative_branch": {
+    "xy_index_bounds_exclusive_upper": [
+      43,
+      72,
+      1,
+      39
+    ],
+    "selection": "Chosen after visual review; illustrative case only.",
+    "road_columns": {
+      "PDD coarse condition": 600,
+      "PDD fine reference": 596,
+      "SSD native reference": 570,
+      "SSD original prediction": 0
+    }
+  },
+  "pdd_prediction_status": "Original team prediction unavailable; aligned inputs prepared."
+}

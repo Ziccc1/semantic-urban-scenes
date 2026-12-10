@@ -1,0 +1,112 @@
+{
+  "percent": 50,
+  "model_seed": 42,
+  "thinning_seed": 0,
+  "boundary_margin_deg": 3.0,
+  "selection": "Choose the smallest sector-width difference; break ties by boundary margin and offset.",
+  "comparisons": [
+    {
+      "window": "Town10_Medium-000670",
+      "pair": "diagonal-road",
+      "both_visible": {
+        "offset_deg": 117,
+        "width_deg": 147.9195723993484,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 5.055965066034673
+      },
+      "one_blocked": {
+        "offset_deg": 157,
+        "width_deg": 147.9194666616132,
+        "endpoints_in_sector": [
+          true,
+          false
+        ],
+        "boundary_margin_deg": 12.660622920258731
+      },
+      "input_sha256": "845f095c14f2dca3ea6bd6e8a65102781a4e659a576e7f82178c565d5c48cf33"
+    },
+    {
+      "window": "Town10_Medium-000670",
+      "pair": "junction-approach",
+      "both_visible": {
+        "offset_deg": 172,
+        "width_deg": 161.19026406450902,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 4.684639585244639
+      },
+      "one_blocked": {
+        "offset_deg": 79,
+        "width_deg": 161.23044750240484,
+        "endpoints_in_sector": [
+          false,
+          true
+        ],
+        "boundary_margin_deg": 10.982945893095462
+      },
+      "input_sha256": "845f095c14f2dca3ea6bd6e8a65102781a4e659a576e7f82178c565d5c48cf33"
+    },
+    {
+      "window": "Town10_Light-000190",
+      "pair": "straight-road",
+      "both_visible": {
+        "offset_deg": 124,
+        "width_deg": 166.23152104085426,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 9.463547300311461
+      },
+      "one_blocked": {
+        "offset_deg": 189,
+        "width_deg": 166.2317398428457,
+        "endpoints_in_sector": [
+          true,
+          false
+        ],
+        "boundary_margin_deg": 28.380607413981323
+      },
+      "input_sha256": "91f32a8c5bc59fc2f59d9277a5f0042e648b62fdf8b03a84a97f5a362495b5a0"
+    },
+    {
+      "window": "Town10_Light-000449",
+      "pair": "through-road",
+      "both_visible": {
+        "offset_deg": 122,
+        "width_deg": 190.66872657515844,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 3.893900817372355
+      },
+      "one_blocked": {
+        "offset_deg": 105,
+        "width_deg": 190.6754319331258,
+        "endpoints_in_sector": [
+          false,
+          true
+        ],
+        "boundary_margin_deg": 13.106099182627645
+      },
+      "input_sha256": "a62c44421592ed8aadd7eb324196b5dee5210cbdca7109210336a8108d7ca7fd"
+    }
+  ],
+  "unavailable": [
+    {
+      "window": "Town10_Light-000449",
+      "pair": "turn-to-branch",
+      "eligible_by_exposed_endpoints": {
+        "0": 0,
+        "1": 346,
+        "2": 0
+      }
+    }
+  ]
+}

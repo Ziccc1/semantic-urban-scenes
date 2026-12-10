@@ -1,0 +1,842 @@
+{
+  "scope": "CarlaOcc external pilot: three separated windows in one sequence.",
+  "planned_runs": 15,
+  "completed_runs": 15,
+  "total_sampling_s": 255.803,
+  "peak_allocated_mib": 541,
+  "windows": [
+    {
+      "sequence": "Town10HD_Opt_Seq07",
+      "frame": "0000",
+      "split": "external",
+      "results": {
+        "original-100": {
+          "status": "complete",
+          "observation_voxels": 2906,
+          "occupancy_iou": 0.3799073396732504,
+          "semantic_miou": 0.09675061273158399,
+          "observed_empty_conflicts": 203,
+          "unknown_occupancy_recall": 0.33069928126116827,
+          "unknown_false_positive_rate": 0.00625345930881796,
+          "elapsed_s": 13.604,
+          "peak_allocated_mib": 541,
+          "classes": {
+            "Building": 0.0,
+            "Barrier": 0.0,
+            "Other": 0.04319371727748691,
+            "Pedestrian": 0.0,
+            "Pole": 0.15254237288135594,
+            "Road": 0.5909090909090909,
+            "Ground": 0.01658374792703151,
+            "Sidewalk": 0.050505050505050504,
+            "Vegetation": 0.04130837969988198,
+            "Vehicle": 0.07246376811594203
+          },
+          "outside_original_observation_occupancy": {
+            "tp": 8328,
+            "fp": 644,
+            "fn": 16855,
+            "tn": 102339,
+            "iou": 0.32245324660239283,
+            "recall": 0.33069928126116827,
+            "false_positive_rate": 0.00625345930881796
+          },
+          "outside_original_observation_road": {
+            "tp": 2966,
+            "fp": 561,
+            "fn": 2028,
+            "tn": 122611,
+            "iou": 0.533933393339334,
+            "recall": 0.5939126952342811,
+            "false_positive_rate": 0.004554606566427435
+          },
+          "road_bev_iou": 0.6142752023546726,
+          "road_iou": 0.5909090909090909
+        },
+        "random-50": {
+          "status": "complete",
+          "observation_voxels": 1453,
+          "occupancy_iou": 0.34034429861939663,
+          "semantic_miou": 0.06794629856982516,
+          "observed_empty_conflicts": 102,
+          "unknown_occupancy_recall": 0.32759983439346607,
+          "unknown_false_positive_rate": 0.012867540029112081,
+          "elapsed_s": 17.788,
+          "peak_allocated_mib": 541,
+          "classes": {
+            "Building": 0.0,
+            "Barrier": 0.0,
+            "Other": 0.0040650406504065045,
+            "Pedestrian": 0.0,
+            "Pole": 0.09051724137931035,
+            "Road": 0.490409764603313,
+            "Ground": 0.021644295302013422,
+            "Sidewalk": 0.036590524534686975,
+            "Vegetation": 0.03623611922852133,
+            "Vehicle": 0.0
+          },
+          "outside_original_observation_occupancy": {
+            "tp": 7676,
+            "fp": 1297,
+            "fn": 17507,
+            "tn": 101686,
+            "iou": 0.28987915407854986,
+            "recall": 0.304808799587023,
+            "false_positive_rate": 0.012594311682510706
+          },
+          "outside_original_observation_road": {
+            "tp": 2320,
+            "fp": 410,
+            "fn": 2674,
+            "tn": 122762,
+            "iou": 0.4293116210214656,
+            "recall": 0.4645574689627553,
+            "false_positive_rate": 0.0033286785957847564
+          },
+          "road_bev_iou": 0.501263564739111,
+          "road_iou": 0.490409764603313
+        },
+        "sector-50": {
+          "status": "complete",
+          "observation_voxels": 1453,
+          "occupancy_iou": 0.3029160118735813,
+          "semantic_miou": 0.06393018911839066,
+          "observed_empty_conflicts": 59,
+          "unknown_occupancy_recall": 0.2763048881524441,
+          "unknown_false_positive_rate": 0.006209673507010139,
+          "elapsed_s": 17.418,
+          "peak_allocated_mib": 541,
+          "classes": {
+            "Building": 0.0,
+            "Barrier": 0.0,
+            "Other": 0.009762900976290097,
+            "Pedestrian": 0.0,
+            "Pole": 0.07511737089201878,
+            "Road": 0.43346865133062695,
+            "Ground": 0.011662904439428141,
+            "Sidewalk": 0.03666245259165613,
+            "Vegetation": 0.002751834556370914,
+            "Vehicle": 0.06987577639751552
+          },
+          "outside_original_observation_occupancy": {
+            "tp": 6839,
+            "fp": 631,
+            "fn": 18344,
+            "tn": 102352,
+            "iou": 0.26493375687611376,
+            "recall": 0.27157209228447765,
+            "false_positive_rate": 0.006127224881776604
+          },
+          "outside_original_observation_road": {
+            "tp": 1944,
+            "fp": 267,
+            "fn": 3050,
+            "tn": 122905,
+            "iou": 0.3695114997148831,
+            "recall": 0.38926712054465357,
+            "false_positive_rate": 0.0021677004514012925
+          },
+          "road_bev_iou": 0.44943472200712403,
+          "road_iou": 0.43346865133062695
+        },
+        "random-25": {
+          "status": "complete",
+          "observation_voxels": 726,
+          "occupancy_iou": 0.34512950263000197,
+          "semantic_miou": 0.05903278821528786,
+          "observed_empty_conflicts": 29,
+          "unknown_occupancy_recall": 0.35597387347717596,
+          "unknown_false_positive_rate": 0.020069063185054418,
+          "elapsed_s": 17.676,
+          "peak_allocated_mib": 541,
+          "classes": {
+            "Building": 0.0,
+            "Barrier": 0.0,
+            "Other": 0.0,
+            "Pedestrian": 0.0,
+            "Pole": 0.05660377358490566,
+            "Road": 0.4528443113772455,
+            "Ground": 0.01583481124904991,
+            "Sidewalk": 0.04142887338829,
+            "Vegetation": 0.02361611255338749,
+            "Vehicle": 0.0
+          },
+          "outside_original_observation_occupancy": {
+            "tp": 8250,
+            "fp": 2030,
+            "fn": 16933,
+            "tn": 100953,
+            "iou": 0.3031639290045199,
+            "recall": 0.32760195369892386,
+            "false_positive_rate": 0.019711991299534874
+          },
+          "outside_original_observation_road": {
+            "tp": 2044,
+            "fp": 201,
+            "fn": 2950,
+            "tn": 122971,
+            "iou": 0.39345524542829646,
+            "recall": 0.4092911493792551,
+            "false_positive_rate": 0.0016318643847627707
+          },
+          "road_bev_iou": 0.4657239471257301,
+          "road_iou": 0.4528443113772455
+        },
+        "sector-25": {
+          "status": "complete",
+          "observation_voxels": 726,
+          "occupancy_iou": 0.08906854130052724,
+          "semantic_miou": 0.04062130543460084,
+          "observed_empty_conflicts": 63,
+          "unknown_occupancy_recall": 0.06995597945707997,
+          "unknown_false_positive_rate": 0.004617503831752129,
+          "elapsed_s": 17.413,
+          "peak_allocated_mib": 541,
+          "classes": {
+            "Building": 0.0,
+            "Barrier": 0.0,
+            "Other": 0.0,
+            "Pedestrian": 0.0,
+            "Pole": 0.04964539007092199,
+            "Road": 0.19815526518063029,
+            "Ground": 0.0,
+            "Sidewalk": 0.0871413390010627,
+            "Vegetation": 0.0014243820695433599,
+            "Vehicle": 0.06984667802385008
+          },
+          "outside_original_observation_occupancy": {
+            "tp": 1624,
+            "fp": 470,
+            "fn": 23559,
+            "tn": 102513,
+            "iou": 0.0633064358944373,
+            "recall": 0.06448794821903665,
+            "false_positive_rate": 0.004563860054572114
+          },
+          "outside_original_observation_road": {
+            "tp": 803,
+            "fp": 122,
+            "fn": 4191,
+            "tn": 123050,
+            "iou": 0.15695856137607506,
+            "recall": 0.16079295154185022,
+            "false_positive_rate": 0.000990484850453025
+          },
+          "road_bev_iou": 0.2093428345209818,
+          "road_iou": 0.19815526518063029
+        }
+      },
+      "shared_valid_voxels": 131072,
+      "outside_original_observation_voxels": 128166,
+      "original_hit_only_occupancy": {
+        "tp": 2755,
+        "fp": 151,
+        "fn": 25183,
+        "tn": 102983,
+        "iou": 0.09808109936273986,
+        "recall": 0.09861121053761901,
+        "false_positive_rate": 0.0014641146469641438
+      }
+    },
+    {
+      "sequence": "Town10HD_Opt_Seq07",
+      "frame": "0593",
+      "split": "external",
+      "results": {
+        "original-100": {
+          "status": "complete",
+          "observation_voxels": 2558,
+          "occupancy_iou": 0.47952810548230396,
+          "semantic_miou": 0.05677491839811945,
+          "observed_empty_conflicts": 261,
+          "unknown_occupancy_recall": 0.47030597267697866,
+          "unknown_false_positive_rate": 0.013212996389891696,
+          "elapsed_s": 17.621,
+          "peak_allocated_mib": 541,
+          "classes": {
+            "Building": 0.0,
+            "Barrier": 0.0602655771195097,
+            "Other": 0.08333333333333333,
+            "Pedestrian": 0.0,
+            "Pole": 0.1148936170212766,
+            "Road": 0.14572357359040466,
+            "Ground": 0.0,
+            "Sidewalk": 0.011665370514387291,
+            "Vegetation": 0.004122766834631242,
+            "Vehicle": 0.14774494556765164
+          },
+          "outside_original_observation_occupancy": {
+            "tp": 8331,
+            "fp": 1464,
+            "fn": 9383,
+            "tn": 109336,
+            "iou": 0.4344040045885911,
+            "recall": 0.47030597267697866,
+            "false_positive_rate": 0.013212996389891696
+          },
+          "outside_original_observation_road": {
+            "tp": 772,
+            "fp": 2447,
+            "fn": 4427,
+            "tn": 120868,
+            "iou": 0.10096782631441277,
+            "recall": 0.148490094248894,
+            "false_positive_rate": 0.01984349024855046
+          },
+          "road_bev_iou": 0.15249913023309752,
+          "road_iou": 0.14572357359040466
+        },
+        "random-50": {
+          "status": "complete",
+          "observation_voxels": 1279,
+          "occupancy_iou": 0.46493672620951165,
+          "semantic_miou": 0.048436838776237626,
+          "observed_empty_conflicts": 100,
+          "unknown_occupancy_recall": 0.48629954775206174,
+          "unknown_false_positive_rate": 0.016748049514405665,
+          "elapsed_s": 17.728,
+          "peak_allocated_mib": 541,
+          "classes": {
+            "Building": 0.0,
+            "Barrier": 0.055776892430278883,
+            "Other": 0.03776978417266187,
+            "Pedestrian": 0.0,
+            "Pole": 0.1262135922330097,
+            "Road": 0.13414354505847284,
+            "Ground": 0.0,
+            "Sidewalk": 0.023534492065205657,
+            "Vegetation": 0.0064516129032258064,
+            "Vehicle": 0.10047846889952153
+          },
+          "outside_original_observation_occupancy": {
+            "tp": 8291,
+            "fp": 1777,
+            "fn": 9423,
+            "tn": 109023,
+            "iou": 0.4253758144784772,
+            "recall": 0.4680478717398668,
+            "false_positive_rate": 0.016037906137184116
+          },
+          "outside_original_observation_road": {
+            "tp": 648,
+            "fp": 2268,
+            "fn": 4551,
+            "tn": 121047,
+            "iou": 0.08678184009642427,
+            "recall": 0.12463935372186959,
+            "false_positive_rate": 0.018391923123707576
+          },
+          "road_bev_iou": 0.1412086604806091,
+          "road_iou": 0.13414354505847284
+        },
+        "sector-50": {
+          "status": "complete",
+          "observation_voxels": 1279,
+          "occupancy_iou": 0.2769481141106644,
+          "semantic_miou": 0.04179769889334611,
+          "observed_empty_conflicts": 113,
+          "unknown_occupancy_recall": 0.25300627859955305,
+          "unknown_false_positive_rate": 0.00782889935945369,
+          "elapsed_s": 17.586,
+          "peak_allocated_mib": 541,
+          "classes": {
+            "Building": 0.0,
+            "Barrier": 0.0,
+            "Other": 0.06532663316582915,
+            "Pedestrian": 0.0,
+            "Pole": 0.1643835616438356,
+            "Road": 0.17748982974235347,
+            "Ground": 0.0,
+            "Sidewalk": 0.0030846566891351537,
+            "Vegetation": 0.007692307692307693,
+            "Vehicle": 0.0
+          },
+          "outside_original_observation_occupancy": {
+            "tp": 4207,
+            "fp": 836,
+            "fn": 13507,
+            "tn": 109964,
+            "iou": 0.22679245283018867,
+            "recall": 0.2374957660607429,
+            "false_positive_rate": 0.007545126353790614
+          },
+          "outside_original_observation_road": {
+            "tp": 614,
+            "fp": 283,
+            "fn": 4585,
+            "tn": 123032,
+            "iou": 0.11200291864283109,
+            "recall": 0.11809963454510483,
+            "false_positive_rate": 0.002294935733690143
+          },
+          "road_bev_iou": 0.20220060596396108,
+          "road_iou": 0.17748982974235347
+        },
+        "random-25": {
+          "status": "complete",
+          "observation_voxels": 639,
+          "occupancy_iou": 0.4126872329436071,
+          "semantic_miou": 0.0391283135658717,
+          "observed_empty_conflicts": 40,
+          "unknown_occupancy_recall": 0.427027865377656,
+          "unknown_false_positive_rate": 0.012053290125123774,
+          "elapsed_s": 17.715,
+          "peak_allocated_mib": 541,
+          "classes": {
+            "Building": 0.0,
+            "Barrier": 0.0249500998003992,
+            "Other": 0.015151515151515152,
+            "Pedestrian": 0.0,
+            "Pole": 0.04878048780487805,
+            "Road": 0.15690866510538642,
+            "Ground": 0.0,
+            "Sidewalk": 0.013320123293703214,
+            "Vegetation": 0.005357142857142857,
+            "Vehicle": 0.12681510164569215
+          },
+          "outside_original_observation_occupancy": {
+            "tp": 7043,
+            "fp": 1252,
+            "fn": 10671,
+            "tn": 109548,
+            "iou": 0.37134872930507223,
+            "recall": 0.3975951225019758,
+            "false_positive_rate": 0.011299638989169676
+          },
+          "outside_original_observation_road": {
+            "tp": 721,
+            "fp": 1636,
+            "fn": 4478,
+            "tn": 121679,
+            "iou": 0.10548646671543525,
+            "recall": 0.13868051548374688,
+            "false_positive_rate": 0.013266836962251146
+          },
+          "road_bev_iou": 0.16833333333333333,
+          "road_iou": 0.15690866510538642
+        },
+        "sector-25": {
+          "status": "complete",
+          "observation_voxels": 639,
+          "occupancy_iou": 0.09758575644685277,
+          "semantic_miou": 0.019937171560174757,
+          "observed_empty_conflicts": 67,
+          "unknown_occupancy_recall": 0.07910918203896036,
+          "unknown_false_positive_rate": 0.006256751890529348,
+          "elapsed_s": 17.615,
+          "peak_allocated_mib": 541,
+          "classes": {
+            "Building": 0.0,
+            "Barrier": 0.0,
+            "Other": 0.0025252525252525255,
+            "Pedestrian": 0.0,
+            "Pole": 0.05555555555555555,
+            "Road": 0.1372972972972973,
+            "Ground": 0.0,
+            "Sidewalk": 0.003993610223642172,
+            "Vegetation": 0.0,
+            "Vehicle": 0.0
+          },
+          "outside_original_observation_occupancy": {
+            "tp": 1292,
+            "fp": 685,
+            "fn": 16422,
+            "tn": 110115,
+            "iou": 0.07022120767433013,
+            "recall": 0.07293666026871401,
+            "false_positive_rate": 0.00618231046931408
+          },
+          "outside_original_observation_road": {
+            "tp": 510,
+            "fp": 152,
+            "fn": 4689,
+            "tn": 123163,
+            "iou": 0.09530928798355448,
+            "recall": 0.09809578765147144,
+            "false_positive_rate": 0.0012326156590844585
+          },
+          "road_bev_iou": 0.1582392407134675,
+          "road_iou": 0.1372972972972973
+        }
+      },
+      "shared_valid_voxels": 131072,
+      "outside_original_observation_voxels": 128514,
+      "original_hit_only_occupancy": {
+        "tp": 2174,
+        "fp": 384,
+        "fn": 17714,
+        "tn": 110800,
+        "iou": 0.10724151539068666,
+        "recall": 0.10931214802896219,
+        "false_positive_rate": 0.0034537343502662253
+      }
+    },
+    {
+      "sequence": "Town10HD_Opt_Seq07",
+      "frame": "0999",
+      "split": "external",
+      "results": {
+        "original-100": {
+          "status": "complete",
+          "observation_voxels": 2756,
+          "occupancy_iou": 0.4508947246107367,
+          "semantic_miou": 0.10977274774142134,
+          "observed_empty_conflicts": 207,
+          "unknown_occupancy_recall": 0.4029056227126539,
+          "unknown_false_positive_rate": 0.007009303422135979,
+          "elapsed_s": 17.699,
+          "peak_allocated_mib": 541,
+          "classes": {
+            "Building": 0.0,
+            "Barrier": 0.10782997762863535,
+            "Other": 0.004980955171403457,
+            "Pedestrian": 0.0,
+            "Pole": 0.242914979757085,
+            "Road": 0.47016460905349794,
+            "Ground": 0.12246727631343016,
+            "Sidewalk": 0.0065125366330185605,
+            "Vegetation": 0.0,
+            "Vehicle": 0.14285714285714285
+          },
+          "outside_original_observation_occupancy": {
+            "tp": 7266,
+            "fp": 773,
+            "fn": 10768,
+            "tn": 109509,
+            "iou": 0.386345509650662,
+            "recall": 0.4029056227126539,
+            "false_positive_rate": 0.007009303422135979
+          },
+          "outside_original_observation_road": {
+            "tp": 1761,
+            "fp": 1017,
+            "fn": 1783,
+            "tn": 123755,
+            "iou": 0.3860995395746547,
+            "recall": 0.4968961625282167,
+            "false_positive_rate": 0.008150867181739492
+          },
+          "road_bev_iou": 0.5062904385334291,
+          "road_iou": 0.47016460905349794
+        },
+        "random-50": {
+          "status": "complete",
+          "observation_voxels": 1378,
+          "occupancy_iou": 0.425,
+          "semantic_miou": 0.059184499810569134,
+          "observed_empty_conflicts": 111,
+          "unknown_occupancy_recall": 0.4166192373363688,
+          "unknown_false_positive_rate": 0.010129839535368362,
+          "elapsed_s": 17.647,
+          "peak_allocated_mib": 541,
+          "classes": {
+            "Building": 0.0,
+            "Barrier": 0.045089285714285714,
+            "Other": 0.00029708853238265005,
+            "Pedestrian": 0.0,
+            "Pole": 0.07582938388625593,
+            "Road": 0.3364453665283541,
+            "Ground": 0.11346613545816733,
+            "Sidewalk": 0.019971469329529243,
+            "Vegetation": 0.0007462686567164179,
+            "Vehicle": 0.0
+          },
+          "outside_original_observation_occupancy": {
+            "tp": 7082,
+            "fp": 1071,
+            "fn": 10952,
+            "tn": 109211,
+            "iou": 0.3706883014917561,
+            "recall": 0.3927026727292891,
+            "false_positive_rate": 0.009711466966504054
+          },
+          "outside_original_observation_road": {
+            "tp": 1149,
+            "fp": 969,
+            "fn": 2395,
+            "tn": 123803,
+            "iou": 0.2545978284954576,
+            "recall": 0.3242099322799097,
+            "false_positive_rate": 0.007766165485846184
+          },
+          "road_bev_iou": 0.3584396908143088,
+          "road_iou": 0.3364453665283541
+        },
+        "sector-50": {
+          "status": "complete",
+          "observation_voxels": 1378,
+          "occupancy_iou": 0.3232423639978312,
+          "semantic_miou": 0.09746572778779157,
+          "observed_empty_conflicts": 106,
+          "unknown_occupancy_recall": 0.30725477015357566,
+          "unknown_false_positive_rate": 0.013085043722531829,
+          "elapsed_s": 17.811,
+          "peak_allocated_mib": 541,
+          "classes": {
+            "Building": 0.0,
+            "Barrier": 0.029067041725269572,
+            "Other": 0.002390914524805738,
+            "Pedestrian": 0.0,
+            "Pole": 0.20430107526881722,
+            "Road": 0.4890099202489788,
+            "Ground": 0.1490603904397008,
+            "Sidewalk": 0.005277915223486722,
+            "Vegetation": 0.002702702702702703,
+            "Vehicle": 0.09284731774415406
+          },
+          "outside_original_observation_occupancy": {
+            "tp": 5405,
+            "fp": 1437,
+            "fn": 12629,
+            "tn": 108845,
+            "iou": 0.27759231677879925,
+            "recall": 0.2997116557613397,
+            "false_positive_rate": 0.01303023158811048
+          },
+          "outside_original_observation_road": {
+            "tp": 1651,
+            "fp": 408,
+            "fn": 1893,
+            "tn": 124364,
+            "iou": 0.41776315789473684,
+            "recall": 0.46585778781038373,
+            "false_positive_rate": 0.0032699644150931298
+          },
+          "road_bev_iou": 0.5240521810028537,
+          "road_iou": 0.4890099202489788
+        },
+        "random-25": {
+          "status": "complete",
+          "observation_voxels": 689,
+          "occupancy_iou": 0.3743773838905093,
+          "semantic_miou": 0.04902624118544087,
+          "observed_empty_conflicts": 38,
+          "unknown_occupancy_recall": 0.3864944686389348,
+          "unknown_false_positive_rate": 0.014745575421625636,
+          "elapsed_s": 17.922,
+          "peak_allocated_mib": 541,
+          "classes": {
+            "Building": 0.0,
+            "Barrier": 0.0014111006585136407,
+            "Other": 0.0002975304968759298,
+            "Pedestrian": 0.0,
+            "Pole": 0.034653465346534656,
+            "Road": 0.3318014705882353,
+            "Ground": 0.08748091603053434,
+            "Sidewalk": 0.03211009174311927,
+            "Vegetation": 0.0025078369905956114,
+            "Vehicle": 0.0
+          },
+          "outside_original_observation_occupancy": {
+            "tp": 6387,
+            "fp": 1571,
+            "fn": 11647,
+            "tn": 108711,
+            "iou": 0.3257842387146136,
+            "recall": 0.35416435621603637,
+            "false_positive_rate": 0.014245298416786057
+          },
+          "outside_original_observation_road": {
+            "tp": 1122,
+            "fp": 739,
+            "fn": 2422,
+            "tn": 124033,
+            "iou": 0.2619659117441046,
+            "recall": 0.31659142212189617,
+            "false_positive_rate": 0.005922803193024076
+          },
+          "road_bev_iou": 0.35830931796349663,
+          "road_iou": 0.3318014705882353
+        },
+        "sector-25": {
+          "status": "complete",
+          "observation_voxels": 689,
+          "occupancy_iou": 0.22190546257127092,
+          "semantic_miou": 0.04856947098295049,
+          "observed_empty_conflicts": 84,
+          "unknown_occupancy_recall": 0.2141607954829361,
+          "unknown_false_positive_rate": 0.00955875690858023,
+          "elapsed_s": 12.56,
+          "peak_allocated_mib": 541,
+          "classes": {
+            "Building": 0.0,
+            "Barrier": 0.0,
+            "Other": 0.002652519893899204,
+            "Pedestrian": 0.0,
+            "Pole": 0.022988505747126436,
+            "Road": 0.30686936936936937,
+            "Ground": 0.06703146374829001,
+            "Sidewalk": 0.05776575429662635,
+            "Vegetation": 0.0,
+            "Vehicle": 0.02838709677419355
+          },
+          "outside_original_observation_occupancy": {
+            "tp": 3466,
+            "fp": 1033,
+            "fn": 14568,
+            "tn": 109249,
+            "iou": 0.1817800388105103,
+            "recall": 0.19219252523012087,
+            "false_positive_rate": 0.009366895776282622
+          },
+          "outside_original_observation_road": {
+            "tp": 1143,
+            "fp": 556,
+            "fn": 2401,
+            "tn": 124216,
+            "iou": 0.2787804878048781,
+            "recall": 0.32251693002257337,
+            "false_positive_rate": 0.004456127977430834
+          },
+          "road_bev_iou": 0.370061099796334,
+          "road_iou": 0.30686936936936937
+        }
+      },
+      "shared_valid_voxels": 131072,
+      "outside_original_observation_voxels": 128316,
+      "original_hit_only_occupancy": {
+        "tp": 2594,
+        "fp": 162,
+        "fn": 18034,
+        "tn": 110282,
+        "iou": 0.12477152477152477,
+        "recall": 0.1257514058561179,
+        "false_positive_rate": 0.0014668067074716598
+      }
+    }
+  ],
+  "evaluation_mask": "All cells in the shared declared Cartesian crop. Outside-of-crop excluded. Empty cells are implicit in the published sparse mesh occupancy; no CarlaSC counts mask.",
+  "common_unseen_mask": "Valid voxels with no hit in the original scan, identical across variants.",
+  "unweighted_window_means": {
+    "original-100": {
+      "occupancy_iou": 0.4367767232554304,
+      "semantic_miou": 0.08776609295704159,
+      "road_iou": 0.40226575785099783,
+      "road_bev_iou": 0.4243549237070664,
+      "unseen_occupancy_iou": 0.3810675869472153,
+      "unseen_road_iou": 0.34033358640946715
+    },
+    "random-50": {
+      "occupancy_iou": 0.41009367494296944,
+      "semantic_miou": 0.05852254571887731,
+      "road_iou": 0.32033289206338,
+      "road_bev_iou": 0.33363730534467634,
+      "unseen_occupancy_iou": 0.36198109001626105,
+      "unseen_road_iou": 0.2568970965377825
+    },
+    "sector-50": {
+      "occupancy_iou": 0.3010354966606923,
+      "semantic_miou": 0.06773120526650944,
+      "road_iou": 0.3666561337739864,
+      "road_bev_iou": 0.39189583632464625,
+      "unseen_occupancy_iou": 0.25643950882836725,
+      "unseen_road_iou": 0.29975919208415036
+    },
+    "random-25": {
+      "occupancy_iou": 0.37739803982137277,
+      "semantic_miou": 0.04906244765553348,
+      "road_iou": 0.31385148235695576,
+      "road_bev_iou": 0.33078886614085334,
+      "unseen_occupancy_iou": 0.3334322990080686,
+      "unseen_road_iou": 0.2536358746292788
+    },
+    "sector-25": {
+      "occupancy_iou": 0.13618658677288364,
+      "semantic_miou": 0.03637598265924203,
+      "road_iou": 0.21410731061576566,
+      "road_bev_iou": 0.24588105834359444,
+      "unseen_occupancy_iou": 0.10510256079309258,
+      "unseen_road_iou": 0.1770161123881692
+    }
+  },
+  "paired_sector_minus_random": {
+    "50": {
+      "per_frame": {
+        "0000": {
+          "occupancy_iou": -0.03742828674581533,
+          "semantic_miou": -0.004016109451434505,
+          "road_iou": -0.05694111327268603,
+          "road_bev_iou": -0.05182884273198701,
+          "unseen_occupancy_iou": -0.024945397202436104,
+          "unseen_road_iou": -0.059800121306582465
+        },
+        "0593": {
+          "occupancy_iou": -0.18798861209884726,
+          "semantic_miou": -0.006639139882891519,
+          "road_iou": 0.04334628468388063,
+          "road_bev_iou": 0.06099194548335199,
+          "unseen_occupancy_iou": -0.19858336164828855,
+          "unseen_road_iou": 0.025221078546406817
+        },
+        "0999": {
+          "occupancy_iou": -0.1017576360021688,
+          "semantic_miou": 0.038281227977222436,
+          "road_iou": 0.15256455372062472,
+          "road_bev_iou": 0.16561249018854485,
+          "unseen_occupancy_iou": -0.09309598471295683,
+          "unseen_road_iou": 0.16316532939927925
+        }
+      },
+      "mean": {
+        "occupancy_iou": -0.10905817828227714,
+        "semantic_miou": 0.009208659547632137,
+        "road_iou": 0.04632324171060644,
+        "road_bev_iou": 0.05825853097996994,
+        "unseen_occupancy_iou": -0.10554158118789382,
+        "unseen_road_iou": 0.042862095546367864
+      },
+      "sector_lower_windows": {
+        "occupancy_iou": 3,
+        "semantic_miou": 2,
+        "road_iou": 1,
+        "road_bev_iou": 1,
+        "unseen_occupancy_iou": 3,
+        "unseen_road_iou": 1
+      }
+    },
+    "25": {
+      "per_frame": {
+        "0000": {
+          "occupancy_iou": -0.25606096132947476,
+          "semantic_miou": -0.018411482780687022,
+          "road_iou": -0.25468904619661525,
+          "road_bev_iou": -0.25638111260474833,
+          "unseen_occupancy_iou": -0.2398574931100826,
+          "unseen_road_iou": -0.2364966840522214
+        },
+        "0593": {
+          "occupancy_iou": -0.31510147649675435,
+          "semantic_miou": -0.019191142005696944,
+          "road_iou": -0.019611367808089114,
+          "road_bev_iou": -0.010094092619865824,
+          "unseen_occupancy_iou": -0.3011275216307421,
+          "unseen_road_iou": -0.010177178731880773
+        },
+        "0999": {
+          "occupancy_iou": -0.15247192131923837,
+          "semantic_miou": -0.0004567702024903808,
+          "road_iou": -0.02493210121886591,
+          "road_bev_iou": 0.011751781832837371,
+          "unseen_occupancy_iou": -0.1440041999041033,
+          "unseen_road_iou": 0.016814576060773467
+        }
+      },
+      "mean": {
+        "occupancy_iou": -0.24121145304848915,
+        "semantic_miou": -0.012686464996291448,
+        "road_iou": -0.09974417174119009,
+        "road_bev_iou": -0.08490780779725893,
+        "unseen_occupancy_iou": -0.22832973821497599,
+        "unseen_road_iou": -0.07661976224110957
+      },
+      "sector_lower_windows": {
+        "occupancy_iou": 3,
+        "semantic_miou": 3,
+        "road_iou": 3,
+        "road_bev_iou": 2,
+        "unseen_occupancy_iou": 3,
+        "unseen_road_iou": 2
+      }
+    }
+  }
+}

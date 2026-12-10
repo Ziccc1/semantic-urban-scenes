@@ -1,4 +1,4 @@
-"""Download one matched frame from the public CarlaSC Cartesian test archive."""
+"""Download one matched frame from a public CarlaSC Cartesian archive."""
 
 import argparse
 import io
@@ -11,13 +11,15 @@ from urllib.request import Request, urlopen
 
 
 ARCHIVE_URL = "https://curly-dataset-public.s3.us-east-2.amazonaws.com/CARLA/test_cartesian.zip"
+VALIDATION_ARCHIVE_URL = ARCHIVE_URL.replace("test_cartesian.zip", "val_cartesian.zip")
 
 
 class RemoteZipReader(io.RawIOBase):
-    def __init__(self):
+    def __init__(self, archive_url=ARCHIVE_URL):
+        self.archive_url = archive_url
         super().__init__()
         self.position = 0
-        request = Request(ARCHIVE_URL, headers={"Range": "bytes=0-0"})
+        request = Request(self.archive_url, headers={"Range": "bytes=0-0"})
         with urlopen(request, timeout=40) as response:
             span = response.headers.get("Content-Range", "")
             if response.status != 206 or not span.startswith("bytes 0-0/"):
@@ -53,7 +55,7 @@ class RemoteZipReader(io.RawIOBase):
         headers = {"Range": f"bytes={start}-{end}"}
         if self.etag:
             headers["If-Match"] = self.etag
-        request = Request(ARCHIVE_URL, headers=headers)
+        request = Request(self.archive_url, headers=headers)
         with urlopen(request, timeout=60) as response:
             if response.status != 206 or response.headers.get("Content-Range") != f"bytes {start}-{end}/{self.size}":
                 raise OSError(f"Unexpected archive range response for bytes {start}-{end}.")
@@ -77,6 +79,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True, help="New directory for the selected frame")
     parser.add_argument("--sample", help="Sequence and six-digit frame, such as Town10_Heavy/000600")
+    parser.add_argument("--split", choices=("test", "val"), default="test")
     args = parser.parse_args()
     output = args.output.resolve()
     if output.exists():
@@ -84,11 +87,14 @@ def main():
     if args.sample and not re.fullmatch(r"Town\d+_(Heavy|Medium|Light)/\d{6}", args.sample):
         parser.error("--sample must use the format Town10_Heavy/000600")
 
-    with RemoteZipReader() as reader, zipfile.ZipFile(reader) as archive:
+    archive_url, split_directory = {
+        "test": (ARCHIVE_URL, "Test"), "val": (VALIDATION_ARCHIVE_URL, "Val"),
+    }[args.split]
+    with RemoteZipReader(archive_url) as reader, zipfile.ZipFile(reader) as archive:
         members = set(archive.namelist())
         if args.sample:
             sequence, frame = args.sample.split("/")
-            scene = f"Cartesian/Test/{sequence}/cartesian"
+            scene = f"Cartesian/{split_directory}/{sequence}/cartesian"
             files = frame_files(scene, frame)
             missing = set(files.values()) - members
             if missing:
@@ -111,7 +117,7 @@ def main():
                 print(f"Reading {member}", flush=True)
                 # ZipFile.read checks each member's CRC32 as it decompresses it.
                 (staging / local_name).write_bytes(archive.read(member))
-            metadata = {"archive_url": ARCHIVE_URL, "archive_members": files, "scene": scene, "frame": frame}
+            metadata = {"archive_url": archive_url, "archive_members": files, "scene": scene, "frame": frame}
             (staging / "frame.json").write_text(json.dumps(metadata, indent=2) + "\n", encoding="utf-8")
             staging.rename(output)
     print(f"Saved matched scan, ground truth, and evaluation counts to {output}")

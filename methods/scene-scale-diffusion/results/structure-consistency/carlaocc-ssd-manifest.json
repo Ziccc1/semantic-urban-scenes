@@ -1,0 +1,22 @@
+{
+  "scope": "CarlaOcc external pilot: three separated windows in one sequence.",
+  "model_seed": 42,
+  "thinning_seed": 0,
+  "windows": [
+    {
+      "sequence": "Town10HD_Opt_Seq07",
+      "frame": "0000",
+      "split": "external"
+    },
+    {
+      "sequence": "Town10HD_Opt_Seq07",
+      "frame": "0593",
+      "split": "external"
+    },
+    {
+      "sequence": "Town10HD_Opt_Seq07",
+      "frame": "0999",
+      "split": "external"
+    }
+  ]
+}

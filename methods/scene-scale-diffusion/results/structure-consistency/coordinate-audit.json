@@ -1,0 +1,212 @@
+{
+  "Town07": {
+    "within_route_reference": {
+      "shared_valid_columns": 3618,
+      "static_iou": 0.3626740947075209,
+      "classes": {
+        "building": null,
+        "road": 0.49523809523809526,
+        "sidewalk": 0.17583892617449665
+      }
+    },
+    "cross_route": {
+      "Town07_Medium": {
+        "identity_at_frame_0": {
+          "shared_valid_columns": 14614,
+          "static_iou": 0.28493907083015996,
+          "classes": {
+            "building": 0.0136986301369863,
+            "road": 0.3710540395933654,
+            "sidewalk": 0.07858187134502924
+          }
+        },
+        "candidate_rotation_degrees": 5,
+        "candidate_translation_m": [
+          19.6,
+          1.2000000000000002
+        ],
+        "registered_at_frame_0": {
+          "shared_valid_columns": 8527,
+          "static_iou": 0.5067525451901101,
+          "classes": {
+            "building": 0.0,
+            "road": 0.6308097047646887,
+            "sidewalk": 0.2439236111111111
+          }
+        },
+        "validation_at_frame_120": {
+          "shared_valid_columns": 5381,
+          "static_iou": 0.21060912564621262,
+          "classes": {
+            "building": 0.0,
+            "road": 0.27548111190306485,
+            "sidewalk": 0.1106612685560054
+          }
+        },
+        "validation_at_predicted_nearby_frame": {
+          "reference_frame": 0,
+          "source_frame": 360,
+          "predicted_center_distance_m": 24.764513463045038,
+          "shared_valid_columns": 6881,
+          "static_iou": 0.4535686876438987,
+          "classes": {
+            "building": 0.0,
+            "road": 0.5948717948717949,
+            "sidewalk": 0.2268835616438356
+          }
+        }
+      },
+      "Town07_Light": {
+        "identity_at_frame_0": {
+          "shared_valid_columns": 14192,
+          "static_iou": 0.22933148734177214,
+          "classes": {
+            "building": 0.0,
+            "road": 0.30140369118793864,
+            "sidewalk": 0.0
+          }
+        },
+        "candidate_rotation_degrees": -170,
+        "candidate_translation_m": [
+          13.200000000000001,
+          -3.2
+        ],
+        "registered_at_frame_0": {
+          "shared_valid_columns": 9266,
+          "static_iou": 0.6164383561643836,
+          "classes": {
+            "building": 0.03296703296703297,
+            "road": 0.6720688781970119,
+            "sidewalk": 0.5618789521228545
+          }
+        },
+        "validation_at_frame_120": {
+          "shared_valid_columns": 2744,
+          "static_iou": 0.13249097472924187,
+          "classes": {
+            "building": 0.0,
+            "road": 0.12559467174119887,
+            "sidewalk": 0.1614420062695925
+          }
+        },
+        "validation_at_predicted_nearby_frame": {
+          "reference_frame": 0,
+          "source_frame": 1119,
+          "predicted_center_distance_m": 0.23871222129528366,
+          "shared_valid_columns": 15046,
+          "static_iou": 0.45519273262951143,
+          "classes": {
+            "building": 0.0,
+            "road": 0.4907755102040816,
+            "sidewalk": 0.4112478031634446
+          }
+        }
+      }
+    }
+  },
+  "Town10": {
+    "within_route_reference": {
+      "shared_valid_columns": 15280,
+      "static_iou": 0.955920005535949,
+      "classes": {
+        "building": 0.9975903614457832,
+        "road": 0.9394552158915189,
+        "sidewalk": 0.9774382661218689
+      }
+    },
+    "cross_route": {
+      "Town10_Medium": {
+        "identity_at_frame_0": {
+          "shared_valid_columns": 12901,
+          "static_iou": 0.4781080414405525,
+          "classes": {
+            "building": 0.023622047244094488,
+            "road": 0.5403029952584711,
+            "sidewalk": 0.45808383233532934
+          }
+        },
+        "candidate_rotation_degrees": 60,
+        "candidate_translation_m": [
+          22.0,
+          22.400000000000002
+        ],
+        "registered_at_frame_0": {
+          "shared_valid_columns": 4588,
+          "static_iou": 0.7091283202394314,
+          "classes": {
+            "building": 0.02181818181818182,
+            "road": 0.79,
+            "sidewalk": 0.6881621372639337
+          }
+        },
+        "validation_at_frame_120": {
+          "shared_valid_columns": 0,
+          "static_iou": null,
+          "classes": {
+            "building": null,
+            "road": null,
+            "sidewalk": null
+          }
+        },
+        "validation_at_predicted_nearby_frame": {
+          "reference_frame": 0,
+          "source_frame": 9,
+          "predicted_center_distance_m": 36.333991258142,
+          "shared_valid_columns": 3261,
+          "static_iou": 0.7782016348773841,
+          "classes": {
+            "building": 0.03508771929824561,
+            "road": 0.8547347545860189,
+            "sidewalk": 0.7597840755735492
+          }
+        }
+      },
+      "Town10_Light": {
+        "identity_at_frame_0": {
+          "shared_valid_columns": 14945,
+          "static_iou": 0.5309490314900984,
+          "classes": {
+            "building": 0.02358490566037736,
+            "road": 0.5428632433009501,
+            "sidewalk": 0.5428604303302267
+          }
+        },
+        "candidate_rotation_degrees": 65,
+        "candidate_translation_m": [
+          22.400000000000002,
+          20.8
+        ],
+        "registered_at_frame_0": {
+          "shared_valid_columns": 5029,
+          "static_iou": 0.6937807151330283,
+          "classes": {
+            "building": 0.043478260869565216,
+            "road": 0.7713841368584758,
+            "sidewalk": 0.6474384832593788
+          }
+        },
+        "validation_at_frame_120": {
+          "shared_valid_columns": 0,
+          "static_iou": null,
+          "classes": {
+            "building": null,
+            "road": null,
+            "sidewalk": null
+          }
+        },
+        "validation_at_predicted_nearby_frame": {
+          "reference_frame": 0,
+          "source_frame": 1764,
+          "predicted_center_distance_m": 9.253747295203542,
+          "shared_valid_columns": 11494,
+          "static_iou": 0.46952945935014156,
+          "classes": {
+            "building": 0.004597701149425287,
+            "road": 0.5385414262635587,
+            "sidewalk": 0.4004884004884005
+          }
+        }
+      }
+    }
+  }
+}

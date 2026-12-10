@@ -1,0 +1,202 @@
+{
+  "dataset": "CarlaOcc external evaluation",
+  "sequence": "Town02_Opt_Seq08",
+  "semantic_decode": "Upper five bits (integer division by 2048), as in the source and cross-checked on all three frames.",
+  "semantic_decoder_source": "https://github.com/fengyi233/carlaocc/blob/main/utils/data_converter.py",
+  "semantic_labels_source": "https://github.com/fengyi233/carlaocc/blob/main/utils/labels.py",
+  "canonical_class_map": {
+    "1": 6,
+    "2": 8,
+    "3": 1,
+    "4": 2,
+    "5": 2,
+    "6": 5,
+    "7": 5,
+    "8": 5,
+    "9": 9,
+    "10": 7,
+    "12": 4,
+    "13": 4,
+    "14": 10,
+    "15": 10,
+    "16": 10,
+    "17": 3,
+    "18": 10,
+    "19": 10,
+    "20": 3,
+    "21": 3,
+    "22": 3,
+    "23": 3,
+    "24": 6,
+    "25": 7,
+    "26": 3,
+    "27": 3,
+    "28": 2,
+    "29": 3
+  },
+  "resampling": "Nearest native voxel at each SSD z cell center.",
+  "evaluation_mask": "All cells in the shared declared Cartesian crop. Outside-of-crop excluded. Empty cells are implicit in the published sparse mesh occupancy; no CarlaSC counts mask.",
+  "minimum_pairwise_center_distance_m": 73.08263730555394,
+  "frames": [
+    {
+      "frame": "0000",
+      "position_xy_m": [
+        193.779434,
+        -170.561508
+      ],
+      "semantic_decode_check": {
+        "compared_colocated_points": 17635,
+        "agree_divisor_1000": 0,
+        "agree_divisor_2048": 16398
+      },
+      "input_points_cropped": 10256,
+      "target_occupied_cells": 24245,
+      "native_voxel_origins_m": [
+        -25.600000381469727,
+        -25.600000381469727,
+        -2.4000000953674316
+      ],
+      "sampled_native_z_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ssd_target_class_counts": {
+        "0": 106827,
+        "1": 4170,
+        "3": 157,
+        "5": 324,
+        "6": 3330,
+        "7": 3881,
+        "8": 9150,
+        "9": 2917,
+        "10": 316
+      }
+    },
+    {
+      "frame": "0117",
+      "position_xy_m": [
+        160.778168,
+        -105.205002
+      ],
+      "semantic_decode_check": {
+        "compared_colocated_points": 16701,
+        "agree_divisor_1000": 0,
+        "agree_divisor_2048": 15343
+      },
+      "input_points_cropped": 9880,
+      "target_occupied_cells": 26126,
+      "native_voxel_origins_m": [
+        -25.600000381469727,
+        -25.600000381469727,
+        -2.4000000953674316
+      ],
+      "sampled_native_z_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ssd_target_class_counts": {
+        "0": 104946,
+        "1": 2186,
+        "2": 85,
+        "3": 1752,
+        "5": 138,
+        "6": 2409,
+        "7": 10675,
+        "8": 3196,
+        "9": 5523,
+        "10": 162
+      }
+    },
+    {
+      "frame": "0161",
+      "position_xy_m": [
+        86.700539,
+        -105.682961
+      ],
+      "semantic_decode_check": {
+        "compared_colocated_points": 19466,
+        "agree_divisor_1000": 0,
+        "agree_divisor_2048": 18144
+      },
+      "input_points_cropped": 10978,
+      "target_occupied_cells": 32614,
+      "native_voxel_origins_m": [
+        -25.600000381469727,
+        -25.600000381469727,
+        -2.4000000953674316
+      ],
+      "sampled_native_z_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ssd_target_class_counts": {
+        "0": 98458,
+        "3": 8418,
+        "5": 64,
+        "6": 2408,
+        "7": 10961,
+        "8": 2706,
+        "9": 7397,
+        "10": 660
+      }
+    },
+    {
+      "frame": "0220",
+      "position_xy_m": [
+        13.618384,
+        -105.41745
+      ],
+      "semantic_decode_check": {
+        "compared_colocated_points": 18656,
+        "agree_divisor_1000": 0,
+        "agree_divisor_2048": 16070
+      },
+      "input_points_cropped": 10533,
+      "target_occupied_cells": 26312,
+      "native_voxel_origins_m": [
+        -25.600000381469727,
+        -25.600000381469727,
+        -2.4000000953674316
+      ],
+      "sampled_native_z_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ssd_target_class_counts": {
+        "0": 104760,
+        "3": 5748,
+        "4": 26,
+        "5": 79,
+        "6": 3060,
+        "7": 6793,
+        "8": 3551,
+        "9": 6853,
+        "10": 202
+      }
+    }
+  ]
+}

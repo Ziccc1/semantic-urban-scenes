@@ -1,0 +1,27 @@
+{
+  "scope": "CarlaOcc external evaluation: 4 windows in Town02_Opt_Seq08.",
+  "model_seed": 42,
+  "thinning_seed": 0,
+  "windows": [
+    {
+      "sequence": "Town02_Opt_Seq08",
+      "frame": "0000",
+      "split": "external"
+    },
+    {
+      "sequence": "Town02_Opt_Seq08",
+      "frame": "0117",
+      "split": "external"
+    },
+    {
+      "sequence": "Town02_Opt_Seq08",
+      "frame": "0161",
+      "split": "external"
+    },
+    {
+      "sequence": "Town02_Opt_Seq08",
+      "frame": "0220",
+      "split": "external"
+    }
+  ]
+}

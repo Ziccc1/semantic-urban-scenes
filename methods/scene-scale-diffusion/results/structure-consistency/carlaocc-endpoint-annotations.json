@@ -1,0 +1,44 @@
+{
+  "Town10HD_Opt_Seq07-0000": {
+    "observed-road": [
+      [
+        47,
+        60
+      ],
+      [
+        77,
+        100
+      ],
+      null,
+      "connected"
+    ]
+  },
+  "Town10HD_Opt_Seq07-0593": {
+    "observed-road": [
+      [
+        12,
+        71
+      ],
+      [
+        60,
+        57
+      ],
+      null,
+      "connected"
+    ]
+  },
+  "Town10HD_Opt_Seq07-0999": {
+    "observed-road": [
+      [
+        6,
+        70
+      ],
+      [
+        54,
+        84
+      ],
+      null,
+      "connected"
+    ]
+  }
+}

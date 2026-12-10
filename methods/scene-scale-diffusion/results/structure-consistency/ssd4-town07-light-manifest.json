@@ -1,0 +1,19 @@
+{
+  "scope": "Additional Town07 Light holdout check; other strata lack coverage.",
+  "model_seed": 42,
+  "thinning_seed": 0,
+  "windows": [
+    {
+      "sequence": "Town07_Light",
+      "frame": "000397",
+      "split": "val",
+      "candidate_prior_gap_m": 11.45
+    },
+    {
+      "sequence": "Town07_Light",
+      "frame": "001424",
+      "split": "val",
+      "candidate_prior_gap_m": 11.855
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "dataset": "CarlaOcc external pilot; only one Town10HD sequence",
+  "semantic_decode": "Upper five bits (integer division by 2048), as in the source and cross-checked on all three frames.",
+  "semantic_decoder_source": "https://github.com/fengyi233/carlaocc/blob/main/utils/data_converter.py",
+  "semantic_labels_source": "https://github.com/fengyi233/carlaocc/blob/main/utils/labels.py",
+  "canonical_class_map": {
+    "1": 6,
+    "2": 8,
+    "3": 1,
+    "4": 2,
+    "5": 2,
+    "6": 5,
+    "7": 5,
+    "8": 5,
+    "9": 9,
+    "10": 7,
+    "12": 4,
+    "13": 4,
+    "14": 10,
+    "15": 10,
+    "16": 10,
+    "17": 3,
+    "18": 10,
+    "19": 10,
+    "20": 3,
+    "21": 3,
+    "22": 3,
+    "23": 3,
+    "24": 6,
+    "25": 7,
+    "26": 3,
+    "27": 3,
+    "28": 2,
+    "29": 3
+  },
+  "resampling": "Nearest native voxel at each SSD z cell center.",
+  "evaluation_mask": "All cells in the shared declared Cartesian crop. Outside-of-crop excluded. Empty cells are implicit in the published sparse mesh occupancy; no CarlaSC counts mask.",
+  "minimum_pairwise_center_distance_m": 182.43183845279327,
+  "frames": [
+    {
+      "frame": "0000",
+      "position_xy_m": [
+        109.507034,
+        -70.597839
+      ],
+      "semantic_decode_check": {
+        "compared_colocated_points": 16257,
+        "agree_divisor_1000": 0,
+        "agree_divisor_2048": 14795
+      },
+      "input_points_cropped": 9948,
+      "target_occupied_cells": 27938,
+      "native_voxel_origins_m": [
+        -25.600000381469727,
+        -25.600000381469727,
+        -2.4000000953674316
+      ],
+      "sampled_native_z_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ssd_target_class_counts": {
+        "0": 103134,
+        "1": 3549,
+        "3": 683,
+        "4": 35,
+        "5": 116,
+        "6": 6305,
+        "7": 618,
+        "8": 4617,
+        "9": 11597,
+        "10": 418
+      }
+    },
+    {
+      "frame": "0593",
+      "position_xy_m": [
+        -107.529823,
+        45.52607
+      ],
+      "semantic_decode_check": {
+        "compared_colocated_points": 14896,
+        "agree_divisor_1000": 0,
+        "agree_divisor_2048": 13477
+      },
+      "input_points_cropped": 9702,
+      "target_occupied_cells": 19888,
+      "native_voxel_origins_m": [
+        -25.600000381469727,
+        -25.600000381469727,
+        -2.4000000953674316
+      ],
+      "sampled_native_z_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ssd_target_class_counts": {
+        "0": 111184,
+        "1": 1265,
+        "2": 956,
+        "3": 384,
+        "5": 88,
+        "6": 6221,
+        "8": 8474,
+        "9": 1773,
+        "10": 727
+      }
+    },
+    {
+      "frame": "0999",
+      "position_xy_m": [
+        -83.496613,
+        -135.315796
+      ],
+      "semantic_decode_check": {
+        "compared_colocated_points": 15266,
+        "agree_divisor_1000": 0,
+        "agree_divisor_2048": 13551
+      },
+      "input_points_cropped": 9732,
+      "target_occupied_cells": 20628,
+      "native_voxel_origins_m": [
+        -25.600000381469727,
+        -25.600000381469727,
+        -2.4000000953674316
+      ],
+      "sampled_native_z_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ssd_target_class_counts": {
+        "0": 110444,
+        "1": 1103,
+        "2": 2083,
+        "3": 3323,
+        "4": 19,
+        "5": 153,
+        "6": 4622,
+        "7": 1590,
+        "8": 6053,
+        "9": 384,
+        "10": 1298
+      }
+    }
+  ]
+}

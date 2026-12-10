@@ -5,11 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="四种三维语义城市场景生成方法的复现，以及 PrITTI 道路接缝的诊断、修复和百帧验证。">
   <title>三维语义城市场景生成与道路接缝修复</title>
-  <link rel="stylesheet" href="project-site/style.css?v=2">
+  <link rel="stylesheet" href="project-site/style.css?v=4">
   <script defer src="project-site/cases.js?v=2"></script>
   <script defer src="project-site/mesh-viewer.js"></script>
   <script defer src="project-site/main.js?v=2"></script>
-  <script defer src="project-site/method-viewer.js?v=5"></script>
+  <script defer src="project-site/completion-data.js?v=1"></script>
+  <script defer src="project-site/completion-sector-data.js?v=1"></script>
+  <script defer src="project-site/completion-viewer.js?v=2"></script>
+  <script defer src="project-site/completion-runner.js?v=2"></script>
+  <script defer src="project-site/method-viewer.js?v=6"></script>
 </head>
 <body class="project-home">
   <a class="skip" href="#main">跳到正文</a>
@@ -57,6 +61,94 @@
           <button type="button" data-method="pritti" aria-pressed="false">PrITTI</button>
         </div>
         <article class="method-result" id="method-result">
+          <div class="switcher completion-modes" id="ssd-modes" role="group" aria-label="Scene-Scale Diffusion 功能" hidden>
+            <button type="button" data-mode="completion" aria-pressed="true">LiDAR 条件补全</button>
+            <button type="button" data-mode="generation" aria-pressed="false">无条件生成</button>
+          </div>
+          <section class="completion" id="ssd-completion" aria-labelledby="completion-title" hidden>
+            <header class="completion-intro">
+              <div>
+                <h3 id="completion-title">稀疏 LiDAR 能补回多少街区？</h3>
+                <p>固定同一帧和视角，观察道路、人行道与车辆在补全前后的变化。</p>
+              </div>
+              <p class="completion-headline"><strong id="completion-headline"></strong><span>原始输入与补全的占据 IoU · Town10 五帧合并</span></p>
+            </header>
+            <div class="completion-controls">
+              <label>场景帧 <select id="completion-frame"></select></label>
+              <label id="completion-pattern-control" hidden>缺测类型
+                <select id="completion-pattern">
+                  <option value="random">随机缺测</option>
+                  <option value="sector">连续扇区遮挡</option>
+                </select>
+              </label>
+              <div class="switcher completion-levels" id="completion-levels" role="group" aria-label="LiDAR 命中保留比例" hidden></div>
+            </div>
+            <div class="completion-grid">
+              <div class="completion-main">
+                <div class="switcher completion-views" role="group" aria-label="同位置俯视对照">
+                  <button type="button" data-view="input" aria-pressed="false">稀疏输入</button>
+                  <button type="button" data-view="prediction" aria-pressed="true">模型补全</button>
+                  <button type="button" data-view="truth" aria-pressed="false">真值</button>
+                  <button type="button" data-view="errors" aria-pressed="false">误差对照</button>
+                </div>
+                <div class="switcher completion-errors" role="group" aria-label="误差图层" hidden>
+                  <button type="button" data-error="recovered" aria-pressed="false">正确补回</button>
+                  <button type="button" data-error="falsePositive" aria-pressed="true">误补</button>
+                  <button type="button" data-error="missed" aria-pressed="false">漏补</button>
+                </div>
+                <figure class="completion-figure">
+                  <div class="completion-stage"><canvas id="completion-map" width="512" height="512" role="img"></canvas></div>
+                  <figcaption id="completion-caption" role="status"></figcaption>
+                </figure>
+                <ul class="completion-legend" id="completion-legend" aria-label="图例"></ul>
+              </div>
+              <aside class="completion-evidence" aria-labelledby="completion-evidence-title">
+                <h3 id="completion-evidence-title">本帧指标</h3>
+                <p id="completion-observations"></p>
+                <dl class="completion-metrics" id="completion-metrics"></dl>
+                <p class="completion-case-note" id="completion-case-note" hidden></p>
+              </aside>
+            </div>
+            <section class="completion-study" id="completion-study" aria-labelledby="completion-study-title" hidden>
+              <header>
+                <h3 id="completion-study-title">观测更少时，哪些结构先退化？</h3>
+                <p>对同五帧逐档随机保留命中体素，小比例输入是大比例输入的子集。模型、采样种子和评价范围固定。</p>
+                <p class="completion-study-finding" id="completion-study-finding"></p>
+              </header>
+              <ul class="completion-legend" id="completion-chart-legend" aria-label="曲线图例"></ul>
+              <canvas id="completion-chart" aria-hidden="true"></canvas>
+              <details class="technical">
+                <summary>查看五帧合并指标</summary>
+                <div class="table-scroll" tabindex="0" role="region" aria-label="五帧合并指标表">
+                  <table>
+                    <thead><tr><th scope="col">保留比例</th><th scope="col">输入占据 IoU</th><th scope="col">补全占据 IoU</th><th scope="col">道路 IoU</th><th scope="col">车辆 IoU</th><th scope="col">误补体素</th></tr></thead>
+                    <tbody id="completion-study-rows"></tbody>
+                  </table>
+                </div>
+              </details>
+            </section>
+            <div class="method-links completion-links">
+              <a href="../methods/scene-scale-diffusion/成果概览_zlr.md">实验与复现说明</a>
+              <a href="../methods/scene-scale-diffusion/results/completion-five-summary.json">原始输入的五帧统计</a>
+              <a href="../methods/scene-scale-diffusion/README.md#结构一致性补充实验">结构一致性补充实验</a>
+            </div>
+            <section class="completion-study" id="completion-runner" hidden>
+              <h3>运行本机模型</h3>
+              <p>按上方选中的场景帧、缺测类型与保留比例执行一次条件补全。</p>
+              <button class="button button-outline" type="button">运行补全</button>
+              <p role="status"></p>
+              <div class="switcher" role="group" aria-label="查看新推理结果" hidden>
+                <button type="button" data-result="0">输入</button>
+                <button type="button" data-result="1" aria-pressed="true">预测</button>
+                <button type="button" data-result="2">真值</button>
+                <button type="button" data-result="4">误补</button>
+                <button type="button" data-result="5">漏补</button>
+              </div>
+              <canvas width="256" height="256" aria-label="新推理结果俯视图" hidden></canvas>
+              <details hidden><summary>运行日志</summary><pre></pre></details>
+            </section>
+          </section>
+          <div id="method-scene">
           <p id="method-description">从随机噪声生成 CarlaSC 语义体素。切换种子，观察两份场景的道路线形。</p>
           <div class="method-visual">
             <img id="method-preview" src="project-site/assets/method-ssd.webp" alt="Scene-Scale Diffusion 种子 44 的语义体素视图" loading="lazy">
@@ -79,6 +171,7 @@
           </div>
           <p id="method-status" class="method-status" role="status" hidden></p>
           <div class="method-links" id="method-links"><a href="../examples/scene-scale-diffusion/carla-seed-44/manifest.json">样例清单</a></div>
+          </div>
         </article>
       </div>
     </section>

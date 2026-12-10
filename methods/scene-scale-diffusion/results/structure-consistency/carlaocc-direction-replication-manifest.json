@@ -1,0 +1,427 @@
+{
+  "direction_selection": "Prefer offsets at least 15 degrees apart within each arm, or 10 if needed. If the visible arm cannot support two new directions, retain its prior output and vary only the blocked arm. Minimize paired width difference, then rotation, then maximize boundary margin.",
+  "endpoints": [
+    {
+      "cohort": "Town10HD",
+      "window": "Town10HD_Opt_Seq07-0000",
+      "pair": "observed-road",
+      "endpoints": [
+        [
+          47,
+          60
+        ],
+        [
+          77,
+          100
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "4f5e90018e571480e32c9915abe717abc85b2ca135769492120da19982a772db",
+      "direction_pairs": [
+        {
+          "stage": "prior",
+          "both_visible": {
+            "offset_deg": 21,
+            "width_deg": 172.0478172005378,
+            "endpoints_in_sector": [
+              false,
+              false
+            ],
+            "boundary_margin_deg": 7.348405591509987
+          },
+          "one_blocked": {
+            "offset_deg": 291,
+            "width_deg": 172.0478172005378,
+            "endpoints_in_sector": [
+              true,
+              false
+            ],
+            "boundary_margin_deg": 31.669925008479822
+          }
+        },
+        {
+          "stage": "new",
+          "both_visible": {
+            "offset_deg": 355,
+            "width_deg": 174.68478660678193,
+            "endpoints_in_sector": [
+              false,
+              false
+            ],
+            "boundary_margin_deg": 30.711436185265825
+          },
+          "one_blocked": {
+            "offset_deg": 43,
+            "width_deg": 174.68100506009313,
+            "endpoints_in_sector": [
+              false,
+              true
+            ],
+            "boundary_margin_deg": 17.284782268045348
+          }
+        },
+        {
+          "stage": "new",
+          "both_visible": {
+            "offset_deg": 333,
+            "width_deg": 164.32630717941493,
+            "endpoints_in_sector": [
+              false,
+              false
+            ],
+            "boundary_margin_deg": 10.330074991520178
+          },
+          "one_blocked": {
+            "offset_deg": 307,
+            "width_deg": 164.33479838858176,
+            "endpoints_in_sector": [
+              true,
+              false
+            ],
+            "boundary_margin_deg": 15.669925008479822
+          }
+        }
+      ],
+      "min_angular_separation_deg": 15
+    },
+    {
+      "cohort": "Town02",
+      "window": "Town02_Opt_Seq08-0000",
+      "pair": "observed-road",
+      "endpoints": [
+        [
+          53,
+          71
+        ],
+        [
+          103,
+          71
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "044d9e8caf8c18f882a9c9a09f5e1fda7449f52e1cacd250ea8c63825a68bf52",
+      "direction_pairs": [
+        {
+          "stage": "prior",
+          "both_visible": {
+            "offset_deg": 303,
+            "width_deg": 186.22499184989067,
+            "endpoints_in_sector": [
+              false,
+              false
+            ],
+            "boundary_margin_deg": 12.219767707573851
+          },
+          "one_blocked": {
+            "offset_deg": 268,
+            "width_deg": 186.22455817422463,
+            "endpoints_in_sector": [
+              true,
+              false
+            ],
+            "boundary_margin_deg": 7.1561147723020895
+          }
+        },
+        {
+          "stage": "new",
+          "both_visible": {
+            "offset_deg": 292,
+            "width_deg": 187.55748313309476,
+            "endpoints_in_sector": [
+              false,
+              false
+            ],
+            "boundary_margin_deg": 16.84388522769791
+          },
+          "one_blocked": {
+            "offset_deg": 187,
+            "width_deg": 187.57987993398575,
+            "endpoints_in_sector": [
+              true,
+              false
+            ],
+            "boundary_margin_deg": 45.55524044253548
+          }
+        },
+        {
+          "stage": "new",
+          "both_visible": {
+            "offset_deg": 282,
+            "width_deg": 189.10151067322494,
+            "endpoints_in_sector": [
+              false,
+              false
+            ],
+            "boundary_margin_deg": 6.8438852276979105
+          },
+          "one_blocked": {
+            "offset_deg": 258,
+            "width_deg": 189.0741466377209,
+            "endpoints_in_sector": [
+              true,
+              false
+            ],
+            "boundary_margin_deg": 17.15611477230209
+          }
+        }
+      ],
+      "min_angular_separation_deg": 10
+    },
+    {
+      "cohort": "Town02",
+      "window": "Town02_Opt_Seq08-0117",
+      "pair": "observed-road",
+      "endpoints": [
+        [
+          34,
+          78
+        ],
+        [
+          84,
+          76
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "fc53a00e1744b5a5a9716b0899868ef18c2e3c7e8abfd444c7f7ebaf166e02a8",
+      "direction_pairs": [
+        {
+          "stage": "prior",
+          "both_visible": {
+            "offset_deg": 299,
+            "width_deg": 168.94281622148884,
+            "endpoints_in_sector": [
+              false,
+              false
+            ],
+            "boundary_margin_deg": 14.481497417483524
+          },
+          "one_blocked": {
+            "offset_deg": 358,
+            "width_deg": 168.94763030172123,
+            "endpoints_in_sector": [
+              false,
+              true
+            ],
+            "boundary_margin_deg": 4.88083259733628
+          }
+        },
+        {
+          "stage": "new",
+          "both_visible": {
+            "offset_deg": 347,
+            "width_deg": 166.44476890706414,
+            "endpoints_in_sector": [
+              false,
+              false
+            ],
+            "boundary_margin_deg": 8.622028797320809
+          },
+          "one_blocked": {
+            "offset_deg": 18,
+            "width_deg": 166.4399548268317,
+            "endpoints_in_sector": [
+              false,
+              true
+            ],
+            "boundary_margin_deg": 22.37315712244677
+          }
+        },
+        {
+          "stage": "new",
+          "both_visible": {
+            "offset_deg": 332,
+            "width_deg": 164.2213327159327,
+            "endpoints_in_sector": [
+              false,
+              false
+            ],
+            "boundary_margin_deg": 25.84546498845225
+          },
+          "one_blocked": {
+            "offset_deg": 34,
+            "width_deg": 170.5045863072495,
+            "endpoints_in_sector": [
+              false,
+              true
+            ],
+            "boundary_margin_deg": 42.43778860286457
+          }
+        }
+      ],
+      "min_angular_separation_deg": 15
+    },
+    {
+      "cohort": "Town02",
+      "window": "Town02_Opt_Seq08-0161",
+      "pair": "observed-road",
+      "endpoints": [
+        [
+          29,
+          65
+        ],
+        [
+          79,
+          64
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "a8fca43da204126f08e33656aefdda48178f8ecc2cc072f8db5adf1aa193bdb9",
+      "direction_pairs": [
+        {
+          "stage": "prior",
+          "both_visible": {
+            "offset_deg": 137,
+            "width_deg": 164.53144551855476,
+            "endpoints_in_sector": [
+              false,
+              false
+            ],
+            "boundary_margin_deg": 4.458597169728932
+          },
+          "one_blocked": {
+            "offset_deg": 34,
+            "width_deg": 164.527446742194,
+            "endpoints_in_sector": [
+              false,
+              true
+            ],
+            "boundary_margin_deg": 65.98604391192293
+          }
+        },
+        {
+          "stage": "new",
+          "both_visible": {
+            "offset_deg": 137,
+            "width_deg": 164.53144551855476,
+            "endpoints_in_sector": [
+              false,
+              false
+            ],
+            "boundary_margin_deg": 4.458597169728932
+          },
+          "one_blocked": {
+            "offset_deg": 119,
+            "width_deg": 164.37818459083422,
+            "endpoints_in_sector": [
+              false,
+              true
+            ],
+            "boundary_margin_deg": 13.541402830271068
+          },
+          "reused_visible": true
+        },
+        {
+          "stage": "new",
+          "both_visible": {
+            "offset_deg": 137,
+            "width_deg": 164.53144551855476,
+            "endpoints_in_sector": [
+              false,
+              false
+            ],
+            "boundary_margin_deg": 4.458597169728932
+          },
+          "one_blocked": {
+            "offset_deg": 104,
+            "width_deg": 161.69379256427646,
+            "endpoints_in_sector": [
+              false,
+              true
+            ],
+            "boundary_margin_deg": 28.541402830271068
+          },
+          "reused_visible": true
+        }
+      ],
+      "min_angular_separation_deg": 15
+    },
+    {
+      "cohort": "Town02",
+      "window": "Town02_Opt_Seq08-0220",
+      "pair": "observed-road",
+      "endpoints": [
+        [
+          71,
+          76
+        ],
+        [
+          111,
+          106
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "005c6aca05fd6aac106a7277f7eaeb621098bc5075066d1c892db8b668fc7767",
+      "direction_pairs": [
+        {
+          "stage": "prior",
+          "both_visible": {
+            "offset_deg": 269,
+            "width_deg": 192.47454587379184,
+            "endpoints_in_sector": [
+              false,
+              false
+            ],
+            "boundary_margin_deg": 71.0394165706204
+          },
+          "one_blocked": {
+            "offset_deg": 354,
+            "width_deg": 192.47809043183906,
+            "endpoints_in_sector": [
+              false,
+              true
+            ],
+            "boundary_margin_deg": 3.2519456003639107
+          }
+        },
+        {
+          "stage": "new",
+          "both_visible": {
+            "offset_deg": 258,
+            "width_deg": 191.38517855072774,
+            "endpoints_in_sector": [
+              false,
+              false
+            ],
+            "boundary_margin_deg": 68.26996396779703
+          },
+          "one_blocked": {
+            "offset_deg": 344,
+            "width_deg": 191.69379256427646,
+            "endpoints_in_sector": [
+              false,
+              true
+            ],
+            "boundary_margin_deg": 3.1798301198642775
+          }
+        },
+        {
+          "stage": "new",
+          "both_visible": {
+            "offset_deg": 193,
+            "width_deg": 169.81880891317826,
+            "endpoints_in_sector": [
+              false,
+              false
+            ],
+            "boundary_margin_deg": 3.2699639677970254
+          },
+          "one_blocked": {
+            "offset_deg": 176,
+            "width_deg": 168.65285238395273,
+            "endpoints_in_sector": [
+              true,
+              false
+            ],
+            "boundary_margin_deg": 3.4860375555877
+          }
+        }
+      ],
+      "min_angular_separation_deg": 10
+    }
+  ]
+}

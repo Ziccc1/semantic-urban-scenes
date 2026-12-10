@@ -1,0 +1,29 @@
+{
+  "scope": "Town07 new windows screened against prior Heavy/Light SSD windows; interaction with prior Medium window unverified.",
+  "model_seed": 42,
+  "thinning_seed": 0,
+  "prior_heavy_light_windows": {
+    "Heavy": [
+      0,
+      1750
+    ],
+    "Light": [
+      1651
+    ]
+  },
+  "between_window_gap_m": 46.25989283721364,
+  "windows": [
+    {
+      "sequence": "Town07_Heavy",
+      "frame": "000419",
+      "split": "val",
+      "prior_gap_m": 27.095283099066883
+    },
+    {
+      "sequence": "Town07_Light",
+      "frame": "001248",
+      "split": "val",
+      "prior_gap_m": 27.335162454923164
+    }
+  ]
+}

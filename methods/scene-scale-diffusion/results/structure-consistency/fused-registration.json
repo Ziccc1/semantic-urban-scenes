@@ -1,0 +1,1030 @@
+{
+  "grid_resolution_m": 0.8,
+  "fit_minimum_overlap_fraction": 0.2,
+  "frame_selection": {
+    "Town07_Heavy": [
+      {
+        "frame": 0,
+        "partition": "fit"
+      },
+      {
+        "frame": 15,
+        "partition": "check"
+      },
+      {
+        "frame": 30,
+        "partition": "fit"
+      },
+      {
+        "frame": 55,
+        "partition": "fit"
+      },
+      {
+        "frame": 74,
+        "partition": "check"
+      },
+      {
+        "frame": 89,
+        "partition": "fit"
+      },
+      {
+        "frame": 119,
+        "partition": "fit"
+      },
+      {
+        "frame": 134,
+        "partition": "check"
+      },
+      {
+        "frame": 149,
+        "partition": "fit"
+      },
+      {
+        "frame": 173,
+        "partition": "fit"
+      },
+      {
+        "frame": 201,
+        "partition": "check"
+      },
+      {
+        "frame": 249,
+        "partition": "fit"
+      },
+      {
+        "frame": 279,
+        "partition": "fit"
+      },
+      {
+        "frame": 425,
+        "partition": "check"
+      },
+      {
+        "frame": 536,
+        "partition": "fit"
+      },
+      {
+        "frame": 681,
+        "partition": "fit"
+      },
+      {
+        "frame": 763,
+        "partition": "check"
+      },
+      {
+        "frame": 809,
+        "partition": "fit"
+      },
+      {
+        "frame": 881,
+        "partition": "fit"
+      },
+      {
+        "frame": 1140,
+        "partition": "check"
+      },
+      {
+        "frame": 1192,
+        "partition": "fit"
+      },
+      {
+        "frame": 1735,
+        "partition": "fit"
+      }
+    ],
+    "Town07_Medium": [
+      {
+        "frame": 0,
+        "partition": "fit"
+      },
+      {
+        "frame": 423,
+        "partition": "check"
+      },
+      {
+        "frame": 465,
+        "partition": "fit"
+      },
+      {
+        "frame": 510,
+        "partition": "fit"
+      },
+      {
+        "frame": 557,
+        "partition": "check"
+      },
+      {
+        "frame": 588,
+        "partition": "fit"
+      },
+      {
+        "frame": 647,
+        "partition": "fit"
+      },
+      {
+        "frame": 699,
+        "partition": "check"
+      },
+      {
+        "frame": 751,
+        "partition": "fit"
+      },
+      {
+        "frame": 781,
+        "partition": "fit"
+      },
+      {
+        "frame": 811,
+        "partition": "check"
+      },
+      {
+        "frame": 1119,
+        "partition": "fit"
+      },
+      {
+        "frame": 1149,
+        "partition": "fit"
+      },
+      {
+        "frame": 1179,
+        "partition": "check"
+      },
+      {
+        "frame": 1302,
+        "partition": "fit"
+      },
+      {
+        "frame": 1515,
+        "partition": "fit"
+      },
+      {
+        "frame": 1574,
+        "partition": "check"
+      },
+      {
+        "frame": 1610,
+        "partition": "fit"
+      },
+      {
+        "frame": 1653,
+        "partition": "fit"
+      },
+      {
+        "frame": 1723,
+        "partition": "check"
+      },
+      {
+        "frame": 1753,
+        "partition": "fit"
+      },
+      {
+        "frame": 1798,
+        "partition": "fit"
+      }
+    ],
+    "Town07_Light": [
+      {
+        "frame": 0,
+        "partition": "fit"
+      },
+      {
+        "frame": 76,
+        "partition": "check"
+      },
+      {
+        "frame": 157,
+        "partition": "fit"
+      },
+      {
+        "frame": 312,
+        "partition": "fit"
+      },
+      {
+        "frame": 392,
+        "partition": "check"
+      },
+      {
+        "frame": 467,
+        "partition": "fit"
+      },
+      {
+        "frame": 547,
+        "partition": "fit"
+      },
+      {
+        "frame": 622,
+        "partition": "check"
+      },
+      {
+        "frame": 698,
+        "partition": "fit"
+      },
+      {
+        "frame": 780,
+        "partition": "fit"
+      },
+      {
+        "frame": 856,
+        "partition": "check"
+      },
+      {
+        "frame": 950,
+        "partition": "fit"
+      },
+      {
+        "frame": 1029,
+        "partition": "fit"
+      },
+      {
+        "frame": 1104,
+        "partition": "check"
+      },
+      {
+        "frame": 1194,
+        "partition": "fit"
+      },
+      {
+        "frame": 1276,
+        "partition": "fit"
+      },
+      {
+        "frame": 1381,
+        "partition": "check"
+      },
+      {
+        "frame": 1459,
+        "partition": "fit"
+      },
+      {
+        "frame": 1540,
+        "partition": "fit"
+      },
+      {
+        "frame": 1615,
+        "partition": "check"
+      },
+      {
+        "frame": 1694,
+        "partition": "fit"
+      },
+      {
+        "frame": 1785,
+        "partition": "fit"
+      }
+    ],
+    "Town10_Heavy": [
+      {
+        "frame": 0,
+        "partition": "fit"
+      },
+      {
+        "frame": 474,
+        "partition": "check"
+      },
+      {
+        "frame": 489,
+        "partition": "fit"
+      },
+      {
+        "frame": 548,
+        "partition": "fit"
+      },
+      {
+        "frame": 566,
+        "partition": "check"
+      },
+      {
+        "frame": 596,
+        "partition": "fit"
+      },
+      {
+        "frame": 611,
+        "partition": "fit"
+      },
+      {
+        "frame": 641,
+        "partition": "check"
+      },
+      {
+        "frame": 656,
+        "partition": "fit"
+      },
+      {
+        "frame": 761,
+        "partition": "fit"
+      },
+      {
+        "frame": 778,
+        "partition": "check"
+      },
+      {
+        "frame": 808,
+        "partition": "fit"
+      },
+      {
+        "frame": 823,
+        "partition": "fit"
+      },
+      {
+        "frame": 853,
+        "partition": "check"
+      },
+      {
+        "frame": 880,
+        "partition": "fit"
+      },
+      {
+        "frame": 911,
+        "partition": "fit"
+      },
+      {
+        "frame": 926,
+        "partition": "check"
+      },
+      {
+        "frame": 971,
+        "partition": "fit"
+      },
+      {
+        "frame": 1119,
+        "partition": "fit"
+      },
+      {
+        "frame": 1535,
+        "partition": "check"
+      },
+      {
+        "frame": 1565,
+        "partition": "fit"
+      },
+      {
+        "frame": 1744,
+        "partition": "fit"
+      }
+    ],
+    "Town10_Medium": [
+      {
+        "frame": 0,
+        "partition": "fit"
+      },
+      {
+        "frame": 30,
+        "partition": "check"
+      },
+      {
+        "frame": 75,
+        "partition": "fit"
+      },
+      {
+        "frame": 120,
+        "partition": "fit"
+      },
+      {
+        "frame": 165,
+        "partition": "check"
+      },
+      {
+        "frame": 210,
+        "partition": "fit"
+      },
+      {
+        "frame": 257,
+        "partition": "fit"
+      },
+      {
+        "frame": 302,
+        "partition": "check"
+      },
+      {
+        "frame": 332,
+        "partition": "fit"
+      },
+      {
+        "frame": 377,
+        "partition": "fit"
+      },
+      {
+        "frame": 638,
+        "partition": "check"
+      },
+      {
+        "frame": 683,
+        "partition": "fit"
+      },
+      {
+        "frame": 728,
+        "partition": "fit"
+      },
+      {
+        "frame": 773,
+        "partition": "check"
+      },
+      {
+        "frame": 831,
+        "partition": "fit"
+      },
+      {
+        "frame": 951,
+        "partition": "fit"
+      },
+      {
+        "frame": 1009,
+        "partition": "check"
+      },
+      {
+        "frame": 1054,
+        "partition": "fit"
+      },
+      {
+        "frame": 1543,
+        "partition": "fit"
+      },
+      {
+        "frame": 1661,
+        "partition": "check"
+      },
+      {
+        "frame": 1706,
+        "partition": "fit"
+      },
+      {
+        "frame": 1751,
+        "partition": "fit"
+      }
+    ],
+    "Town10_Light": [
+      {
+        "frame": 0,
+        "partition": "fit"
+      },
+      {
+        "frame": 59,
+        "partition": "check"
+      },
+      {
+        "frame": 119,
+        "partition": "fit"
+      },
+      {
+        "frame": 179,
+        "partition": "fit"
+      },
+      {
+        "frame": 224,
+        "partition": "check"
+      },
+      {
+        "frame": 284,
+        "partition": "fit"
+      },
+      {
+        "frame": 344,
+        "partition": "fit"
+      },
+      {
+        "frame": 415,
+        "partition": "check"
+      },
+      {
+        "frame": 466,
+        "partition": "fit"
+      },
+      {
+        "frame": 570,
+        "partition": "fit"
+      },
+      {
+        "frame": 631,
+        "partition": "check"
+      },
+      {
+        "frame": 681,
+        "partition": "fit"
+      },
+      {
+        "frame": 766,
+        "partition": "fit"
+      },
+      {
+        "frame": 826,
+        "partition": "check"
+      },
+      {
+        "frame": 886,
+        "partition": "fit"
+      },
+      {
+        "frame": 1440,
+        "partition": "fit"
+      },
+      {
+        "frame": 1500,
+        "partition": "check"
+      },
+      {
+        "frame": 1560,
+        "partition": "fit"
+      },
+      {
+        "frame": 1605,
+        "partition": "fit"
+      },
+      {
+        "frame": 1665,
+        "partition": "check"
+      },
+      {
+        "frame": 1725,
+        "partition": "fit"
+      },
+      {
+        "frame": 1785,
+        "partition": "fit"
+      }
+    ]
+  },
+  "towns": {
+    "Town07": {
+      "pairs": {
+        "Town07_Light_to_Town07_Heavy": {
+          "yaw_degrees": -156,
+          "translation_m": [
+            40.800000000000004,
+            2.4000000000000004
+          ],
+          "search_fit_iou": 0.8935878872871399,
+          "fit": {
+            "overlap_m2": 8116.48,
+            "overlap_fraction": 0.6026993631784051,
+            "static_iou": 0.8935879945429741,
+            "class_iou": {
+              "building": 0.6832740213523132,
+              "road": 0.9290322580645162,
+              "sidewalk": 0.8231558378114313
+            }
+          },
+          "heldout": {
+            "overlap_m2": 4601.6,
+            "overlap_fraction": 0.4132896476403978,
+            "static_iou": 0.8302105019662271,
+            "class_iou": {
+              "building": 0.4930555555555556,
+              "road": 0.8843055107960038,
+              "sidewalk": 0.7193308550185874
+            }
+          },
+          "heldout_identity": {
+            "overlap_m2": 3099.52,
+            "overlap_fraction": 0.27838133011438754,
+            "static_iou": 0.19841078738261497,
+            "class_iou": {
+              "building": 0.0,
+              "road": 0.2774103724329969,
+              "sidewalk": 0.025592417061611375
+            }
+          },
+          "independent_heldout_refit": {
+            "yaw_degrees": -156,
+            "translation_m": [
+              40.800000000000004,
+              2.4000000000000004
+            ],
+            "score": 0.8302106261253357,
+            "median_footprint_disagreement_m": 0.0,
+            "maximum_footprint_disagreement_m": 0.0
+          }
+        },
+        "Town07_Medium_to_Town07_Heavy": {
+          "yaw_degrees": -108,
+          "translation_m": [
+            54.400000000000006,
+            -76.80000000000001
+          ],
+          "search_fit_iou": 0.4866701662540436,
+          "fit": {
+            "overlap_m2": 5671.04,
+            "overlap_fraction": 0.4211101606311187,
+            "static_iou": 0.4866701515943544,
+            "class_iou": {
+              "building": 0.053231939163498096,
+              "road": 0.6129388996405861,
+              "sidewalk": 0.3023130715438408
+            }
+          },
+          "heldout": {
+            "overlap_m2": 3997.44,
+            "overlap_fraction": 0.35902741852043457,
+            "static_iou": 0.5215401184706516,
+            "class_iou": {
+              "building": 0.06735751295336788,
+              "road": 0.6397156819191471,
+              "sidewalk": 0.38110236220472443
+            }
+          },
+          "heldout_identity": {
+            "overlap_m2": 2999.68,
+            "overlap_fraction": 0.26941426682761394,
+            "static_iou": 0.25797801019039956,
+            "class_iou": {
+              "building": 0.0,
+              "road": 0.37001209189842804,
+              "sidewalk": 0.039532794249775384
+            }
+          },
+          "independent_heldout_refit": {
+            "yaw_degrees": -108,
+            "translation_m": [
+              54.400000000000006,
+              -76.80000000000001
+            ],
+            "score": 0.5215400457382202,
+            "median_footprint_disagreement_m": 0.0,
+            "maximum_footprint_disagreement_m": 0.0
+          }
+        },
+        "Town07_Medium_to_Town07_Light": {
+          "yaw_degrees": 134,
+          "translation_m": [
+            -17.6,
+            86.4
+          ],
+          "search_fit_iou": 0.5222541093826294,
+          "fit": {
+            "overlap_m2": 3763.2,
+            "overlap_fraction": 0.20213826532366186,
+            "static_iou": 0.5222541277817659,
+            "class_iou": {
+              "building": 0.0,
+              "road": 0.579002079002079,
+              "sidewalk": 0.469050894085282
+            }
+          },
+          "heldout": {
+            "overlap_m2": 234.88,
+            "overlap_fraction": 0.020635366882204104,
+            "static_iou": 0.0,
+            "class_iou": {
+              "building": null,
+              "road": 0.0,
+              "sidewalk": null
+            }
+          },
+          "heldout_identity": {
+            "overlap_m2": 7440.64,
+            "overlap_fraction": 0.6536969356199044,
+            "static_iou": 0.2017765105823007,
+            "class_iou": {
+              "building": 0.009009009009009009,
+              "road": 0.25845253576072824,
+              "sidewalk": 0.09034608378870675
+            }
+          },
+          "independent_heldout_refit": {
+            "yaw_degrees": -44,
+            "translation_m": [
+              51.2,
+              -0.8
+            ],
+            "score": 0.6367506980895996,
+            "median_footprint_disagreement_m": 216.3124636366069,
+            "maximum_footprint_disagreement_m": 379.986337435967
+          }
+        }
+      },
+      "cycle_translation_m": 38.346794768316634,
+      "cycle_yaw_degrees": 86.00000000000001,
+      "within_route": {
+        "Town07_Heavy": {
+          "overlap_m2": 11011.84,
+          "overlap_fraction": 0.9890210955911939,
+          "static_iou": 0.9158323247882055,
+          "class_iou": {
+            "building": 0.8707865168539326,
+            "road": 0.9280485905622177,
+            "sidewalk": 0.888840830449827
+          }
+        },
+        "Town07_Light": {
+          "overlap_m2": 8056.32,
+          "overlap_fraction": 0.7077874613438291,
+          "static_iou": 0.8597612958226769,
+          "class_iou": {
+            "building": 0.746938775510204,
+            "road": 0.8876964354158682,
+            "sidewalk": 0.7847619047619048
+          }
+        },
+        "Town07_Medium": {
+          "overlap_m2": 13587.84,
+          "overlap_fraction": 0.9718039090035245,
+          "static_iou": 0.9458370071797456,
+          "class_iou": {
+            "building": 0.8,
+            "road": 0.9676460300804477,
+            "sidewalk": 0.8915441176470589
+          }
+        }
+      },
+      "fused_fit": {
+        "anchor_sequence": "Town07_Light",
+        "tested_sequence": "Town07_Medium",
+        "yaw_degrees": -108,
+        "translation_m": [
+          54.400000000000006,
+          -76.80000000000001
+        ],
+        "fit_score": 0.4816232919692993,
+        "heldout_vs_fused": {
+          "overlap_m2": 3997.44,
+          "overlap_fraction": 0.2852575812933869,
+          "static_iou": 0.5215401184706516,
+          "class_iou": {
+            "building": 0.06735751295336788,
+            "road": 0.6397156819191471,
+            "sidewalk": 0.38110236220472443
+          }
+        },
+        "direct_fit_heldout_vs_fused": {
+          "overlap_m2": 3997.44,
+          "overlap_fraction": 0.2852575812933869,
+          "static_iou": 0.5215401184706516,
+          "class_iou": {
+            "building": 0.06735751295336788,
+            "road": 0.6397156819191471,
+            "sidewalk": 0.38110236220472443
+          }
+        },
+        "heldout_vs_heavy": {
+          "overlap_m2": 3997.44,
+          "overlap_fraction": 0.35902741852043457,
+          "static_iou": 0.5215401184706516,
+          "class_iou": {
+            "building": 0.06735751295336788,
+            "road": 0.6397156819191471,
+            "sidewalk": 0.38110236220472443
+          }
+        },
+        "heldout_vs_second_anchor": {
+          "overlap_m2": 0.0,
+          "overlap_fraction": 0.0,
+          "static_iou": null,
+          "class_iou": {
+            "building": null,
+            "road": null,
+            "sidewalk": null
+          }
+        },
+        "feature_balanced": {
+          "yaw_degrees": -108,
+          "translation_m": [
+            54.400000000000006,
+            -76.80000000000001
+          ],
+          "fit_score": 0.32002419233322144,
+          "heldout_vs_fused": {
+            "overlap_m2": 3997.44,
+            "overlap_fraction": 0.2852575812933869,
+            "static_iou": 0.5215401184706516,
+            "class_iou": {
+              "building": 0.06735751295336788,
+              "road": 0.6397156819191471,
+              "sidewalk": 0.38110236220472443
+            }
+          }
+        }
+      }
+    },
+    "Town10": {
+      "pairs": {
+        "Town10_Light_to_Town10_Heavy": {
+          "yaw_degrees": 144,
+          "translation_m": [
+            64.8,
+            69.60000000000001
+          ],
+          "search_fit_iou": 0.8907076716423035,
+          "fit": {
+            "overlap_m2": 3555.2,
+            "overlap_fraction": 0.22167684265134283,
+            "static_iou": 0.890707671957672,
+            "class_iou": {
+              "building": 0.6375838926174496,
+              "road": 0.9751409533572527,
+              "sidewalk": 0.7633902295467923
+            }
+          },
+          "heldout": {
+            "overlap_m2": 2074.24,
+            "overlap_fraction": 0.15381329789758436,
+            "static_iou": 0.909985528219971,
+            "class_iou": {
+              "building": 0.64,
+              "road": 0.9653209109730849,
+              "sidewalk": 0.865727002967359
+            }
+          },
+          "heldout_identity": {
+            "overlap_m2": 2818.56,
+            "overlap_fraction": 0.2090076408333729,
+            "static_iou": 0.43941306405806246,
+            "class_iou": {
+              "building": 0.07434944237918216,
+              "road": 0.49051833122629585,
+              "sidewalk": 0.4175559380378657
+            }
+          },
+          "independent_heldout_refit": {
+            "yaw_degrees": 54,
+            "translation_m": [
+              14.4,
+              -196.8
+            ],
+            "score": 0.6400701403617859,
+            "median_footprint_disagreement_m": 153.90027225851836,
+            "maximum_footprint_disagreement_m": 324.1365437605601
+          }
+        },
+        "Town10_Medium_to_Town10_Heavy": {
+          "yaw_degrees": 0,
+          "translation_m": [
+            -36.0,
+            -112.80000000000001
+          ],
+          "search_fit_iou": 0.9086880087852478,
+          "fit": {
+            "overlap_m2": 8686.08,
+            "overlap_fraction": 0.541601819705495,
+            "static_iou": 0.9086880056278579,
+            "class_iou": {
+              "building": 0.6556184316895716,
+              "road": 0.9689222469801806,
+              "sidewalk": 0.8636261514266457
+            }
+          },
+          "heldout": {
+            "overlap_m2": 5841.92,
+            "overlap_fraction": 0.4332020312277538,
+            "static_iou": 0.8825133745935173,
+            "class_iou": {
+              "building": 0.5920096852300242,
+              "road": 0.9611823361823362,
+              "sidewalk": 0.8172112584923973
+            }
+          },
+          "heldout_identity": {
+            "overlap_m2": 2030.72,
+            "overlap_fraction": 0.15058611361587015,
+            "static_iou": 0.43440762596459376,
+            "class_iou": {
+              "building": 0.049586776859504134,
+              "road": 0.5354864433811802,
+              "sidewalk": 0.33756038647342995
+            }
+          },
+          "independent_heldout_refit": {
+            "yaw_degrees": 0,
+            "translation_m": [
+              -36.0,
+              -112.80000000000001
+            ],
+            "score": 0.882513165473938,
+            "median_footprint_disagreement_m": 0.0,
+            "maximum_footprint_disagreement_m": 0.0
+          }
+        },
+        "Town10_Medium_to_Town10_Light": {
+          "yaw_degrees": -142,
+          "translation_m": [
+            -30.400000000000002,
+            206.4
+          ],
+          "search_fit_iou": 0.8969263434410095,
+          "fit": {
+            "overlap_m2": 10645.76,
+            "overlap_fraction": 0.515591097886058,
+            "static_iou": 0.896926352568652,
+            "class_iou": {
+              "building": 0.48490749756572543,
+              "road": 0.9559693318729463,
+              "sidewalk": 0.8827205882352941
+            }
+          },
+          "heldout": {
+            "overlap_m2": 4723.84,
+            "overlap_fraction": 0.29400517825134437,
+            "static_iou": 0.9074543610547667,
+            "class_iou": {
+              "building": 0.4,
+              "road": 0.9614210985178727,
+              "sidewalk": 0.8701812191103789
+            }
+          },
+          "heldout_identity": {
+            "overlap_m2": 6353.28,
+            "overlap_fraction": 0.3973501981347316,
+            "static_iou": 0.31744598068505525,
+            "class_iou": {
+              "building": 0.018138801261829655,
+              "road": 0.36827997021593445,
+              "sidewalk": 0.3234009360374415
+            }
+          },
+          "independent_heldout_refit": {
+            "yaw_degrees": -142,
+            "translation_m": [
+              -29.6,
+              206.4
+            ],
+            "score": 0.9104400873184204,
+            "median_footprint_disagreement_m": 0.8000000000000007,
+            "maximum_footprint_disagreement_m": 0.8000000000000007
+          }
+        }
+      },
+      "cycle_translation_m": 4.754892664312765,
+      "cycle_yaw_degrees": 2.0000000000000004,
+      "within_route": {
+        "Town10_Heavy": {
+          "overlap_m2": 13178.24,
+          "overlap_fraction": 0.977219875658488,
+          "static_iou": 0.9485976489997938,
+          "class_iou": {
+            "building": 0.8144450968878449,
+            "road": 0.9864620078177138,
+            "sidewalk": 0.9251804553026096
+          }
+        },
+        "Town10_Light": {
+          "overlap_m2": 12659.84,
+          "overlap_fraction": 0.7840891073410496,
+          "static_iou": 0.9287961252309382,
+          "class_iou": {
+            "building": 0.739268680445151,
+            "road": 0.9750026368526526,
+            "sidewalk": 0.9072997416020672
+          }
+        },
+        "Town10_Medium": {
+          "overlap_m2": 14563.2,
+          "overlap_fraction": 0.9108193571628708,
+          "static_iou": 0.9445033730748017,
+          "class_iou": {
+            "building": 0.779842744817727,
+            "road": 0.9820634920634921,
+            "sidewalk": 0.9191222570532915
+          }
+        }
+      },
+      "fused_fit": {
+        "anchor_sequence": "Town10_Medium",
+        "tested_sequence": "Town10_Light",
+        "yaw_degrees": 142,
+        "translation_m": [
+          67.2,
+          68.0
+        ],
+        "fit_score": 0.895230233669281,
+        "heldout_vs_fused": {
+          "overlap_m2": 4929.28,
+          "overlap_fraction": 0.30505386565272496,
+          "static_iou": 0.9004438047259206,
+          "class_iou": {
+            "building": 0.5,
+            "road": 0.9528441530979065,
+            "sidewalk": 0.8631674757281553
+          }
+        },
+        "direct_fit_heldout_vs_fused": {
+          "overlap_m2": 4992.0,
+          "overlap_fraction": 0.30873970867637746,
+          "static_iou": 0.8870322428806778,
+          "class_iou": {
+            "building": 0.5234899328859061,
+            "road": 0.9379876796714579,
+            "sidewalk": 0.8450450450450451
+          }
+        },
+        "heldout_vs_heavy": {
+          "overlap_m2": 1985.28,
+          "overlap_fraction": 0.1472165535570215,
+          "static_iou": 0.8482981220657277,
+          "class_iou": {
+            "building": 0.35353535353535354,
+            "road": 0.9297411516111992,
+            "sidewalk": 0.8056188306757783
+          }
+        },
+        "heldout_vs_second_anchor": {
+          "overlap_m2": 4764.16,
+          "overlap_fraction": 0.29796261457791295,
+          "static_iou": 0.9109683918901902,
+          "class_iou": {
+            "building": 0.51171875,
+            "road": 0.958207016024253,
+            "sidewalk": 0.873165960221715
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "percent": 50,
+  "model_seed": 42,
+  "thinning_seed": 0,
+  "boundary_margin_deg": 3.0,
+  "selection": "Choose the smallest sector-width difference; break ties by boundary margin and offset.",
+  "comparisons": [
+    {
+      "window": "Town02_Opt_Seq08-0000",
+      "pair": "observed-road",
+      "both_visible": {
+        "offset_deg": 303,
+        "width_deg": 186.22499184989067,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 12.219767707573851
+      },
+      "one_blocked": {
+        "offset_deg": 268,
+        "width_deg": 186.22455817422463,
+        "endpoints_in_sector": [
+          true,
+          false
+        ],
+        "boundary_margin_deg": 7.1561147723020895
+      },
+      "endpoints": [
+        [
+          53,
+          71
+        ],
+        [
+          103,
+          71
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "044d9e8caf8c18f882a9c9a09f5e1fda7449f52e1cacd250ea8c63825a68bf52"
+    },
+    {
+      "window": "Town02_Opt_Seq08-0117",
+      "pair": "observed-road",
+      "both_visible": {
+        "offset_deg": 299,
+        "width_deg": 168.94281622148884,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 14.481497417483524
+      },
+      "one_blocked": {
+        "offset_deg": 358,
+        "width_deg": 168.94763030172123,
+        "endpoints_in_sector": [
+          false,
+          true
+        ],
+        "boundary_margin_deg": 4.88083259733628
+      },
+      "endpoints": [
+        [
+          34,
+          78
+        ],
+        [
+          84,
+          76
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "fc53a00e1744b5a5a9716b0899868ef18c2e3c7e8abfd444c7f7ebaf166e02a8"
+    },
+    {
+      "window": "Town02_Opt_Seq08-0161",
+      "pair": "observed-road",
+      "both_visible": {
+        "offset_deg": 137,
+        "width_deg": 164.53144551855476,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 4.458597169728932
+      },
+      "one_blocked": {
+        "offset_deg": 34,
+        "width_deg": 164.527446742194,
+        "endpoints_in_sector": [
+          false,
+          true
+        ],
+        "boundary_margin_deg": 65.98604391192293
+      },
+      "endpoints": [
+        [
+          29,
+          65
+        ],
+        [
+          79,
+          64
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "a8fca43da204126f08e33656aefdda48178f8ecc2cc072f8db5adf1aa193bdb9"
+    },
+    {
+      "window": "Town02_Opt_Seq08-0220",
+      "pair": "observed-road",
+      "both_visible": {
+        "offset_deg": 269,
+        "width_deg": 192.47454587379184,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 71.0394165706204
+      },
+      "one_blocked": {
+        "offset_deg": 354,
+        "width_deg": 192.47809043183906,
+        "endpoints_in_sector": [
+          false,
+          true
+        ],
+        "boundary_margin_deg": 3.2519456003639107
+      },
+      "endpoints": [
+        [
+          71,
+          76
+        ],
+        [
+          111,
+          106
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "005c6aca05fd6aac106a7277f7eaeb621098bc5075066d1c892db8b668fc7767"
+    }
+  ],
+  "unavailable": []
+}
