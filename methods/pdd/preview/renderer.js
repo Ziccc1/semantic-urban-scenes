@@ -145,6 +145,9 @@ export class Renderer {
     this.regions = regions.map(region => ({
       center: region.min_xyz.map((value, axis) => (value + region.max_xyz[axis]) / 2),
       size: region.min_xyz.map((value, axis) => region.max_xyz[axis] - value),
+      color: /^#[0-9a-f]{6}$/i.test(region.color ?? "")
+        ? [1, 3, 5].map(index => parseInt(region.color.slice(index, index + 2), 16) / 255)
+        : [1, .12, .12],
     }));
   }
 
@@ -178,7 +181,7 @@ export class Renderer {
       gl.vertexAttrib1f(4, 1);
       for (const region of this.regions) {
         gl.bindBuffer(gl.ARRAY_BUFFER, this.regionBuffer);
-        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([...region.center, 1, .12, .12, 0]), gl.STREAM_DRAW);
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([...region.center, ...region.color, 0]), gl.STREAM_DRAW);
         for (const [loc, size, offset] of [[1, 3, 0], [2, 3, 12], [3, 1, 24]]) {
           gl.vertexAttribPointer(loc, size, gl.FLOAT, false, 28, offset);
         }

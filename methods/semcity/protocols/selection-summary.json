@@ -1,0 +1,195 @@
+{
+  "schema_version": "semcity-local-edit-v1",
+  "sequence": "08",
+  "selection": {
+    "spatial_block_length_m": 100,
+    "development_blocks": 3,
+    "formal_blocks_minimum": 12,
+    "formal_windows": 60,
+    "formal_blocks_actual": 15,
+    "formal_windows_per_scene_type": 20,
+    "maximum_windows_per_block_and_scene_type": 4,
+    "minimum_within_block_distance_m": 10,
+    "mask_shape_xyz": [
+      32,
+      20,
+      32
+    ],
+    "mask_start_stride_xy": 4,
+    "boundary_band_xy_voxels": 5,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "development": {
+    "road": {
+      "block": 0,
+      "frames": [
+        0,
+        115,
+        155
+      ]
+    },
+    "building": {
+      "block": 1,
+      "frames": [
+        165,
+        205,
+        235
+      ]
+    },
+    "mixed": {
+      "block": 5,
+      "frames": [
+        630,
+        695,
+        825
+      ]
+    }
+  },
+  "formal": {
+    "road": [
+      {
+        "block": 2,
+        "frames": [
+          250,
+          285,
+          305,
+          335
+        ]
+      },
+      {
+        "block": 3,
+        "frames": [
+          340,
+          370,
+          390,
+          510
+        ]
+      },
+      {
+        "block": 4,
+        "frames": [
+          515,
+          545,
+          590,
+          620
+        ]
+      },
+      {
+        "block": 6,
+        "frames": [
+          840,
+          860,
+          905,
+          935
+        ]
+      },
+      {
+        "block": 7,
+        "frames": [
+          950,
+          1000,
+          1100,
+          1135
+        ]
+      }
+    ],
+    "building": [
+      {
+        "block": 8,
+        "frames": [
+          1145,
+          1165,
+          1210,
+          1245
+        ]
+      },
+      {
+        "block": 9,
+        "frames": [
+          1265,
+          1535,
+          1650,
+          1690
+        ]
+      },
+      {
+        "block": 10,
+        "frames": [
+          1700,
+          1725,
+          1755,
+          1775
+        ]
+      },
+      {
+        "block": 11,
+        "frames": [
+          1785,
+          1875,
+          1995,
+          2045
+        ]
+      },
+      {
+        "block": 12,
+        "frames": [
+          2060,
+          2105,
+          2180,
+          2655
+        ]
+      }
+    ],
+    "mixed": [
+      {
+        "block": 13,
+        "frames": [
+          2710,
+          2720,
+          2740,
+          2750
+        ]
+      },
+      {
+        "block": 15,
+        "frames": [
+          2895,
+          2910,
+          2935,
+          3035
+        ]
+      },
+      {
+        "block": 16,
+        "frames": [
+          3065,
+          3120,
+          3210,
+          3255
+        ]
+      },
+      {
+        "block": 17,
+        "frames": [
+          3340,
+          3365,
+          3450,
+          3630
+        ]
+      },
+      {
+        "block": 18,
+        "frames": [
+          3825,
+          3835,
+          3845,
+          3855
+        ]
+      }
+    ]
+  }
+}

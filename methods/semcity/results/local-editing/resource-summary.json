@@ -1,0 +1,37 @@
+{
+  "schema_version": "semcity-local-editing-resource-summary-v1",
+  "hardware": {
+    "gpu_model": "NVIDIA GeForce RTX 4090",
+    "gpu_count_used": 5,
+    "gpu_indices": [0, 1, 4, 5, 7]
+  },
+  "frozen_sampling": {
+    "diffusion_steps": 100,
+    "repaint_jump": 20,
+    "repaint_resampling": 5,
+    "precision": "FP32"
+  },
+  "sc2": {
+    "outputs": 360,
+    "failures": 0,
+    "aggregate_single_gpu_seconds": 2289.3197667598724,
+    "peak_cuda_memory_bytes": 5628806656
+  },
+  "sc3": {
+    "outputs_reused": 360,
+    "diffusion_calls": 0,
+    "correction_triggered_outputs": 216,
+    "changed_voxels_inside_mask": 127313
+  },
+  "sc4": {
+    "pairs": 72,
+    "diffusion_calls": 216,
+    "failures": 0,
+    "aggregate_single_gpu_seconds": 1410.1699540615082,
+    "peak_cuda_memory_bytes": 11672627200
+  },
+  "notes": [
+    "Aggregate seconds are the sum of per-sample GPU timings, not multi-GPU wall-clock time.",
+    "Multi-GPU execution only sharded independent samples; model and sampling parameters were unchanged."
+  ]
+}

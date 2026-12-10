@@ -1,0 +1,7 @@
+{
+  "exported_at_utc": "2026-12-09T11:46:29.814244+00:00",
+  "exporter": "methods/semcity/export_local_editing_sample.py",
+  "native_files_retained_in_full": true,
+  "display_only_thinning": true,
+  "max_display_points": 120000
+}

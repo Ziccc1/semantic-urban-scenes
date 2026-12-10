@@ -6,7 +6,7 @@
 
 用可旋转三维页面查看和展示。在仓库根目录执行 `python -m http.server 8000`，浏览器打开 `http://127.0.0.1:8000/docs/`，进入「探索生成的街区」后选择方法。启动命令、端口和页面操作见 [三维展示打开方式](docs/三维展示打开方式.md)。
 
-SemCity 在该三维页面中切换 generation、condition 和五个 RePaint seeds。文件入口和成果对应关系见 [查看最终成果](methods/semcity/查看最终成果.md)。
+SemCity 在该三维页面中切换 generation、原固定 condition/五个 RePaint seeds，以及正式多场景代表案例的原版/边界修正结果。文件入口和成果对应关系见 [查看最终成果](methods/semcity/查看最终成果.md)。
 
 Scene-Scale Diffusion 的已完成工作、结果图片和样例入口见 [zlr 成果与交接](methods/scene-scale-diffusion/成果概览_zlr.md)。
 
