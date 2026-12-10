@@ -1,0 +1,2073 @@
+{
+  "scope": "Three Town10 windows; repeat seeds belong to each window and are not separate sites.",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "expected_new_inferences": 30,
+  "completed_new_inferences": 30,
+  "byte_identical_input_checks": {
+    "43": 15,
+    "44": 15
+  },
+  "paired_results": [
+    {
+      "sequence": "Town10_Medium",
+      "frame": "000670",
+      "split": "test",
+      "minimum_prior_footprint_gap_m": 7.179,
+      "paired_results": {
+        "50": {
+          "seeds": {
+            "42": {
+              "random_iou": 0.8202108511185394,
+              "sector_iou": 0.42961599681655394,
+              "sector_minus_random_iou": -0.3905948543019855
+            },
+            "43": {
+              "random_iou": 0.8004634397528322,
+              "sector_iou": 0.44564621442456265,
+              "sector_minus_random_iou": -0.35481722532826954
+            },
+            "44": {
+              "random_iou": 0.7888951377882305,
+              "sector_iou": 0.4232862854665446,
+              "sector_minus_random_iou": -0.3656088523216859
+            }
+          },
+          "mean_difference": -0.370340310650647,
+          "minimum_difference": -0.3905948543019855,
+          "maximum_difference": -0.35481722532826954
+        },
+        "25": {
+          "seeds": {
+            "42": {
+              "random_iou": 0.7868634761734511,
+              "sector_iou": 0.5183612821057101,
+              "sector_minus_random_iou": -0.268502194067741
+            },
+            "43": {
+              "random_iou": 0.7828161066940241,
+              "sector_iou": 0.4370739097500271,
+              "sector_minus_random_iou": -0.34574219694399705
+            },
+            "44": {
+              "random_iou": 0.7697863682604272,
+              "sector_iou": 0.4646491697911087,
+              "sector_minus_random_iou": -0.3051371984693185
+            }
+          },
+          "mean_difference": -0.3064605298270189,
+          "minimum_difference": -0.34574219694399705,
+          "maximum_difference": -0.268502194067741
+        }
+      }
+    },
+    {
+      "sequence": "Town10_Light",
+      "frame": "000190",
+      "split": "test",
+      "minimum_prior_footprint_gap_m": 6.906,
+      "paired_results": {
+        "50": {
+          "seeds": {
+            "42": {
+              "random_iou": 0.8275240065785984,
+              "sector_iou": 0.4638741251381361,
+              "sector_minus_random_iou": -0.3636498814404623
+            },
+            "43": {
+              "random_iou": 0.7917714884696017,
+              "sector_iou": 0.43270599399019455,
+              "sector_minus_random_iou": -0.3590654944794071
+            },
+            "44": {
+              "random_iou": 0.8150375139679668,
+              "sector_iou": 0.4429946524064171,
+              "sector_minus_random_iou": -0.37204286156154964
+            }
+          },
+          "mean_difference": -0.3649194124938063,
+          "minimum_difference": -0.37204286156154964,
+          "maximum_difference": -0.3590654944794071
+        },
+        "25": {
+          "seeds": {
+            "42": {
+              "random_iou": 0.7954653559537023,
+              "sector_iou": 0.21040798420706294,
+              "sector_minus_random_iou": -0.5850573717466393
+            },
+            "43": {
+              "random_iou": 0.7789340235592415,
+              "sector_iou": 0.20370167561055744,
+              "sector_minus_random_iou": -0.575232347948684
+            },
+            "44": {
+              "random_iou": 0.7798135988138106,
+              "sector_iou": 0.21066798505822895,
+              "sector_minus_random_iou": -0.5691456137555817
+            }
+          },
+          "mean_difference": -0.576478444483635,
+          "minimum_difference": -0.5850573717466393,
+          "maximum_difference": -0.5691456137555817
+        }
+      }
+    },
+    {
+      "sequence": "Town10_Light",
+      "frame": "000449",
+      "split": "test",
+      "minimum_prior_and_confirmation_footprint_gap_m": 5.042,
+      "paired_results": {
+        "50": {
+          "seeds": {
+            "42": {
+              "random_iou": 0.925745446107437,
+              "sector_iou": 0.8103397859523949,
+              "sector_minus_random_iou": -0.11540566015504217
+            },
+            "43": {
+              "random_iou": 0.9133313970374674,
+              "sector_iou": 0.7666099806485662,
+              "sector_minus_random_iou": -0.14672141638890113
+            },
+            "44": {
+              "random_iou": 0.9129125651418645,
+              "sector_iou": 0.744493908153702,
+              "sector_minus_random_iou": -0.1684186569881625
+            }
+          },
+          "mean_difference": -0.14351524451070194,
+          "minimum_difference": -0.1684186569881625,
+          "maximum_difference": -0.11540566015504217
+        },
+        "25": {
+          "seeds": {
+            "42": {
+              "random_iou": 0.9154660649192848,
+              "sector_iou": 0.5841176470588235,
+              "sector_minus_random_iou": -0.3313484178604613
+            },
+            "43": {
+              "random_iou": 0.9107813131604782,
+              "sector_iou": 0.5384387936132466,
+              "sector_minus_random_iou": -0.3723425195472315
+            },
+            "44": {
+              "random_iou": 0.9070544198099626,
+              "sector_iou": 0.5471318746303963,
+              "sector_minus_random_iou": -0.35992254517956634
+            }
+          },
+          "mean_difference": -0.3545378275290864,
+          "minimum_difference": -0.3723425195472315,
+          "maximum_difference": -0.3313484178604613
+        }
+      }
+    }
+  ],
+  "campaign": {
+    "50": {
+      "completed_window_seed_pairs": 9,
+      "negative_pairs": 9,
+      "windows_with_all_seeds": 3,
+      "mean_of_complete_window_means": -0.29292498921838506,
+      "minimum_difference": -0.3905948543019855,
+      "maximum_difference": -0.11540566015504217
+    },
+    "25": {
+      "completed_window_seed_pairs": 9,
+      "negative_pairs": 9,
+      "windows_with_all_seeds": 3,
+      "mean_of_complete_window_means": -0.41249226727991345,
+      "minimum_difference": -0.5850573717466393,
+      "maximum_difference": -0.268502194067741
+    }
+  },
+  "road_connectivity": {
+    "annotation_scope": "Diagnostic pairs marked on reference road projections only.",
+    "records": {
+      "Town10_Medium-000670": {
+        "diagonal-road": {
+          "start_xy": [
+            8,
+            82
+          ],
+          "end_xy": [
+            118,
+            45
+          ],
+          "bounds_xyxy": null,
+          "reference": {
+            "status": "connected",
+            "length_m": 58.8
+          },
+          "runs": {
+            "42": {
+              "original-100": {
+                "status": "connected",
+                "length_m": 58.8
+              },
+              "random-50": {
+                "status": "connected",
+                "length_m": 58.8
+              },
+              "sector-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "random-25": {
+                "status": "connected",
+                "length_m": 58.8
+              },
+              "sector-25": {
+                "status": "unmatched",
+                "length_m": null
+              }
+            },
+            "43": {
+              "original-100": {
+                "status": "connected",
+                "length_m": 58.8
+              },
+              "random-50": {
+                "status": "connected",
+                "length_m": 58.8
+              },
+              "sector-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "random-25": {
+                "status": "connected",
+                "length_m": 58.8
+              },
+              "sector-25": {
+                "status": "unmatched",
+                "length_m": null
+              }
+            },
+            "44": {
+              "original-100": {
+                "status": "connected",
+                "length_m": 58.8
+              },
+              "random-50": {
+                "status": "connected",
+                "length_m": 58.8
+              },
+              "sector-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "random-25": {
+                "status": "connected",
+                "length_m": 58.8
+              },
+              "sector-25": {
+                "status": "unmatched",
+                "length_m": null
+              }
+            }
+          }
+        },
+        "junction-approach": {
+          "start_xy": [
+            8,
+            35
+          ],
+          "end_xy": [
+            85,
+            45
+          ],
+          "bounds_xyxy": null,
+          "reference": {
+            "status": "connected",
+            "length_m": 34.8
+          },
+          "runs": {
+            "42": {
+              "original-100": {
+                "status": "connected",
+                "length_m": 34.8
+              },
+              "random-50": {
+                "status": "connected",
+                "length_m": 34.8
+              },
+              "sector-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "random-25": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "sector-25": {
+                "status": "unmatched",
+                "length_m": null
+              }
+            },
+            "43": {
+              "original-100": {
+                "status": "connected",
+                "length_m": 35.2
+              },
+              "random-50": {
+                "status": "connected",
+                "length_m": 34.8
+              },
+              "sector-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "random-25": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "sector-25": {
+                "status": "unmatched",
+                "length_m": null
+              }
+            },
+            "44": {
+              "original-100": {
+                "status": "connected",
+                "length_m": 35.2
+              },
+              "random-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "sector-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "random-25": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "sector-25": {
+                "status": "unmatched",
+                "length_m": null
+              }
+            }
+          }
+        }
+      },
+      "Town10_Light-000190": {
+        "straight-road": {
+          "start_xy": [
+            10,
+            48
+          ],
+          "end_xy": [
+            117,
+            48
+          ],
+          "bounds_xyxy": null,
+          "reference": {
+            "status": "connected",
+            "length_m": 42.8
+          },
+          "runs": {
+            "42": {
+              "original-100": {
+                "status": "connected",
+                "length_m": 43.6
+              },
+              "random-50": {
+                "status": "connected",
+                "length_m": 43.6
+              },
+              "sector-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "random-25": {
+                "status": "connected",
+                "length_m": 44.4
+              },
+              "sector-25": {
+                "status": "unmatched",
+                "length_m": null
+              }
+            },
+            "43": {
+              "original-100": {
+                "status": "connected",
+                "length_m": 43.6
+              },
+              "random-50": {
+                "status": "connected",
+                "length_m": 46.0
+              },
+              "sector-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "random-25": {
+                "status": "connected",
+                "length_m": 45.2
+              },
+              "sector-25": {
+                "status": "unmatched",
+                "length_m": null
+              }
+            },
+            "44": {
+              "original-100": {
+                "status": "connected",
+                "length_m": 43.6
+              },
+              "random-50": {
+                "status": "connected",
+                "length_m": 43.6
+              },
+              "sector-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "random-25": {
+                "status": "connected",
+                "length_m": 43.6
+              },
+              "sector-25": {
+                "status": "unmatched",
+                "length_m": null
+              }
+            }
+          }
+        }
+      },
+      "Town10_Light-000449": {
+        "through-road": {
+          "start_xy": [
+            12,
+            52
+          ],
+          "end_xy": [
+            115,
+            52
+          ],
+          "bounds_xyxy": null,
+          "reference": {
+            "status": "connected",
+            "length_m": 42.0
+          },
+          "runs": {
+            "42": {
+              "original-100": {
+                "status": "connected",
+                "length_m": 41.2
+              },
+              "random-50": {
+                "status": "connected",
+                "length_m": 44.4
+              },
+              "sector-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "random-25": {
+                "status": "connected",
+                "length_m": 47.6
+              },
+              "sector-25": {
+                "status": "unmatched",
+                "length_m": null
+              }
+            },
+            "43": {
+              "original-100": {
+                "status": "connected",
+                "length_m": 41.2
+              },
+              "random-50": {
+                "status": "connected",
+                "length_m": 46.0
+              },
+              "sector-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "random-25": {
+                "status": "connected",
+                "length_m": 48.4
+              },
+              "sector-25": {
+                "status": "unmatched",
+                "length_m": null
+              }
+            },
+            "44": {
+              "original-100": {
+                "status": "connected",
+                "length_m": 41.2
+              },
+              "random-50": {
+                "status": "connected",
+                "length_m": 46.8
+              },
+              "sector-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "random-25": {
+                "status": "connected",
+                "length_m": 63.6
+              },
+              "sector-25": {
+                "status": "unmatched",
+                "length_m": null
+              }
+            }
+          }
+        },
+        "turn-to-branch": {
+          "start_xy": [
+            55,
+            50
+          ],
+          "end_xy": [
+            93,
+            101
+          ],
+          "bounds_xyxy": null,
+          "reference": {
+            "status": "connected",
+            "length_m": 35.6
+          },
+          "runs": {
+            "42": {
+              "original-100": {
+                "status": "connected",
+                "length_m": 35.6
+              },
+              "random-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "sector-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "random-25": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "sector-25": {
+                "status": "unmatched",
+                "length_m": null
+              }
+            },
+            "43": {
+              "original-100": {
+                "status": "connected",
+                "length_m": 35.6
+              },
+              "random-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "sector-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "random-25": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "sector-25": {
+                "status": "unmatched",
+                "length_m": null
+              }
+            },
+            "44": {
+              "original-100": {
+                "status": "connected",
+                "length_m": 35.6
+              },
+              "random-50": {
+                "status": "connected",
+                "length_m": 35.6
+              },
+              "sector-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "random-25": {
+                "status": "connected",
+                "length_m": 35.2
+              },
+              "sector-25": {
+                "status": "unmatched",
+                "length_m": null
+              }
+            }
+          }
+        },
+        "two-branches-in-local-box": {
+          "start_xy": [
+            92,
+            112
+          ],
+          "end_xy": [
+            119,
+            112
+          ],
+          "bounds_xyxy": [
+            75,
+            127,
+            95,
+            125
+          ],
+          "reference": {
+            "status": "disconnected",
+            "length_m": null
+          },
+          "runs": {
+            "42": {
+              "original-100": {
+                "status": "disconnected",
+                "length_m": null
+              },
+              "random-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "sector-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "random-25": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "sector-25": {
+                "status": "unmatched",
+                "length_m": null
+              }
+            },
+            "43": {
+              "original-100": {
+                "status": "disconnected",
+                "length_m": null
+              },
+              "random-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "sector-50": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "random-25": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "sector-25": {
+                "status": "unmatched",
+                "length_m": null
+              }
+            },
+            "44": {
+              "original-100": {
+                "status": "disconnected",
+                "length_m": null
+              },
+              "random-50": {
+                "status": "disconnected",
+                "length_m": null
+              },
+              "sector-50": {
+                "status": "disconnected",
+                "length_m": null
+              },
+              "random-25": {
+                "status": "unmatched",
+                "length_m": null
+              },
+              "sector-25": {
+                "status": "unmatched",
+                "length_m": null
+              }
+            }
+          }
+        }
+      }
+    },
+    "counts_by_condition_and_reference_status": {
+      "original-100": {
+        "connected": {
+          "connected": 15
+        },
+        "disconnected": {
+          "disconnected": 3
+        }
+      },
+      "random-50": {
+        "connected": {
+          "connected": 12,
+          "unmatched": 3
+        },
+        "disconnected": {
+          "unmatched": 2,
+          "disconnected": 1
+        }
+      },
+      "sector-50": {
+        "connected": {
+          "unmatched": 15
+        },
+        "disconnected": {
+          "unmatched": 2,
+          "disconnected": 1
+        }
+      },
+      "random-25": {
+        "connected": {
+          "connected": 10,
+          "unmatched": 5
+        },
+        "disconnected": {
+          "unmatched": 3
+        }
+      },
+      "sector-25": {
+        "connected": {
+          "unmatched": 15
+        },
+        "disconnected": {
+          "unmatched": 3
+        }
+      }
+    },
+    "expected_connected_sensitivity_by_radius_m": {
+      "original-100": {
+        "0.8": {
+          "connected": 15
+        },
+        "1.6": {
+          "connected": 15
+        },
+        "3.2": {
+          "connected": 15
+        },
+        "6.4": {
+          "connected": 15
+        }
+      },
+      "random-50": {
+        "0.8": {
+          "connected": 12,
+          "unmatched": 3
+        },
+        "1.6": {
+          "connected": 13,
+          "unmatched": 2
+        },
+        "3.2": {
+          "connected": 13,
+          "unmatched": 2
+        },
+        "6.4": {
+          "connected": 14,
+          "unmatched": 1
+        }
+      },
+      "sector-50": {
+        "0.8": {
+          "unmatched": 15
+        },
+        "1.6": {
+          "unmatched": 15
+        },
+        "3.2": {
+          "unmatched": 13,
+          "connected": 1,
+          "disconnected": 1
+        },
+        "6.4": {
+          "unmatched": 11,
+          "disconnected": 3,
+          "connected": 1
+        }
+      },
+      "random-25": {
+        "0.8": {
+          "connected": 10,
+          "unmatched": 5
+        },
+        "1.6": {
+          "connected": 10,
+          "unmatched": 5
+        },
+        "3.2": {
+          "connected": 13,
+          "unmatched": 2
+        },
+        "6.4": {
+          "connected": 13,
+          "unmatched": 2
+        }
+      },
+      "sector-25": {
+        "0.8": {
+          "unmatched": 15
+        },
+        "1.6": {
+          "unmatched": 15
+        },
+        "3.2": {
+          "unmatched": 15
+        },
+        "6.4": {
+          "unmatched": 15
+        }
+      }
+    }
+  },
+  "sampling_s_new": 5368.42,
+  "per_seed": {
+    "42": {
+      "scope": "Screened Town10 seed repeats",
+      "planned_runs": 15,
+      "completed_runs": 15,
+      "total_sampling_s": 252.579,
+      "peak_allocated_mib": 541,
+      "windows": [
+        {
+          "sequence": "Town10_Medium",
+          "frame": "000670",
+          "split": "test",
+          "minimum_prior_footprint_gap_m": 7.179,
+          "results": {
+            "original-100": {
+              "status": "complete",
+              "observation_voxels": 8556,
+              "occupancy_iou": 0.8344437714516455,
+              "semantic_miou": 0.331005988939338,
+              "observed_empty_conflicts": 837,
+              "unknown_occupancy_recall": 0.8873239436619719,
+              "unknown_false_positive_rate": 0.011523663665907138,
+              "elapsed_s": 16.884,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.6173508907823393,
+                "Barrier": 0.0,
+                "Other": 0.37044534412955465,
+                "Pedestrian": 0.0,
+                "Pole": 0.2568493150684932,
+                "Road": 0.9087248322147651,
+                "Ground": 0.0,
+                "Sidewalk": 0.5056478405315614,
+                "Vegetation": 0.0,
+                "Vehicle": 0.6510416666666666
+              }
+            },
+            "random-50": {
+              "status": "complete",
+              "observation_voxels": 4278,
+              "occupancy_iou": 0.8202108511185394,
+              "semantic_miou": 0.20217882006538637,
+              "observed_empty_conflicts": 557,
+              "unknown_occupancy_recall": 0.8689727463312369,
+              "unknown_false_positive_rate": 0.011465098345272273,
+              "elapsed_s": 16.892,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.16075156576200417,
+                "Pedestrian": null,
+                "Pole": 0.1986062717770035,
+                "Road": 0.8583804596318133,
+                "Ground": 0.0,
+                "Sidewalk": 0.1271236086701816,
+                "Vegetation": 0.0,
+                "Vehicle": 0.47474747474747475
+              }
+            },
+            "sector-50": {
+              "status": "complete",
+              "observation_voxels": 4278,
+              "occupancy_iou": 0.42961599681655394,
+              "semantic_miou": 0.20081977302625015,
+              "observed_empty_conflicts": 384,
+              "unknown_occupancy_recall": 0.35997500173599056,
+              "unknown_false_positive_rate": 0.015426817928212757,
+              "elapsed_s": 16.589,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.22883597883597884,
+                "Barrier": 0.0,
+                "Other": 0.1875,
+                "Pedestrian": 0.0,
+                "Pole": 0.30978260869565216,
+                "Road": 0.38453751739845626,
+                "Ground": 0.0,
+                "Sidewalk": 0.23419997944712773,
+                "Vegetation": 0.0,
+                "Vehicle": 0.6633416458852868
+              }
+            },
+            "random-25": {
+              "status": "complete",
+              "observation_voxels": 2139,
+              "occupancy_iou": 0.7868634761734511,
+              "semantic_miou": 0.15237492642422296,
+              "observed_empty_conflicts": 238,
+              "unknown_occupancy_recall": 0.8453346542009783,
+              "unknown_false_positive_rate": 0.01322165497688295,
+              "elapsed_s": 16.63,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.06548672566371681,
+                "Pedestrian": 0.0,
+                "Pole": 0.13392857142857142,
+                "Road": 0.7370482264742083,
+                "Ground": 0.0,
+                "Sidewalk": 0.3010226767452201,
+                "Vegetation": 0.060209424083769635,
+                "Vehicle": 0.2260536398467433
+              }
+            },
+            "sector-25": {
+              "status": "complete",
+              "observation_voxels": 2139,
+              "occupancy_iou": 0.5183612821057101,
+              "semantic_miou": 0.12352161676980664,
+              "observed_empty_conflicts": 67,
+              "unknown_occupancy_recall": 0.48687007627860446,
+              "unknown_false_positive_rate": 0.006929667116925412,
+              "elapsed_s": 16.664,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.06870229007633588,
+                "Pedestrian": 0.0,
+                "Pole": 0.09090909090909091,
+                "Road": 0.379209926563687,
+                "Ground": 0.0,
+                "Sidewalk": 0.024584237165582067,
+                "Vegetation": 0.007594936708860759,
+                "Vehicle": 0.6642156862745098
+              }
+            }
+          }
+        },
+        {
+          "sequence": "Town10_Light",
+          "frame": "000190",
+          "split": "test",
+          "minimum_prior_footprint_gap_m": 6.906,
+          "results": {
+            "original-100": {
+              "status": "complete",
+              "observation_voxels": 6911,
+              "occupancy_iou": 0.8431278866061475,
+              "semantic_miou": 0.4661183428896379,
+              "observed_empty_conflicts": 121,
+              "unknown_occupancy_recall": 0.8096794135829727,
+              "unknown_false_positive_rate": 0.0062936711406022215,
+              "elapsed_s": 18.522,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.4640253565768621,
+                "Barrier": null,
+                "Other": 0.2984218077474892,
+                "Pedestrian": 0.7,
+                "Pole": 0.3359375,
+                "Road": 0.9394351820347057,
+                "Ground": 0.0,
+                "Sidewalk": 0.7987086542818306,
+                "Vegetation": 0.0,
+                "Vehicle": 0.6585365853658537
+              }
+            },
+            "random-50": {
+              "status": "complete",
+              "observation_voxels": 3455,
+              "occupancy_iou": 0.8275240065785984,
+              "semantic_miou": 0.2948129213137901,
+              "observed_empty_conflicts": 82,
+              "unknown_occupancy_recall": 0.8323150033944331,
+              "unknown_false_positive_rate": 0.006823160560323171,
+              "elapsed_s": 17.517,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.21464903357070192,
+                "Barrier": 0.0,
+                "Other": 0.19969278033794163,
+                "Pedestrian": 0.23684210526315788,
+                "Pole": 0.24186046511627907,
+                "Road": 0.9026280323450134,
+                "Ground": 0.16940746541373009,
+                "Sidewalk": 0.4838201430129681,
+                "Vegetation": 0.0170863309352518,
+                "Vehicle": 0.48214285714285715
+              }
+            },
+            "sector-50": {
+              "status": "complete",
+              "observation_voxels": 3455,
+              "occupancy_iou": 0.4638741251381361,
+              "semantic_miou": 0.21114865658217324,
+              "observed_empty_conflicts": 32,
+              "unknown_occupancy_recall": 0.36829583305009855,
+              "unknown_false_positive_rate": 0.008459505892518059,
+              "elapsed_s": 16.596,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.31074567621207827,
+                "Barrier": 0.0,
+                "Other": 0.05457746478873239,
+                "Pedestrian": 0.7,
+                "Pole": 0.0851063829787234,
+                "Road": 0.3337224816544363,
+                "Ground": 0.0,
+                "Sidewalk": 0.4528553935210954,
+                "Vegetation": 0.0,
+                "Vehicle": 0.17447916666666666
+              }
+            },
+            "random-25": {
+              "status": "complete",
+              "observation_voxels": 1727,
+              "occupancy_iou": 0.7954653559537023,
+              "semantic_miou": 0.13671139208773023,
+              "observed_empty_conflicts": 42,
+              "unknown_occupancy_recall": 0.8146570089475926,
+              "unknown_false_positive_rate": 0.0077152587324071,
+              "elapsed_s": 16.584,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0026768642447418736,
+                "Barrier": 0.0,
+                "Other": 0.0,
+                "Pedestrian": 0.27586206896551724,
+                "Pole": 0.14864864864864866,
+                "Road": 0.6169052488070893,
+                "Ground": 0.08987041939529052,
+                "Sidewalk": 0.03669950738916256,
+                "Vegetation": 0.008018327605956471,
+                "Vehicle": 0.1884328358208955
+              }
+            },
+            "sector-25": {
+              "status": "complete",
+              "observation_voxels": 1727,
+              "occupancy_iou": 0.21040798420706294,
+              "semantic_miou": 0.14746784596987902,
+              "observed_empty_conflicts": 35,
+              "unknown_occupancy_recall": 0.1313401936308835,
+              "unknown_false_positive_rate": 0.000894032084702006,
+              "elapsed_s": 16.606,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.01444043321299639,
+                "Pedestrian": 0.7368421052631579,
+                "Pole": 0.05555555555555555,
+                "Road": 0.3563766388557807,
+                "Ground": 0.0,
+                "Sidewalk": 0.1340858347804515,
+                "Vegetation": 0.0,
+                "Vehicle": 0.17737789203084833
+              }
+            }
+          }
+        },
+        {
+          "sequence": "Town10_Light",
+          "frame": "000449",
+          "split": "test",
+          "minimum_prior_and_confirmation_footprint_gap_m": 5.042,
+          "results": {
+            "original-100": {
+              "status": "complete",
+              "observation_voxels": 7221,
+              "occupancy_iou": 0.9353530672536639,
+              "semantic_miou": 0.34881728301333687,
+              "observed_empty_conflicts": 100,
+              "unknown_occupancy_recall": 0.9462577962577963,
+              "unknown_false_positive_rate": 0.0039468420818703056,
+              "elapsed_s": 16.668,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.17777777777777778,
+                "Barrier": 0.0,
+                "Other": 0.09937888198757763,
+                "Pedestrian": 0.7777777777777778,
+                "Pole": 0.4581005586592179,
+                "Road": 0.9147768836869057,
+                "Ground": 0.18979976039705632,
+                "Sidewalk": 0.25842349304482226,
+                "Vegetation": 0.0670926517571885,
+                "Vehicle": 0.545045045045045
+              }
+            },
+            "random-50": {
+              "status": "complete",
+              "observation_voxels": 3610,
+              "occupancy_iou": 0.925745446107437,
+              "semantic_miou": 0.1948019841603293,
+              "observed_empty_conflicts": 84,
+              "unknown_occupancy_recall": 0.9461059662972522,
+              "unknown_false_positive_rate": 0.004122538915345796,
+              "elapsed_s": 16.651,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.06289308176100629,
+                "Pedestrian": 0.40625,
+                "Pole": 0.34782608695652173,
+                "Road": 0.6063235010603432,
+                "Ground": 0.20598166907863,
+                "Sidewalk": 0.05715627936110241,
+                "Vegetation": 0.036458333333333336,
+                "Vehicle": 0.225130890052356
+              }
+            },
+            "sector-50": {
+              "status": "complete",
+              "observation_voxels": 3610,
+              "occupancy_iou": 0.8103397859523949,
+              "semantic_miou": 0.13637634526354314,
+              "observed_empty_conflicts": 28,
+              "unknown_occupancy_recall": 0.782717547985737,
+              "unknown_false_positive_rate": 0.0027899951130658848,
+              "elapsed_s": 16.683,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.06535947712418301,
+                "Pedestrian": 0.0,
+                "Pole": 0.2978723404255319,
+                "Road": 0.3188360774567671,
+                "Ground": 0.0847913862718708,
+                "Sidewalk": 0.03532781667727562,
+                "Vegetation": 0.0,
+                "Vehicle": 0.5615763546798029
+              }
+            },
+            "random-25": {
+              "status": "complete",
+              "observation_voxels": 1805,
+              "occupancy_iou": 0.9154660649192848,
+              "semantic_miou": 0.17600772146996652,
+              "observed_empty_conflicts": 31,
+              "unknown_occupancy_recall": 0.9403942532576011,
+              "unknown_false_positive_rate": 0.004583977399925377,
+              "elapsed_s": 16.524,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.006289308176100629,
+                "Pedestrian": 0.36,
+                "Pole": 0.36419753086419754,
+                "Road": 0.5724659305679897,
+                "Ground": 0.19254658385093168,
+                "Sidewalk": 0.04780813214739517,
+                "Vegetation": 0.045936395759717315,
+                "Vehicle": 0.17083333333333334
+              }
+            },
+            "sector-25": {
+              "status": "complete",
+              "observation_voxels": 1805,
+              "occupancy_iou": 0.5841176470588235,
+              "semantic_miou": 0.04919199835670887,
+              "observed_empty_conflicts": 8,
+              "unknown_occupancy_recall": 0.5445783132530121,
+              "unknown_false_positive_rate": 0.0022648346670693037,
+              "elapsed_s": 16.569,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.006802721088435374,
+                "Pedestrian": 0.0,
+                "Pole": 0.1503267973856209,
+                "Road": 0.2903834066624764,
+                "Ground": 0.033723989476201865,
+                "Sidewalk": 0.01068306895435416,
+                "Vegetation": 0.0,
+                "Vehicle": 0.0
+              }
+            }
+          }
+        }
+      ],
+      "towns": {
+        "Town07": {
+          "50": {
+            "paired_windows": 0,
+            "mean_sector_minus_random_occupancy_iou": null,
+            "per_window_differences": []
+          },
+          "25": {
+            "paired_windows": 0,
+            "mean_sector_minus_random_occupancy_iou": null,
+            "per_window_differences": []
+          }
+        },
+        "Town10": {
+          "50": {
+            "paired_windows": 3,
+            "mean_sector_minus_random_occupancy_iou": -0.2898834652991633,
+            "per_window_differences": [
+              -0.3905948543019855,
+              -0.3636498814404623,
+              -0.11540566015504217
+            ]
+          },
+          "25": {
+            "paired_windows": 3,
+            "mean_sector_minus_random_occupancy_iou": -0.3949693278916139,
+            "per_window_differences": [
+              -0.268502194067741,
+              -0.5850573717466393,
+              -0.3313484178604613
+            ]
+          }
+        }
+      }
+    },
+    "43": {
+      "scope": "Screened Town10 seed repeats",
+      "planned_runs": 15,
+      "completed_runs": 15,
+      "total_sampling_s": 5266.057,
+      "peak_allocated_mib": 541,
+      "windows": [
+        {
+          "sequence": "Town10_Medium",
+          "frame": "000670",
+          "split": "test",
+          "minimum_prior_footprint_gap_m": 7.179,
+          "results": {
+            "original-100": {
+              "status": "complete",
+              "observation_voxels": 8556,
+              "occupancy_iou": 0.813092118524491,
+              "semantic_miou": 0.36598644232672384,
+              "observed_empty_conflicts": 864,
+              "unknown_occupancy_recall": 0.8487569713583515,
+              "unknown_false_positive_rate": 0.012177356094281125,
+              "elapsed_s": 17.781,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.5407569141193596,
+                "Barrier": 0.0,
+                "Other": 0.34860557768924305,
+                "Pedestrian": null,
+                "Pole": 0.36470588235294116,
+                "Road": 0.8904160019634311,
+                "Ground": 0.0,
+                "Sidewalk": 0.4879762819808938,
+                "Vegetation": 0.0,
+                "Vehicle": 0.6614173228346457
+              }
+            },
+            "random-50": {
+              "status": "complete",
+              "observation_voxels": 4278,
+              "occupancy_iou": 0.8004634397528322,
+              "semantic_miou": 0.1864496832610078,
+              "observed_empty_conflicts": 578,
+              "unknown_occupancy_recall": 0.8417889587700909,
+              "unknown_false_positive_rate": 0.011288569278367756,
+              "elapsed_s": 17.933,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.15251299826689774,
+                "Pedestrian": 0.0,
+                "Pole": 0.27232142857142855,
+                "Road": 0.7890625,
+                "Ground": 0.0,
+                "Sidewalk": 0.1454185586214926,
+                "Vegetation": 0.0,
+                "Vehicle": 0.5051813471502591
+              }
+            },
+            "sector-50": {
+              "status": "complete",
+              "observation_voxels": 4278,
+              "occupancy_iou": 0.44564621442456265,
+              "semantic_miou": 0.2259130821588979,
+              "observed_empty_conflicts": 421,
+              "unknown_occupancy_recall": 0.3819873619887508,
+              "unknown_false_positive_rate": 0.015268737214059885,
+              "elapsed_s": 17.0,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.21918720852764823,
+                "Barrier": 0.0,
+                "Other": 0.19239904988123516,
+                "Pedestrian": null,
+                "Pole": 0.22317596566523606,
+                "Road": 0.3764705882352941,
+                "Ground": 0.0,
+                "Sidewalk": 0.233053046818229,
+                "Vegetation": 0.11888111888111888,
+                "Vehicle": 0.6700507614213198
+              }
+            },
+            "random-25": {
+              "status": "complete",
+              "observation_voxels": 2139,
+              "occupancy_iou": 0.7828161066940241,
+              "semantic_miou": 0.15246787783597912,
+              "observed_empty_conflicts": 256,
+              "unknown_occupancy_recall": 0.8355519782056838,
+              "unknown_false_positive_rate": 0.012730591407314067,
+              "elapsed_s": 16.757,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.08130081300813008,
+                "Pedestrian": 0.0,
+                "Pole": 0.1262135922330097,
+                "Road": 0.7573777877900428,
+                "Ground": 0.0,
+                "Sidewalk": 0.2797438490057297,
+                "Vegetation": 0.02506265664160401,
+                "Vehicle": 0.2549800796812749
+              }
+            },
+            "sector-25": {
+              "status": "complete",
+              "observation_voxels": 2139,
+              "occupancy_iou": 0.4370739097500271,
+              "semantic_miou": 0.1299379777791233,
+              "observed_empty_conflicts": 84,
+              "unknown_occupancy_recall": 0.38195573340002503,
+              "unknown_false_positive_rate": 0.003626741668671243,
+              "elapsed_s": 16.68,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.0456989247311828,
+                "Pedestrian": null,
+                "Pole": 0.07954545454545454,
+                "Road": 0.33986263037395065,
+                "Ground": 0.0,
+                "Sidewalk": 0.02381530984204131,
+                "Vegetation": 0.0,
+                "Vehicle": 0.6805194805194805
+              }
+            }
+          }
+        },
+        {
+          "sequence": "Town10_Light",
+          "frame": "000190",
+          "split": "test",
+          "minimum_prior_footprint_gap_m": 6.906,
+          "results": {
+            "original-100": {
+              "status": "complete",
+              "observation_voxels": 6911,
+              "occupancy_iou": 0.8211050484716851,
+              "semantic_miou": 0.4066534446369013,
+              "observed_empty_conflicts": 128,
+              "unknown_occupancy_recall": 0.7762960346198005,
+              "unknown_false_positive_rate": 0.006725984014477455,
+              "elapsed_s": 16.938,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.4357682619647355,
+                "Barrier": 0.0,
+                "Other": 0.2569444444444444,
+                "Pedestrian": 0.6818181818181818,
+                "Pole": 0.34901960784313724,
+                "Road": 0.9251115886923459,
+                "Ground": 0.0,
+                "Sidewalk": 0.757631397750746,
+                "Vegetation": 0.0,
+                "Vehicle": 0.6602409638554216
+              }
+            },
+            "random-50": {
+              "status": "complete",
+              "observation_voxels": 3455,
+              "occupancy_iou": 0.7917714884696017,
+              "semantic_miou": 0.2817169657438413,
+              "observed_empty_conflicts": 82,
+              "unknown_occupancy_recall": 0.7991174473862865,
+              "unknown_false_positive_rate": 0.009124344313362944,
+              "elapsed_s": 5097.479,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.19612508497620665,
+                "Barrier": 0.0,
+                "Other": 0.1847672778561354,
+                "Pedestrian": 0.34615384615384615,
+                "Pole": 0.4429530201342282,
+                "Road": 0.7571007294738475,
+                "Ground": 0.1613995485327314,
+                "Sidewalk": 0.4210403817060398,
+                "Vegetation": 0.008442776735459663,
+                "Vehicle": 0.2991869918699187
+              }
+            },
+            "sector-50": {
+              "status": "complete",
+              "observation_voxels": 3455,
+              "occupancy_iou": 0.43270599399019455,
+              "semantic_miou": 0.20480012882152687,
+              "observed_empty_conflicts": 24,
+              "unknown_occupancy_recall": 0.3266263340357556,
+              "unknown_false_positive_rate": 0.008097816804476908,
+              "elapsed_s": 11.942,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.2968208092485549,
+                "Barrier": 0.0,
+                "Other": 0.03577235772357724,
+                "Pedestrian": 0.7,
+                "Pole": 0.10743801652892562,
+                "Road": 0.3337768168967238,
+                "Ground": 0.0,
+                "Sidewalk": 0.40492245448415376,
+                "Vegetation": 0.0,
+                "Vehicle": 0.16927083333333334
+              }
+            },
+            "random-25": {
+              "status": "complete",
+              "observation_voxels": 1727,
+              "occupancy_iou": 0.7789340235592415,
+              "semantic_miou": 0.12174330045181643,
+              "observed_empty_conflicts": 33,
+              "unknown_occupancy_recall": 0.795361860125388,
+              "unknown_false_positive_rate": 0.007845855559908783,
+              "elapsed_s": 11.261,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.00650095602294455,
+                "Barrier": 0.0,
+                "Other": 0.005309734513274336,
+                "Pedestrian": 0.22857142857142856,
+                "Pole": 0.13855421686746988,
+                "Road": 0.558621600211249,
+                "Ground": 0.09163802978235967,
+                "Sidewalk": 0.03612073231073726,
+                "Vegetation": 0.012313674659753726,
+                "Vehicle": 0.13980263157894737
+              }
+            },
+            "sector-25": {
+              "status": "complete",
+              "observation_voxels": 1727,
+              "occupancy_iou": 0.20370167561055744,
+              "semantic_miou": 0.14324916525822942,
+              "observed_empty_conflicts": 73,
+              "unknown_occupancy_recall": 0.12659075686537175,
+              "unknown_false_positive_rate": 0.0011451646927643673,
+              "elapsed_s": 6.933,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.028192371475953566,
+                "Pedestrian": 0.7,
+                "Pole": 0.06666666666666667,
+                "Road": 0.35190217391304346,
+                "Ground": 0.0,
+                "Sidewalk": 0.11215531099295165,
+                "Vegetation": 0.0,
+                "Vehicle": 0.17357512953367876
+              }
+            }
+          }
+        },
+        {
+          "sequence": "Town10_Light",
+          "frame": "000449",
+          "split": "test",
+          "minimum_prior_and_confirmation_footprint_gap_m": 5.042,
+          "results": {
+            "original-100": {
+              "status": "complete",
+              "observation_voxels": 7221,
+              "occupancy_iou": 0.9290057328160287,
+              "semantic_miou": 0.2973215576543906,
+              "observed_empty_conflicts": 102,
+              "unknown_occupancy_recall": 0.9351351351351351,
+              "unknown_false_positive_rate": 0.004044624205520245,
+              "elapsed_s": 6.856,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.08495821727019498,
+                "Barrier": 0.0,
+                "Other": 0.006802721088435374,
+                "Pedestrian": 0.47058823529411764,
+                "Pole": 0.4098360655737705,
+                "Road": 0.9173463177115033,
+                "Ground": 0.16752620196306772,
+                "Sidewalk": 0.22631824545030332,
+                "Vegetation": 0.053475935828877004,
+                "Vehicle": 0.6363636363636364
+              }
+            },
+            "random-50": {
+              "status": "complete",
+              "observation_voxels": 3610,
+              "occupancy_iou": 0.9133313970374674,
+              "semantic_miou": 0.17548479208007578,
+              "observed_empty_conflicts": 82,
+              "unknown_occupancy_recall": 0.927508729315318,
+              "unknown_false_positive_rate": 0.003989267183168669,
+              "elapsed_s": 6.937,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.0,
+                "Pedestrian": 0.25806451612903225,
+                "Pole": 0.3277777777777778,
+                "Road": 0.7002126945035263,
+                "Ground": 0.14522554941524227,
+                "Sidewalk": 0.03975095785440613,
+                "Vegetation": 0.033816425120772944,
+                "Vehicle": 0.25
+              }
+            },
+            "sector-50": {
+              "status": "complete",
+              "observation_voxels": 3610,
+              "occupancy_iou": 0.7666099806485662,
+              "semantic_miou": 0.13081628768647352,
+              "observed_empty_conflicts": 38,
+              "unknown_occupancy_recall": 0.7238449283058949,
+              "unknown_false_positive_rate": 0.0024079257186014483,
+              "elapsed_s": 7.154,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.026845637583892617,
+                "Pedestrian": 0.0,
+                "Pole": 0.2597402597402597,
+                "Road": 0.37729610580455547,
+                "Ground": 0.057640750670241284,
+                "Sidewalk": 0.03315175097276265,
+                "Vegetation": 0.0,
+                "Vehicle": 0.5534883720930233
+              }
+            },
+            "random-25": {
+              "status": "complete",
+              "observation_voxels": 1805,
+              "occupancy_iou": 0.9107813131604782,
+              "semantic_miou": 0.1377709131062886,
+              "observed_empty_conflicts": 35,
+              "unknown_occupancy_recall": 0.9370531239558971,
+              "unknown_false_positive_rate": 0.004921557130927633,
+              "elapsed_s": 7.438,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.033816425120772944,
+                "Pedestrian": 0.18181818181818182,
+                "Pole": 0.20625,
+                "Road": 0.5218623099442818,
+                "Ground": 0.17518567059851464,
+                "Sidewalk": 0.053331223294825134,
+                "Vegetation": 0.0641025641025641,
+                "Vehicle": 0.1413427561837456
+              }
+            },
+            "sector-25": {
+              "status": "complete",
+              "observation_voxels": 1805,
+              "occupancy_iou": 0.5384387936132466,
+              "semantic_miou": 0.046748830276284924,
+              "observed_empty_conflicts": 5,
+              "unknown_occupancy_recall": 0.4891566265060241,
+              "unknown_false_positive_rate": 0.0014654812551624908,
+              "elapsed_s": 6.968,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.0,
+                "Pedestrian": 0.0,
+                "Pole": 0.1694915254237288,
+                "Road": 0.2805573147561748,
+                "Ground": 0.005967496190959878,
+                "Sidewalk": 0.01147196639198578,
+                "Vegetation": 0.0,
+                "Vehicle": 0.0
+              }
+            }
+          }
+        }
+      ],
+      "towns": {
+        "Town07": {
+          "50": {
+            "paired_windows": 0,
+            "mean_sector_minus_random_occupancy_iou": null,
+            "per_window_differences": []
+          },
+          "25": {
+            "paired_windows": 0,
+            "mean_sector_minus_random_occupancy_iou": null,
+            "per_window_differences": []
+          }
+        },
+        "Town10": {
+          "50": {
+            "paired_windows": 3,
+            "mean_sector_minus_random_occupancy_iou": -0.28686804539885924,
+            "per_window_differences": [
+              -0.35481722532826954,
+              -0.3590654944794071,
+              -0.14672141638890113
+            ]
+          },
+          "25": {
+            "paired_windows": 3,
+            "mean_sector_minus_random_occupancy_iou": -0.4311056881466375,
+            "per_window_differences": [
+              -0.34574219694399705,
+              -0.575232347948684,
+              -0.3723425195472315
+            ]
+          }
+        }
+      }
+    },
+    "44": {
+      "scope": "Screened Town10 seed repeats",
+      "planned_runs": 15,
+      "completed_runs": 15,
+      "total_sampling_s": 102.363,
+      "peak_allocated_mib": 541,
+      "windows": [
+        {
+          "sequence": "Town10_Medium",
+          "frame": "000670",
+          "split": "test",
+          "minimum_prior_footprint_gap_m": 7.179,
+          "results": {
+            "original-100": {
+              "status": "complete",
+              "observation_voxels": 8556,
+              "occupancy_iou": 0.8040066609476711,
+              "semantic_miou": 0.3196829200212231,
+              "observed_empty_conflicts": 879,
+              "unknown_occupancy_recall": 0.8297570658852443,
+              "unknown_false_positive_rate": 0.012055956071868813,
+              "elapsed_s": 7.024,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.5059435364041605,
+                "Barrier": 0.0,
+                "Other": 0.35070140280561124,
+                "Pedestrian": 0.0,
+                "Pole": 0.36904761904761907,
+                "Road": 0.8713163064833006,
+                "Ground": 0.0,
+                "Sidewalk": 0.5171431701172089,
+                "Vegetation": 0.0,
+                "Vehicle": 0.5826771653543307
+              }
+            },
+            "random-50": {
+              "status": "complete",
+              "observation_voxels": 4278,
+              "occupancy_iou": 0.7888951377882305,
+              "semantic_miou": 0.18038339821129074,
+              "observed_empty_conflicts": 509,
+              "unknown_occupancy_recall": 0.8320754716981132,
+              "unknown_false_positive_rate": 0.012161923609369048,
+              "elapsed_s": 7.007,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.18541666666666667,
+                "Pedestrian": 0.0,
+                "Pole": 0.2693877551020408,
+                "Road": 0.7653048854406594,
+                "Ground": 0.0,
+                "Sidewalk": 0.10043418647166362,
+                "Vegetation": 0.0,
+                "Vehicle": 0.4832904884318766
+              }
+            },
+            "sector-50": {
+              "status": "complete",
+              "observation_voxels": 4278,
+              "occupancy_iou": 0.4232862854665446,
+              "semantic_miou": 0.19419770258911642,
+              "observed_empty_conflicts": 403,
+              "unknown_occupancy_recall": 0.3699048677175196,
+              "unknown_false_positive_rate": 0.021759345359866095,
+              "elapsed_s": 6.844,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.1462979482604817,
+                "Barrier": 0.0,
+                "Other": 0.22857142857142856,
+                "Pedestrian": 0.0,
+                "Pole": 0.21397379912663755,
+                "Road": 0.37422693424208003,
+                "Ground": 0.0,
+                "Sidewalk": 0.2286312014345487,
+                "Vegetation": 0.1285140562248996,
+                "Vehicle": 0.6217616580310881
+              }
+            },
+            "random-25": {
+              "status": "complete",
+              "observation_voxels": 2139,
+              "occupancy_iou": 0.7697863682604272,
+              "semantic_miou": 0.12733521076274973,
+              "observed_empty_conflicts": 237,
+              "unknown_occupancy_recall": 0.8278744350195034,
+              "unknown_false_positive_rate": 0.01405553651011313,
+              "elapsed_s": 6.646,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.06230031948881789,
+                "Pedestrian": 0.0,
+                "Pole": 0.11210762331838565,
+                "Road": 0.6654708520179372,
+                "Ground": 0.0,
+                "Sidewalk": 0.22011136586963642,
+                "Vegetation": 0.015418502202643172,
+                "Vehicle": 0.19794344473007713
+              }
+            },
+            "sector-25": {
+              "status": "complete",
+              "observation_voxels": 2139,
+              "occupancy_iou": 0.4646491697911087,
+              "semantic_miou": 0.13124416390340993,
+              "observed_empty_conflicts": 56,
+              "unknown_occupancy_recall": 0.41815680880330125,
+              "unknown_false_positive_rate": 0.005273578446792369,
+              "elapsed_s": 6.966,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.09018567639257294,
+                "Pedestrian": null,
+                "Pole": 0.08196721311475409,
+                "Road": 0.35297869626227835,
+                "Ground": 0.0,
+                "Sidewalk": 0.021980676328502414,
+                "Vegetation": 0.0,
+                "Vehicle": 0.6340852130325815
+              }
+            }
+          }
+        },
+        {
+          "sequence": "Town10_Light",
+          "frame": "000190",
+          "split": "test",
+          "minimum_prior_footprint_gap_m": 6.906,
+          "results": {
+            "original-100": {
+              "status": "complete",
+              "observation_voxels": 6911,
+              "occupancy_iou": 0.8524563930228837,
+              "semantic_miou": 0.42829306550070845,
+              "observed_empty_conflicts": 114,
+              "unknown_occupancy_recall": 0.8176278371456328,
+              "unknown_false_positive_rate": 0.0054089378173226765,
+              "elapsed_s": 6.83,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.4844415329184409,
+                "Barrier": 0.0,
+                "Other": 0.2703081232492997,
+                "Pedestrian": 0.7894736842105263,
+                "Pole": 0.332089552238806,
+                "Road": 0.9250637213254036,
+                "Ground": 0.0,
+                "Sidewalk": 0.806677193773968,
+                "Vegetation": 0.0,
+                "Vehicle": 0.6748768472906403
+              }
+            },
+            "random-50": {
+              "status": "complete",
+              "observation_voxels": 3455,
+              "occupancy_iou": 0.8150375139679668,
+              "semantic_miou": 0.3528377354105437,
+              "observed_empty_conflicts": 73,
+              "unknown_occupancy_recall": 0.8126272912423625,
+              "unknown_false_positive_rate": 0.006260425668750126,
+              "elapsed_s": 7.04,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.2304635761589404,
+                "Barrier": 0.0,
+                "Other": 0.20090634441087613,
+                "Pedestrian": 0.65,
+                "Pole": 0.41624365482233505,
+                "Road": 0.8771988607807003,
+                "Ground": 0.14274128142741282,
+                "Sidewalk": 0.4760705289672544,
+                "Vegetation": 0.015765765765765764,
+                "Vehicle": 0.5189873417721519
+              }
+            },
+            "sector-50": {
+              "status": "complete",
+              "observation_voxels": 3455,
+              "occupancy_iou": 0.4429946524064171,
+              "semantic_miou": 0.2195374904753528,
+              "observed_empty_conflicts": 31,
+              "unknown_occupancy_recall": 0.3319964652300999,
+              "unknown_false_positive_rate": 0.005435383239729537,
+              "elapsed_s": 6.729,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.34317687286291576,
+                "Barrier": 0.0,
+                "Other": 0.061788617886178863,
+                "Pedestrian": 0.7894736842105263,
+                "Pole": 0.11304347826086956,
+                "Road": 0.3282710280373832,
+                "Ground": 0.0,
+                "Sidewalk": 0.38980990274093724,
+                "Vegetation": 0.0,
+                "Vehicle": 0.16981132075471697
+              }
+            },
+            "random-25": {
+              "status": "complete",
+              "observation_voxels": 1727,
+              "occupancy_iou": 0.7798135988138106,
+              "semantic_miou": 0.1740290298372988,
+              "observed_empty_conflicts": 30,
+              "unknown_occupancy_recall": 0.7942053685556029,
+              "unknown_false_positive_rate": 0.007333514159709874,
+              "elapsed_s": 6.734,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.006857142857142857,
+                "Barrier": 0.0,
+                "Other": 0.005703422053231939,
+                "Pedestrian": 0.52,
+                "Pole": 0.20481927710843373,
+                "Road": 0.6627415458937198,
+                "Ground": 0.08443751623798389,
+                "Sidewalk": 0.02990769230769231,
+                "Vegetation": 0.01994134897360704,
+                "Vehicle": 0.20588235294117646
+              }
+            },
+            "sector-25": {
+              "status": "complete",
+              "observation_voxels": 1727,
+              "occupancy_iou": 0.21066798505822895,
+              "semantic_miou": 0.15321059014294294,
+              "observed_empty_conflicts": 47,
+              "unknown_occupancy_recall": 0.13207087621019303,
+              "unknown_false_positive_rate": 0.0005524917377371948,
+              "elapsed_s": 6.718,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.012237762237762238,
+                "Pedestrian": 0.7894736842105263,
+                "Pole": 0.06103286384976526,
+                "Road": 0.34969429347826086,
+                "Ground": 0.0,
+                "Sidewalk": 0.13517531904348903,
+                "Vegetation": 0.0,
+                "Vehicle": 0.18449197860962566
+              }
+            }
+          }
+        },
+        {
+          "sequence": "Town10_Light",
+          "frame": "000449",
+          "split": "test",
+          "minimum_prior_and_confirmation_footprint_gap_m": 5.042,
+          "results": {
+            "original-100": {
+              "status": "complete",
+              "observation_voxels": 7221,
+              "occupancy_iou": 0.9184735472679966,
+              "semantic_miou": 0.27247509898562955,
+              "observed_empty_conflicts": 138,
+              "unknown_occupancy_recall": 0.922972972972973,
+              "unknown_false_positive_rate": 0.004231299168851949,
+              "elapsed_s": 6.779,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.1371191135734072,
+                "Barrier": 0.0,
+                "Other": 0.026845637583892617,
+                "Pedestrian": 0.18181818181818182,
+                "Pole": 0.4358974358974359,
+                "Road": 0.9138992875256612,
+                "Ground": 0.15885947046843177,
+                "Sidewalk": 0.24283225091081895,
+                "Vegetation": 0.06017191977077364,
+                "Vehicle": 0.5673076923076923
+              }
+            },
+            "random-50": {
+              "status": "complete",
+              "observation_voxels": 3610,
+              "occupancy_iou": 0.9129125651418645,
+              "semantic_miou": 0.21754453349584196,
+              "observed_empty_conflicts": 78,
+              "unknown_occupancy_recall": 0.9310763625322606,
+              "unknown_false_positive_rate": 0.004406851943990334,
+              "elapsed_s": 6.803,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.048484848484848485,
+                "Pedestrian": 0.28,
+                "Pole": 0.35555555555555557,
+                "Road": 0.710134436401241,
+                "Ground": 0.1930116472545757,
+                "Sidewalk": 0.08681266740192217,
+                "Vegetation": 0.04185022026431718,
+                "Vehicle": 0.4595959595959596
+              }
+            },
+            "sector-50": {
+              "status": "complete",
+              "observation_voxels": 3610,
+              "occupancy_iou": 0.744493908153702,
+              "semantic_miou": 0.13863443914999782,
+              "observed_empty_conflicts": 44,
+              "unknown_occupancy_recall": 0.696608755026174,
+              "unknown_false_positive_rate": 0.002594517748456173,
+              "elapsed_s": 6.729,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.04516129032258064,
+                "Pedestrian": 0.0,
+                "Pole": 0.30857142857142855,
+                "Road": 0.3658893907947747,
+                "Ground": 0.05632026899232952,
+                "Sidewalk": 0.02216671870121761,
+                "Vegetation": 0.0,
+                "Vehicle": 0.5882352941176471
+              }
+            },
+            "random-25": {
+              "status": "complete",
+              "observation_voxels": 1805,
+              "occupancy_iou": 0.9070544198099626,
+              "semantic_miou": 0.1534542920703079,
+              "observed_empty_conflicts": 31,
+              "unknown_occupancy_recall": 0.9355830270631473,
+              "unknown_false_positive_rate": 0.0053213226018513585,
+              "elapsed_s": 6.705,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.044642857142857144,
+                "Pedestrian": 0.0,
+                "Pole": 0.2883435582822086,
+                "Road": 0.5054924595047477,
+                "Ground": 0.1911962868692918,
+                "Sidewalk": 0.052515026890224616,
+                "Vegetation": 0.1048951048951049,
+                "Vehicle": 0.3474576271186441
+              }
+            },
+            "sector-25": {
+              "status": "complete",
+              "observation_voxels": 1805,
+              "occupancy_iou": 0.5471318746303963,
+              "semantic_miou": 0.04023547239180108,
+              "observed_empty_conflicts": 11,
+              "unknown_occupancy_recall": 0.49939759036144576,
+              "unknown_false_positive_rate": 0.0014654812551624908,
+              "elapsed_s": 6.809,
+              "peak_allocated_mib": 541,
+              "classes": {
+                "Building": 0.0,
+                "Barrier": 0.0,
+                "Other": 0.0,
+                "Pedestrian": 0.0,
+                "Pole": 0.11764705882352941,
+                "Road": 0.2609835247129306,
+                "Ground": 0.013510132599449587,
+                "Sidewalk": 0.010214007782101167,
+                "Vegetation": 0.0,
+                "Vehicle": 0.0
+              }
+            }
+          }
+        }
+      ],
+      "towns": {
+        "Town07": {
+          "50": {
+            "paired_windows": 0,
+            "mean_sector_minus_random_occupancy_iou": null,
+            "per_window_differences": []
+          },
+          "25": {
+            "paired_windows": 0,
+            "mean_sector_minus_random_occupancy_iou": null,
+            "per_window_differences": []
+          }
+        },
+        "Town10": {
+          "50": {
+            "paired_windows": 3,
+            "mean_sector_minus_random_occupancy_iou": -0.3020234569571327,
+            "per_window_differences": [
+              -0.3656088523216859,
+              -0.37204286156154964,
+              -0.1684186569881625
+            ]
+          },
+          "25": {
+            "paired_windows": 3,
+            "mean_sector_minus_random_occupancy_iou": -0.41140178580148884,
+            "per_window_differences": [
+              -0.3051371984693185,
+              -0.5691456137555817,
+              -0.35992254517956634
+            ]
+          }
+        }
+      }
+    }
+  }
+}

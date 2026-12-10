@@ -34,6 +34,8 @@ def prepare_frame(folder, label_map):
     if not np.isfinite(counts).all() or (counts < 0).any():
         raise ValueError("The evaluation counts must be finite and non-negative.")
     valid = counts > 0
+    if params.get("label_encoding") == "ssd_canonical":
+        label_map = {label: label for label in set(label_map.values())}
     if not set(np.unique(raw_labels[valid])).issubset(label_map):
         raise ValueError("The ground truth contains an unmapped label in the evaluation region.")
     target = np.full(shape, 255, dtype=np.uint8)
@@ -80,6 +82,27 @@ def evaluate(prediction, target, valid, names):
     }
 
 
+def thin_observation(observation, percent, seed, *, pattern="random", bounds=None, sector_offset_deg=0):
+    hits = np.flatnonzero(observation)
+    retained = max(1, len(hits) * percent // 100)
+    rng = np.random.default_rng(seed)
+    if pattern == "sector":
+        lower, upper = bounds
+        x, y, _ = np.unravel_index(hits, observation.shape)
+        xy = lower[:2, None] + (np.stack((x, y)) + 0.5) * (
+            (upper - lower)[:2, None] / np.array(observation.shape[:2])[:, None]
+        )
+        start = rng.uniform(0, 2 * np.pi) + np.deg2rad(sector_offset_deg)
+        azimuth = (np.arctan2(xy[1], xy[0]) - start) % (2 * np.pi)
+        # Remove one azimuth interval. Stable ordering resolves boundary ties.
+        selected = hits[np.argsort(azimuth, kind="stable")[-retained:]]
+    else:
+        selected = rng.permutation(hits)[:retained]
+    result = np.zeros_like(observation)
+    result.flat[selected] = 1
+    return result
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--upstream", type=Path, required=True)
@@ -87,7 +110,21 @@ def main():
     parser.add_argument("--frame-dir", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--seed", type=int, required=True)
+    parser.add_argument("--observation-percent", type=int, default=100,
+                        help="Percent of original LiDAR hit voxels to keep (1–100)")
+    parser.add_argument("--thinning-seed", type=int, default=0,
+                        help="Seed for the fixed ordering of original LiDAR hits")
+    parser.add_argument("--observation-pattern", choices=("random", "sector"), default="random",
+                        help="Random hit removal or contiguous azimuth-sector occlusion")
+    parser.add_argument("--sector-offset-deg", type=int, default=0,
+                        help="Rotate the seeded start of the removed azimuth sector")
     args = parser.parse_args()
+    if not 1 <= args.observation_percent <= 100 or args.thinning_seed < 0:
+        parser.error("--observation-percent must be 1–100 and --thinning-seed must be non-negative")
+    if not 0 <= args.sector_offset_deg < 360:
+        parser.error("--sector-offset-deg must be in [0, 360)")
+    if args.sector_offset_deg and (args.observation_pattern != "sector" or args.observation_percent == 100):
+        parser.error("--sector-offset-deg requires sector thinning below 100 percent")
     output = args.output.resolve()
     if output.exists():
         parser.error("--output must be a new directory")
@@ -102,6 +139,14 @@ def main():
     names = config["label_to_names"]
     observation, target, valid = prepare_frame(args.frame_dir, config["learning_map"])
     frame = json.loads((args.frame_dir / "frame.json").read_text(encoding="utf-8"))
+    original_hits = int(observation.sum())
+    if args.observation_percent < 100:
+        params = json.loads((args.frame_dir / "params.json").read_text(encoding="utf-8"))
+        bounds = np.array(params["min_bound"]), np.array(params["max_bound"])
+        observation = thin_observation(
+            observation, args.observation_percent, args.thinning_seed,
+            pattern=args.observation_pattern, bounds=bounds, sector_offset_deg=args.sector_offset_deg,
+        )
 
     checkpoint = torch.load(args.checkpoint, map_location="cpu", weights_only=True)
     state = checkpoint.pop("model")
@@ -120,7 +165,8 @@ def main():
     del state
     model.eval().cuda()
     condition = torch.from_numpy(observation[None]).long().cuda()
-    print(f"Completing {frame['scene']} frame {frame['frame']} using seed {args.seed}", flush=True)
+    print(f"Completing {frame['scene']} frame {frame['frame']} using seed {args.seed} "
+          f"with {args.observation_percent}% of LiDAR hits", flush=True)
     torch.cuda.reset_peak_memory_stats()
     start = perf_counter()
     with torch.inference_mode():
@@ -131,19 +177,26 @@ def main():
         raise ValueError("Unexpected prediction shape or semantic label range.")
     metrics = evaluate(prediction, target, valid, names)
     record = {
-        "dataset": "CarlaSC Cartesian Test",
+        "dataset": frame.get("dataset", ("CarlaSC Cartesian Validation" if frame["scene"].startswith("Cartesian/Val/")
+                                        else "CarlaSC Cartesian Test")),
         "frame": frame,
         "checkpoint": args.checkpoint.name,
         "seed": args.seed,
         "batch_size": settings.batch_size,
         "diffusion_steps": settings.diffusion_steps,
         "shape_xyz": list(target.shape),
+        "observation_percent": args.observation_percent,
+        "observation_pattern": args.observation_pattern if args.observation_percent < 100 else "original",
+        "sector_offset_deg": (args.sector_offset_deg
+                              if args.observation_pattern == "sector" and args.observation_percent < 100 else None),
+        "original_observed_occupied_voxels": original_hits,
+        "thinning_seed": args.thinning_seed if args.observation_percent < 100 else None,
         "observed_occupied_voxels": int(observation.sum()),
         "elapsed_s": round(elapsed, 3),
         "peak_allocated_mib": round(torch.cuda.max_memory_allocated() / 2**20),
         "gpu": torch.cuda.get_device_name(),
         "torch": torch.__version__,
-        "evaluation_mask": "Official evaluation counts > 0. Ignore counts == 0.",
+        "evaluation_mask": frame.get("evaluation_mask", "Official evaluation counts > 0. Ignore counts == 0."),
         "semantic_average": "Mean over remapped IDs 1-10 with nonzero union; exclude Free (0).",
         **metrics,
     }

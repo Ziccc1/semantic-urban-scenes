@@ -1,0 +1,54 @@
+{
+  "Town07_Light-000397": {
+    "through-road": [
+      [
+        43,
+        48
+      ],
+      [
+        56,
+        114
+      ],
+      null,
+      "connected"
+    ],
+    "junction-turn": [
+      [
+        55,
+        81
+      ],
+      [
+        89,
+        55
+      ],
+      null,
+      "connected"
+    ]
+  },
+  "Town07_Light-001424": {
+    "straight-road": [
+      [
+        45,
+        58
+      ],
+      [
+        116,
+        56
+      ],
+      null,
+      "connected"
+    ],
+    "side-approach": [
+      [
+        28,
+        45
+      ],
+      [
+        60,
+        59
+      ],
+      null,
+      "connected"
+    ]
+  }
+}

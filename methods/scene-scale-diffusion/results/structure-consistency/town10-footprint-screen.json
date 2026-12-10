@@ -1,0 +1,4280 @@
+{
+  "scope": "Town10 only; candidate frames may overlap one another.",
+  "footprint": "51.2 m square projected using the native pose heading.",
+  "registration_hypotheses": [
+    "stable_spanning_tree",
+    "independent_refit_tree",
+    "direct_fit"
+  ],
+  "known_experiment_frames": {
+    "Heavy": [
+      0,
+      600,
+      846
+    ],
+    "Medium": [
+      0,
+      900,
+      1679
+    ],
+    "Light": [
+      300,
+      609,
+      1200
+    ]
+  },
+  "by_density": {
+    "Heavy": {
+      "paired_frames": 1800,
+      "outside_prior_footprints": 494,
+      "more_than_2m_gap": 0,
+      "more_than_5m_gap": 0,
+      "largest_separation_m": 0.744,
+      "candidate_frames": [
+        {
+          "frame": "001166",
+          "worst_axis_separation_m": 0.239
+        },
+        {
+          "frame": "001167",
+          "worst_axis_separation_m": 0.488
+        },
+        {
+          "frame": "001168",
+          "worst_axis_separation_m": 0.744
+        },
+        {
+          "frame": "001169",
+          "worst_axis_separation_m": 0.727
+        },
+        {
+          "frame": "001170",
+          "worst_axis_separation_m": 0.708
+        },
+        {
+          "frame": "001171",
+          "worst_axis_separation_m": 0.693
+        },
+        {
+          "frame": "001172",
+          "worst_axis_separation_m": 0.592
+        },
+        {
+          "frame": "001173",
+          "worst_axis_separation_m": 0.591
+        },
+        {
+          "frame": "001174",
+          "worst_axis_separation_m": 0.569
+        },
+        {
+          "frame": "001175",
+          "worst_axis_separation_m": 0.548
+        },
+        {
+          "frame": "001176",
+          "worst_axis_separation_m": 0.522
+        },
+        {
+          "frame": "001177",
+          "worst_axis_separation_m": 0.502
+        },
+        {
+          "frame": "001178",
+          "worst_axis_separation_m": 0.489
+        },
+        {
+          "frame": "001179",
+          "worst_axis_separation_m": 0.475
+        },
+        {
+          "frame": "001180",
+          "worst_axis_separation_m": 0.464
+        },
+        {
+          "frame": "001181",
+          "worst_axis_separation_m": 0.456
+        },
+        {
+          "frame": "001182",
+          "worst_axis_separation_m": 0.445
+        },
+        {
+          "frame": "001183",
+          "worst_axis_separation_m": 0.427
+        },
+        {
+          "frame": "001184",
+          "worst_axis_separation_m": 0.41
+        },
+        {
+          "frame": "001185",
+          "worst_axis_separation_m": 0.4
+        },
+        {
+          "frame": "001186",
+          "worst_axis_separation_m": 0.393
+        },
+        {
+          "frame": "001187",
+          "worst_axis_separation_m": 0.386
+        },
+        {
+          "frame": "001188",
+          "worst_axis_separation_m": 0.381
+        },
+        {
+          "frame": "001189",
+          "worst_axis_separation_m": 0.371
+        },
+        {
+          "frame": "001190",
+          "worst_axis_separation_m": 0.364
+        },
+        {
+          "frame": "001191",
+          "worst_axis_separation_m": 0.318
+        },
+        {
+          "frame": "001192",
+          "worst_axis_separation_m": 0.32
+        },
+        {
+          "frame": "001193",
+          "worst_axis_separation_m": 0.308
+        },
+        {
+          "frame": "001194",
+          "worst_axis_separation_m": 0.296
+        },
+        {
+          "frame": "001195",
+          "worst_axis_separation_m": 0.305
+        },
+        {
+          "frame": "001196",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001197",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001198",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001199",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001200",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001201",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001202",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001203",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001204",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001205",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001206",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001207",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001208",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001209",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001210",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001211",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001212",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001213",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001214",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001215",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001216",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001217",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001218",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001219",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001220",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001221",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001222",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001223",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001224",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001225",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001226",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001227",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001228",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001229",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001230",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001231",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001232",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001233",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001234",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001235",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001236",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001237",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001238",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001239",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001240",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001241",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001242",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001243",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001244",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001245",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001246",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001247",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001248",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001249",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001250",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001251",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001252",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001253",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001254",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001255",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001256",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001257",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001258",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001259",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001260",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001261",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001262",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001263",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001264",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001265",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001266",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001267",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001268",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001269",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001270",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001271",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001272",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001273",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001274",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001275",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001276",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001277",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001278",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001279",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001280",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001281",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001282",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001283",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001284",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001285",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001286",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001287",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001288",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001289",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001290",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001291",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001292",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001293",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001294",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001295",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001296",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001297",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001298",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001299",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001300",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001301",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001302",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001303",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001304",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001305",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001306",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001307",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001308",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001309",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001310",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001311",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001312",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001313",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001314",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001315",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001316",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001317",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001318",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001319",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001320",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001321",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001322",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001323",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001324",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001325",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001326",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001327",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001328",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001329",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001330",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001331",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001332",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001333",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001334",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001335",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001336",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001337",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001338",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001339",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001340",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001341",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001342",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001343",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001344",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001345",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001346",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001347",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001348",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001349",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001350",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001351",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001352",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001353",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001354",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001355",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001356",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001357",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001358",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001359",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001360",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001361",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001362",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001363",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001364",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001365",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001366",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001367",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001368",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001369",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001370",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001371",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001372",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001373",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001374",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001375",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001376",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001377",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001378",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001379",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001380",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001381",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001382",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001383",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001384",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001385",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001386",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001387",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001388",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001389",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001390",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001391",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001392",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001393",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001394",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001395",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001396",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001397",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001398",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001399",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001400",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001401",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001402",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001403",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001404",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001405",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001406",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001407",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001408",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001409",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001410",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001411",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001412",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001413",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001414",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001415",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001416",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001417",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001418",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001419",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001420",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001421",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001422",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001423",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001424",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001425",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001426",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001427",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001428",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001429",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001430",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001431",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001432",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001433",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001434",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001435",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001436",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001437",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001438",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001439",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001440",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001441",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001442",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001443",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001444",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001445",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001446",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001447",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001448",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001449",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001450",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001451",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001452",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001453",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001454",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001455",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001456",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001457",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001458",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001459",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001460",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001461",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001462",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001463",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001464",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001465",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001466",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001467",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001468",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001469",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001470",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001471",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001472",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001473",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001474",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001475",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001476",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001477",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001478",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001479",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001480",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001481",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001482",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001483",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001484",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001485",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001486",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001487",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001488",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001489",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001490",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001491",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001492",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001493",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001494",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001495",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001496",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001497",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001498",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001499",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001500",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001501",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001502",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001503",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001504",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001505",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001506",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001507",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001508",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001509",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001510",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001511",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001512",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001513",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001514",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001515",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001516",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001517",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001518",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001519",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001520",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001521",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001522",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001523",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001524",
+          "worst_axis_separation_m": 0.307
+        },
+        {
+          "frame": "001525",
+          "worst_axis_separation_m": 0.302
+        },
+        {
+          "frame": "001526",
+          "worst_axis_separation_m": 0.297
+        },
+        {
+          "frame": "001527",
+          "worst_axis_separation_m": 0.292
+        },
+        {
+          "frame": "001528",
+          "worst_axis_separation_m": 0.298
+        },
+        {
+          "frame": "001529",
+          "worst_axis_separation_m": 0.296
+        },
+        {
+          "frame": "001530",
+          "worst_axis_separation_m": 0.292
+        },
+        {
+          "frame": "001531",
+          "worst_axis_separation_m": 0.284
+        },
+        {
+          "frame": "001532",
+          "worst_axis_separation_m": 0.282
+        },
+        {
+          "frame": "001533",
+          "worst_axis_separation_m": 0.278
+        },
+        {
+          "frame": "001534",
+          "worst_axis_separation_m": 0.264
+        },
+        {
+          "frame": "001535",
+          "worst_axis_separation_m": 0.263
+        },
+        {
+          "frame": "001536",
+          "worst_axis_separation_m": 0.258
+        },
+        {
+          "frame": "001537",
+          "worst_axis_separation_m": 0.253
+        },
+        {
+          "frame": "001538",
+          "worst_axis_separation_m": 0.249
+        },
+        {
+          "frame": "001539",
+          "worst_axis_separation_m": 0.24
+        },
+        {
+          "frame": "001540",
+          "worst_axis_separation_m": 0.233
+        },
+        {
+          "frame": "001541",
+          "worst_axis_separation_m": 0.21
+        },
+        {
+          "frame": "001542",
+          "worst_axis_separation_m": 0.21
+        },
+        {
+          "frame": "001543",
+          "worst_axis_separation_m": 0.2
+        },
+        {
+          "frame": "001544",
+          "worst_axis_separation_m": 0.194
+        },
+        {
+          "frame": "001545",
+          "worst_axis_separation_m": 0.189
+        },
+        {
+          "frame": "001546",
+          "worst_axis_separation_m": 0.183
+        },
+        {
+          "frame": "001547",
+          "worst_axis_separation_m": 0.172
+        },
+        {
+          "frame": "001548",
+          "worst_axis_separation_m": 0.179
+        },
+        {
+          "frame": "001549",
+          "worst_axis_separation_m": 0.173
+        },
+        {
+          "frame": "001550",
+          "worst_axis_separation_m": 0.168
+        },
+        {
+          "frame": "001551",
+          "worst_axis_separation_m": 0.174
+        },
+        {
+          "frame": "001552",
+          "worst_axis_separation_m": 0.171
+        },
+        {
+          "frame": "001553",
+          "worst_axis_separation_m": 0.168
+        },
+        {
+          "frame": "001554",
+          "worst_axis_separation_m": 0.172
+        },
+        {
+          "frame": "001555",
+          "worst_axis_separation_m": 0.164
+        },
+        {
+          "frame": "001556",
+          "worst_axis_separation_m": 0.169
+        },
+        {
+          "frame": "001557",
+          "worst_axis_separation_m": 0.171
+        },
+        {
+          "frame": "001558",
+          "worst_axis_separation_m": 0.165
+        },
+        {
+          "frame": "001559",
+          "worst_axis_separation_m": 0.158
+        },
+        {
+          "frame": "001560",
+          "worst_axis_separation_m": 0.16
+        },
+        {
+          "frame": "001561",
+          "worst_axis_separation_m": 0.155
+        },
+        {
+          "frame": "001562",
+          "worst_axis_separation_m": 0.16
+        },
+        {
+          "frame": "001563",
+          "worst_axis_separation_m": 0.158
+        },
+        {
+          "frame": "001564",
+          "worst_axis_separation_m": 0.153
+        },
+        {
+          "frame": "001565",
+          "worst_axis_separation_m": 0.151
+        },
+        {
+          "frame": "001566",
+          "worst_axis_separation_m": 0.156
+        },
+        {
+          "frame": "001567",
+          "worst_axis_separation_m": 0.153
+        },
+        {
+          "frame": "001568",
+          "worst_axis_separation_m": 0.155
+        },
+        {
+          "frame": "001569",
+          "worst_axis_separation_m": 0.149
+        },
+        {
+          "frame": "001570",
+          "worst_axis_separation_m": 0.153
+        },
+        {
+          "frame": "001571",
+          "worst_axis_separation_m": 0.154
+        },
+        {
+          "frame": "001572",
+          "worst_axis_separation_m": 0.154
+        },
+        {
+          "frame": "001573",
+          "worst_axis_separation_m": 0.149
+        },
+        {
+          "frame": "001574",
+          "worst_axis_separation_m": 0.149
+        },
+        {
+          "frame": "001575",
+          "worst_axis_separation_m": 0.152
+        },
+        {
+          "frame": "001576",
+          "worst_axis_separation_m": 0.147
+        },
+        {
+          "frame": "001577",
+          "worst_axis_separation_m": 0.146
+        },
+        {
+          "frame": "001578",
+          "worst_axis_separation_m": 0.148
+        },
+        {
+          "frame": "001579",
+          "worst_axis_separation_m": 0.149
+        },
+        {
+          "frame": "001580",
+          "worst_axis_separation_m": 0.144
+        },
+        {
+          "frame": "001581",
+          "worst_axis_separation_m": 0.146
+        },
+        {
+          "frame": "001582",
+          "worst_axis_separation_m": 0.147
+        },
+        {
+          "frame": "001583",
+          "worst_axis_separation_m": 0.144
+        },
+        {
+          "frame": "001584",
+          "worst_axis_separation_m": 0.146
+        },
+        {
+          "frame": "001585",
+          "worst_axis_separation_m": 0.146
+        },
+        {
+          "frame": "001586",
+          "worst_axis_separation_m": 0.142
+        },
+        {
+          "frame": "001587",
+          "worst_axis_separation_m": 0.144
+        },
+        {
+          "frame": "001588",
+          "worst_axis_separation_m": 0.145
+        },
+        {
+          "frame": "001589",
+          "worst_axis_separation_m": 0.145
+        },
+        {
+          "frame": "001590",
+          "worst_axis_separation_m": 0.142
+        },
+        {
+          "frame": "001591",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001592",
+          "worst_axis_separation_m": 0.141
+        },
+        {
+          "frame": "001593",
+          "worst_axis_separation_m": 0.142
+        },
+        {
+          "frame": "001594",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001595",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001596",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001597",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001598",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001599",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001600",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001601",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001602",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001603",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001604",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001605",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001606",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001607",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001608",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001609",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001610",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001611",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001612",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001613",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001614",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001615",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001616",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001617",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001618",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001619",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001620",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001621",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001622",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001623",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001624",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001625",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001626",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001627",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001628",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001629",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001630",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001631",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001632",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001633",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001634",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001635",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001636",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001637",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001638",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001639",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001640",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001641",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001642",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001643",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001644",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001645",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001646",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001647",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001648",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001649",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001650",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001651",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001652",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001653",
+          "worst_axis_separation_m": 0.14
+        },
+        {
+          "frame": "001654",
+          "worst_axis_separation_m": 0.142
+        },
+        {
+          "frame": "001655",
+          "worst_axis_separation_m": 0.143
+        },
+        {
+          "frame": "001656",
+          "worst_axis_separation_m": 0.141
+        },
+        {
+          "frame": "001657",
+          "worst_axis_separation_m": 0.141
+        },
+        {
+          "frame": "001658",
+          "worst_axis_separation_m": 0.056
+        },
+        {
+          "frame": "001659",
+          "worst_axis_separation_m": 0.018
+        }
+      ]
+    },
+    "Medium": {
+      "paired_frames": 1800,
+      "outside_prior_footprints": 305,
+      "more_than_2m_gap": 290,
+      "more_than_5m_gap": 65,
+      "largest_separation_m": 13.967,
+      "candidate_frames": [
+        {
+          "frame": "000387",
+          "worst_axis_separation_m": 0.313
+        },
+        {
+          "frame": "000388",
+          "worst_axis_separation_m": 0.817
+        },
+        {
+          "frame": "000389",
+          "worst_axis_separation_m": 1.317
+        },
+        {
+          "frame": "000390",
+          "worst_axis_separation_m": 1.81
+        },
+        {
+          "frame": "000391",
+          "worst_axis_separation_m": 2.29
+        },
+        {
+          "frame": "000392",
+          "worst_axis_separation_m": 2.76
+        },
+        {
+          "frame": "000393",
+          "worst_axis_separation_m": 3.214
+        },
+        {
+          "frame": "000394",
+          "worst_axis_separation_m": 3.611
+        },
+        {
+          "frame": "000395",
+          "worst_axis_separation_m": 3.926
+        },
+        {
+          "frame": "000396",
+          "worst_axis_separation_m": 4.131
+        },
+        {
+          "frame": "000397",
+          "worst_axis_separation_m": 4.149
+        },
+        {
+          "frame": "000398",
+          "worst_axis_separation_m": 4.148
+        },
+        {
+          "frame": "000399",
+          "worst_axis_separation_m": 4.147
+        },
+        {
+          "frame": "000400",
+          "worst_axis_separation_m": 4.147
+        },
+        {
+          "frame": "000401",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000402",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000403",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000404",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000405",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000406",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000407",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000408",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000409",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000410",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000411",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000412",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000413",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000414",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000415",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000416",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000417",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000418",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000419",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000420",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000421",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000422",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000423",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000424",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000425",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000426",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000427",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000428",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000429",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000430",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000431",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000432",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000433",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000434",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000435",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000436",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000437",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000438",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000439",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000440",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000441",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000442",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000443",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000444",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000445",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000446",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000447",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000448",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000449",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000450",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000451",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000452",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000453",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000454",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000455",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000456",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000457",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000458",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000459",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000460",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000461",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000462",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000463",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000464",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000465",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000466",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000467",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000468",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000469",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000470",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000471",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000472",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000473",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000474",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000475",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000476",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000477",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000478",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000479",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000480",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000481",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000482",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000483",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000484",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000485",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000486",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000487",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000488",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000489",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000490",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000491",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000492",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000493",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000494",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000495",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000496",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000497",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000498",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000499",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000500",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000501",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000502",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000503",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000504",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000505",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000506",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000507",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000508",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000509",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000510",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000511",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000512",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000513",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000514",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000515",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000516",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000517",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000518",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000519",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000520",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000521",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000522",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000523",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000524",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000525",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000526",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000527",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000528",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000529",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000530",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000531",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000532",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000533",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000534",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000535",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000536",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000537",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000538",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000539",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000540",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000541",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000542",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000543",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000544",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000545",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000546",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000547",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000548",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000549",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000550",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000551",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000552",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000553",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000554",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000555",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000556",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000557",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000558",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000559",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000560",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000561",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000562",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000563",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000564",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000565",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000566",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000567",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000568",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000569",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000570",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000571",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000572",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000573",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000574",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000575",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000576",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000577",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000578",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000579",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000580",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000581",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000582",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000583",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000584",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000585",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000586",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000587",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000588",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000589",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000590",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000591",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000592",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000593",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000594",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000595",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000596",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000597",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000598",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000599",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000600",
+          "worst_axis_separation_m": 4.146
+        },
+        {
+          "frame": "000601",
+          "worst_axis_separation_m": 4.15
+        },
+        {
+          "frame": "000602",
+          "worst_axis_separation_m": 4.171
+        },
+        {
+          "frame": "000603",
+          "worst_axis_separation_m": 4.216
+        },
+        {
+          "frame": "000604",
+          "worst_axis_separation_m": 4.292
+        },
+        {
+          "frame": "000605",
+          "worst_axis_separation_m": 4.397
+        },
+        {
+          "frame": "000606",
+          "worst_axis_separation_m": 4.534
+        },
+        {
+          "frame": "000607",
+          "worst_axis_separation_m": 4.705
+        },
+        {
+          "frame": "000608",
+          "worst_axis_separation_m": 4.911
+        },
+        {
+          "frame": "000609",
+          "worst_axis_separation_m": 5.15
+        },
+        {
+          "frame": "000610",
+          "worst_axis_separation_m": 5.422
+        },
+        {
+          "frame": "000611",
+          "worst_axis_separation_m": 5.725
+        },
+        {
+          "frame": "000612",
+          "worst_axis_separation_m": 6.056
+        },
+        {
+          "frame": "000613",
+          "worst_axis_separation_m": 6.422
+        },
+        {
+          "frame": "000614",
+          "worst_axis_separation_m": 6.819
+        },
+        {
+          "frame": "000615",
+          "worst_axis_separation_m": 7.245
+        },
+        {
+          "frame": "000616",
+          "worst_axis_separation_m": 7.706
+        },
+        {
+          "frame": "000617",
+          "worst_axis_separation_m": 8.196
+        },
+        {
+          "frame": "000618",
+          "worst_axis_separation_m": 8.713
+        },
+        {
+          "frame": "000619",
+          "worst_axis_separation_m": 9.235
+        },
+        {
+          "frame": "000620",
+          "worst_axis_separation_m": 9.768
+        },
+        {
+          "frame": "000621",
+          "worst_axis_separation_m": 10.327
+        },
+        {
+          "frame": "000622",
+          "worst_axis_separation_m": 10.914
+        },
+        {
+          "frame": "000623",
+          "worst_axis_separation_m": 11.475
+        },
+        {
+          "frame": "000624",
+          "worst_axis_separation_m": 11.994
+        },
+        {
+          "frame": "000625",
+          "worst_axis_separation_m": 12.523
+        },
+        {
+          "frame": "000626",
+          "worst_axis_separation_m": 12.923
+        },
+        {
+          "frame": "000627",
+          "worst_axis_separation_m": 12.959
+        },
+        {
+          "frame": "000628",
+          "worst_axis_separation_m": 12.985
+        },
+        {
+          "frame": "000629",
+          "worst_axis_separation_m": 13.012
+        },
+        {
+          "frame": "000630",
+          "worst_axis_separation_m": 13.04
+        },
+        {
+          "frame": "000631",
+          "worst_axis_separation_m": 13.125
+        },
+        {
+          "frame": "000632",
+          "worst_axis_separation_m": 13.219
+        },
+        {
+          "frame": "000633",
+          "worst_axis_separation_m": 13.262
+        },
+        {
+          "frame": "000634",
+          "worst_axis_separation_m": 13.314
+        },
+        {
+          "frame": "000635",
+          "worst_axis_separation_m": 13.367
+        },
+        {
+          "frame": "000636",
+          "worst_axis_separation_m": 13.469
+        },
+        {
+          "frame": "000637",
+          "worst_axis_separation_m": 13.566
+        },
+        {
+          "frame": "000638",
+          "worst_axis_separation_m": 13.615
+        },
+        {
+          "frame": "000639",
+          "worst_axis_separation_m": 13.668
+        },
+        {
+          "frame": "000640",
+          "worst_axis_separation_m": 13.719
+        },
+        {
+          "frame": "000641",
+          "worst_axis_separation_m": 13.797
+        },
+        {
+          "frame": "000642",
+          "worst_axis_separation_m": 13.861
+        },
+        {
+          "frame": "000643",
+          "worst_axis_separation_m": 13.89
+        },
+        {
+          "frame": "000644",
+          "worst_axis_separation_m": 13.918
+        },
+        {
+          "frame": "000645",
+          "worst_axis_separation_m": 13.941
+        },
+        {
+          "frame": "000646",
+          "worst_axis_separation_m": 13.967
+        },
+        {
+          "frame": "000647",
+          "worst_axis_separation_m": 13.966
+        },
+        {
+          "frame": "000648",
+          "worst_axis_separation_m": 13.946
+        },
+        {
+          "frame": "000649",
+          "worst_axis_separation_m": 13.921
+        },
+        {
+          "frame": "000650",
+          "worst_axis_separation_m": 13.888
+        },
+        {
+          "frame": "000651",
+          "worst_axis_separation_m": 13.856
+        },
+        {
+          "frame": "000652",
+          "worst_axis_separation_m": 13.798
+        },
+        {
+          "frame": "000653",
+          "worst_axis_separation_m": 13.726
+        },
+        {
+          "frame": "000654",
+          "worst_axis_separation_m": 13.717
+        },
+        {
+          "frame": "000655",
+          "worst_axis_separation_m": 13.711
+        },
+        {
+          "frame": "000656",
+          "worst_axis_separation_m": 13.657
+        },
+        {
+          "frame": "000657",
+          "worst_axis_separation_m": 13.489
+        },
+        {
+          "frame": "000658",
+          "worst_axis_separation_m": 13.225
+        },
+        {
+          "frame": "000659",
+          "worst_axis_separation_m": 13.031
+        },
+        {
+          "frame": "000660",
+          "worst_axis_separation_m": 12.814
+        },
+        {
+          "frame": "000661",
+          "worst_axis_separation_m": 12.403
+        },
+        {
+          "frame": "000662",
+          "worst_axis_separation_m": 11.969
+        },
+        {
+          "frame": "000663",
+          "worst_axis_separation_m": 11.674
+        },
+        {
+          "frame": "000664",
+          "worst_axis_separation_m": 11.3
+        },
+        {
+          "frame": "000665",
+          "worst_axis_separation_m": 10.646
+        },
+        {
+          "frame": "000666",
+          "worst_axis_separation_m": 10.001
+        },
+        {
+          "frame": "000667",
+          "worst_axis_separation_m": 9.267
+        },
+        {
+          "frame": "000668",
+          "worst_axis_separation_m": 8.48
+        },
+        {
+          "frame": "000669",
+          "worst_axis_separation_m": 7.893
+        },
+        {
+          "frame": "000670",
+          "worst_axis_separation_m": 7.179
+        },
+        {
+          "frame": "000671",
+          "worst_axis_separation_m": 6.341
+        },
+        {
+          "frame": "000672",
+          "worst_axis_separation_m": 5.72
+        },
+        {
+          "frame": "000673",
+          "worst_axis_separation_m": 5.157
+        },
+        {
+          "frame": "000674",
+          "worst_axis_separation_m": 4.607
+        },
+        {
+          "frame": "000675",
+          "worst_axis_separation_m": 4.149
+        },
+        {
+          "frame": "000676",
+          "worst_axis_separation_m": 3.74
+        },
+        {
+          "frame": "000677",
+          "worst_axis_separation_m": 3.372
+        },
+        {
+          "frame": "000678",
+          "worst_axis_separation_m": 3.053
+        },
+        {
+          "frame": "000679",
+          "worst_axis_separation_m": 2.769
+        },
+        {
+          "frame": "000680",
+          "worst_axis_separation_m": 2.304
+        },
+        {
+          "frame": "000681",
+          "worst_axis_separation_m": 1.981
+        },
+        {
+          "frame": "000682",
+          "worst_axis_separation_m": 1.923
+        },
+        {
+          "frame": "000683",
+          "worst_axis_separation_m": 1.753
+        },
+        {
+          "frame": "000684",
+          "worst_axis_separation_m": 1.6
+        },
+        {
+          "frame": "000685",
+          "worst_axis_separation_m": 1.494
+        },
+        {
+          "frame": "000686",
+          "worst_axis_separation_m": 1.346
+        },
+        {
+          "frame": "000687",
+          "worst_axis_separation_m": 1.215
+        },
+        {
+          "frame": "000688",
+          "worst_axis_separation_m": 1.108
+        },
+        {
+          "frame": "000689",
+          "worst_axis_separation_m": 1.002
+        },
+        {
+          "frame": "000690",
+          "worst_axis_separation_m": 0.566
+        },
+        {
+          "frame": "000691",
+          "worst_axis_separation_m": 0.132
+        }
+      ]
+    },
+    "Light": {
+      "paired_frames": 1800,
+      "outside_prior_footprints": 248,
+      "more_than_2m_gap": 212,
+      "more_than_5m_gap": 174,
+      "largest_separation_m": 22.796,
+      "candidate_frames": [
+        {
+          "frame": "000072",
+          "worst_axis_separation_m": 0.057
+        },
+        {
+          "frame": "000073",
+          "worst_axis_separation_m": 0.629
+        },
+        {
+          "frame": "000074",
+          "worst_axis_separation_m": 1.2
+        },
+        {
+          "frame": "000075",
+          "worst_axis_separation_m": 1.759
+        },
+        {
+          "frame": "000076",
+          "worst_axis_separation_m": 2.311
+        },
+        {
+          "frame": "000077",
+          "worst_axis_separation_m": 2.864
+        },
+        {
+          "frame": "000078",
+          "worst_axis_separation_m": 3.426
+        },
+        {
+          "frame": "000079",
+          "worst_axis_separation_m": 3.988
+        },
+        {
+          "frame": "000080",
+          "worst_axis_separation_m": 4.557
+        },
+        {
+          "frame": "000081",
+          "worst_axis_separation_m": 5.124
+        },
+        {
+          "frame": "000082",
+          "worst_axis_separation_m": 5.689
+        },
+        {
+          "frame": "000083",
+          "worst_axis_separation_m": 6.248
+        },
+        {
+          "frame": "000084",
+          "worst_axis_separation_m": 6.81
+        },
+        {
+          "frame": "000085",
+          "worst_axis_separation_m": 7.366
+        },
+        {
+          "frame": "000086",
+          "worst_axis_separation_m": 7.932
+        },
+        {
+          "frame": "000087",
+          "worst_axis_separation_m": 8.494
+        },
+        {
+          "frame": "000088",
+          "worst_axis_separation_m": 9.064
+        },
+        {
+          "frame": "000089",
+          "worst_axis_separation_m": 9.628
+        },
+        {
+          "frame": "000090",
+          "worst_axis_separation_m": 10.192
+        },
+        {
+          "frame": "000091",
+          "worst_axis_separation_m": 10.751
+        },
+        {
+          "frame": "000092",
+          "worst_axis_separation_m": 11.313
+        },
+        {
+          "frame": "000093",
+          "worst_axis_separation_m": 11.873
+        },
+        {
+          "frame": "000094",
+          "worst_axis_separation_m": 12.439
+        },
+        {
+          "frame": "000095",
+          "worst_axis_separation_m": 13.002
+        },
+        {
+          "frame": "000096",
+          "worst_axis_separation_m": 13.569
+        },
+        {
+          "frame": "000097",
+          "worst_axis_separation_m": 14.135
+        },
+        {
+          "frame": "000098",
+          "worst_axis_separation_m": 14.698
+        },
+        {
+          "frame": "000099",
+          "worst_axis_separation_m": 15.26
+        },
+        {
+          "frame": "000100",
+          "worst_axis_separation_m": 15.823
+        },
+        {
+          "frame": "000101",
+          "worst_axis_separation_m": 16.383
+        },
+        {
+          "frame": "000102",
+          "worst_axis_separation_m": 16.949
+        },
+        {
+          "frame": "000103",
+          "worst_axis_separation_m": 17.52
+        },
+        {
+          "frame": "000104",
+          "worst_axis_separation_m": 18.084
+        },
+        {
+          "frame": "000105",
+          "worst_axis_separation_m": 18.646
+        },
+        {
+          "frame": "000106",
+          "worst_axis_separation_m": 19.209
+        },
+        {
+          "frame": "000107",
+          "worst_axis_separation_m": 19.772
+        },
+        {
+          "frame": "000108",
+          "worst_axis_separation_m": 20.336
+        },
+        {
+          "frame": "000109",
+          "worst_axis_separation_m": 20.9
+        },
+        {
+          "frame": "000110",
+          "worst_axis_separation_m": 21.465
+        },
+        {
+          "frame": "000111",
+          "worst_axis_separation_m": 22.029
+        },
+        {
+          "frame": "000112",
+          "worst_axis_separation_m": 22.588
+        },
+        {
+          "frame": "000113",
+          "worst_axis_separation_m": 22.796
+        },
+        {
+          "frame": "000114",
+          "worst_axis_separation_m": 22.79
+        },
+        {
+          "frame": "000115",
+          "worst_axis_separation_m": 22.781
+        },
+        {
+          "frame": "000116",
+          "worst_axis_separation_m": 22.779
+        },
+        {
+          "frame": "000117",
+          "worst_axis_separation_m": 22.769
+        },
+        {
+          "frame": "000118",
+          "worst_axis_separation_m": 22.749
+        },
+        {
+          "frame": "000119",
+          "worst_axis_separation_m": 22.741
+        },
+        {
+          "frame": "000120",
+          "worst_axis_separation_m": 22.742
+        },
+        {
+          "frame": "000121",
+          "worst_axis_separation_m": 22.724
+        },
+        {
+          "frame": "000122",
+          "worst_axis_separation_m": 22.714
+        },
+        {
+          "frame": "000123",
+          "worst_axis_separation_m": 22.707
+        },
+        {
+          "frame": "000124",
+          "worst_axis_separation_m": 22.698
+        },
+        {
+          "frame": "000125",
+          "worst_axis_separation_m": 22.689
+        },
+        {
+          "frame": "000126",
+          "worst_axis_separation_m": 22.68
+        },
+        {
+          "frame": "000127",
+          "worst_axis_separation_m": 22.671
+        },
+        {
+          "frame": "000128",
+          "worst_axis_separation_m": 22.662
+        },
+        {
+          "frame": "000129",
+          "worst_axis_separation_m": 22.652
+        },
+        {
+          "frame": "000130",
+          "worst_axis_separation_m": 22.65
+        },
+        {
+          "frame": "000131",
+          "worst_axis_separation_m": 22.606
+        },
+        {
+          "frame": "000132",
+          "worst_axis_separation_m": 22.579
+        },
+        {
+          "frame": "000133",
+          "worst_axis_separation_m": 22.571
+        },
+        {
+          "frame": "000134",
+          "worst_axis_separation_m": 22.557
+        },
+        {
+          "frame": "000135",
+          "worst_axis_separation_m": 22.548
+        },
+        {
+          "frame": "000136",
+          "worst_axis_separation_m": 22.543
+        },
+        {
+          "frame": "000137",
+          "worst_axis_separation_m": 22.563
+        },
+        {
+          "frame": "000138",
+          "worst_axis_separation_m": 22.569
+        },
+        {
+          "frame": "000139",
+          "worst_axis_separation_m": 22.576
+        },
+        {
+          "frame": "000140",
+          "worst_axis_separation_m": 22.584
+        },
+        {
+          "frame": "000141",
+          "worst_axis_separation_m": 22.59
+        },
+        {
+          "frame": "000142",
+          "worst_axis_separation_m": 22.595
+        },
+        {
+          "frame": "000143",
+          "worst_axis_separation_m": 22.599
+        },
+        {
+          "frame": "000144",
+          "worst_axis_separation_m": 22.601
+        },
+        {
+          "frame": "000145",
+          "worst_axis_separation_m": 22.606
+        },
+        {
+          "frame": "000146",
+          "worst_axis_separation_m": 22.61
+        },
+        {
+          "frame": "000147",
+          "worst_axis_separation_m": 22.607
+        },
+        {
+          "frame": "000148",
+          "worst_axis_separation_m": 22.611
+        },
+        {
+          "frame": "000149",
+          "worst_axis_separation_m": 22.612
+        },
+        {
+          "frame": "000150",
+          "worst_axis_separation_m": 22.612
+        },
+        {
+          "frame": "000151",
+          "worst_axis_separation_m": 22.609
+        },
+        {
+          "frame": "000152",
+          "worst_axis_separation_m": 22.612
+        },
+        {
+          "frame": "000153",
+          "worst_axis_separation_m": 22.611
+        },
+        {
+          "frame": "000154",
+          "worst_axis_separation_m": 22.615
+        },
+        {
+          "frame": "000155",
+          "worst_axis_separation_m": 22.614
+        },
+        {
+          "frame": "000156",
+          "worst_axis_separation_m": 22.608
+        },
+        {
+          "frame": "000157",
+          "worst_axis_separation_m": 22.608
+        },
+        {
+          "frame": "000158",
+          "worst_axis_separation_m": 22.613
+        },
+        {
+          "frame": "000159",
+          "worst_axis_separation_m": 22.586
+        },
+        {
+          "frame": "000160",
+          "worst_axis_separation_m": 22.591
+        },
+        {
+          "frame": "000161",
+          "worst_axis_separation_m": 22.592
+        },
+        {
+          "frame": "000162",
+          "worst_axis_separation_m": 22.587
+        },
+        {
+          "frame": "000163",
+          "worst_axis_separation_m": 22.309
+        },
+        {
+          "frame": "000164",
+          "worst_axis_separation_m": 21.755
+        },
+        {
+          "frame": "000165",
+          "worst_axis_separation_m": 21.189
+        },
+        {
+          "frame": "000166",
+          "worst_axis_separation_m": 20.634
+        },
+        {
+          "frame": "000167",
+          "worst_axis_separation_m": 20.076
+        },
+        {
+          "frame": "000168",
+          "worst_axis_separation_m": 19.508
+        },
+        {
+          "frame": "000169",
+          "worst_axis_separation_m": 18.9
+        },
+        {
+          "frame": "000170",
+          "worst_axis_separation_m": 18.345
+        },
+        {
+          "frame": "000171",
+          "worst_axis_separation_m": 17.789
+        },
+        {
+          "frame": "000172",
+          "worst_axis_separation_m": 17.213
+        },
+        {
+          "frame": "000173",
+          "worst_axis_separation_m": 16.651
+        },
+        {
+          "frame": "000174",
+          "worst_axis_separation_m": 16.09
+        },
+        {
+          "frame": "000175",
+          "worst_axis_separation_m": 15.526
+        },
+        {
+          "frame": "000176",
+          "worst_axis_separation_m": 14.957
+        },
+        {
+          "frame": "000177",
+          "worst_axis_separation_m": 14.295
+        },
+        {
+          "frame": "000178",
+          "worst_axis_separation_m": 13.742
+        },
+        {
+          "frame": "000179",
+          "worst_axis_separation_m": 13.195
+        },
+        {
+          "frame": "000180",
+          "worst_axis_separation_m": 12.604
+        },
+        {
+          "frame": "000181",
+          "worst_axis_separation_m": 12.043
+        },
+        {
+          "frame": "000182",
+          "worst_axis_separation_m": 11.478
+        },
+        {
+          "frame": "000183",
+          "worst_axis_separation_m": 10.908
+        },
+        {
+          "frame": "000184",
+          "worst_axis_separation_m": 10.342
+        },
+        {
+          "frame": "000185",
+          "worst_axis_separation_m": 9.778
+        },
+        {
+          "frame": "000186",
+          "worst_axis_separation_m": 9.209
+        },
+        {
+          "frame": "000187",
+          "worst_axis_separation_m": 8.598
+        },
+        {
+          "frame": "000188",
+          "worst_axis_separation_m": 8.041
+        },
+        {
+          "frame": "000189",
+          "worst_axis_separation_m": 7.482
+        },
+        {
+          "frame": "000190",
+          "worst_axis_separation_m": 6.906
+        },
+        {
+          "frame": "000191",
+          "worst_axis_separation_m": 6.345
+        },
+        {
+          "frame": "000192",
+          "worst_axis_separation_m": 5.778
+        },
+        {
+          "frame": "000193",
+          "worst_axis_separation_m": 5.214
+        },
+        {
+          "frame": "000194",
+          "worst_axis_separation_m": 4.647
+        },
+        {
+          "frame": "000195",
+          "worst_axis_separation_m": 4.082
+        },
+        {
+          "frame": "000196",
+          "worst_axis_separation_m": 3.495
+        },
+        {
+          "frame": "000197",
+          "worst_axis_separation_m": 2.934
+        },
+        {
+          "frame": "000198",
+          "worst_axis_separation_m": 2.373
+        },
+        {
+          "frame": "000199",
+          "worst_axis_separation_m": 1.804
+        },
+        {
+          "frame": "000200",
+          "worst_axis_separation_m": 1.242
+        },
+        {
+          "frame": "000201",
+          "worst_axis_separation_m": 0.676
+        },
+        {
+          "frame": "000202",
+          "worst_axis_separation_m": 0.112
+        },
+        {
+          "frame": "000440",
+          "worst_axis_separation_m": 0.168
+        },
+        {
+          "frame": "000441",
+          "worst_axis_separation_m": 0.715
+        },
+        {
+          "frame": "000442",
+          "worst_axis_separation_m": 1.257
+        },
+        {
+          "frame": "000443",
+          "worst_axis_separation_m": 1.812
+        },
+        {
+          "frame": "000444",
+          "worst_axis_separation_m": 2.379
+        },
+        {
+          "frame": "000445",
+          "worst_axis_separation_m": 2.957
+        },
+        {
+          "frame": "000446",
+          "worst_axis_separation_m": 3.53
+        },
+        {
+          "frame": "000447",
+          "worst_axis_separation_m": 4.096
+        },
+        {
+          "frame": "000448",
+          "worst_axis_separation_m": 4.653
+        },
+        {
+          "frame": "000449",
+          "worst_axis_separation_m": 5.042
+        },
+        {
+          "frame": "000450",
+          "worst_axis_separation_m": 4.492
+        },
+        {
+          "frame": "000451",
+          "worst_axis_separation_m": 3.93
+        },
+        {
+          "frame": "000452",
+          "worst_axis_separation_m": 3.362
+        },
+        {
+          "frame": "000453",
+          "worst_axis_separation_m": 2.79
+        },
+        {
+          "frame": "000454",
+          "worst_axis_separation_m": 2.222
+        },
+        {
+          "frame": "000455",
+          "worst_axis_separation_m": 1.657
+        },
+        {
+          "frame": "000456",
+          "worst_axis_separation_m": 1.103
+        },
+        {
+          "frame": "000457",
+          "worst_axis_separation_m": 0.551
+        },
+        {
+          "frame": "000742",
+          "worst_axis_separation_m": 0.377
+        },
+        {
+          "frame": "000743",
+          "worst_axis_separation_m": 0.946
+        },
+        {
+          "frame": "000744",
+          "worst_axis_separation_m": 1.511
+        },
+        {
+          "frame": "000745",
+          "worst_axis_separation_m": 2.07
+        },
+        {
+          "frame": "000746",
+          "worst_axis_separation_m": 2.626
+        },
+        {
+          "frame": "000747",
+          "worst_axis_separation_m": 3.183
+        },
+        {
+          "frame": "000748",
+          "worst_axis_separation_m": 3.095
+        },
+        {
+          "frame": "000749",
+          "worst_axis_separation_m": 2.531
+        },
+        {
+          "frame": "000750",
+          "worst_axis_separation_m": 1.964
+        },
+        {
+          "frame": "000751",
+          "worst_axis_separation_m": 1.4
+        },
+        {
+          "frame": "000752",
+          "worst_axis_separation_m": 0.838
+        },
+        {
+          "frame": "000753",
+          "worst_axis_separation_m": 0.279
+        },
+        {
+          "frame": "001559",
+          "worst_axis_separation_m": 0.192
+        },
+        {
+          "frame": "001560",
+          "worst_axis_separation_m": 0.769
+        },
+        {
+          "frame": "001561",
+          "worst_axis_separation_m": 1.346
+        },
+        {
+          "frame": "001562",
+          "worst_axis_separation_m": 1.908
+        },
+        {
+          "frame": "001563",
+          "worst_axis_separation_m": 2.47
+        },
+        {
+          "frame": "001564",
+          "worst_axis_separation_m": 3.028
+        },
+        {
+          "frame": "001565",
+          "worst_axis_separation_m": 3.582
+        },
+        {
+          "frame": "001566",
+          "worst_axis_separation_m": 4.153
+        },
+        {
+          "frame": "001567",
+          "worst_axis_separation_m": 4.705
+        },
+        {
+          "frame": "001568",
+          "worst_axis_separation_m": 5.246
+        },
+        {
+          "frame": "001569",
+          "worst_axis_separation_m": 5.796
+        },
+        {
+          "frame": "001570",
+          "worst_axis_separation_m": 6.345
+        },
+        {
+          "frame": "001571",
+          "worst_axis_separation_m": 6.89
+        },
+        {
+          "frame": "001572",
+          "worst_axis_separation_m": 7.435
+        },
+        {
+          "frame": "001573",
+          "worst_axis_separation_m": 7.975
+        },
+        {
+          "frame": "001574",
+          "worst_axis_separation_m": 8.512
+        },
+        {
+          "frame": "001575",
+          "worst_axis_separation_m": 9.05
+        },
+        {
+          "frame": "001576",
+          "worst_axis_separation_m": 9.588
+        },
+        {
+          "frame": "001577",
+          "worst_axis_separation_m": 10.13
+        },
+        {
+          "frame": "001578",
+          "worst_axis_separation_m": 10.691
+        },
+        {
+          "frame": "001579",
+          "worst_axis_separation_m": 11.292
+        },
+        {
+          "frame": "001580",
+          "worst_axis_separation_m": 11.819
+        },
+        {
+          "frame": "001581",
+          "worst_axis_separation_m": 11.907
+        },
+        {
+          "frame": "001582",
+          "worst_axis_separation_m": 11.929
+        },
+        {
+          "frame": "001583",
+          "worst_axis_separation_m": 11.954
+        },
+        {
+          "frame": "001584",
+          "worst_axis_separation_m": 11.972
+        },
+        {
+          "frame": "001585",
+          "worst_axis_separation_m": 11.992
+        },
+        {
+          "frame": "001586",
+          "worst_axis_separation_m": 12.013
+        },
+        {
+          "frame": "001587",
+          "worst_axis_separation_m": 12.032
+        },
+        {
+          "frame": "001588",
+          "worst_axis_separation_m": 12.105
+        },
+        {
+          "frame": "001589",
+          "worst_axis_separation_m": 12.196
+        },
+        {
+          "frame": "001590",
+          "worst_axis_separation_m": 12.239
+        },
+        {
+          "frame": "001591",
+          "worst_axis_separation_m": 12.288
+        },
+        {
+          "frame": "001592",
+          "worst_axis_separation_m": 12.393
+        },
+        {
+          "frame": "001593",
+          "worst_axis_separation_m": 12.481
+        },
+        {
+          "frame": "001594",
+          "worst_axis_separation_m": 12.523
+        },
+        {
+          "frame": "001595",
+          "worst_axis_separation_m": 12.573
+        },
+        {
+          "frame": "001596",
+          "worst_axis_separation_m": 12.619
+        },
+        {
+          "frame": "001597",
+          "worst_axis_separation_m": 12.685
+        },
+        {
+          "frame": "001598",
+          "worst_axis_separation_m": 12.737
+        },
+        {
+          "frame": "001599",
+          "worst_axis_separation_m": 12.758
+        },
+        {
+          "frame": "001600",
+          "worst_axis_separation_m": 12.778
+        },
+        {
+          "frame": "001601",
+          "worst_axis_separation_m": 12.794
+        },
+        {
+          "frame": "001602",
+          "worst_axis_separation_m": 12.809
+        },
+        {
+          "frame": "001603",
+          "worst_axis_separation_m": 12.797
+        },
+        {
+          "frame": "001604",
+          "worst_axis_separation_m": 12.771
+        },
+        {
+          "frame": "001605",
+          "worst_axis_separation_m": 12.741
+        },
+        {
+          "frame": "001606",
+          "worst_axis_separation_m": 12.703
+        },
+        {
+          "frame": "001607",
+          "worst_axis_separation_m": 12.668
+        },
+        {
+          "frame": "001608",
+          "worst_axis_separation_m": 12.607
+        },
+        {
+          "frame": "001609",
+          "worst_axis_separation_m": 12.532
+        },
+        {
+          "frame": "001610",
+          "worst_axis_separation_m": 12.525
+        },
+        {
+          "frame": "001611",
+          "worst_axis_separation_m": 12.518
+        },
+        {
+          "frame": "001612",
+          "worst_axis_separation_m": 12.463
+        },
+        {
+          "frame": "001613",
+          "worst_axis_separation_m": 12.295
+        },
+        {
+          "frame": "001614",
+          "worst_axis_separation_m": 12.036
+        },
+        {
+          "frame": "001615",
+          "worst_axis_separation_m": 11.851
+        },
+        {
+          "frame": "001616",
+          "worst_axis_separation_m": 11.646
+        },
+        {
+          "frame": "001617",
+          "worst_axis_separation_m": 11.254
+        },
+        {
+          "frame": "001618",
+          "worst_axis_separation_m": 10.835
+        },
+        {
+          "frame": "001619",
+          "worst_axis_separation_m": 10.556
+        },
+        {
+          "frame": "001620",
+          "worst_axis_separation_m": 10.207
+        },
+        {
+          "frame": "001621",
+          "worst_axis_separation_m": 9.584
+        },
+        {
+          "frame": "001622",
+          "worst_axis_separation_m": 8.955
+        },
+        {
+          "frame": "001623",
+          "worst_axis_separation_m": 8.235
+        },
+        {
+          "frame": "001624",
+          "worst_axis_separation_m": 7.482
+        },
+        {
+          "frame": "001625",
+          "worst_axis_separation_m": 6.936
+        },
+        {
+          "frame": "001626",
+          "worst_axis_separation_m": 6.26
+        },
+        {
+          "frame": "001627",
+          "worst_axis_separation_m": 5.455
+        },
+        {
+          "frame": "001628",
+          "worst_axis_separation_m": 4.857
+        },
+        {
+          "frame": "001629",
+          "worst_axis_separation_m": 4.318
+        },
+        {
+          "frame": "001630",
+          "worst_axis_separation_m": 3.79
+        },
+        {
+          "frame": "001631",
+          "worst_axis_separation_m": 3.351
+        },
+        {
+          "frame": "001632",
+          "worst_axis_separation_m": 2.96
+        },
+        {
+          "frame": "001633",
+          "worst_axis_separation_m": 2.607
+        },
+        {
+          "frame": "001634",
+          "worst_axis_separation_m": 2.302
+        },
+        {
+          "frame": "001635",
+          "worst_axis_separation_m": 2.031
+        },
+        {
+          "frame": "001636",
+          "worst_axis_separation_m": 1.579
+        },
+        {
+          "frame": "001637",
+          "worst_axis_separation_m": 1.25
+        },
+        {
+          "frame": "001638",
+          "worst_axis_separation_m": 1.204
+        },
+        {
+          "frame": "001639",
+          "worst_axis_separation_m": 1.022
+        },
+        {
+          "frame": "001640",
+          "worst_axis_separation_m": 0.795
+        },
+        {
+          "frame": "001641",
+          "worst_axis_separation_m": 0.67
+        },
+        {
+          "frame": "001642",
+          "worst_axis_separation_m": 0.517
+        },
+        {
+          "frame": "001643",
+          "worst_axis_separation_m": 0.377
+        },
+        {
+          "frame": "001644",
+          "worst_axis_separation_m": 0.265
+        },
+        {
+          "frame": "001645",
+          "worst_axis_separation_m": 0.152
+        }
+      ]
+    }
+  },
+  "independent_window_capacity": {
+    "gap_threshold_m": 5.0,
+    "candidate_frames": 239,
+    "maximum_windows": 3,
+    "example": [
+      {
+        "density": "Medium",
+        "frame": "000667"
+      },
+      {
+        "density": "Light",
+        "frame": "000193"
+      },
+      {
+        "density": "Light",
+        "frame": "000449"
+      }
+    ]
+  },
+  "windows_for_confirmation": {
+    "selection": "Maximize the smallest prior-window or between-window separating gap.",
+    "between_window_gap_m": 6.998,
+    "windows": [
+      {
+        "sequence": "Town10_Medium",
+        "frame": "000670",
+        "split": "test",
+        "minimum_prior_footprint_gap_m": 7.179
+      },
+      {
+        "sequence": "Town10_Light",
+        "frame": "000190",
+        "split": "test",
+        "minimum_prior_footprint_gap_m": 6.906
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "Town10 confirmation: two windows screened across three registration hypotheses.",
+  "model_seed": 42,
+  "thinning_seed": 0,
+  "selection": "Maximize the smallest prior-window or between-window separating gap.",
+  "between_window_gap_m": 6.998,
+  "windows": [
+    {
+      "sequence": "Town10_Medium",
+      "frame": "000670",
+      "split": "test",
+      "minimum_prior_footprint_gap_m": 7.179
+    },
+    {
+      "sequence": "Town10_Light",
+      "frame": "000190",
+      "split": "test",
+      "minimum_prior_footprint_gap_m": 6.906
+    }
+  ]
+}

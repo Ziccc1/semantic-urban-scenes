@@ -1,0 +1,115 @@
+{
+  "percent": 50,
+  "model_seed": 42,
+  "thinning_seed": 0,
+  "boundary_margin_deg": 3.0,
+  "selection": "Choose the smallest sector-width difference; break ties by boundary margin and offset.",
+  "comparisons": [
+    {
+      "window": "Town10HD_Opt_Seq07-0000",
+      "pair": "observed-road",
+      "both_visible": {
+        "offset_deg": 21,
+        "width_deg": 172.0478172005378,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 7.348405591509987
+      },
+      "one_blocked": {
+        "offset_deg": 291,
+        "width_deg": 172.0478172005378,
+        "endpoints_in_sector": [
+          true,
+          false
+        ],
+        "boundary_margin_deg": 31.669925008479822
+      },
+      "endpoints": [
+        [
+          47,
+          60
+        ],
+        [
+          77,
+          100
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "4f5e90018e571480e32c9915abe717abc85b2ca135769492120da19982a772db"
+    },
+    {
+      "window": "Town10HD_Opt_Seq07-0593",
+      "pair": "observed-road",
+      "both_visible": {
+        "offset_deg": 104,
+        "width_deg": 180.8728005900872,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 17.535194950235535
+      },
+      "one_blocked": {
+        "offset_deg": 358,
+        "width_deg": 180.87362268414074,
+        "endpoints_in_sector": [
+          false,
+          true
+        ],
+        "boundary_margin_deg": 14.393036798270145
+      },
+      "endpoints": [
+        [
+          12,
+          71
+        ],
+        [
+          60,
+          57
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "628865a128601b2a2d7c5e03b0f8b2ef57549a628f778425e212fb9b06fa72a8"
+    },
+    {
+      "window": "Town10HD_Opt_Seq07-0999",
+      "pair": "observed-road",
+      "both_visible": {
+        "offset_deg": 359,
+        "width_deg": 176.69379256427646,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 54.75574213956577
+      },
+      "one_blocked": {
+        "offset_deg": 89,
+        "width_deg": 176.69379256427646,
+        "endpoints_in_sector": [
+          false,
+          true
+        ],
+        "boundary_margin_deg": 20.13630342824814
+      },
+      "endpoints": [
+        [
+          6,
+          70
+        ],
+        [
+          54,
+          84
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "9f6d039a3476177a9cf6a62b28f3b3a935a8edc10e1c06e800067147bf280d42"
+    }
+  ],
+  "unavailable": []
+}

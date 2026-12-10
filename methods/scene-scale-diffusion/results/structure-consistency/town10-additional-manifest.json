@@ -1,0 +1,13 @@
+{
+  "model_seed": 42,
+  "thinning_seed": 0,
+  "scope": "Additional candidate after excluding the two confirmation windows.",
+  "windows": [
+    {
+      "sequence": "Town10_Light",
+      "frame": "000449",
+      "split": "test",
+      "minimum_prior_and_confirmation_footprint_gap_m": 5.042
+    }
+  ]
+}

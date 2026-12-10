@@ -1,0 +1,18 @@
+{
+  "sequence": "Town02_Opt_Seq08",
+  "frames": [
+    0,
+    117,
+    161,
+    220
+  ],
+  "archive_serving_host": "cas-bridge.xethub.hf.co",
+  "archive_discovery_host": "hf-mirror.com",
+  "sha256_verified_against_mirror_x_linked_etag": {
+    "all_poses.tar.gz": "2f4da1f3d67e97567d3b35f35aa7aa102abc769765fa6b63aedbad88f845a1eb",
+    "Town02_Opt_Seq08_lidar.tar.gz": "cb3906ff93ff8662e2fffa1cd9f293fc06bfc32dd4442ea4373fa0f9dec53396",
+    "Town02_Opt_Seq08_semantic_lidar.tar.gz": "902cd2f65bce1e191514ec6befeb699f7110e8bd6c29b5cad9575bd8e37d3780",
+    "Town02_Opt_Seq08_occupancy_vs_0_4_surround_view.tar.gz": "64efdfc9d55516014a5444fcf861ced265144efe7cbc9abe7806e14a98e6e292"
+  },
+  "frame_selection": "First window is frame 0. Chronologically accept a window more than 73 m from all previously accepted centers. Stop at four."
+}

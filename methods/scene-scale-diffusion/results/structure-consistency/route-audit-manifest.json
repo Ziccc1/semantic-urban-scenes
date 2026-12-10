@@ -1,0 +1,72 @@
+{
+  "scope": "Six-route audit. Distances are within each sequence; spatial overlap across sequences is unverified.",
+  "selection": "From paired frames, maximize distance to the nearest anchor; tie-break by earliest frame.",
+  "minimum_separation_m": 72.40773439350248,
+  "model_seed": 42,
+  "thinning_seed": 0,
+  "windows": [
+    {
+      "sequence": "Town07_Heavy",
+      "frame": "001750",
+      "split": "val",
+      "anchor_frames": [
+        "000000"
+      ],
+      "minimum_anchor_distance_m": 150.959,
+      "eligible_paired_frames": 1558
+    },
+    {
+      "sequence": "Town07_Light",
+      "frame": "001651",
+      "split": "val",
+      "anchor_frames": [
+        "000000"
+      ],
+      "minimum_anchor_distance_m": 182.643,
+      "eligible_paired_frames": 992
+    },
+    {
+      "sequence": "Town07_Medium",
+      "frame": "000773",
+      "split": "val",
+      "anchor_frames": [
+        "000000"
+      ],
+      "minimum_anchor_distance_m": 115.601,
+      "eligible_paired_frames": 579
+    },
+    {
+      "sequence": "Town10_Heavy",
+      "frame": "000846",
+      "split": "test",
+      "anchor_frames": [
+        "000000",
+        "000600"
+      ],
+      "minimum_anchor_distance_m": 76.548,
+      "eligible_paired_frames": 81
+    },
+    {
+      "sequence": "Town10_Light",
+      "frame": "000609",
+      "split": "test",
+      "anchor_frames": [
+        "000300",
+        "001200"
+      ],
+      "minimum_anchor_distance_m": 123.829,
+      "eligible_paired_frames": 727
+    },
+    {
+      "sequence": "Town10_Medium",
+      "frame": "001679",
+      "split": "test",
+      "anchor_frames": [
+        "000000",
+        "000900"
+      ],
+      "minimum_anchor_distance_m": 95.955,
+      "eligible_paired_frames": 355
+    }
+  ]
+}

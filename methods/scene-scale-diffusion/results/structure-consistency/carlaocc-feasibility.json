@@ -1,0 +1,93 @@
+{
+  "source_frame": "CarlaOccV1 / Town10HD_Opt_Seq07 / 0000",
+  "lidar_points": 12756,
+  "semantic_lidar_points": 23165,
+  "pose_rows": 1000,
+  "pose_columns": 17,
+  "occupancy_grid": {
+    "shape_xyz": [
+      128,
+      128,
+      16
+    ],
+    "origin_xyz_m": [
+      -25.600000381469727,
+      -25.600000381469727,
+      -2.4000000953674316
+    ],
+    "voxel_size_m": 0.4,
+    "array_keys": [
+      "occupancy",
+      "voxel_size",
+      "voxel_origin",
+      "volume_size"
+    ],
+    "declared_occupied_voxels": 34539
+  },
+  "ssd_grid": {
+    "shape_xyz": [
+      128,
+      128,
+      8
+    ],
+    "origin_xyz_m": [
+      -25.6,
+      -25.6,
+      -2.0
+    ],
+    "voxel_size_xyz_m": [
+      0.4,
+      0.4,
+      0.375
+    ]
+  },
+  "tag_agreement_diagnostic": {
+    "1000": {
+      "matching_points": 0,
+      "co_located_points": 16257,
+      "semantic_ids": [
+        2,
+        4,
+        6,
+        12,
+        18,
+        20,
+        25,
+        29,
+        38,
+        40,
+        45,
+        49
+      ]
+    },
+    "2048": {
+      "matching_points": 14795,
+      "co_located_points": 16257,
+      "semantic_ids": [
+        1,
+        2,
+        3,
+        6,
+        9,
+        10,
+        12,
+        14,
+        19,
+        20,
+        22,
+        24
+      ]
+    }
+  },
+  "observations": [
+    "The downloaded archive has no native CarlaSC counts>0 validity mask.",
+    "Published label divisor 1000 disagrees with direct semantic LiDAR; divisor 2048 is an empirical candidate for this frame only.",
+    "Matching spatial layout and evaluation-domain policies have not been validated for transfer; no model score was computed."
+  ],
+  "files": {
+    "lidar.ply": "d1e5580b0254313f4847124b36233e553768e5032e169be9c33e497b028d79ea",
+    "occupancy.npz": "d8232839f34368bdce678a7fd0c63b491e4542b2a31f094f2a6e024fd3149392",
+    "poses.txt": "e2b2623e7e9ee52150e1f95811156c7859ad0632137ab99e571e21e6c3ed1c4b",
+    "semantic_lidar.ply": "1902d24133f1ce0b931d4f7ccade38711de6414479c29e6692b21bd71235cf9f"
+  }
+}

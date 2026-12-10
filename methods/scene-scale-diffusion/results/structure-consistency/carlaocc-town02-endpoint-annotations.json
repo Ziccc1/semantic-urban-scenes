@@ -1,0 +1,58 @@
+{
+  "Town02_Opt_Seq08-0000": {
+    "observed-road": [
+      [
+        53,
+        71
+      ],
+      [
+        103,
+        71
+      ],
+      null,
+      "connected"
+    ]
+  },
+  "Town02_Opt_Seq08-0117": {
+    "observed-road": [
+      [
+        34,
+        78
+      ],
+      [
+        84,
+        76
+      ],
+      null,
+      "connected"
+    ]
+  },
+  "Town02_Opt_Seq08-0161": {
+    "observed-road": [
+      [
+        29,
+        65
+      ],
+      [
+        79,
+        64
+      ],
+      null,
+      "connected"
+    ]
+  },
+  "Town02_Opt_Seq08-0220": {
+    "observed-road": [
+      [
+        71,
+        76
+      ],
+      [
+        111,
+        106
+      ],
+      null,
+      "connected"
+    ]
+  }
+}

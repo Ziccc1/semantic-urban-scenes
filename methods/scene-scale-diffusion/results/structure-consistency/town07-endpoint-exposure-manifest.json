@@ -1,0 +1,185 @@
+{
+  "percent": 50,
+  "model_seed": 42,
+  "thinning_seed": 0,
+  "boundary_margin_deg": 3.0,
+  "selection": "Choose the smallest sector-width difference; break ties by boundary margin and offset.",
+  "comparisons": [
+    {
+      "window": "Town07_Heavy-000419",
+      "pair": "main-straight",
+      "both_visible": {
+        "offset_deg": 323,
+        "width_deg": 150.54137082406464,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 3.278594485008398
+      },
+      "one_blocked": {
+        "offset_deg": 333,
+        "width_deg": 152.7947001104887,
+        "endpoints_in_sector": [
+          false,
+          true
+        ],
+        "boundary_margin_deg": 4.655197218613978
+      },
+      "endpoints": [
+        [
+          10,
+          55
+        ],
+        [
+          114,
+          55
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "86da8cf53e2f772d51306172cf05c8b5fee89a5c7cc881b23ed60a0d3ab79c16"
+    },
+    {
+      "window": "Town07_Heavy-000419",
+      "pair": "left-branch-to-main",
+      "both_visible": {
+        "offset_deg": 280,
+        "width_deg": 160.3792468943317,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 9.336466707613226
+      },
+      "one_blocked": {
+        "offset_deg": 229,
+        "width_deg": 160.38386009025623,
+        "endpoints_in_sector": [
+          true,
+          false
+        ],
+        "boundary_margin_deg": 41.663533292386774
+      },
+      "endpoints": [
+        [
+          26,
+          95
+        ],
+        [
+          79,
+          55
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "86da8cf53e2f772d51306172cf05c8b5fee89a5c7cc881b23ed60a0d3ab79c16"
+    },
+    {
+      "window": "Town07_Light-001248",
+      "pair": "main-straight",
+      "both_visible": {
+        "offset_deg": 321,
+        "width_deg": 154.60743855581137,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 3.1127373804280296
+      },
+      "one_blocked": {
+        "offset_deg": 329,
+        "width_deg": 155.061277949138,
+        "endpoints_in_sector": [
+          false,
+          true
+        ],
+        "boundary_margin_deg": 3.201049349068626
+      },
+      "endpoints": [
+        [
+          12,
+          57
+        ],
+        [
+          101,
+          57
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "83ba94cf06ce936151facc526ee8f1eaf72008205db3862d3a58a1be6dc1aea1"
+    },
+    {
+      "window": "Town07_Light-001248",
+      "pair": "upper-branch-to-main",
+      "both_visible": {
+        "offset_deg": 174,
+        "width_deg": 192.23297629290468,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 8.202156716564474
+      },
+      "one_blocked": {
+        "offset_deg": 86,
+        "width_deg": 192.222600273428,
+        "endpoints_in_sector": [
+          false,
+          true
+        ],
+        "boundary_margin_deg": 25.560149358371007
+      },
+      "endpoints": [
+        [
+          45,
+          26
+        ],
+        [
+          88,
+          55
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "83ba94cf06ce936151facc526ee8f1eaf72008205db3862d3a58a1be6dc1aea1"
+    },
+    {
+      "window": "Town07_Light-001248",
+      "pair": "lower-branch-to-main",
+      "both_visible": {
+        "offset_deg": 288,
+        "width_deg": 163.6681158507571,
+        "endpoints_in_sector": [
+          false,
+          false
+        ],
+        "boundary_margin_deg": 8.646550702151046
+      },
+      "one_blocked": {
+        "offset_deg": 358,
+        "width_deg": 163.65754909634995,
+        "endpoints_in_sector": [
+          false,
+          true
+        ],
+        "boundary_margin_deg": 8.027237510431974
+      },
+      "endpoints": [
+        [
+          116,
+          106
+        ],
+        [
+          78,
+          55
+        ],
+        null,
+        "connected"
+      ],
+      "input_sha256": "83ba94cf06ce936151facc526ee8f1eaf72008205db3862d3a58a1be6dc1aea1"
+    }
+  ],
+  "unavailable": []
+}

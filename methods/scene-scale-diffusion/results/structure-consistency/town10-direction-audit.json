@@ -1,0 +1,742 @@
+{
+  "model_seed": 42,
+  "thinning_seed": 0,
+  "window_count": 3,
+  "offsets_deg": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "completed_new_runs": 18,
+  "per_window": {
+    "Town10_Medium-000670": {
+      "50": {
+        "random_occupancy_iou": 0.8202108511185394,
+        "random_endpoints": {
+          "diagonal-road": {
+            "status": "connected",
+            "length_m": 58.8
+          },
+          "junction-approach": {
+            "status": "connected",
+            "length_m": 34.8
+          }
+        },
+        "sector_by_offset": {
+          "0": {
+            "occupancy_iou": 0.42961599681655394,
+            "road_iou": 0.38453751739845626,
+            "retained_hits": 4278,
+            "removed_sector_width_deg": 187.89426129165724,
+            "endpoints": {
+              "diagonal-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  false,
+                  true
+                ]
+              },
+              "junction-approach": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  false,
+                  true
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.3905948543019855
+          },
+          "90": {
+            "occupancy_iou": 0.694668400520156,
+            "road_iou": 0.7639094042343673,
+            "retained_hits": 4278,
+            "removed_sector_width_deg": 158.59106359522409,
+            "endpoints": {
+              "diagonal-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  false,
+                  true
+                ]
+              },
+              "junction-approach": {
+                "status": "connected",
+                "length_m": 34.8,
+                "endpoints_inside_removed_sector": [
+                  false,
+                  false
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.12554245059838343
+          },
+          "180": {
+            "occupancy_iou": 0.6606646097820039,
+            "road_iou": 0.5922199042827341,
+            "retained_hits": 4278,
+            "removed_sector_width_deg": 168.56877621537464,
+            "endpoints": {
+              "diagonal-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  false
+                ]
+              },
+              "junction-approach": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  false
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.1595462413365355
+          },
+          "270": {
+            "occupancy_iou": 0.4093614856270669,
+            "road_iou": 0.19100415774222,
+            "retained_hits": 4278,
+            "removed_sector_width_deg": 215.2164238354476,
+            "endpoints": {
+              "diagonal-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  true
+                ]
+              },
+              "junction-approach": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  true
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.4108493654914725
+          }
+        }
+      },
+      "25": {
+        "random_occupancy_iou": 0.7868634761734511,
+        "random_endpoints": {
+          "diagonal-road": {
+            "status": "connected",
+            "length_m": 58.8
+          },
+          "junction-approach": {
+            "status": "unmatched",
+            "length_m": null
+          }
+        },
+        "sector_by_offset": {
+          "0": {
+            "occupancy_iou": 0.5183612821057101,
+            "road_iou": 0.379209926563687,
+            "retained_hits": 2139,
+            "removed_sector_width_deg": 261.6081757843016,
+            "endpoints": {
+              "diagonal-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  false,
+                  true
+                ]
+              },
+              "junction-approach": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  false,
+                  true
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.268502194067741
+          },
+          "90": {
+            "occupancy_iou": 0.5782411897833818,
+            "road_iou": 0.3997037402789779,
+            "retained_hits": 2139,
+            "removed_sector_width_deg": 255.6131945767341,
+            "endpoints": {
+              "diagonal-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  true
+                ]
+              },
+              "junction-approach": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  false
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.2086222863900693
+          },
+          "180": {
+            "occupancy_iou": 0.19385381161066925,
+            "road_iou": 0.14223363286264443,
+            "retained_hits": 2139,
+            "removed_sector_width_deg": 273.28843593286786,
+            "endpoints": {
+              "diagonal-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  false
+                ]
+              },
+              "junction-approach": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  true
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.5930096645627818
+          },
+          "270": {
+            "occupancy_iou": 0.19942423449358807,
+            "road_iou": 0.07826297326720696,
+            "retained_hits": 2139,
+            "removed_sector_width_deg": 283.81565281217786,
+            "endpoints": {
+              "diagonal-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  true
+                ]
+              },
+              "junction-approach": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  true
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.5874392416798631
+          }
+        }
+      }
+    },
+    "Town10_Light-000190": {
+      "50": {
+        "random_occupancy_iou": 0.8275240065785984,
+        "random_endpoints": {
+          "straight-road": {
+            "status": "connected",
+            "length_m": 43.6
+          }
+        },
+        "sector_by_offset": {
+          "0": {
+            "occupancy_iou": 0.4638741251381361,
+            "road_iou": 0.3337224816544363,
+            "retained_hits": 3455,
+            "removed_sector_width_deg": 193.57248916011778,
+            "endpoints": {
+              "straight-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  false,
+                  true
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.3636498814404623
+          },
+          "90": {
+            "occupancy_iou": 0.5330551989730423,
+            "road_iou": 0.5618740451536242,
+            "retained_hits": 3455,
+            "removed_sector_width_deg": 174.16626712206354,
+            "endpoints": {
+              "straight-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  false,
+                  true
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.29446880760555605
+          },
+          "180": {
+            "occupancy_iou": 0.5492349328614552,
+            "road_iou": 0.5990720054992267,
+            "retained_hits": 3455,
+            "removed_sector_width_deg": 166.86404789636737,
+            "endpoints": {
+              "straight-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  false
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.2782890737171432
+          },
+          "270": {
+            "occupancy_iou": 0.4512079831932773,
+            "road_iou": 0.3880721683929168,
+            "retained_hits": 3455,
+            "removed_sector_width_deg": 188.13335458312304,
+            "endpoints": {
+              "straight-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  false
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.37631602338532105
+          }
+        }
+      },
+      "25": {
+        "random_occupancy_iou": 0.7954653559537023,
+        "random_endpoints": {
+          "straight-road": {
+            "status": "connected",
+            "length_m": 44.4
+          }
+        },
+        "sector_by_offset": {
+          "0": {
+            "occupancy_iou": 0.21040798420706294,
+            "road_iou": 0.3563766388557807,
+            "retained_hits": 1727,
+            "removed_sector_width_deg": 273.54710586625464,
+            "endpoints": {
+              "straight-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  false,
+                  true
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.5850573717466393
+          },
+          "90": {
+            "occupancy_iou": 0.18156288815682886,
+            "road_iou": 0.17824620573355818,
+            "retained_hits": 1727,
+            "removed_sector_width_deg": 258.341413204384,
+            "endpoints": {
+              "straight-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  true
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.6139024677968734
+          },
+          "180": {
+            "occupancy_iou": 0.2214016084030855,
+            "road_iou": 0.32633555214200377,
+            "retained_hits": 1727,
+            "removed_sector_width_deg": 268.219909475896,
+            "endpoints": {
+              "straight-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  false
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.5740637475506167
+          },
+          "270": {
+            "occupancy_iou": 0.19244186046511627,
+            "road_iou": 0.044802867383512544,
+            "retained_hits": 1727,
+            "removed_sector_width_deg": 279.730036032203,
+            "endpoints": {
+              "straight-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  true
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.603023495488586
+          }
+        }
+      }
+    },
+    "Town10_Light-000449": {
+      "50": {
+        "random_occupancy_iou": 0.925745446107437,
+        "random_endpoints": {
+          "through-road": {
+            "status": "connected",
+            "length_m": 44.4
+          },
+          "turn-to-branch": {
+            "status": "unmatched",
+            "length_m": null
+          }
+        },
+        "sector_by_offset": {
+          "0": {
+            "occupancy_iou": 0.8103397859523949,
+            "road_iou": 0.3188360774567671,
+            "retained_hits": 3610,
+            "removed_sector_width_deg": 175.69379256427644,
+            "endpoints": {
+              "through-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  false,
+                  true
+                ]
+              },
+              "turn-to-branch": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  false
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.11540566015504217
+          },
+          "90": {
+            "occupancy_iou": 0.7746568969527797,
+            "road_iou": 0.4764690918341389,
+            "retained_hits": 3610,
+            "removed_sector_width_deg": 188.6197916889824,
+            "endpoints": {
+              "through-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  false,
+                  true
+                ]
+              },
+              "turn-to-branch": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  false,
+                  true
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.1510885491546573
+          },
+          "180": {
+            "occupancy_iou": 0.749595936273378,
+            "road_iou": 0.5269044364359389,
+            "retained_hits": 3610,
+            "removed_sector_width_deg": 185.0467718143697,
+            "endpoints": {
+              "through-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  false
+                ]
+              },
+              "turn-to-branch": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  false,
+                  true
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.17614950983405908
+          },
+          "270": {
+            "occupancy_iou": 0.7957333023309888,
+            "road_iou": 0.6150746622422375,
+            "retained_hits": 3610,
+            "removed_sector_width_deg": 173.23097588835964,
+            "endpoints": {
+              "through-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  false
+                ]
+              },
+              "turn-to-branch": {
+                "status": "connected",
+                "length_m": 35.6,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  false
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.1300121437764482
+          }
+        }
+      },
+      "25": {
+        "random_occupancy_iou": 0.9154660649192848,
+        "random_endpoints": {
+          "through-road": {
+            "status": "connected",
+            "length_m": 47.6
+          },
+          "turn-to-branch": {
+            "status": "unmatched",
+            "length_m": null
+          }
+        },
+        "sector_by_offset": {
+          "0": {
+            "occupancy_iou": 0.5841176470588235,
+            "road_iou": 0.2903834066624764,
+            "retained_hits": 1805,
+            "removed_sector_width_deg": 270.4574342550026,
+            "endpoints": {
+              "through-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  false,
+                  true
+                ]
+              },
+              "turn-to-branch": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  true
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.3313484178604613
+          },
+          "90": {
+            "occupancy_iou": 0.18751094251531952,
+            "road_iou": 0.13617886178861788,
+            "retained_hits": 1805,
+            "removed_sector_width_deg": 278.10121109167716,
+            "endpoints": {
+              "through-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  true
+                ]
+              },
+              "turn-to-branch": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  false,
+                  true
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.7279551224039653
+          },
+          "180": {
+            "occupancy_iou": 0.3371977282042274,
+            "road_iou": 0.3360850531582239,
+            "retained_hits": 1805,
+            "removed_sector_width_deg": 267.1258887484411,
+            "endpoints": {
+              "through-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  false
+                ]
+              },
+              "turn-to-branch": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  true
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.5782683367150574
+          },
+          "270": {
+            "occupancy_iou": 0.2844447026022305,
+            "road_iou": 0.07716111000199641,
+            "retained_hits": 1805,
+            "removed_sector_width_deg": 265.6937925642765,
+            "endpoints": {
+              "through-road": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  true
+                ]
+              },
+              "turn-to-branch": {
+                "status": "unmatched",
+                "length_m": null,
+                "endpoints_inside_removed_sector": [
+                  true,
+                  false
+                ]
+              }
+            },
+            "sector_minus_random_iou": -0.6310213623170544
+          }
+        }
+      }
+    }
+  },
+  "aggregate": {
+    "50": {
+      "window_direction_comparisons": 12,
+      "sector_iou_below_random": 12,
+      "mean_sector_minus_random_iou": -0.24765938006642219,
+      "sector_endpoint_status_counts": {
+        "connected": 2,
+        "disconnected": 0,
+        "unmatched": 18
+      },
+      "random_connected": 4,
+      "random_pair_count": 5,
+      "connected_pair_count_vs_random": {
+        "fewer": 11,
+        "same": 1,
+        "more": 0
+      },
+      "by_offset": {
+        "0": {
+          "connected": 0,
+          "disconnected": 0,
+          "unmatched": 5
+        },
+        "90": {
+          "connected": 1,
+          "disconnected": 0,
+          "unmatched": 4
+        },
+        "180": {
+          "connected": 0,
+          "disconnected": 0,
+          "unmatched": 5
+        },
+        "270": {
+          "connected": 1,
+          "disconnected": 0,
+          "unmatched": 4
+        }
+      },
+      "at_least_one_end_in_removed_sector": {
+        "false": {
+          "total": 1,
+          "unmatched": 0,
+          "connected": 1
+        },
+        "true": {
+          "total": 19,
+          "unmatched": 18,
+          "connected": 1
+        }
+      }
+    },
+    "25": {
+      "window_direction_comparisons": 12,
+      "sector_iou_below_random": 12,
+      "mean_sector_minus_random_iou": -0.5251844757149757,
+      "sector_endpoint_status_counts": {
+        "connected": 0,
+        "disconnected": 0,
+        "unmatched": 20
+      },
+      "random_connected": 3,
+      "random_pair_count": 5,
+      "connected_pair_count_vs_random": {
+        "fewer": 12,
+        "same": 0,
+        "more": 0
+      },
+      "by_offset": {
+        "0": {
+          "connected": 0,
+          "disconnected": 0,
+          "unmatched": 5
+        },
+        "90": {
+          "connected": 0,
+          "disconnected": 0,
+          "unmatched": 5
+        },
+        "180": {
+          "connected": 0,
+          "disconnected": 0,
+          "unmatched": 5
+        },
+        "270": {
+          "connected": 0,
+          "disconnected": 0,
+          "unmatched": 5
+        }
+      },
+      "at_least_one_end_in_removed_sector": {
+        "false": {
+          "total": 0,
+          "unmatched": 0,
+          "connected": 0
+        },
+        "true": {
+          "total": 20,
+          "unmatched": 20,
+          "connected": 0
+        }
+      }
+    }
+  }
+}

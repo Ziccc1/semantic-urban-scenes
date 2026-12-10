@@ -42,6 +42,9 @@
     },
   };
   const methods = demo.querySelector(".method-list");
+  const ssdModes = demo.querySelector("#ssd-modes");
+  const ssdCompletion = demo.querySelector("#ssd-completion");
+  const sceneGroup = demo.querySelector("#method-scene");
   const description = demo.querySelector("#method-description");
   const panel = demo.querySelector(".method-visual");
   const fallback = demo.querySelector("#method-preview");
@@ -63,6 +66,7 @@
   const voxelCache = new Map();
   const manifestCache = new Map();
   let method = "ssd", request = 0, active = false, live = false, fromAbove = false;
+  let ssdMode = "completion";
   let meshCamera = "street";
   let mesh, renderer, libraries, frame = 0, playing = false, playbackToken = 0;
 
@@ -158,6 +162,7 @@
   }
 
   async function renderScene() {
+    if (sceneGroup.hidden) return;
     const ticket = ++request;
     const item = chosen();
     panel.dataset.requestedState = selected[method];
@@ -215,11 +220,25 @@
     }
   }
 
+  function showMethodPanel() {
+    const hasCompletion = method === "ssd" && ssdCompletion.dataset.ready === "true";
+    const showCompletion = hasCompletion && ssdMode === "completion";
+    ssdModes.hidden = !hasCompletion;
+    setPressed(ssdModes, "mode", ssdMode);
+    ssdCompletion.hidden = !showCompletion;
+    sceneGroup.hidden = showCompletion;
+    if (showCompletion) {
+      ++request;
+      panel.removeAttribute("aria-busy");
+    }
+  }
+
   function selectMethod(id) {
     method = id;
     stop();
     panel.dataset.method = id;
     setPressed(methods, "method", id);
+    showMethodPanel();
     toolbar.hidden = !configurations[id];
     description.hidden = false;
     description.textContent = configurations[id].description;
@@ -267,6 +286,14 @@
     if (!button || button.dataset.method === method) return;
     active = true;
     selectMethod(button.dataset.method);
+  });
+  ssdModes.addEventListener("click", (event) => {
+    const button = event.target.closest("[data-mode]");
+    if (!button || button.dataset.mode === ssdMode) return;
+    stop();
+    ssdMode = button.dataset.mode;
+    showMethodPanel();
+    renderScene();
   });
   options.addEventListener("click", (event) => {
     const button = event.target.closest("[data-state]");

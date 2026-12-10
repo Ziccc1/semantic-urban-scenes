@@ -1,0 +1,66 @@
+{
+  "Town07_Heavy-000419": {
+    "main-straight": [
+      [
+        10,
+        55
+      ],
+      [
+        114,
+        55
+      ],
+      null,
+      "connected"
+    ],
+    "left-branch-to-main": [
+      [
+        26,
+        95
+      ],
+      [
+        79,
+        55
+      ],
+      null,
+      "connected"
+    ]
+  },
+  "Town07_Light-001248": {
+    "main-straight": [
+      [
+        12,
+        57
+      ],
+      [
+        101,
+        57
+      ],
+      null,
+      "connected"
+    ],
+    "upper-branch-to-main": [
+      [
+        45,
+        26
+      ],
+      [
+        88,
+        55
+      ],
+      null,
+      "connected"
+    ],
+    "lower-branch-to-main": [
+      [
+        116,
+        106
+      ],
+      [
+        78,
+        55
+      ],
+      null,
+      "connected"
+    ]
+  }
+}

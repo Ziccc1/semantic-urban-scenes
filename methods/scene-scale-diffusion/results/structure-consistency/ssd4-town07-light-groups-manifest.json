@@ -1,0 +1,117 @@
+{
+  "scope": "Town07 Light only: two spatial groups, six correlated positions within each.",
+  "model_seed": 42,
+  "thinning_seed": 0,
+  "between_groups_minimum_gap_m": 98.271,
+  "selection": "Nearest anchor group, then maximize distance from previous same-group positions.",
+  "windows": [
+    {
+      "sequence": "Town07_Light",
+      "frame": "000397",
+      "split": "val",
+      "spatial_group": "000397",
+      "reuse_reference": true,
+      "distance_from_group_anchor_m": 0.0,
+      "minimum_prior_footprint_gap_m": 11.45
+    },
+    {
+      "sequence": "Town07_Light",
+      "frame": "000881",
+      "split": "val",
+      "spatial_group": "000397",
+      "reuse_reference": false,
+      "distance_from_group_anchor_m": 14.135,
+      "minimum_prior_footprint_gap_m": 5.333
+    },
+    {
+      "sequence": "Town07_Light",
+      "frame": "000926",
+      "split": "val",
+      "spatial_group": "000397",
+      "reuse_reference": false,
+      "distance_from_group_anchor_m": 7.959,
+      "minimum_prior_footprint_gap_m": 5.537
+    },
+    {
+      "sequence": "Town07_Light",
+      "frame": "000382",
+      "split": "val",
+      "spatial_group": "000397",
+      "reuse_reference": false,
+      "distance_from_group_anchor_m": 7.986,
+      "minimum_prior_footprint_gap_m": 5.342
+    },
+    {
+      "sequence": "Town07_Light",
+      "frame": "000919",
+      "split": "val",
+      "spatial_group": "000397",
+      "reuse_reference": false,
+      "distance_from_group_anchor_m": 3.986,
+      "minimum_prior_footprint_gap_m": 9.186
+    },
+    {
+      "sequence": "Town07_Light",
+      "frame": "000905",
+      "split": "val",
+      "spatial_group": "000397",
+      "reuse_reference": false,
+      "distance_from_group_anchor_m": 3.878,
+      "minimum_prior_footprint_gap_m": 6.444
+    },
+    {
+      "sequence": "Town07_Light",
+      "frame": "001424",
+      "split": "val",
+      "spatial_group": "001424",
+      "reuse_reference": true,
+      "distance_from_group_anchor_m": 0.0,
+      "minimum_prior_footprint_gap_m": 11.855
+    },
+    {
+      "sequence": "Town07_Light",
+      "frame": "001525",
+      "split": "val",
+      "spatial_group": "001424",
+      "reuse_reference": false,
+      "distance_from_group_anchor_m": 42.034,
+      "minimum_prior_footprint_gap_m": 5.202
+    },
+    {
+      "sequence": "Town07_Light",
+      "frame": "001471",
+      "split": "val",
+      "spatial_group": "001424",
+      "reuse_reference": false,
+      "distance_from_group_anchor_m": 24.055,
+      "minimum_prior_footprint_gap_m": 24.986
+    },
+    {
+      "sequence": "Town07_Light",
+      "frame": "001501",
+      "split": "val",
+      "spatial_group": "001424",
+      "reuse_reference": false,
+      "distance_from_group_anchor_m": 36.521,
+      "minimum_prior_footprint_gap_m": 17.437
+    },
+    {
+      "sequence": "Town07_Light",
+      "frame": "001445",
+      "split": "val",
+      "spatial_group": "001424",
+      "reuse_reference": false,
+      "distance_from_group_anchor_m": 11.81,
+      "minimum_prior_footprint_gap_m": 23.66
+    },
+    {
+      "sequence": "Town07_Light",
+      "frame": "001487",
+      "split": "val",
+      "spatial_group": "001424",
+      "reuse_reference": false,
+      "distance_from_group_anchor_m": 31.147,
+      "minimum_prior_footprint_gap_m": 20.543
+    }
+  ]
+}
