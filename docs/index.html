@@ -60,6 +60,49 @@
           <button type="button" data-method="semcity" aria-pressed="false">SemCity</button>
           <button type="button" data-method="pritti" aria-pressed="false">PrITTI</button>
         </div>
+        <link rel="stylesheet" href="project-site/pdd/showcase.css">
+        <section id="pdd-showcase" aria-label="PDD 三维成果" hidden>
+          <div class="pdd-showcase-stage" id="pdd-stage">
+            <figure class="pdd-scene" id="pdd-scene-a">
+              <canvas class="pdd-gl" tabindex="0" aria-label="PDD 三维场景。拖动旋转，右键或 Shift 拖动平移。"></canvas>
+              <canvas class="pdd-overlay" aria-hidden="true"></canvas>
+              <figcaption></figcaption>
+            </figure>
+            <figure class="pdd-scene" id="pdd-scene-b" hidden>
+              <canvas class="pdd-gl" tabindex="0" aria-label="PDD 同步对照场景"></canvas>
+              <canvas class="pdd-overlay" aria-hidden="true"></canvas>
+              <figcaption></figcaption>
+            </figure>
+            <p id="pdd-vertical-badge" hidden></p>
+            <p class="pdd-load" role="status" aria-live="polite" hidden></p>
+          </div>
+          <div class="pdd-showcase-toolbar">
+            <div class="pdd-scene-controls" id="pdd-scene-controls"></div>
+            <div class="pdd-camera-tools" aria-label="三维视角">
+              <button type="button" id="pdd-orbit-view" aria-pressed="true">斜视</button>
+              <button type="button" id="pdd-top-view" aria-pressed="false">俯视</button>
+              <button type="button" id="pdd-street-view" aria-pressed="false" hidden>街面 A</button>
+              <button type="button" id="pdd-street-back" aria-pressed="false" hidden>街面 B</button>
+              <button type="button" id="pdd-reset-view">复位</button>
+              <button type="button" id="pdd-orbit" aria-pressed="false">自动旋转</button>
+              <button type="button" id="pdd-fullscreen" aria-pressed="false">全屏</button>
+            </div>
+          </div>
+          <p class="pdd-summary" id="pdd-showcase-summary"></p>
+          <nav class="pdd-showcase-tabs" aria-label="PDD 成果">
+            <button type="button" data-showcase="scales" aria-pressed="true">三尺度生成</button>
+            <button type="button" data-showcase="condition" aria-pressed="false">真实条件细化</button>
+            <button type="button" data-showcase="fusion" aria-pressed="false">融合优化</button>
+            <button type="button" data-showcase="layouts" aria-pressed="false">拼块布局对照</button>
+          </nav>
+          <div id="pdd-showcase-options"></div>
+          <p class="pdd-advanced"><a href="index.html?method=pdd&amp;city=4x4#methods">4 × 4 首页预览</a> · <a href="pdd-infinite.html">连续场景浏览</a> · <a href="pdd-workbench.html">进入高级分析工作台</a></p>
+        </section>
+        <section id="pdd-city-home" aria-label="PDD 连续城市首页预览" hidden>
+          <iframe title="4 × 4 连续城市交互预览" allow="fullscreen"></iframe>
+          <p class="pdd-advanced"><a href="index.html?method=pdd#methods">切回单窗首页</a> · <a href="pdd-infinite.html?layout=4x4">打开完整三尺度浏览</a></p>
+        </section>
+        <script type="module" src="project-site/pdd/showcase.js"></script>
         <article class="method-result" id="method-result">
           <div class="switcher completion-modes" id="ssd-modes" role="group" aria-label="Scene-Scale Diffusion 功能" hidden>
             <button type="button" data-mode="completion" aria-pressed="true">LiDAR 条件补全</button>

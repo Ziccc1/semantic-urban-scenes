@@ -1,0 +1,60 @@
+.infinite-main { padding-block:2rem; }
+.infinite-main h1 { font-size:clamp(1.5rem,4vw,2.4rem); margin-bottom:.65rem; }
+.infinite-heading { display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:.2rem 1.25rem; }
+.infinite-heading label { font-size:.88rem; }
+.infinite-main select { padding:.26rem .4rem; border:1px solid var(--rule); border-radius:4px; background:var(--white); color:var(--ink); font:inherit; }
+.infinite-heading select { margin-inline-start:.4rem; }
+.infinite-main .pdd-scene { height:clamp(25rem,56vw,43rem); }
+.infinite-main .pdd-scene figcaption { inset:3.3rem auto auto .72rem; pointer-events:none; }
+.infinite-main .pdd-gl { position:absolute; }
+#infinite-stage[data-mode="free"] .pdd-gl,#infinite-stage[data-mode="route"] .pdd-gl { cursor:crosshair; }
+.infinite-main .pdd-showcase-stage:fullscreen .pdd-scene { height:100%; }
+.infinite-main [hidden] { display:none !important; }
+.infinite-modes,.infinite-map,.infinite-stage-bottom,.infinite-exit { position:absolute; z-index:2; }
+.infinite-modes { display:flex; gap:.3rem; inset:.65rem auto auto .72rem; }
+.infinite-main :is(.infinite-modes,.infinite-mode-tools,.infinite-exit) button,
+.infinite-main button.infinite-exit { padding:.32rem .49rem; font-size:.82rem; }
+.infinite-map { inset:.65rem .72rem auto auto; width:clamp(8.4rem,21vw,14rem); background:var(--white); border:1px solid var(--rule); border-radius:6px; padding:.35rem; }
+.infinite-map:not([open]) { width:auto; }
+.infinite-main summary { cursor:pointer; font-size:.84rem; font-weight:650; padding:.16rem .2rem; }
+.infinite-map canvas { width:100%; height:auto; display:block; margin-top:.3rem; border:1px solid var(--rule); cursor:crosshair; }
+.infinite-map p { margin:.28rem 0 0; font-size:.72rem; color:var(--muted); }
+.infinite-stage-bottom { inset:auto .72rem .72rem .72rem; pointer-events:none; }
+.infinite-mode-tools { width:fit-content; max-width:100%; display:flex; flex-wrap:wrap; align-items:center; gap:.32rem .44rem; padding:.45rem; background:var(--white); border-radius:6px; border:1px solid var(--rule); pointer-events:auto; }
+.infinite-mode-tools label { display:inline-flex; align-items:center; gap:.28rem; font-size:.8rem; }
+.infinite-progress input { width:clamp(5rem,12vw,11rem); accent-color:#175d98; }
+.infinite-progress output { min-width:4rem; font-variant-numeric:tabular-nums; }
+#infinite-status { width:fit-content; max-width:100%; padding:.28rem .45rem; background:var(--white); color:var(--ink); border:1px solid var(--rule); border-radius:4px; margin:.35rem 0 0; font-size:.83rem; }
+#infinite-status:empty { display:none; }
+.infinite-exit { display:none; inset:auto .72rem 4.3rem auto; }
+:fullscreen .infinite-exit { display:block; }
+.infinite-main .scene-note { margin:.55rem 0; color:var(--muted); font-size:.86rem; }
+.infinite-main :focus-visible { outline:2px solid #145a91; outline-offset:2px; }
+.infinite-main .pdd-gl:focus-visible { outline-offset:-3px; }
+.infinite-controls { display:flex; flex-wrap:wrap; gap:.45rem .8rem; padding:.25rem 0; font-size:.85rem; }
+.infinite-diagnostics { margin-block:.4rem; }
+.infinite-embedded .topbar,.infinite-embedded .infinite-heading h1 { display:none; }
+.infinite-embedded .infinite-main { width:100%; max-width:none; padding:0; }
+.infinite-embedded .infinite-heading { justify-content:flex-end; padding:0 0 .4rem; }
+.infinite-embedded .infinite-main .pdd-scene { height:clamp(24rem,49vw,35rem); }
+.infinite-embedded .infinite-main .pdd-showcase-stage:fullscreen .pdd-scene { height:100%; }
+@media(max-width:560px){
+  .infinite-main .pdd-scene { height:clamp(25rem,120vw,32rem); }
+  .infinite-main .pdd-scene figcaption { inset:3rem auto auto .5rem; font-size:.72rem; }
+  .infinite-modes { inset:.5rem auto auto .5rem; gap:.2rem; }
+  .infinite-map { inset:5.1rem .5rem auto auto; }
+  .infinite-stage-bottom { inset:auto .5rem .5rem .5rem; }
+  .infinite-mode-tools { gap:.23rem; }
+}
+.infinite-main :is(.infinite-modes button,.infinite-mode-tools button,button.infinite-exit) {
+  background:var(--white); border:1px solid var(--rule); border-radius:4px; color:var(--ink);
+  font-family:inherit; font-weight:650; line-height:1.35; cursor:pointer;
+}
+.infinite-main :is(.infinite-modes button,.infinite-mode-tools button,button.infinite-exit):hover:not(:disabled) {
+  border-color:#59738e; background:#eef4f8;
+}
+.infinite-main :is(.infinite-modes button,.infinite-mode-tools button)[aria-pressed="true"] {
+  background:#172c3e; color:#fff; border-color:#172c3e;
+}
+.infinite-main .infinite-mode-tools button:disabled { opacity:.53; cursor:default; }
+.infinite-map canvas { background:#f5f7f9; }
