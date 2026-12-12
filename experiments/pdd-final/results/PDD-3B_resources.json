@@ -1,0 +1,588 @@
+{
+  "windows": {
+    "Town07_Light-001424": {
+      "S2_seconds": 16.91,
+      "S3_seconds": 102.88,
+      "runner_wall_seconds": 129.49887379999927,
+      "fusion_replay_wall_seconds": 5.234617600002821,
+      "evaluation_and_export_seconds": 7.662834800001292,
+      "metric_evaluation_seconds": 7.007955500001117,
+      "native_export_seconds": 0.6949038000020664,
+      "offline_wall_seconds": 13.853049699999247,
+      "S2_peak_allocated_MiB": 782.91,
+      "S3_peak_allocated_MiB": 878.23,
+      "window_bytes": 23502631,
+      "fusion_timings": {
+        "F00": {
+          "base": {
+            "median_ms": 2.4161,
+            "repeats_ms": [
+              2.4596,
+              2.3178,
+              2.4161
+            ]
+          },
+          "repair": null,
+          "repair_ms": 0.0,
+          "total_ms": 2.4161
+        },
+        "F10": {
+          "base": {
+            "median_ms": 122.0341,
+            "repeats_ms": [
+              120.3189,
+              122.0341,
+              123.8586
+            ]
+          },
+          "repair": null,
+          "repair_ms": 0.0,
+          "total_ms": 122.0341
+        },
+        "F01": {
+          "base": {
+            "median_ms": 2.4161,
+            "repeats_ms": [
+              2.4596,
+              2.3178,
+              2.4161
+            ]
+          },
+          "repair": {
+            "median_ms": 228.1207,
+            "repeats_ms": [
+              227.1994,
+              228.1207,
+              404.2171
+            ]
+          },
+          "repair_ms": 228.1207,
+          "total_ms": 230.5368
+        },
+        "F11": {
+          "base": {
+            "median_ms": 122.0341,
+            "repeats_ms": [
+              120.3189,
+              122.0341,
+              123.8586
+            ]
+          },
+          "repair": {
+            "median_ms": 568.1314,
+            "repeats_ms": [
+              614.0336,
+              547.2303,
+              568.1314
+            ]
+          },
+          "repair_ms": 568.1314,
+          "total_ms": 690.1655
+        },
+        "V3-reference": {
+          "base": {
+            "median_ms": 2.4161,
+            "repeats_ms": [
+              2.4596,
+              2.3178,
+              2.4161
+            ]
+          },
+          "repair": {
+            "median_ms": 258.2991,
+            "repeats_ms": [
+              248.7544,
+              261.9062,
+              258.2991
+            ]
+          },
+          "repair_ms": 258.2991,
+          "total_ms": 260.7152
+        }
+      },
+      "status": "completed",
+      "native_and_aux_MiB": 22.41385555267334,
+      "S2_S3_seconds": 119.78999999999999,
+      "peak_torch_allocated_MiB": 878.23
+    },
+    "Town10_Light-000609": {
+      "S2_seconds": 17.52,
+      "S3_seconds": 104.05,
+      "runner_wall_seconds": 133.5846402999996,
+      "fusion_replay_wall_seconds": 20.43154009999853,
+      "evaluation_and_export_seconds": 7.503469300001598,
+      "metric_evaluation_seconds": 6.7488557000033325,
+      "native_export_seconds": 0.9366440000012517,
+      "offline_wall_seconds": 29.393050899998343,
+      "S2_peak_allocated_MiB": 782.91,
+      "S3_peak_allocated_MiB": 878.23,
+      "window_bytes": 26291672,
+      "fusion_timings": {
+        "F00": {
+          "base": {
+            "median_ms": 4.2483,
+            "repeats_ms": [
+              4.4066,
+              4.2483,
+              4.2122
+            ]
+          },
+          "repair": null,
+          "repair_ms": 0.0,
+          "total_ms": 4.2483
+        },
+        "F10": {
+          "base": {
+            "median_ms": 232.2769,
+            "repeats_ms": [
+              199.5255,
+              232.2769,
+              279.077
+            ]
+          },
+          "repair": null,
+          "repair_ms": 0.0,
+          "total_ms": 232.2769
+        },
+        "F01": {
+          "base": {
+            "median_ms": 4.2483,
+            "repeats_ms": [
+              4.4066,
+              4.2483,
+              4.2122
+            ]
+          },
+          "repair": {
+            "median_ms": 1603.868,
+            "repeats_ms": [
+              2254.4976,
+              1603.868,
+              849.1804
+            ]
+          },
+          "repair_ms": 1603.868,
+          "total_ms": 1608.1163
+        },
+        "F11": {
+          "base": {
+            "median_ms": 232.2769,
+            "repeats_ms": [
+              199.5255,
+              232.2769,
+              279.077
+            ]
+          },
+          "repair": {
+            "median_ms": 1055.3497,
+            "repeats_ms": [
+              884.1271,
+              1055.3497,
+              1819.9006
+            ]
+          },
+          "repair_ms": 1055.3497,
+          "total_ms": 1287.6266
+        },
+        "V3-reference": {
+          "base": {
+            "median_ms": 4.2483,
+            "repeats_ms": [
+              4.4066,
+              4.2483,
+              4.2122
+            ]
+          },
+          "repair": {
+            "median_ms": 1976.2246,
+            "repeats_ms": [
+              1877.975,
+              1976.2246,
+              1999.8417
+            ]
+          },
+          "repair_ms": 1976.2246,
+          "total_ms": 1980.4729
+        }
+      },
+      "status": "completed",
+      "native_and_aux_MiB": 25.073692321777344,
+      "S2_S3_seconds": 121.57,
+      "peak_torch_allocated_MiB": 878.23
+    },
+    "Town10_Light-000370": {
+      "S2_seconds": 18.12,
+      "S3_seconds": 104.88,
+      "runner_wall_seconds": 137.82379850000143,
+      "fusion_replay_wall_seconds": 8.18117749999874,
+      "evaluation_and_export_seconds": 7.832591899998079,
+      "metric_evaluation_seconds": 7.0674450999977125,
+      "native_export_seconds": 1.1137196000017866,
+      "offline_wall_seconds": 17.773164299997006,
+      "S2_peak_allocated_MiB": 782.91,
+      "S3_peak_allocated_MiB": 878.23,
+      "window_bytes": 27965964,
+      "fusion_timings": {
+        "F00": {
+          "base": {
+            "median_ms": 4.4817,
+            "repeats_ms": [
+              4.4817,
+              4.5245,
+              4.0364
+            ]
+          },
+          "repair": null,
+          "repair_ms": 0.0,
+          "total_ms": 4.4817
+        },
+        "F10": {
+          "base": {
+            "median_ms": 244.773,
+            "repeats_ms": [
+              225.2019,
+              258.0479,
+              244.773
+            ]
+          },
+          "repair": null,
+          "repair_ms": 0.0,
+          "total_ms": 244.773
+        },
+        "F01": {
+          "base": {
+            "median_ms": 4.4817,
+            "repeats_ms": [
+              4.4817,
+              4.5245,
+              4.0364
+            ]
+          },
+          "repair": {
+            "median_ms": 589.5829,
+            "repeats_ms": [
+              574.7197,
+              589.5829,
+              713.9363
+            ]
+          },
+          "repair_ms": 589.5829,
+          "total_ms": 594.0646
+        },
+        "F11": {
+          "base": {
+            "median_ms": 244.773,
+            "repeats_ms": [
+              225.2019,
+              258.0479,
+              244.773
+            ]
+          },
+          "repair": {
+            "median_ms": 615.6596,
+            "repeats_ms": [
+              617.3476,
+              603.8689,
+              615.6596
+            ]
+          },
+          "repair_ms": 615.6596,
+          "total_ms": 860.4326
+        },
+        "V3-reference": {
+          "base": {
+            "median_ms": 4.4817,
+            "repeats_ms": [
+              4.4817,
+              4.5245,
+              4.0364
+            ]
+          },
+          "repair": {
+            "median_ms": 613.2627,
+            "repeats_ms": [
+              613.2627,
+              639.7789,
+              596.0359
+            ]
+          },
+          "repair_ms": 613.2627,
+          "total_ms": 617.7444
+        }
+      },
+      "status": "completed",
+      "native_and_aux_MiB": 26.670421600341797,
+      "S2_S3_seconds": 123.0,
+      "peak_torch_allocated_MiB": 878.23
+    },
+    "Town10_Light-000204": {
+      "S2_seconds": 11.25,
+      "S3_seconds": 99.12,
+      "runner_wall_seconds": 120.50995330000296,
+      "fusion_replay_wall_seconds": 4.568348799999512,
+      "evaluation_and_export_seconds": 4.395176399997581,
+      "metric_evaluation_seconds": 3.967834799997945,
+      "native_export_seconds": 0.5135332999998354,
+      "offline_wall_seconds": 9.802403300000151,
+      "S2_peak_allocated_MiB": 782.91,
+      "S3_peak_allocated_MiB": 878.23,
+      "window_bytes": 29339249,
+      "fusion_timings": {
+        "F00": {
+          "base": {
+            "median_ms": 2.4271,
+            "repeats_ms": [
+              2.5928,
+              2.4102,
+              2.4271
+            ]
+          },
+          "repair": null,
+          "repair_ms": 0.0,
+          "total_ms": 2.4271
+        },
+        "F10": {
+          "base": {
+            "median_ms": 117.732,
+            "repeats_ms": [
+              117.732,
+              117.7466,
+              113.4547
+            ]
+          },
+          "repair": null,
+          "repair_ms": 0.0,
+          "total_ms": 117.732
+        },
+        "F01": {
+          "base": {
+            "median_ms": 2.4271,
+            "repeats_ms": [
+              2.5928,
+              2.4102,
+              2.4271
+            ]
+          },
+          "repair": {
+            "median_ms": 360.7722,
+            "repeats_ms": [
+              361.0571,
+              353.7873,
+              360.7722
+            ]
+          },
+          "repair_ms": 360.7722,
+          "total_ms": 363.1993
+        },
+        "F11": {
+          "base": {
+            "median_ms": 117.732,
+            "repeats_ms": [
+              117.732,
+              117.7466,
+              113.4547
+            ]
+          },
+          "repair": {
+            "median_ms": 315.0466,
+            "repeats_ms": [
+              318.9575,
+              314.2272,
+              315.0466
+            ]
+          },
+          "repair_ms": 315.0466,
+          "total_ms": 432.7786
+        },
+        "V3-reference": {
+          "base": {
+            "median_ms": 2.4271,
+            "repeats_ms": [
+              2.5928,
+              2.4102,
+              2.4271
+            ]
+          },
+          "repair": {
+            "median_ms": 364.4671,
+            "repeats_ms": [
+              364.4671,
+              364.5656,
+              360.1384
+            ]
+          },
+          "repair_ms": 364.4671,
+          "total_ms": 366.8942
+        }
+      },
+      "status": "completed",
+      "native_and_aux_MiB": 27.980088233947754,
+      "S2_S3_seconds": 110.37,
+      "peak_torch_allocated_MiB": 878.23
+    },
+    "Town10_Medium-000000": {
+      "S2_seconds": 11.06,
+      "S3_seconds": 100.01,
+      "runner_wall_seconds": 121.83604009999908,
+      "fusion_replay_wall_seconds": 2.7656548999984807,
+      "evaluation_and_export_seconds": 4.455360800002381,
+      "metric_evaluation_seconds": 4.037360500002251,
+      "native_export_seconds": 0.45256850000077975,
+      "offline_wall_seconds": 7.978852899999765,
+      "S2_peak_allocated_MiB": 782.91,
+      "S3_peak_allocated_MiB": 878.23,
+      "window_bytes": 28209888,
+      "fusion_timings": {
+        "F00": {
+          "base": {
+            "median_ms": 2.5604,
+            "repeats_ms": [
+              2.6491,
+              2.4048,
+              2.5604
+            ]
+          },
+          "repair": null,
+          "repair_ms": 0.0,
+          "total_ms": 2.5604
+        },
+        "F10": {
+          "base": {
+            "median_ms": 120.8951,
+            "repeats_ms": [
+              116.3606,
+              120.8951,
+              134.8372
+            ]
+          },
+          "repair": null,
+          "repair_ms": 0.0,
+          "total_ms": 120.8951
+        },
+        "F01": {
+          "base": {
+            "median_ms": 2.5604,
+            "repeats_ms": [
+              2.6491,
+              2.4048,
+              2.5604
+            ]
+          },
+          "repair": {
+            "median_ms": 201.9616,
+            "repeats_ms": [
+              198.4098,
+              205.1572,
+              201.9616
+            ]
+          },
+          "repair_ms": 201.9616,
+          "total_ms": 204.522
+        },
+        "F11": {
+          "base": {
+            "median_ms": 120.8951,
+            "repeats_ms": [
+              116.3606,
+              120.8951,
+              134.8372
+            ]
+          },
+          "repair": {
+            "median_ms": 165.4491,
+            "repeats_ms": [
+              168.633,
+              164.6385,
+              165.4491
+            ]
+          },
+          "repair_ms": 165.4491,
+          "total_ms": 286.3442
+        },
+        "V3-reference": {
+          "base": {
+            "median_ms": 2.5604,
+            "repeats_ms": [
+              2.6491,
+              2.4048,
+              2.5604
+            ]
+          },
+          "repair": {
+            "median_ms": 204.3933,
+            "repeats_ms": [
+              204.3933,
+              202.9402,
+              204.8694
+            ]
+          },
+          "repair_ms": 204.3933,
+          "total_ms": 206.9537
+        }
+      },
+      "status": "completed",
+      "native_and_aux_MiB": 26.903045654296875,
+      "S2_S3_seconds": 111.07000000000001,
+      "peak_torch_allocated_MiB": 878.23
+    }
+  },
+  "serial_observed": {
+    "S2_seconds": {
+      "min": 11.06,
+      "mean": 14.972,
+      "max": 18.12,
+      "sum": 74.86,
+      "n": 5
+    },
+    "S3_seconds": {
+      "min": 99.12,
+      "mean": 102.188,
+      "max": 104.88,
+      "sum": 510.94,
+      "n": 5
+    },
+    "S2_S3_seconds": {
+      "min": 110.37,
+      "mean": 117.16,
+      "max": 123.0,
+      "sum": 585.8,
+      "n": 5
+    },
+    "runner_wall_seconds": {
+      "min": 120.50995330000296,
+      "mean": 128.65066120000046,
+      "max": 137.82379850000143,
+      "sum": 643.2533060000023,
+      "n": 5
+    },
+    "offline_wall_seconds": {
+      "min": 7.978852899999765,
+      "mean": 15.760104219998903,
+      "max": 29.393050899998343,
+      "sum": 78.80052109999451,
+      "n": 5
+    },
+    "metric_evaluation_seconds": {
+      "min": 3.967834799997945,
+      "mean": 5.765890320000471,
+      "max": 7.0674450999977125,
+      "sum": 28.829451600002358,
+      "n": 5
+    },
+    "peak_torch_allocated_MiB": {
+      "min": 878.23,
+      "mean": 878.23,
+      "max": 878.23,
+      "sum": null,
+      "n": 5
+    },
+    "native_and_aux_MiB": {
+      "min": 22.41385555267334,
+      "mean": 25.808220672607423,
+      "max": 27.980088233947754,
+      "sum": 129.0411033630371,
+      "n": 5
+    }
+  },
+  "includes_e2_exports": false
+}

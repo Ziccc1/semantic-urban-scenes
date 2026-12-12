@@ -1,0 +1,100 @@
+{
+  "seed": 20261015,
+  "infinity_size": [
+    3,
+    2
+  ],
+  "python": "PDD_PYTHON",
+  "weights": {
+    "s1": {
+      "path": "archive/carlasc-and-checkpoints/infere_s_1-20261015T151826Z-1-001/infere_s_1/infere_s_1.tar",
+      "bytes": 687373220,
+      "sha256": "818931725ac8b1b497c5e0fca57ca56293629e4902eaff9d6df2b9d3238d4a61"
+    },
+    "s2": {
+      "path": "archive/checkpoints/infere_s_1_to_s_2/infere_s_1_to_s_2.tar",
+      "bytes": 687373156,
+      "sha256": "530a41ec772d00e2882c3046155c60df3ed4eab5e8f98b2901e5ea1e9c08e3ec"
+    },
+    "s3": {
+      "path": "archive/checkpoints/infere_s_2_to_s_3/infere_s_2_to_s_3.tar",
+      "bytes": 687324111,
+      "sha256": "ffa9ca5f156774785663675eef82f9aaeb6a24cdb332b7bf7bd19850a459e214"
+    }
+  },
+  "official_sha256": {
+    "README.md": "2a3f93de3bf7d041616004031691d58609060866f74d5df812b2902952da02ea",
+    "launch.py": "6c76697399bc23b9356724e087d50760ac3deef5adce1d585bc37134344a8188",
+    "train.py": "c9f2094d6575a875b5e81b5bcd7dd754cf2f344a56a13bb797d6a49d9256a2a1",
+    "datasets/data.py": "df44abb12d8b4884ccc7842076eff375c5eb0cb1230db8bb2b164d85b8cc1229",
+    "datasets/carla_dataset.py": "2f8f600f7b1a9ea9547d7820aa8910d91dd6fa76c767c417c89179a83ce62894",
+    "utils/cuda.py": "ebfbc399404b8320cafb4b52f4403b34ebb2111ddd1ee3ae33fe66fc763c4d5d",
+    "utils/args_process.py": "2247eb1e5204dccf27b05b8ed66ceff9c220703cbdc8eada08cbf28ada9533c7",
+    "utils/generation_mask.py": "97413a307d7d2741c736cd931ba6ae48666d872042d3e5859ea56bf0e931a22d",
+    "utils/spilt_scenes.py": "e030eb84827eb88ad9efefbc9362fd763becbf5f8ea9cbe5315ab981adb18701",
+    "utils/scene_fusion.py": "a7cd7fed5b5377ede35279a21306d4b34c7dbf66c643c2baca05345c365fda79",
+    "utils/tables.py": "621b2e109652dadd3f54bffe96d93f59dfd58f15f6a2d0da704d4b3179f22190",
+    "models/conditional_diffusion/con_diffusion.py": "f0cea61c9d5b58ec82d3d7bda1ec17be6c6a262b8e5eeacaaf0643ad168e0231",
+    "Tools/visualize/visualizer.py": "c25dcc56b84189563e42c52e624909f6165fbea1b7b69bfc942fcf92975c0640",
+    "configs/infinite_s_1.yaml": "e4cee6bc1aea2d612c1728b125c59af3a5e9d332c8f5bc90e1650ec012fa0da4",
+    "configs/infer_s_1_to_s_2.yaml": "c52e944a5d2142fe18d95c7d2c321329842ecb3f9894908ad52151cd7757160a",
+    "configs/infinite_s_2_to_s_3.yaml": "5101973179f69f27e6ee31edd5d13d71d78507a6c82d1062c6c7e30adc547b91"
+  },
+  "auxiliary_loader_inputs": {
+    "s1": {
+      "split": "CarlaSC_quantized_32_32_4/Cartesian/Train",
+      "source": "archive/PDD/data/CarlaSC_quantized_32_32_4/Cartesian/Train/Town01_Heavy/cartesian/evaluation_fine/quantized/000000.npy",
+      "relative": "Town01_Heavy\\cartesian\\evaluation_fine\\quantized\\000000.npy",
+      "sha256": "8f69bec7aeeb8de05cb15e3c4be73a2510dc0e64470c4fa93c1b698458a71ddd",
+      "shape": [
+        32,
+        32,
+        4
+      ],
+      "staged_split": "archive/PDD/PDD-4/run-20261015-3x2/loader_support/CarlaSC_quantized_32_32_4/Cartesian/Train",
+      "role": "Local loader shape and frame-index support; never a model condition or evaluation reference."
+    },
+    "s2": {
+      "split": "CarlaSC_quantized_64_64_8/Cartesian/Train",
+      "source": "archive/PDD/data/CarlaSC_quantized_64_64_8/Cartesian/Train/Town01_Heavy/cartesian/evaluation_fine/quantized/000000.npy",
+      "relative": "Town01_Heavy\\cartesian\\evaluation_fine\\quantized\\000000.npy",
+      "sha256": "f8853b107b23f75b84e2cfb937aefefaa99a87e643bcf0a62e0eeb639ecfa6e8",
+      "shape": [
+        64,
+        64,
+        8
+      ],
+      "staged_split": "archive/PDD/PDD-4/run-20261015-3x2/loader_support/CarlaSC_quantized_64_64_8/Cartesian/Train",
+      "role": "Local loader shape and frame-index support; never a model condition or evaluation reference."
+    },
+    "s3": {
+      "split": "CarlaSC_quantized_256_256_16/Cartesian/Train",
+      "source": "archive/PDD/data/CarlaSC_quantized_256_256_16/Cartesian/Train/Town01_Heavy/cartesian/evaluation_fine/quantized/000000.npy",
+      "relative": "Town01_Heavy\\cartesian\\evaluation_fine\\quantized\\000000.npy",
+      "sha256": "9f127c24ace8da7ce71cef3cc97f3d4e33804ec339416c084a652042bf0daedb",
+      "shape": [
+        256,
+        256,
+        16
+      ],
+      "staged_split": "archive/PDD/PDD-4/run-20261015-3x2/loader_support/CarlaSC_quantized_256_256_16/Cartesian/Train",
+      "role": "Local loader shape and frame-index support; never a model condition or evaluation reference."
+    }
+  },
+  "config_overrides": {
+    "generation_num": [
+      1,
+      6,
+      6
+    ],
+    "mask_ratio": 0.0625,
+    "infinite_ratio": 0.1875,
+    "diffusion_steps": 100,
+    "num_workers": 0
+  },
+  "expected_sample_calls": {
+    "s1": 6,
+    "s2": 6,
+    "s3": 24
+  }
+}

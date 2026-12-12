@@ -1,0 +1,123 @@
+{
+  "status": "verified",
+  "browser": "158.0.4370.61",
+  "gpu_job": "6afa659ddec14d29b5f32fbbd58c111b",
+  "notes": {
+    "offline_while_running": {
+      "from": "Town10_Light-000204/F11",
+      "to": "Town10_Light-000204/S1",
+      "during": "running"
+    },
+    "new_readback_S1": "6afa659ddec14d29b5f32fbbd58c111b/S1",
+    "new_readback_S2": "6afa659ddec14d29b5f32fbbd58c111b/S2",
+    "new_readback_S3": "6afa659ddec14d29b5f32fbbd58c111b/S3",
+    "paired_camera": {
+      "F11": "c9a11b779b86455e8414cc5b7e6b4eaf",
+      "F00": "d38437cfe9f14d7198a04dbec993fab3",
+      "camera": {
+        "target": [
+          0,
+          0,
+          -0.5
+        ],
+        "azimuth": -0.94,
+        "elevation": 0.34,
+        "top": true,
+        "street": false,
+        "distance": 65.82895651506284,
+        "zoom": 1
+      }
+    },
+    "rejected_input": "无效的 NumPy v1 .npy 文件。",
+    "cancelled_without_sampling": {
+      "id": "77eb9d74f6944773b1e92d7ae0aae210",
+      "status": "cancelled"
+    },
+    "task_service_ssd": true,
+    "task_service_semcity": true,
+    "task_service_pritti": true,
+    "offline_ssd": true,
+    "offline_semcity": true,
+    "offline_pritti": true
+  },
+  "cases": {
+    "F00": {
+      "job": "d38437cfe9f14d7198a04dbec993fab3",
+      "parent": "6afa659ddec14d29b5f32fbbd58c111b",
+      "matched": true,
+      "wall_seconds": 1.5707413000054657,
+      "road_iou": 0.5633017023508655,
+      "seam_road_iou": 0.5734107776702162,
+      "output_sha256": "48d069c3104b1c85c92dad7954b300d9af8cabef3839d82e3e1eb92eab84e2de"
+    },
+    "F10": {
+      "job": "fd5f3f08d23d4c63848a6edc5fae4854",
+      "parent": "6afa659ddec14d29b5f32fbbd58c111b",
+      "matched": true,
+      "wall_seconds": 2.0285567000100855,
+      "road_iou": 0.588694699747607,
+      "seam_road_iou": 0.633816425120773,
+      "output_sha256": "7a1a18107947c46b2a056d01b6bce92842482ed345f772ef08c4ad77dd4b27f1"
+    },
+    "F01": {
+      "job": "c3a91ffe082a4e16b10f4b4cd3b09fe5",
+      "parent": "6afa659ddec14d29b5f32fbbd58c111b",
+      "matched": true,
+      "wall_seconds": 4.126090799996746,
+      "road_iou": 0.5756687169217566,
+      "seam_road_iou": 0.5827686350435625,
+      "output_sha256": "2bacc050c23b51379356d465ff9c445f79ba2e0a473512a50b8674d824569296"
+    },
+    "F11": {
+      "job": "c9a11b779b86455e8414cc5b7e6b4eaf",
+      "parent": "6afa659ddec14d29b5f32fbbd58c111b",
+      "matched": true,
+      "wall_seconds": 3.314613599999575,
+      "road_iou": 0.599452380952381,
+      "seam_road_iou": 0.6402576489533012,
+      "output_sha256": "b6bc346179e7b6a5c25e8c9129f2c3fd4919b35fd3009a030d768b2ae6e7e068"
+    },
+    "V3-reference": {
+      "job": "96439e3c159942b882cc483c15732e23",
+      "parent": "6afa659ddec14d29b5f32fbbd58c111b",
+      "matched": true,
+      "wall_seconds": 2.868480900011491,
+      "road_iou": 0.5761216802555666,
+      "seam_road_iou": 0.5840593739916102,
+      "output_sha256": "d1803a9a1e25da30ce8df539ed229a9defd8107a6c85ab8f95fda94c337a50a3"
+    }
+  },
+  "downloads": [
+    {
+      "id": "6afa659ddec14d29b5f32fbbd58c111b",
+      "sha256": "9dc75c9bfa07312bb35d094f17f9ec907e279b2e74f8fad53d94f1880a2a646b",
+      "matched": true
+    },
+    {
+      "id": "d38437cfe9f14d7198a04dbec993fab3",
+      "sha256": "8fbf1dae060a7af5479df8ed1bdb82afa3d7083f6dda06714466f471929b8295",
+      "matched": true
+    },
+    {
+      "id": "fd5f3f08d23d4c63848a6edc5fae4854",
+      "sha256": "a2a9488fe8edd0d00ab0633ff15681ce2746513ff1db765441f41b68a61f7006",
+      "matched": true
+    },
+    {
+      "id": "c3a91ffe082a4e16b10f4b4cd3b09fe5",
+      "sha256": "31c39371080e65bc4ba46172f787811c2f0f41fe1c4ae627252958fcdd74055d",
+      "matched": true
+    },
+    {
+      "id": "c9a11b779b86455e8414cc5b7e6b4eaf",
+      "sha256": "8d8fc1df5a6b8b567e462d2adb2c244c0c8f7b2903816aafe5fbaf92856b625b",
+      "matched": true
+    },
+    {
+      "id": "96439e3c159942b882cc483c15732e23",
+      "sha256": "6598259543e59e7797d629a71e7115fe1d9685c918bc9e1744a4faa00d3f2bf6",
+      "matched": true
+    }
+  ],
+  "errors": []
+}

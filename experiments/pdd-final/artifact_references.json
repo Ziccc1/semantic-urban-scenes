@@ -1,0 +1,1070 @@
+{
+  "ledger": {
+    "PDD-3B": {
+      "planned_original_windows": 60,
+      "authorized_main_chains": 5,
+      "attempted": 5,
+      "accepted": 5,
+      "aborted_or_failed": 0,
+      "unique_spatial_groups": 5
+    },
+    "PDD-3C.1": {
+      "planned_original_repetitions": 40,
+      "authorized_new_seed_chains": 6,
+      "attempted": 6,
+      "accepted": 6,
+      "aborted_or_failed": 0,
+      "reused_main_chains": 3,
+      "unique_spatial_groups": 3
+    },
+    "PDD-3C.2": {
+      "authorized_S3_attempts": 4,
+      "attempted": 4,
+      "accepted": 4,
+      "aborted_or_failed": 0,
+      "shared_accepted": 3,
+      "native_R0_replay": 1
+    },
+    "PDD-3C.3": {
+      "authorized_S3_attempts": 6,
+      "attempted": 6,
+      "accepted": 5,
+      "aborted_or_failed": 1
+    },
+    "PDD-3C.4": {
+      "authorized_S3_attempts": 1,
+      "attempted": 1,
+      "accepted": 1,
+      "aborted_or_failed": 0,
+      "reused_shared_layouts": 8,
+      "new_S2_runs": 0
+    },
+    "shared_geometry": {
+      "unique_spatial_groups": 3,
+      "complete_baseline_comparison_groups": 3,
+      "planned_distinct_cells": 9,
+      "authorized_attempts_with_retry": 10,
+      "attempted": 10,
+      "accepted": 9,
+      "aborted_or_failed": 1,
+      "tiles": 123,
+      "fusions": 18,
+      "topology_records": 102,
+      "verified_random_pairs": 9,
+      "original_variant_target": 40,
+      "accepted_S3_variants": 6,
+      "reused_main_seed_S2": 3
+    }
+  },
+  "archived_stages": {
+    "PDD-0": [
+      {
+        "path": "pdd_asset_inventory.json",
+        "bytes": 1041310,
+        "sha256": "3b08d5ef8859ceacf2f4317fab3a2eac1ae0b9f846852515e16371014c29cbce",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD_TASKS.md",
+        "bytes": 13238,
+        "sha256": "d786f5e63996f301613b113b5cb17cc47878b66b2c161cfa68aa3742d0a506eb",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD_资产审计报告.md",
+        "bytes": 20489,
+        "sha256": "918fa21ccfa8fc56ec6876fa3cf246ef7b595942b6e3069b46cfb1486cd159c7",
+        "utf8_or_json_readable": true
+      }
+    ],
+    "PDD-1": [
+      {
+        "path": "PDD-1/coverage_metrics.json",
+        "bytes": 113570,
+        "sha256": "367ed660ee6b0f694a36a1bd04e17f45b62655a4ec6951ffa5ebe64effe7cfce",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-1/e2_readiness.json",
+        "bytes": 9909,
+        "sha256": "65c0a2fc2d6a85cc298e481e1a5ae0a551c49d0d9eb22a68124b57e2115d6f7c",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-1/experiment_manifest.json",
+        "bytes": 267446,
+        "sha256": "79f533653305723d53390cba6bb1944c5764f77bf6c5bbe081caf5cfddaa1c2f",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-1/fusion_comparison.csv",
+        "bytes": 50152,
+        "sha256": "b02a5dc6631f394403d1f9b8d40a2eb12891cf3b4e6a3e33f3f375a4b49217d3",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-1/overlap_conflicts.json",
+        "bytes": 69991,
+        "sha256": "cd7c9ce7d86020296de9ac24872215b2aa5f909e5f27a176ef585a24b1fa8fda",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-1/PDD-1_实验报告.md",
+        "bytes": 14565,
+        "sha256": "ab8edd5b1cf1db22d3d031d3fa7a2ec4a613e231ca943d7ce1d4ecd31798ed9c",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-1/protocol.json",
+        "bytes": 5690,
+        "sha256": "e863090e884554dc6f0e04ec70934a1062159f9b5a88c085d3729207902dbf8b",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-1/scale_consistency.json",
+        "bytes": 222171,
+        "sha256": "e9223c235303f9b9d7a8134692c47141b0ec93974792fed64dc1f8f2c45e719f",
+        "utf8_or_json_readable": true
+      }
+    ],
+    "PDD-2": [
+      {
+        "path": "PDD-2/change_statistics.json",
+        "bytes": 276584,
+        "sha256": "378c073d571716df588c18cd480c3a1bed1e563246179a256f356646f4f1f3fc",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-2/e2_status.json",
+        "bytes": 9128,
+        "sha256": "7c6c426b97d52cc08adc1eb169ede62bf0a545de4a83002e5b78540b8d98a60c",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-2/experiment_manifest.json",
+        "bytes": 189826,
+        "sha256": "c3d06faa69cbf1748662a16cdd90d2c3cee7284dc36fd3f6d24fad98f8a433f7",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-2/factorial_effects.json",
+        "bytes": 608421,
+        "sha256": "e997627fcb89bd644ed8f5cc6e35a1781930b3ef702b6da940bff14f1b42f58b",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-2/factorial_metrics.csv",
+        "bytes": 75674,
+        "sha256": "702559259177933bd61b34b8771abcb70b48da7bddce408889137d06fa8c1ad6",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-2/fusion_config.json",
+        "bytes": 4565,
+        "sha256": "a3a4f65406e41381d82c4df30dea88f8cbed872b25e44b4759ba3e5a2bfe04f6",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-2/PDD-2_实验报告.md",
+        "bytes": 14138,
+        "sha256": "7b4d46a26747789011fcb53f327cc42d69f2e69cca3b2f5641a3792790f4299c",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-2/road_support_analysis.json",
+        "bytes": 51300,
+        "sha256": "7f72d0d4c2b816bfabf641be3faca110d7b72b334636dcf1c1c5e7d2cf95eff2",
+        "utf8_or_json_readable": true
+      }
+    ],
+    "PDD-3_preflight": [
+      {
+        "path": "PDD-3_preflight/candidate_windows.csv",
+        "bytes": 3221,
+        "sha256": "c969ad59ccc57e3b4d18fcd47de43fdfcd7f1aef365ca40145ac3ff0dd60c946",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3_preflight/E1_道路拓扑开发实验报告.md",
+        "bytes": 6456,
+        "sha256": "4022478a00478023bbb9bbd0a9caed5c2639cfd6febd2903affff50d9cd505da",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3_preflight/E2_SHA256.json",
+        "bytes": 2679,
+        "sha256": "bc98d8c07d210b0cc291f9c893d5ce619ae5e0b764b63292469b5e96d5813eaf",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3_preflight/e2_status.json",
+        "bytes": 908,
+        "sha256": "aa72b3b316dbb0600b97cbe4240135ad950b91dc28ca9d91c8d4a5c996c5e707",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3_preflight/E2_交接说明.md",
+        "bytes": 1810,
+        "sha256": "1b4bfc0df514e535d16acc32fd001c529e10044a881fee2fd8cbc36657465450",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3_preflight/endpoint_annotations.json",
+        "bytes": 1330,
+        "sha256": "0c48cc72b70e1191b1ef6e8f817305c51b8d29026c64f2cb70d92d50803002db",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3_preflight/frozen_fusion_config.json",
+        "bytes": 4565,
+        "sha256": "a3a4f65406e41381d82c4df30dea88f8cbed872b25e44b4759ba3e5a2bfe04f6",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3_preflight/PDD-3_正式实验协议草案.md",
+        "bytes": 9532,
+        "sha256": "fae82256c354e632c0f3e0a7236ce2c2c65ae323979d6dc0578fae03166da078",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3_preflight/pdd2_review.json",
+        "bytes": 6217,
+        "sha256": "7c546eaa6ac0d66332be19fe8c79e8ca1ec77cc04e4fc9ad1b8e450d2ada1958",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3_preflight/pdd2_review_metrics.csv",
+        "bytes": 16938,
+        "sha256": "b14afb01b5e0d0017b60988aa3d0990d2311f5033f703dba0bf4bfb8a2caba47",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3_preflight/pilot_fusion_metrics.csv",
+        "bytes": 60170,
+        "sha256": "752c52df4a3d9691796af17231eaa0e1da6c6f8ef6f10a1d022837e2a6e6c79f",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3_preflight/pilot_manifest.json",
+        "bytes": 47595,
+        "sha256": "08a2636bc4411e0b82775083dd09b0fc4f934000762aeb9595c1228338a1d0a9",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3_preflight/pilot_metrics.csv",
+        "bytes": 550,
+        "sha256": "fbd9172c55ecd519ccb7c70e11ca5d28879ea240cd1ee0c4ff4c81d9242240ae",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3_preflight/reference_paths.json",
+        "bytes": 36469,
+        "sha256": "54ab1f458373749445741062beba2297f1fef3edd2e74a6d6530d62cff3723da",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3_preflight/resource_budget.json",
+        "bytes": 4033,
+        "sha256": "2952e73c772009870f7dc1e188b0cbd53682c0b26a06dbc153dfc3c16f9e92a0",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3_preflight/spatial_group_audit.json",
+        "bytes": 36281,
+        "sha256": "dc53a831ddbaeb1e0a9f42c1013bb858015be51caf34fb553647b864b9c2caff",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3_preflight/topology_cases.json",
+        "bytes": 431508,
+        "sha256": "3e8c2349cc41eff8479944b3eca9a9c08a1fe8f52cd9e5988fc63b400df054b3",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3_preflight/topology_metrics.csv",
+        "bytes": 2939,
+        "sha256": "bc0b8eb9bd59966d7297b6d1557a0143c87ad8cc0506009a7e0736114d30f9f6",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3_preflight/topology_protocol.json",
+        "bytes": 2042,
+        "sha256": "0c76290f1a2c3101cf78af5e4ae07720eb9b4fdc10a1da999b8be291fc1ffeb9",
+        "utf8_or_json_readable": true
+      }
+    ],
+    "PDD-3A": [
+      {
+        "path": "PDD-3A/e2_status.json",
+        "bytes": 9703,
+        "sha256": "e958d29570d2a331e2a9b2a3e4e907d17a6f141f29244ac9a673b6ba7916b20a",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3A/footprint_pairwise.csv",
+        "bytes": 469821,
+        "sha256": "6877cf234ffdf90991934206abab303b4a38498b4daddb78f375216517cce5a9",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3A/formal_batch_plan.json",
+        "bytes": 7406,
+        "sha256": "9c6023db3a65b7342c2aa12c5b6c69ecc6a7e47f87775d15bd7550e317b548a1",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3A/formal_candidate_windows.csv",
+        "bytes": 8811,
+        "sha256": "898dace1654e705fc5906de15be94969c975f278719e388b696b9660954af5fc",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3A/formal_endpoint_annotations.json",
+        "bytes": 136150,
+        "sha256": "aa0195248d602420d9ae4d18a917b732809e5679b3819fc185bd209edb6bfe13",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3A/formal_exclusion_log.csv",
+        "bytes": 17202,
+        "sha256": "f3aa413793334dba0e825747a9528434c0b34fbd2ef8e208c5e473343ed91705",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3A/formal_input_references.json",
+        "bytes": 11679,
+        "sha256": "45df934617463b91e4906317149ebb74e9b616164272dbb2c6734070c89f6413",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3A/frozen_hashes.json",
+        "bytes": 36763,
+        "sha256": "b0672e31753579509b1710a0a1d60c76c489762ea3de5b03f1026b09d3332e28",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3A/frozen_protocol.json",
+        "bytes": 15549,
+        "sha256": "31dd10b701d64a28a80055d0fb94682c9c336f794295de4250c063ddcae6d008",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3A/geometry_variant_plan.json",
+        "bytes": 31836,
+        "sha256": "253395c819c072c842a4b660e24a9daaa8da40a8a16fe327701c84591ffc9fff",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3A/PDD-3A_空间准入审计报告.md",
+        "bytes": 9965,
+        "sha256": "a308acb6be0c6b410b6e3b1bb47443764da46b2a8792e271c0a62391249e4636",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3A/poses_inventory.json",
+        "bytes": 231463,
+        "sha256": "a845ac4d89f7016fce4279ed59e0166574497b01db3b2d490ddf236be310a9bf",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3A/spatial_groups.json",
+        "bytes": 66000,
+        "sha256": "d41ccacf63e267c8f3a040fa4db7e6353507b634ec0ad26240931640f12e0559",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3A/world_footprints.json",
+        "bytes": 461508,
+        "sha256": "9f02bb3200da7277d1a94db897d8c0b134447afdf18da9438b1f3886a9cf5b22",
+        "utf8_or_json_readable": true
+      }
+    ],
+    "PDD-3B_batch01": [
+      {
+        "path": "PDD-3B_batch01/descriptive_summary.json",
+        "bytes": 161896,
+        "sha256": "959d74245a2d31467c9bf8fc0ff5770cf4b7d25dfc450747a75b43c70893ed88",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch01/e2_status.json",
+        "bytes": 3360,
+        "sha256": "a255a09811d1057fa7854ecb7874505c51e19e1fe66d2427d5e70fdce9f723f3",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch01/endpoint_results.json",
+        "bytes": 1129653,
+        "sha256": "13b01d0005811241e5b3d6eeb7bcec438f29d8f7926b97d4c83ae33f75551c6f",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch01/factorial_effects.csv",
+        "bytes": 955673,
+        "sha256": "97c75709d47f3af870dc206957bf20d4080b2837472a29fabf18892f34a46f68",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch01/formal_batch_manifest.json",
+        "bytes": 93502,
+        "sha256": "7bd571f0efa16bccb78c7473bed693f4ffa28e6e67afdd93099c29a67791900d",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch01/frozen_protocol_verification.json",
+        "bytes": 30259,
+        "sha256": "2d959055d440ee180765ca9de43a1fe6aa501bb5d406a6c2f9241fc0e37723bf",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch01/mechanism_cases.json",
+        "bytes": 446,
+        "sha256": "23428394304e7cb17eee49cdd93a196c70dafc78a29bfbf342de2d013f41a76a",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch01/paired_changes.json",
+        "bytes": 719834,
+        "sha256": "5dc536020bd46d636375dc6721e8472ae6e5af7b91908dbb50f8434a05c9b7f1",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch01/PDD-3B_首批正式实验报告.md",
+        "bytes": 10947,
+        "sha256": "b4563910123a9dc66a29f26269c5ed5083d33fa751d17a6b917d33ae07309a7c",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch01/per_class_metrics.csv",
+        "bytes": 100328,
+        "sha256": "0f48514facd2d803b3b8191071dd6dce5e39921ea56547e9d484dea0a613488b",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch01/per_window_metrics.csv",
+        "bytes": 118785,
+        "sha256": "3b0b0ab6495d48a1aeadee6c2e82027953596f42cd869d9b543ba50d32ad01fa",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch01/precheck_attempt01.json",
+        "bytes": 128,
+        "sha256": "cbbeb352574a9480c12e8d5ee8727285925e63b73acf0d0761843a85195e56a8",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch01/resource_summary.json",
+        "bytes": 11322,
+        "sha256": "ad82304686c9c36beff57d991ef3e090dad9861b1aff0c19e8578fe36796ba65",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch01/run_status.csv",
+        "bytes": 1249,
+        "sha256": "6cb9cc1714807cd0fb4071565967b03c4cf549214abf5e25750d9a5d30a1d19e",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch01/structural_failure_analysis.json",
+        "bytes": 425643,
+        "sha256": "2c2876735060b91c498e3934b37d7cddfb46d5dbbeeb5200087249465f865d46",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch01/topology_metrics.csv",
+        "bytes": 2188,
+        "sha256": "1b95868a371828a86f4d51f0422dc27d0dc3e1bc72b7b88fc4fb5b978667ac3c",
+        "utf8_or_json_readable": true
+      }
+    ],
+    "PDD-3B_batch02": [
+      {
+        "path": "PDD-3B_batch02/additional_window_manifest.json",
+        "bytes": 17246,
+        "sha256": "280a695d27748592cae99fcc5e6145c4f3413eccbbcbd0f5d3ff61768ae1eb15",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch02/e2_status.json",
+        "bytes": 1322,
+        "sha256": "3850619e4c8863be71204e151d4b6174505a00ab20a8a3c10a5951f7626d1a18",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch02/endpoint_results.json",
+        "bytes": 839614,
+        "sha256": "94c1d879e39d4259f3441e9ffe533a60aa77775425d422e78ea4f24dd915b95f",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch02/factorial_effects.csv",
+        "bytes": 642129,
+        "sha256": "0c568b236bcb9b5a4b2a342d02d8eac8ed45b8fb8b217ceb718a9f44f1e9cecc",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch02/formal_batch_manifest.json",
+        "bytes": 61654,
+        "sha256": "3ffa578ddcf6a59193dedbb6089f97e229bb550a8c602789cdccbdc0ca75f779",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch02/formal_input_references.json",
+        "bytes": 6866,
+        "sha256": "7e1dbcc943adaade0fc6d40a6a5aa15615a3337d32c615d02bca2e08322d308a",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch02/frozen_endpoint_annotations.json",
+        "bytes": 223958,
+        "sha256": "97a50194fff9d68f516871986d0d6e2bd20c5a2a242c2cabad910e6d69d35536",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch02/paired_changes.json",
+        "bytes": 426304,
+        "sha256": "209cb963f953c2c86d55e2e55484628ec2d496f4b943563611b5b0d6c4980a28",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch02/per_class_metrics.csv",
+        "bytes": 68850,
+        "sha256": "69f6b224880e89c8d71bf795d66b5b67cb0424540ca6b80d0daf7746b91ee7ca",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch02/per_window_metrics.csv",
+        "bytes": 85323,
+        "sha256": "82809ee179196de5082af116cb77537558acaf7cf4588d6cd2c535ba63545704",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch02/protocol_verification.json",
+        "bytes": 20544,
+        "sha256": "b11d4c0220c5e2337446da465779b45d24317760dcb207c278abc6bc36cb7896",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch02/run_status.csv",
+        "bytes": 888,
+        "sha256": "1da49aa99dbe8144cdab5d30f35e7afd042e30e63b84b1961f2fa058f7ecb01b",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch02/spatial_audit.json",
+        "bytes": 65664,
+        "sha256": "0677fd066bcbd5be6b1f5ce9559715ad8f78643a9a290cbf2e863db7003d5d16",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch02/structural_failure_analysis.json",
+        "bytes": 286423,
+        "sha256": "bbea73d12dc03651c9ccefb60e80aaab9f9b7926f78ff07a2c5f2c7d7202f747",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_batch02/topology_metrics.csv",
+        "bytes": 1619,
+        "sha256": "b13cbd23e09df1b1c6347c090add90636940e3ef432842aa3805f2ea2695a64a",
+        "utf8_or_json_readable": true
+      }
+    ],
+    "PDD-3B_final": [
+      {
+        "path": "PDD-3B_final/combined_descriptive_statistics.json",
+        "bytes": 4196845,
+        "sha256": "44ed1d2ef05003b28386689f66f70f250f53d0d9d326877a2279d648a55c0d47",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_final/combined_five_window_metrics.csv",
+        "bytes": 200469,
+        "sha256": "f55e24a4a9c33446fb11feddc08479c1900a1f60db789f274d0a0b209d2cc110",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_final/combined_manifest.json",
+        "bytes": 1435,
+        "sha256": "ef7b4c4bf41994bce04dd858f9549bd6a0d6fc8db46698cc0419128dd64a69d9",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_final/combined_topology_results.json",
+        "bytes": 2016128,
+        "sha256": "b407f7dd899240218c207a332c48e9bdb143668e1ea171191e8cc210209e2f0b",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_final/delivery_verification.json",
+        "bytes": 2877,
+        "sha256": "f232a23a791e280ce1221f9d7e81c7389725b486ab10c6ad8a71d5549e626b43",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_final/e2_status.json",
+        "bytes": 5419,
+        "sha256": "16bb63c693fcd120382bad41a5575327c02d2045c86b0ed06f0f7dde88848c17",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_final/factorial_effects.csv",
+        "bytes": 1835014,
+        "sha256": "733d63bf86cced8dfc5147c98a561df56fb244d7b79f6d9f620b3ec9fd11051a",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_final/mechanism_cases.json",
+        "bytes": 446,
+        "sha256": "f5dd225c7b41bd28da1d7455b74916817cc00569e7024352e1abf1bb8bc82702",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_final/paired_changes.json",
+        "bytes": 1145680,
+        "sha256": "9da9cdddd36b80b79959b892c9db61d06c5090b001cdd2ed32c9c463cdf94eae",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_final/PDD-3B_五空间组正式实验报告.md",
+        "bytes": 11930,
+        "sha256": "7134806471dba44575de4b7075bd3524b89fe945f3c4b09eeb215d3c62cb1bb7",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_final/per_class_metrics.csv",
+        "bytes": 183988,
+        "sha256": "9fad54181da2af31537d23c0c769cba9cd4d43be1f172de8cb83717328f3f27c",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_final/per_window_metrics.csv",
+        "bytes": 200469,
+        "sha256": "f55e24a4a9c33446fb11feddc08479c1900a1f60db789f274d0a0b209d2cc110",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_final/resource_summary.json",
+        "bytes": 15126,
+        "sha256": "c7eea90d95f7f7a9fac61ebcccbab58313162a756d952d603c94bfd45d65f1f1",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_final/robustness_plan.json",
+        "bytes": 7924,
+        "sha256": "a5a0eca6556522540a8e9f11e28482b0a8541b5f1bc4839b8032c9b82480b655",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_final/run_status.csv",
+        "bytes": 2163,
+        "sha256": "a88b42949ad3995821b2618c54e58ff1e7da2e3e8d983437aa70a71415b2ecb0",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_final/small_object_figure_cases.json",
+        "bytes": 625,
+        "sha256": "cedf2f8729aee678363aaa7401486cc771bc8005e4a7cb54cb6906a325e2bf71",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_final/structural_failure_analysis.json",
+        "bytes": 774755,
+        "sha256": "9cec4c69cec1ac4d953cec7964bab104a576aa4ef4f94ca8be6a717b9f549567",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3B_final/topology_metrics.csv",
+        "bytes": 3788,
+        "sha256": "9a06c9358a085f36bc562690fafab7710c9280d7d45f015baff9e3a5372c2274",
+        "utf8_or_json_readable": true
+      }
+    ],
+    "PDD-3C_seed": [
+      {
+        "path": "PDD-3C_seed/cross_seed_consistency.json",
+        "bytes": 60209,
+        "sha256": "dba96e8ffc5bb6917b27bf6f30ab1241a469fe501204d23b19dfec665750fc0d",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_seed/delivery_verification.json",
+        "bytes": 1733,
+        "sha256": "920a60265076dc1bd0b45f08e39f09b60c9eba3bdede50728a455358874d4324",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_seed/e2_status.json",
+        "bytes": 5930,
+        "sha256": "6eae29038e4854b05967bcf94a445c16755a6d5cb1fb4fd712becfe4ee4e5c35",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_seed/frozen_seed_protocol.json",
+        "bytes": 37697,
+        "sha256": "8ff51e793ee1a4791531af5dc6440ffd774582242b41a6009ab0d5153a2218a0",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_seed/geometry_pairing_audit.json",
+        "bytes": 2760,
+        "sha256": "639bc422bcd3bb0a789b4636d8f16d2a848ceaa62a36060337939c216cce8247",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_seed/geometry_variant_plan.json",
+        "bytes": 35206,
+        "sha256": "217fd5a2b6b7af111316d2ff1a50c6501c8d3a01819266983e53a6f83d833402",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_seed/paired_seed_effects.csv",
+        "bytes": 3116984,
+        "sha256": "9daa8c1795a12a4798f7aee5a8fc16f0e3e1be5124ccca10e2a05a12441ac507",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_seed/PDD-3C_随机种子鲁棒性实验报告.md",
+        "bytes": 11133,
+        "sha256": "5994485ee74c665119e1546d80347689fff444d2bfb37881982050413e6aa7ec",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_seed/per_seed_classes.csv",
+        "bytes": 315497,
+        "sha256": "cd91be0d753c09db0532be6c1ba4b6d2b6309c509ba56ab8efb247168d72c55b",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_seed/per_seed_metrics.csv",
+        "bytes": 347382,
+        "sha256": "53f2c6f8872e5683c09132ed07d0558ec4699ff88081d32d921e512e33c4e49a",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_seed/protection_and_semantic_changes.json",
+        "bytes": 1636824,
+        "sha256": "75fc7aafe8b51656ba27c6f8126240351e05343c5354f35a279ad64d9691ce25",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_seed/random_state_audit.json",
+        "bytes": 14028,
+        "sha256": "95fb2a529bbf07dd5a1753ab1ac880090a674dbac37c2e67897ebe6fbc5d45fb",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_seed/resource_summary.json",
+        "bytes": 17549,
+        "sha256": "69a32896289cdc27394f0d6a539a497b9f57551477a5702732308d84a2547785",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_seed/robustness_manifest.json",
+        "bytes": 184726,
+        "sha256": "5a8d52cecabf12c4906854cfe411ecc1b4c2f9dc1f75c67d6a5d0f16129a2ba2",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_seed/topology_seed_results.json",
+        "bytes": 8419406,
+        "sha256": "d0518bf4ffad40e9cea896d6fb34281b16fafeacfbb58afc5cc68e3d7fd02359",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_seed/variance_vs_gain.json",
+        "bytes": 1272,
+        "sha256": "2dc59fc95a06acf8cb9a201cde66c0f3c288b1c373dc51d6cc8bb65763fe6354",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_seed/within_scene_protection_summary.csv",
+        "bytes": 11665,
+        "sha256": "78a53af1b14ce4e2d7200bf799ec34e73339067dbe22d99daf5dc0e2663796a5",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_seed/within_scene_seed_summary.csv",
+        "bytes": 1280683,
+        "sha256": "022188e3b581450895930e530f14f5e85aca90d05326a96863cd47ac2f72eaec",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_seed/within_scene_topology_summary.csv",
+        "bytes": 13315,
+        "sha256": "56657d6134d26934bdb41f3c0aa0410b15767edac0c5cecffaa610b248967fe1",
+        "utf8_or_json_readable": true
+      }
+    ],
+    "PDD-3C_geometry_pilot": [
+      {
+        "path": "PDD-3C_geometry_pilot/coverage_comparison.json",
+        "bytes": 79497,
+        "sha256": "ef0ba0f58ba716c186035573f473706f613a79aa2ecdc5ce9f62af11c69ba7ae",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_pilot/delivery_verification.json",
+        "bytes": 2536,
+        "sha256": "49b7372e6de02883ff82c2b7783fadd4ed338b227274829eb5aab0b6bbcdf9b8",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_pilot/e2_status.json",
+        "bytes": 1219,
+        "sha256": "ea91f10a26f8d189412482cd71666b7cfeb9e316b287aa9c102d2d1bc348c52e",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_pilot/evaluation_check.json",
+        "bytes": 251,
+        "sha256": "1cf305f83bcb18a686fb9edaed11a8d607f08f2e9c875a781d201dde866c682f",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_pilot/geometry_effects.json",
+        "bytes": 241374,
+        "sha256": "04367700e687fc2252cc83de8b6ef3617263d179673bad2c27bfc6cf3b4c2f7b",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_pilot/geometry_manifest.json",
+        "bytes": 12100,
+        "sha256": "65b27af977e6a069f5551c3d2d786f5fc762e2eb82233dd5aaa662dc17312a3e",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_pilot/model_pairing_verification.json",
+        "bytes": 2714,
+        "sha256": "cb36f0ec74f8992cef4c884800f1120de11b7a7141dd377b6d197ed5c2952a2c",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_pilot/PDD-3C_拼块几何试跑报告.md",
+        "bytes": 8351,
+        "sha256": "6032b2f2cbf84d2692a888a01deddcf41723750338da1999192df1917b49e73e",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_pilot/per_layout_metrics.csv",
+        "bytes": 157378,
+        "sha256": "808925c3b6b01293b7bdc7f98ee4e8bbd35a94319ef069633a26ec3194286b38",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_pilot/R0_attempt.json",
+        "bytes": 9456,
+        "sha256": "813b410e5734ed5034cd1bd97189b9bdd35eedcea73d3e081dd865ccf9aa574a",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_pilot/random_pairing_protocol.json",
+        "bytes": 54569,
+        "sha256": "a3b70deace7d2d4dfb33a51aee6eee3f50a2f0f6e37c0b8175ea40b2dcd71716",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_pilot/random_sampler_audit.json",
+        "bytes": 5175,
+        "sha256": "9d7716433a1c2745acca9666748d3350d653239097732df610bc972bd5acd6a5",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_pilot/resource_summary.json",
+        "bytes": 4133,
+        "sha256": "12c71263989f29a25880a6cdc623abb69f520d67f207795b658361c046fcbba2",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_pilot/topology_geometry_results.json",
+        "bytes": 1368695,
+        "sha256": "bd6cbdc5dbecdd99b3cc90ffab5335d2897606250f4e1aa5d37a673dac7157cb",
+        "utf8_or_json_readable": true
+      }
+    ],
+    "PDD-3C_geometry_final": [
+      {
+        "path": "PDD-3C_geometry_final/e2_status.json",
+        "bytes": 102825,
+        "sha256": "19fe0040bbf425d6696980d11d81e113fee6b58d2653389e521b0ec3afbefda2",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_final/frozen_final_protocol.json",
+        "bytes": 185093,
+        "sha256": "d833998b124423a8f85f8f1a1136c9020490aae0d57fc02ac1a2a672706e034c",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_final/geometry_final_manifest.json",
+        "bytes": 11222,
+        "sha256": "b610f90f15751aff74577c0073f7b87ff0daabfa0e5f81f47b34b0892b27503e",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_final/layout_diagnostics.json",
+        "bytes": 286758,
+        "sha256": "36eaa590ea500ef578298e3d67182f7ffa97106657ffa6ab6ffefaeec92037ce",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_final/model_pairing_verification.json",
+        "bytes": 4269,
+        "sha256": "3cd18323ddbf935b87c129f51c9704202ae1db253c60a1c480ef85e61860aa1f",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_final/paired_layout_effects.csv",
+        "bytes": 475560,
+        "sha256": "fe0bf8f0ce8660c5b471cbb862b804a0ee6584b67c9a3f6aa70186afae745acd",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_final/PDD-3C_三空间组几何鲁棒性报告.md",
+        "bytes": 12482,
+        "sha256": "e854f2c231c8448f39669629567f969f62802aced75f5c711b6bd862de14cb70",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_final/PDD_总体实验对账表.md",
+        "bytes": 4988,
+        "sha256": "987301ac3c28a21a2c1625128c5b3344aaaff66b3c81ce254f7a0b51e2d01b3e",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_final/per_layout_metrics.csv",
+        "bytes": 185608,
+        "sha256": "9751a149d1659616310b83f3294fb0cc8b4d8523737b62c9d7a5eacee2538940",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_final/resource_summary.json",
+        "bytes": 10040,
+        "sha256": "a94cf7724d0c69b146be54d1f08f5e12e606a55c08bc0a437ac52ddc87563f5f",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_final/topology_geometry_results.json",
+        "bytes": 1717331,
+        "sha256": "27db989e3d1965852ebb7d005fdb0eebea8c78e7e613bacf6a7058aa60bd88d0",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_geometry_final/unsupported_strategy_audit.json",
+        "bytes": 9189,
+        "sha256": "352f3527cfcf8b36c0a63bcfdd9df26368aaeb82c1d5fa6f8f3c05b1ccf4587a",
+        "utf8_or_json_readable": true
+      }
+    ],
+    "PDD-3C_final_acceptance": [
+      {
+        "path": "PDD-3C_final_acceptance/final_experiment_ledger.json",
+        "bytes": 1380,
+        "sha256": "1022764d952834e39343ca3093d6b707db5b44bcfaff770b252739e5ada9ac5a",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_final_acceptance/final_freeze_hashes.json",
+        "bytes": 10823,
+        "sha256": "05f4b2f2f196e03ca48a06d6755107e8e291640413703d2060b7178b89ca168f",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_final_acceptance/final_frozen_inputs.json",
+        "bytes": 69177,
+        "sha256": "13683f6c729ea80522191972b1c69e33f122f39f8028b66390baff1ae39ba744",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_final_acceptance/final_geometry_metrics.csv",
+        "bytes": 209794,
+        "sha256": "46a7780cb14c82bce6f0f38a22f94d5f2ee8c1673702c9bffbd91cd0e6e1ddaf",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_final_acceptance/final_layout_diagnostics.json",
+        "bytes": 318805,
+        "sha256": "a08ccdf2c2ff84372fcdf732992981adcfdbb77da8fdc3805aabee8bdf3ae8cc",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_final_acceptance/final_paired_layout_effects.csv",
+        "bytes": 514768,
+        "sha256": "b359935e40f116fcbe21e3b698f4012c644c5c5c241b4241da4d9c9f6962fa77",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_final_acceptance/final_pairing_verification.json",
+        "bytes": 661536,
+        "sha256": "0e4339ac441309282c3c5ec850e95cf89c52d77b165b715c6e6f67740935489d",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_final_acceptance/final_resource_summary.json",
+        "bytes": 11738,
+        "sha256": "31d235f8529867e7ed87274ccddb7768c6230c2600a14a04529bcad28aeb6dcb",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_final_acceptance/final_retry_manifest.json",
+        "bytes": 8365,
+        "sha256": "a07e0f931d3a9caa41c6adca0b8000ff53069cf277d3bf4c7aba81cdf8e0b4c0",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_final_acceptance/final_topology_results.json",
+        "bytes": 1932744,
+        "sha256": "2121c9d7420f272e1ddfa0cd9ada0ebc23bb86a6c11beb913d27870294379bbf",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_final_acceptance/formal_integrity_recheck.json",
+        "bytes": 403,
+        "sha256": "0a08a255a26f4dd603d3a56695e04b7340f9dd593f2856f09214533500c6589b",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_final_acceptance/interruption_audit.json",
+        "bytes": 4362,
+        "sha256": "3dcb54e594fd4213583c8d128aab934abb0f35987a0283582a2084cb7a88e5e9",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_final_acceptance/PDD_总体实验对账表.md",
+        "bytes": 6290,
+        "sha256": "c53db005fe5ce32f0efd26e9989fd2c3b83f61d1047d65312fa3f8ecc7b46382",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_final_acceptance/PDD_最终实验验收报告.md",
+        "bytes": 6025,
+        "sha256": "44ab60ee7198c2a5cfde64cd4955b372ff9416f2750a862a9771fd847211c385",
+        "utf8_or_json_readable": true
+      },
+      {
+        "path": "PDD-3C_final_acceptance/preflight_checks.json",
+        "bytes": 347,
+        "sha256": "6618b1e55e7f6608e5c3afcdc3e35c3df9572a45ade8f1534f15e4c93bd7e00e",
+        "utf8_or_json_readable": true
+      }
+    ]
+  },
+  "checkpoints": {
+    "s1": {
+      "sha256": "818931725ac8b1b497c5e0fca57ca56293629e4902eaff9d6df2b9d3238d4a61",
+      "bytes": 687373220,
+      "filename": "infere_s_1.tar"
+    },
+    "s2": {
+      "sha256": "530a41ec772d00e2882c3046155c60df3ed4eab5e8f98b2901e5ea1e9c08e3ec",
+      "bytes": 687373156,
+      "filename": "infere_s_1_to_s_2.tar"
+    },
+    "s3": {
+      "sha256": "ffa9ca5f156774785663675eef82f9aaeb6a24cdb332b7bf7bd19850a459e214",
+      "bytes": 687324111,
+      "filename": "infere_s_2_to_s_3.tar"
+    }
+  },
+  "repository_baseline": "68ad6f95fdcb940cf5f326666f9a0aab849e8889",
+  "archive_lookup": "Paths inside archive refer to the local frozen project and are metadata, not web fetch URLs."
+}
