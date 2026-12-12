@@ -1,0 +1,65 @@
+<link rel="stylesheet" href="/pdd-experiment/experiment.css">
+<details class="pdd-options" id="pdd-live-experiments">
+  <summary>运行 PDD 实验</summary>
+  <p id="pdd-job-service">正在连接本机实验服务。</p>
+  <div class="pdd-showcase-tabs" aria-label="实际运行方式">
+    <button type="button" data-job-mode="fusion" aria-pressed="true">实际融合</button>
+    <button type="button" data-job-mode="refinement" aria-pressed="false">真实粗输入细化</button>
+  </div>
+  <form id="pdd-job-fusion" class="pdd-options-row pdd-job-form">
+    <label>原生输入 <select name="source"><option value="Town10_Light-000609">Town10 Light 000609 · 历史冻结九块</option></select></label>
+    <label>策略 <select name="policy">
+      <option value="F00">F00 · 中心优先</option>
+      <option value="F10">F10 · 距块边加权</option>
+      <option value="F01">F01 · 中心优先 + 道路约束</option>
+      <option value="F11">F11 · 距块边加权 + 道路约束</option>
+      <option value="V3-reference">V3-reference · 历史参考策略</option>
+    </select></label>
+    <button type="submit" class="button">执行 CPU 融合</button>
+    <button type="button" id="pdd-job-compare" class="button button-outline" aria-pressed="false" hidden>同步对照 F00 与 F11</button>
+  </form>
+  <form id="pdd-job-refinement" class="pdd-options-row pdd-job-form" hidden>
+    <label>真实粗输入 <select name="source">
+      <option value="Town10_Light-000609">Town10 Light 000609 · 真实 S1</option>
+      <option value="upload">本地粗尺度 .npy</option>
+    </select></label>
+    <div id="pdd-coarse-file" hidden>
+      <label>粗尺度数组 <input type="file" name="npy" accept=".npy"></label>
+      <p>uint8 或小端 int64，32 × 32 × 4，C 顺序，PDD 学习标签 0–10。0 为空闲，文件中不可有未知标签。</p>
+      <label><input type="checkbox" name="coordinates"> 我确认轴序为 XYZ、+Z 向上，原点 (−25.6, −25.6, −2) m，体素尺寸 (1.6, 1.6, 0.75) m。</label>
+    </div>
+    <button type="submit" class="button">校验并准备细化任务</button>
+  </form>
+  <p id="pdd-job-status" role="status" aria-live="polite">请选择输入并提交任务。</p>
+  <p id="pdd-job-id" class="pdd-job-meta" hidden></p>
+  <div class="pdd-options-row pdd-job-actions">
+    <button type="button" id="pdd-job-start" hidden>启动 S2 → S3</button>
+    <button type="button" id="pdd-job-cancel" hidden>取消任务</button>
+    <a id="pdd-job-export" hidden download>导出本次结果和日志</a>
+  </div>
+  <details id="pdd-job-logs" hidden><summary>任务日志</summary><pre></pre></details>
+  <section id="pdd-job-result" aria-label="本次实验三维结果" hidden>
+    <p id="pdd-job-metrics"></p>
+    <div class="pdd-showcase-toolbar" id="pdd-job-views">
+      <div id="pdd-job-scales" class="pdd-scene-controls" aria-label="本次输出尺度"></div>
+      <div class="pdd-camera-tools">
+        <button id="pdd-job-seams" type="button" aria-pressed="false" hidden>接缝与新增道路</button>
+        <button id="pdd-job-top" type="button" aria-pressed="false">俯视</button>
+        <button id="pdd-job-reset" type="button">复位</button>
+      </div>
+    </div>
+    <div class="pdd-showcase-stage" id="pdd-job-stage">
+      <figure class="pdd-scene" id="pdd-job-scene">
+        <canvas class="pdd-gl" tabindex="0" aria-label="本次任务生成的三维城市"></canvas>
+        <canvas class="pdd-overlay" aria-hidden="true"></canvas>
+        <figcaption></figcaption>
+      </figure>
+      <figure class="pdd-scene" id="pdd-job-compare-scene" hidden>
+        <canvas class="pdd-gl" tabindex="0" aria-label="同一次细化任务新生成的 F00 对照结果"></canvas>
+        <canvas class="pdd-overlay" aria-hidden="true"></canvas>
+        <figcaption></figcaption>
+      </figure>
+    </div>
+  </section>
+</details>
+<script type="module" src="/pdd-experiment/experiment.js"></script>

@@ -1,0 +1,180 @@
+{
+  "sample_id": "Town10_Light-000609",
+  "source_run_id": "batch01-7bd963413a-02-Town10_Light-000609",
+  "bundle_sha256": "b363f4d3598ccf570ba0e6eb46efb64eb4b897a765a04a30b88929f09445722a",
+  "geometry": {
+    "axes": [
+      "x",
+      "y",
+      "z"
+    ],
+    "origin_xyz_m": [
+      -25.6,
+      -25.6,
+      -2.0
+    ],
+    "maximum_xyz_m": [
+      25.6,
+      25.6,
+      1.0
+    ],
+    "fine_xyz_step_m": [
+      0.2,
+      0.2,
+      0.1875
+    ],
+    "medium_xyz_step_m": [
+      0.8,
+      0.8,
+      0.375
+    ],
+    "coarse_xyz_step_m": [
+      1.6,
+      1.6,
+      0.75
+    ]
+  },
+  "fusion": {
+    "F00": {
+      "base": "historical center",
+      "road_constraint": false
+    },
+    "F10": {
+      "base": "edge distance weighted vote",
+      "road_constraint": false
+    },
+    "F01": {
+      "base": "historical center",
+      "road_constraint": true
+    },
+    "F11": {
+      "base": "edge distance weighted vote",
+      "road_constraint": true
+    },
+    "V3-reference": {
+      "base": "historical center",
+      "road_constraint": "historical V3, uses only archived S2 road mask"
+    }
+  },
+  "fusion_sha256": "a3a4f65406e41381d82c4df30dea88f8cbed872b25e44b4759ba3e5a2bfe04f6",
+  "source_protocol_sha256": "31dd10b701d64a28a80055d0fb94682c9c336f794295de4250c063ddcae6d008",
+  "source_condition": {
+    "S1": "2fa650c66df600f252b29b0f81bf7fb0ed5ad88ddf42e5b7096aa1b4c0f82398",
+    "S2": "0274639c579efcde7053287b7a2ce34011a573f7ffe7f6acf0b84cfcc6d588b8"
+  },
+  "references": {
+    "coarse_npy": "9ccf6cd779e88dec675b183ab6e0ffd37ef550afdbf9683e1a16c65138833b5b",
+    "medium_npy": "83b883b9c438a3ac1cf6dbe06bd50efb169e75de985062bf1edd77d0354b8bc3",
+    "truth": "7888184cc7b1e2a6fc1f9db13167f932f76e777196b9a3c5cf439410497b5c13",
+    "valid": "01a0bf943ebd08a6fb617a933e9c65432ba046b046674edc98f2835a0c5384ce"
+  },
+  "tiles": [
+    {
+      "origin_xy": [
+        0,
+        128
+      ],
+      "sha256": "29b9bb656720b636074b58d2692c2fc4eb31bbe8055f6c7a6db6873baf1f12e8"
+    },
+    {
+      "origin_xy": [
+        64,
+        128
+      ],
+      "sha256": "c6d6faf75db7952fd976755894ac2e2959fa23a259a07e57f7ac8962fbcc8958"
+    },
+    {
+      "origin_xy": [
+        128,
+        128
+      ],
+      "sha256": "5b016768706c9e075c156da5f667ed7f9354bf329f252a21fb608234e75eb91d"
+    },
+    {
+      "origin_xy": [
+        0,
+        64
+      ],
+      "sha256": "3b314bb46042958fc347a8bd8490d686653fa3805f88be7d5b2317c2499a9605"
+    },
+    {
+      "origin_xy": [
+        64,
+        64
+      ],
+      "sha256": "ae5bc498ad4ae32b1f246fc8678b2dcfc5dc4c08bb26ae5100d008ad4916b425"
+    },
+    {
+      "origin_xy": [
+        128,
+        64
+      ],
+      "sha256": "f799ebcbfd463edefbd385a6bcbf4bf0bd720d8b7d112f7cf751f7cb7bea5192"
+    },
+    {
+      "origin_xy": [
+        0,
+        0
+      ],
+      "sha256": "cace06a66ef6e2d226db00f4e5071c8b3a9ee1a2f5eaecf3ceeecc84c66360b4"
+    },
+    {
+      "origin_xy": [
+        64,
+        0
+      ],
+      "sha256": "19cd887d658766b26f4312b297fd572874dbe8d49f3781b6b0f1e747f6089afc"
+    },
+    {
+      "origin_xy": [
+        128,
+        0
+      ],
+      "sha256": "e3469054b84ed1b9ae29684333932ed6b626809c0864ff8fc41053ecdc0fee1c"
+    }
+  ],
+  "frozen_outputs": {
+    "F00": "48d069c3104b1c85c92dad7954b300d9af8cabef3839d82e3e1eb92eab84e2de",
+    "F10": "7a1a18107947c46b2a056d01b6bce92842482ed345f772ef08c4ad77dd4b27f1",
+    "F01": "2bacc050c23b51379356d465ff9c445f79ba2e0a473512a50b8674d824569296",
+    "F11": "b6bc346179e7b6a5c25e8c9129f2c3fd4919b35fd3009a030d768b2ae6e7e068",
+    "V3-reference": "d1803a9a1e25da30ce8df539ed229a9defd8107a6c85ab8f95fda94c337a50a3"
+  },
+  "sampling": {
+    "main_seed": 20261015,
+    "deterministic": true,
+    "denoising_steps_per_stage": 100,
+    "S3_seed_offset": 2000000,
+    "tile_starts_each_axis": [
+      0,
+      64,
+      128
+    ],
+    "tile_shape_xyz": [
+      128,
+      128,
+      16
+    ]
+  },
+  "weights": {
+    "s1": {
+      "file": "infere_s_1.tar",
+      "bytes": 687373220,
+      "sha256": "818931725ac8b1b497c5e0fca57ca56293629e4902eaff9d6df2b9d3238d4a61"
+    },
+    "s2": {
+      "file": "infere_s_1_to_s_2.tar",
+      "bytes": 687373156,
+      "sha256": "530a41ec772d00e2882c3046155c60df3ed4eab5e8f98b2901e5ea1e9c08e3ec"
+    },
+    "s3": {
+      "file": "infere_s_2_to_s_3.tar",
+      "bytes": 687324111,
+      "sha256": "ffa9ca5f156774785663675eef82f9aaeb6a24cdb332b7bf7bd19850a459e214"
+    }
+  },
+  "preset_sha256": {
+    "infer_s_1_to_s_2.yaml": "c52e944a5d2142fe18d95c7d2c321329842ecb3f9894908ad52151cd7757160a",
+    "infer_s_2_to_s_3.yaml": "244ac592ed3b65b9257f024188e415293ea1271575751a719a83f137b38b58c6"
+  }
+}
