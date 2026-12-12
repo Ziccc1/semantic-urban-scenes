@@ -1,0 +1,1202 @@
+[
+  {
+    "sample_id": "08-000250",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-002",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9800244200244199,
+    "mean_voxel_entropy_bits": 0.02815375704125582
+  },
+  {
+    "sample_id": "08-000250",
+    "mask_id": "control",
+    "spatial_block": "seq08-002",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9953755719473075,
+    "mean_voxel_entropy_bits": 0.006369889523508257
+  },
+  {
+    "sample_id": "08-000285",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-002",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9963917440455501,
+    "mean_voxel_entropy_bits": 0.004970169616760483
+  },
+  {
+    "sample_id": "08-000285",
+    "mask_id": "control",
+    "spatial_block": "seq08-002",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9992710766529166,
+    "mean_voxel_entropy_bits": 0.0010040509094577195
+  },
+  {
+    "sample_id": "08-000305",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-002",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9945555335577113,
+    "mean_voxel_entropy_bits": 0.007499446278904713
+  },
+  {
+    "sample_id": "08-000305",
+    "mask_id": "control",
+    "spatial_block": "seq08-002",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9706687782506846,
+    "mean_voxel_entropy_bits": 0.0411620995717984
+  },
+  {
+    "sample_id": "08-000335",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-002",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9768098607927174,
+    "mean_voxel_entropy_bits": 0.03196379595680816
+  },
+  {
+    "sample_id": "08-000335",
+    "mask_id": "control",
+    "spatial_block": "seq08-002",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9487488291181587,
+    "mean_voxel_entropy_bits": 0.07088718098963176
+  },
+  {
+    "sample_id": "08-000340",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-003",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9491321674406349,
+    "mean_voxel_entropy_bits": 0.07020085265499812
+  },
+  {
+    "sample_id": "08-000340",
+    "mask_id": "control",
+    "spatial_block": "seq08-003",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9953205350794517,
+    "mean_voxel_entropy_bits": 0.006455993812607258
+  },
+  {
+    "sample_id": "08-000370",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-003",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9952883403012808,
+    "mean_voxel_entropy_bits": 0.0064900462092244435
+  },
+  {
+    "sample_id": "08-000370",
+    "mask_id": "control",
+    "spatial_block": "seq08-003",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8107264425072644,
+    "mean_voxel_entropy_bits": 0.2637217963805049
+  },
+  {
+    "sample_id": "08-000390",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-003",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9965734984580742,
+    "mean_voxel_entropy_bits": 0.004740129231729418
+  },
+  {
+    "sample_id": "08-000390",
+    "mask_id": "control",
+    "spatial_block": "seq08-003",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8870722991825346,
+    "mean_voxel_entropy_bits": 0.1564759381253487
+  },
+  {
+    "sample_id": "08-000510",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-003",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.994618064153996,
+    "mean_voxel_entropy_bits": 0.0074338694690783335
+  },
+  {
+    "sample_id": "08-000510",
+    "mask_id": "control",
+    "spatial_block": "seq08-003",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9105814227519106,
+    "mean_voxel_entropy_bits": 0.12381880101638058
+  },
+  {
+    "sample_id": "08-000515",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-004",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9973359973359973,
+    "mean_voxel_entropy_bits": 0.0036695138223955632
+  },
+  {
+    "sample_id": "08-000515",
+    "mask_id": "control",
+    "spatial_block": "seq08-004",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8957930777314486,
+    "mean_voxel_entropy_bits": 0.14387684297121747
+  },
+  {
+    "sample_id": "08-000545",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-004",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9927945177869596,
+    "mean_voxel_entropy_bits": 0.009956515804373994
+  },
+  {
+    "sample_id": "08-000545",
+    "mask_id": "control",
+    "spatial_block": "seq08-004",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 1.0,
+    "mean_voxel_entropy_bits": 0.0
+  },
+  {
+    "sample_id": "08-000590",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-004",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.985567288098486,
+    "mean_voxel_entropy_bits": 0.01997460888390358
+  },
+  {
+    "sample_id": "08-000590",
+    "mask_id": "control",
+    "spatial_block": "seq08-004",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8934913348279422,
+    "mean_voxel_entropy_bits": 0.14695339189800122
+  },
+  {
+    "sample_id": "08-000620",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-004",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9893715419672738,
+    "mean_voxel_entropy_bits": 0.014640103100813212
+  },
+  {
+    "sample_id": "08-000620",
+    "mask_id": "control",
+    "spatial_block": "seq08-004",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9982824813093553,
+    "mean_voxel_entropy_bits": 0.0023657853877944524
+  },
+  {
+    "sample_id": "08-000840",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-006",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.981462992545261,
+    "mean_voxel_entropy_bits": 0.025575122532293746
+  },
+  {
+    "sample_id": "08-000840",
+    "mask_id": "control",
+    "spatial_block": "seq08-006",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.995503973232957,
+    "mean_voxel_entropy_bits": 0.006193023974959701
+  },
+  {
+    "sample_id": "08-000860",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-006",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9894899432524092,
+    "mean_voxel_entropy_bits": 0.014477011990483289
+  },
+  {
+    "sample_id": "08-000860",
+    "mask_id": "control",
+    "spatial_block": "seq08-006",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8380084151472652,
+    "mean_voxel_entropy_bits": 0.22518284149759754
+  },
+  {
+    "sample_id": "08-000905",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-006",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9916470372040962,
+    "mean_voxel_entropy_bits": 0.011505736406235773
+  },
+  {
+    "sample_id": "08-000905",
+    "mask_id": "control",
+    "spatial_block": "seq08-006",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9012839839891876,
+    "mean_voxel_entropy_bits": 0.1360512717446426
+  },
+  {
+    "sample_id": "08-000935",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-006",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9848646633107913,
+    "mean_voxel_entropy_bits": 0.02085862656505665
+  },
+  {
+    "sample_id": "08-000935",
+    "mask_id": "control",
+    "spatial_block": "seq08-006",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8878526133573561,
+    "mean_voxel_entropy_bits": 0.1553234629287379
+  },
+  {
+    "sample_id": "08-000950",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-007",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9996312869760504,
+    "mean_voxel_entropy_bits": 0.0005078814507818083
+  },
+  {
+    "sample_id": "08-000950",
+    "mask_id": "control",
+    "spatial_block": "seq08-007",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9504079041207882,
+    "mean_voxel_entropy_bits": 0.0697072812267474
+  },
+  {
+    "sample_id": "08-001000",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-007",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9938449119620604,
+    "mean_voxel_entropy_bits": 0.008478287555217777
+  },
+  {
+    "sample_id": "08-001000",
+    "mask_id": "control",
+    "spatial_block": "seq08-007",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9024423041366211,
+    "mean_voxel_entropy_bits": 0.1343802385369436
+  },
+  {
+    "sample_id": "08-001100",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-007",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9970254507778947,
+    "mean_voxel_entropy_bits": 0.004097274238273904
+  },
+  {
+    "sample_id": "08-001100",
+    "mask_id": "control",
+    "spatial_block": "seq08-007",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9606201861226671,
+    "mean_voxel_entropy_bits": 0.05564767037414355
+  },
+  {
+    "sample_id": "08-001135",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-007",
+    "scene_type": "road",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9922037074215352,
+    "mean_voxel_entropy_bits": 0.010738954493811287
+  },
+  {
+    "sample_id": "08-001135",
+    "mask_id": "control",
+    "spatial_block": "seq08-007",
+    "scene_type": "road",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.864145940321552,
+    "mean_voxel_entropy_bits": 0.18793582378701956
+  },
+  {
+    "sample_id": "08-001145",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-008",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9349457608232555,
+    "mean_voxel_entropy_bits": 0.08987379402658474
+  },
+  {
+    "sample_id": "08-001145",
+    "mask_id": "control",
+    "spatial_block": "seq08-008",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9989337598294016,
+    "mean_voxel_entropy_bits": 0.001468685860143126
+  },
+  {
+    "sample_id": "08-001165",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-008",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8773858150761233,
+    "mean_voxel_entropy_bits": 0.17193025077719343
+  },
+  {
+    "sample_id": "08-001165",
+    "mask_id": "control",
+    "spatial_block": "seq08-008",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8620595278823128,
+    "mean_voxel_entropy_bits": 0.19003363938967197
+  },
+  {
+    "sample_id": "08-001210",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-008",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9141047595748729,
+    "mean_voxel_entropy_bits": 0.1197373393766456
+  },
+  {
+    "sample_id": "08-001210",
+    "mask_id": "control",
+    "spatial_block": "seq08-008",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9319470699432891,
+    "mean_voxel_entropy_bits": 0.09544467007969247
+  },
+  {
+    "sample_id": "08-001245",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-008",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9882337628530523,
+    "mean_voxel_entropy_bits": 0.01620732983180903
+  },
+  {
+    "sample_id": "08-001245",
+    "mask_id": "control",
+    "spatial_block": "seq08-008",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9747675962815405,
+    "mean_voxel_entropy_bits": 0.0354208733954079
+  },
+  {
+    "sample_id": "08-001265",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-009",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9745950329891936,
+    "mean_voxel_entropy_bits": 0.03506214437974445
+  },
+  {
+    "sample_id": "08-001265",
+    "mask_id": "control",
+    "spatial_block": "seq08-009",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.904533192973222,
+    "mean_voxel_entropy_bits": 0.13178687917376303
+  },
+  {
+    "sample_id": "08-001535",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-009",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9281806359029553,
+    "mean_voxel_entropy_bits": 0.09894109356840472
+  },
+  {
+    "sample_id": "08-001535",
+    "mask_id": "control",
+    "spatial_block": "seq08-009",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8919840308617055,
+    "mean_voxel_entropy_bits": 0.15060111733658565
+  },
+  {
+    "sample_id": "08-001650",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-009",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.7707786526684165,
+    "mean_voxel_entropy_bits": 0.31910364229604576
+  },
+  {
+    "sample_id": "08-001650",
+    "mask_id": "control",
+    "spatial_block": "seq08-009",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9876238260645825,
+    "mean_voxel_entropy_bits": 0.017063501878791524
+  },
+  {
+    "sample_id": "08-001690",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-009",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8537684667390034,
+    "mean_voxel_entropy_bits": 0.20243030960473124
+  },
+  {
+    "sample_id": "08-001690",
+    "mask_id": "control",
+    "spatial_block": "seq08-009",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9139507815098105,
+    "mean_voxel_entropy_bits": 0.12075359170876958
+  },
+  {
+    "sample_id": "08-001700",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-010",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9492128787279487,
+    "mean_voxel_entropy_bits": 0.07025189666070589
+  },
+  {
+    "sample_id": "08-001700",
+    "mask_id": "control",
+    "spatial_block": "seq08-010",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8419622123706988,
+    "mean_voxel_entropy_bits": 0.21846027994848177
+  },
+  {
+    "sample_id": "08-001725",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-010",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9365214190662249,
+    "mean_voxel_entropy_bits": 0.08754393463627957
+  },
+  {
+    "sample_id": "08-001725",
+    "mask_id": "control",
+    "spatial_block": "seq08-010",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.7951708452343172,
+    "mean_voxel_entropy_bits": 0.28274982633391543
+  },
+  {
+    "sample_id": "08-001755",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-010",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9180306673906861,
+    "mean_voxel_entropy_bits": 0.1130691245421426
+  },
+  {
+    "sample_id": "08-001755",
+    "mask_id": "control",
+    "spatial_block": "seq08-010",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.7188841201716739,
+    "mean_voxel_entropy_bits": 0.38831157626046386
+  },
+  {
+    "sample_id": "08-001775",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-010",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8780744568858264,
+    "mean_voxel_entropy_bits": 0.16830306023271505
+  },
+  {
+    "sample_id": "08-001775",
+    "mask_id": "control",
+    "spatial_block": "seq08-010",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8713215046811772,
+    "mean_voxel_entropy_bits": 0.1800796974740251
+  },
+  {
+    "sample_id": "08-001785",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-011",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.863970488512762,
+    "mean_voxel_entropy_bits": 0.19086851534437244
+  },
+  {
+    "sample_id": "08-001785",
+    "mask_id": "control",
+    "spatial_block": "seq08-011",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.892409025339539,
+    "mean_voxel_entropy_bits": 0.15258912975955818
+  },
+  {
+    "sample_id": "08-001875",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-011",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9244132886315147,
+    "mean_voxel_entropy_bits": 0.10433781343858829
+  },
+  {
+    "sample_id": "08-001875",
+    "mask_id": "control",
+    "spatial_block": "seq08-011",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9260273972602739,
+    "mean_voxel_entropy_bits": 0.10277750198106952
+  },
+  {
+    "sample_id": "08-001995",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-011",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9523334994187013,
+    "mean_voxel_entropy_bits": 0.06565792336164387
+  },
+  {
+    "sample_id": "08-001995",
+    "mask_id": "control",
+    "spatial_block": "seq08-011",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9080841638981173,
+    "mean_voxel_entropy_bits": 0.12681572338256858
+  },
+  {
+    "sample_id": "08-002045",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-011",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9413027656477437,
+    "mean_voxel_entropy_bits": 0.08087479354962722
+  },
+  {
+    "sample_id": "08-002045",
+    "mask_id": "control",
+    "spatial_block": "seq08-011",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.998399709038007,
+    "mean_voxel_entropy_bits": 0.002204310785509959
+  },
+  {
+    "sample_id": "08-002060",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-012",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8975158044697712,
+    "mean_voxel_entropy_bits": 0.14281069594986953
+  },
+  {
+    "sample_id": "08-002060",
+    "mask_id": "control",
+    "spatial_block": "seq08-012",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9522918337640732,
+    "mean_voxel_entropy_bits": 0.0657153154572458
+  },
+  {
+    "sample_id": "08-002105",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-012",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9534032690900219,
+    "mean_voxel_entropy_bits": 0.06423500248993674
+  },
+  {
+    "sample_id": "08-002105",
+    "mask_id": "control",
+    "spatial_block": "seq08-012",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.917289972899729,
+    "mean_voxel_entropy_bits": 0.1171677270486114
+  },
+  {
+    "sample_id": "08-002180",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-012",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8548986871063216,
+    "mean_voxel_entropy_bits": 0.20377453911959115
+  },
+  {
+    "sample_id": "08-002180",
+    "mask_id": "control",
+    "spatial_block": "seq08-012",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.858914022569708,
+    "mean_voxel_entropy_bits": 0.19433799797661433
+  },
+  {
+    "sample_id": "08-002655",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-012",
+    "scene_type": "building",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8979901846225754,
+    "mean_voxel_entropy_bits": 0.14077951635199668
+  },
+  {
+    "sample_id": "08-002655",
+    "mask_id": "control",
+    "spatial_block": "seq08-012",
+    "scene_type": "building",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9504499240387987,
+    "mean_voxel_entropy_bits": 0.0689072287833259
+  },
+  {
+    "sample_id": "08-002710",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-013",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9801346449002372,
+    "mean_voxel_entropy_bits": 0.027417699416190294
+  },
+  {
+    "sample_id": "08-002710",
+    "mask_id": "control",
+    "spatial_block": "seq08-013",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8818183403980672,
+    "mean_voxel_entropy_bits": 0.162994923549256
+  },
+  {
+    "sample_id": "08-002720",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-013",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9708166287427312,
+    "mean_voxel_entropy_bits": 0.040220937881423044
+  },
+  {
+    "sample_id": "08-002720",
+    "mask_id": "control",
+    "spatial_block": "seq08-013",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9244230144110954,
+    "mean_voxel_entropy_bits": 0.10429417333962997
+  },
+  {
+    "sample_id": "08-002740",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-013",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9839504265581818,
+    "mean_voxel_entropy_bits": 0.022203562035492487
+  },
+  {
+    "sample_id": "08-002740",
+    "mask_id": "control",
+    "spatial_block": "seq08-013",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9953816195350601,
+    "mean_voxel_entropy_bits": 0.006361559311549481
+  },
+  {
+    "sample_id": "08-002750",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-013",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9831945572705117,
+    "mean_voxel_entropy_bits": 0.02324337684579655
+  },
+  {
+    "sample_id": "08-002750",
+    "mask_id": "control",
+    "spatial_block": "seq08-013",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9897748434061283,
+    "mean_voxel_entropy_bits": 0.014211049613008068
+  },
+  {
+    "sample_id": "08-002895",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-015",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9930551929403165,
+    "mean_voxel_entropy_bits": 0.009663604388315256
+  },
+  {
+    "sample_id": "08-002895",
+    "mask_id": "control",
+    "spatial_block": "seq08-015",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9894876079086606,
+    "mean_voxel_entropy_bits": 0.014913643059212235
+  },
+  {
+    "sample_id": "08-002910",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-015",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9590514146201351,
+    "mean_voxel_entropy_bits": 0.056661424492721456
+  },
+  {
+    "sample_id": "08-002910",
+    "mask_id": "control",
+    "spatial_block": "seq08-015",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9818942004019523,
+    "mean_voxel_entropy_bits": 0.02512963323774549
+  },
+  {
+    "sample_id": "08-002935",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-015",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9748332638599416,
+    "mean_voxel_entropy_bits": 0.03493608276956353
+  },
+  {
+    "sample_id": "08-002935",
+    "mask_id": "control",
+    "spatial_block": "seq08-015",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9699353897457273,
+    "mean_voxel_entropy_bits": 0.04166100331470756
+  },
+  {
+    "sample_id": "08-003035",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-015",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9492349048800661,
+    "mean_voxel_entropy_bits": 0.07011916361950851
+  },
+  {
+    "sample_id": "08-003035",
+    "mask_id": "control",
+    "spatial_block": "seq08-015",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9962421539478031,
+    "mean_voxel_entropy_bits": 0.005176221562125777
+  },
+  {
+    "sample_id": "08-003065",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-016",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9866658560804101,
+    "mean_voxel_entropy_bits": 0.01856888743377456
+  },
+  {
+    "sample_id": "08-003065",
+    "mask_id": "control",
+    "spatial_block": "seq08-016",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9152380952380952,
+    "mean_voxel_entropy_bits": 0.11742335748667806
+  },
+  {
+    "sample_id": "08-003120",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-016",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9498474969408068,
+    "mean_voxel_entropy_bits": 0.06976446798176426
+  },
+  {
+    "sample_id": "08-003120",
+    "mask_id": "control",
+    "spatial_block": "seq08-016",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.98566445698424,
+    "mean_voxel_entropy_bits": 0.01975777316693292
+  },
+  {
+    "sample_id": "08-003210",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-016",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9470899470899471,
+    "mean_voxel_entropy_bits": 0.07335287241802298
+  },
+  {
+    "sample_id": "08-003210",
+    "mask_id": "control",
+    "spatial_block": "seq08-016",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8939903161492452,
+    "mean_voxel_entropy_bits": 0.14686167200156688
+  },
+  {
+    "sample_id": "08-003255",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-016",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8964185026626291,
+    "mean_voxel_entropy_bits": 0.14425948311545977
+  },
+  {
+    "sample_id": "08-003255",
+    "mask_id": "control",
+    "spatial_block": "seq08-016",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9807699056040987,
+    "mean_voxel_entropy_bits": 0.02648837335834616
+  },
+  {
+    "sample_id": "08-003340",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-017",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.908284023668639,
+    "mean_voxel_entropy_bits": 0.12837083202816307
+  },
+  {
+    "sample_id": "08-003340",
+    "mask_id": "control",
+    "spatial_block": "seq08-017",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.981847519160952,
+    "mean_voxel_entropy_bits": 0.025004021298377595
+  },
+  {
+    "sample_id": "08-003365",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-017",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9518985353594848,
+    "mean_voxel_entropy_bits": 0.06659930037146035
+  },
+  {
+    "sample_id": "08-003365",
+    "mask_id": "control",
+    "spatial_block": "seq08-017",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.787618431118696,
+    "mean_voxel_entropy_bits": 0.29282454121671786
+  },
+  {
+    "sample_id": "08-003450",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-017",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.8902224614280589,
+    "mean_voxel_entropy_bits": 0.15283187960104558
+  },
+  {
+    "sample_id": "08-003450",
+    "mask_id": "control",
+    "spatial_block": "seq08-017",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.879843920599975,
+    "mean_voxel_entropy_bits": 0.16681198843965567
+  },
+  {
+    "sample_id": "08-003630",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-017",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9558312003675264,
+    "mean_voxel_entropy_bits": 0.061017089205442
+  },
+  {
+    "sample_id": "08-003630",
+    "mask_id": "control",
+    "spatial_block": "seq08-017",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9374808592553703,
+    "mean_voxel_entropy_bits": 0.08611659974168957
+  },
+  {
+    "sample_id": "08-003825",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-018",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9616270290675727,
+    "mean_voxel_entropy_bits": 0.05296236602849057
+  },
+  {
+    "sample_id": "08-003825",
+    "mask_id": "control",
+    "spatial_block": "seq08-018",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9465994676935274,
+    "mean_voxel_entropy_bits": 0.07493114847827669
+  },
+  {
+    "sample_id": "08-003835",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-018",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.963194806700284,
+    "mean_voxel_entropy_bits": 0.05097372707231253
+  },
+  {
+    "sample_id": "08-003835",
+    "mask_id": "control",
+    "spatial_block": "seq08-018",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9214049730481655,
+    "mean_voxel_entropy_bits": 0.10852484431454816
+  },
+  {
+    "sample_id": "08-003845",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-018",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9590867361194269,
+    "mean_voxel_entropy_bits": 0.05640541880639501
+  },
+  {
+    "sample_id": "08-003845",
+    "mask_id": "control",
+    "spatial_block": "seq08-018",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9686502234993615,
+    "mean_voxel_entropy_bits": 0.04374160209432325
+  },
+  {
+    "sample_id": "08-003855",
+    "mask_id": "boundary",
+    "spatial_block": "seq08-018",
+    "scene_type": "mixed",
+    "mask_role": "boundary",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9572587276668908,
+    "mean_voxel_entropy_bits": 0.05904822087272372
+  },
+  {
+    "sample_id": "08-003855",
+    "mask_id": "control",
+    "spatial_block": "seq08-018",
+    "scene_type": "mixed",
+    "mask_role": "control",
+    "seed_count": 3,
+    "mean_pairwise_learning_agreement": 0.9424881312848118,
+    "mean_voxel_entropy_bits": 0.07964990099974714
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "schema_version": "semcity-local-edit-study-v1",
+  "dataset": "SemanticKITTI",
+  "sequence": "08",
+  "claim": "validation-sequence generalization; sequence 08 received no gradient updates",
+  "formal_windows": 60,
+  "scene_types": {"road": 20, "building": 20, "mixed": 20},
+  "formal_spatial_blocks": 15,
+  "spatial_block_length_m": 100,
+  "minimum_within_block_distance_m": 10,
+  "paired_masks_per_window": 2,
+  "mask_shape_xyz": [32, 20, 32],
+  "mask_roles": ["boundary", "control"],
+  "seeds": [0, 1, 2],
+  "formal_outputs": 360,
+  "boundary_band_xy_voxels": 5,
+  "voxel_size_m": 0.2,
+  "repaint": {"diffusion_steps": 100, "jump_size": 20, "resamplings": 5},
+  "sequential": {
+    "windows": 24,
+    "disjoint": 12,
+    "half_overlap": 12,
+    "seed_pairs": [[0, 100], [1, 101], [2, 102]],
+    "maximum_diffusion_calls": 216
+  },
+  "checkpoint_sha256": {
+    "autoencoder": "f1a58fdc49815f4d7091e36686725ad5f8cb9ba89920454a7df85c8bea30cb3b",
+    "diffusion_ema": "f42f2aa5a9829107bc66e82c687ed34a39b9249ee63bfa876cc25792c2c1e0a0"
+  },
+  "formal_manifest_sha256": "f3501558cf84255ae48622877eabe0318035a12e0139243a0f5b770a50d14aa7",
+  "sequential_manifest_sha256": "9b15d42fafb2eb67c9fd37385ae2cfd0130a9798858c41477ce161ba74433d94"
+}

@@ -1,0 +1,443 @@
+{
+  "schema_version": "1.0",
+  "method": "semcity",
+  "sample_id": "08-000285",
+  "task": "formal-local-editing",
+  "provenance": {
+    "dataset": "SemanticKITTI sequence 08",
+    "code_version": "5d317202a662df312a8db8f919ae436e5573e03b",
+    "weights": {
+      "name": "ema_0.9999_050000.pt",
+      "sha256": "f42f2aa5a9829107bc66e82c687ed34a39b9249ee63bfa876cc25792c2c1e0a0"
+    },
+    "autoencoder": {
+      "name": "2_miou=80.351.pt",
+      "sha256": "f1a58fdc49815f4d7091e36686725ad5f8cb9ba89920454a7df85c8bea30cb3b"
+    },
+    "config_path": "source/semkitti-paper.json",
+    "protocol_path": "source/formal-manifest.json",
+    "log_path": "source/run.json"
+  },
+  "coordinates": {
+    "unit": "m",
+    "handedness": "right",
+    "up": "+Z",
+    "grid_min_xyz": [
+      0.0,
+      -25.6,
+      -2.0
+    ],
+    "extent_xyz": [
+      51.2,
+      51.2,
+      6.4
+    ],
+    "conversion": "center = grid_min + (index_xyz + 0.5) * 0.2"
+  },
+  "labels": [
+    {
+      "id": 0,
+      "name": "empty",
+      "color": "#FFFFFF",
+      "role": "empty"
+    },
+    {
+      "id": 1,
+      "name": "car",
+      "color": "#6496F5",
+      "role": "semantic"
+    },
+    {
+      "id": 2,
+      "name": "bicycle",
+      "color": "#64E6F5",
+      "role": "semantic"
+    },
+    {
+      "id": 3,
+      "name": "motorcycle",
+      "color": "#1E3C96",
+      "role": "semantic"
+    },
+    {
+      "id": 4,
+      "name": "truck",
+      "color": "#501EB4",
+      "role": "semantic"
+    },
+    {
+      "id": 5,
+      "name": "other-vehicle",
+      "color": "#0000FF",
+      "role": "semantic"
+    },
+    {
+      "id": 6,
+      "name": "person",
+      "color": "#FF1E1E",
+      "role": "semantic"
+    },
+    {
+      "id": 7,
+      "name": "bicyclist",
+      "color": "#FF28C8",
+      "role": "semantic"
+    },
+    {
+      "id": 8,
+      "name": "motorcyclist",
+      "color": "#961E5A",
+      "role": "semantic"
+    },
+    {
+      "id": 9,
+      "name": "road",
+      "color": "#FF00FF",
+      "role": "semantic"
+    },
+    {
+      "id": 10,
+      "name": "parking",
+      "color": "#FF96FF",
+      "role": "semantic"
+    },
+    {
+      "id": 11,
+      "name": "sidewalk",
+      "color": "#4B004B",
+      "role": "semantic"
+    },
+    {
+      "id": 12,
+      "name": "other-ground",
+      "color": "#AF004B",
+      "role": "semantic"
+    },
+    {
+      "id": 13,
+      "name": "building",
+      "color": "#FFC800",
+      "role": "semantic"
+    },
+    {
+      "id": 14,
+      "name": "fence",
+      "color": "#FF7832",
+      "role": "semantic"
+    },
+    {
+      "id": 15,
+      "name": "vegetation",
+      "color": "#00AF00",
+      "role": "semantic"
+    },
+    {
+      "id": 16,
+      "name": "trunk",
+      "color": "#873C00",
+      "role": "semantic"
+    },
+    {
+      "id": 17,
+      "name": "terrain",
+      "color": "#96F050",
+      "role": "semantic"
+    },
+    {
+      "id": 18,
+      "name": "pole",
+      "color": "#FFF096",
+      "role": "semantic"
+    },
+    {
+      "id": 19,
+      "name": "traffic-sign",
+      "color": "#FF0000",
+      "role": "semantic"
+    }
+  ],
+  "states": [
+    {
+      "id": "condition",
+      "role": "condition",
+      "format": "voxel_points_json",
+      "path": "display/condition.json",
+      "native_path": "source/condition.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "0ee1051b67020d18ed27ff99a34da3db6036f2681b8d37550bdddc24b5932fdf"
+    },
+    {
+      "id": "original-seed-0000",
+      "role": "output",
+      "format": "voxel_points_json",
+      "path": "display/original-seed-0000.json",
+      "native_path": "source/original-seed-0000.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "832bbb0f4c29fe7cd0ccc01e62a0dcb4aa34cf569de4401231b48e2e2ae9bb11"
+    },
+    {
+      "id": "original-seed-0001",
+      "role": "output",
+      "format": "voxel_points_json",
+      "path": "display/original-seed-0001.json",
+      "native_path": "source/original-seed-0001.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "0aefd2611cdf3c45189df8f9aaf2338ca2ca9c169ae4ecede789339a610ad861"
+    },
+    {
+      "id": "original-seed-0002",
+      "role": "output",
+      "format": "voxel_points_json",
+      "path": "display/original-seed-0002.json",
+      "native_path": "source/original-seed-0002.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "8ce7baa19098e182bfed619558b1cccb72ab5382902b70ca61864aeffb78c5c2"
+    },
+    {
+      "id": "corrected-seed-0000",
+      "role": "output",
+      "format": "voxel_points_json",
+      "path": "display/corrected-seed-0000.json",
+      "native_path": "source/corrected-seed-0000.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "bb8e2849f6bdf7182e9e916961a18eea665a1eab408bcdeebe42a290109698e0"
+    },
+    {
+      "id": "corrected-seed-0001",
+      "role": "output",
+      "format": "voxel_points_json",
+      "path": "display/corrected-seed-0001.json",
+      "native_path": "source/corrected-seed-0001.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "e4483527948890a155060528e6361bd4430a79904d36056de4293edae94081cd"
+    },
+    {
+      "id": "corrected-seed-0002",
+      "role": "output",
+      "format": "voxel_points_json",
+      "path": "display/corrected-seed-0002.json",
+      "native_path": "source/corrected-seed-0002.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "a04895db225eb4551f48700c5b5757279f9a0bc6abaecf619128958ae0212f79"
+    },
+    {
+      "id": "diff-original-seed-0002",
+      "title": "Condition → 原版 seed 2",
+      "role": "difference",
+      "format": "voxel_points_json",
+      "path": "display/diff-original-seed-0002.json",
+      "native_path": "source/diff-original-seed-0002.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "c4410e55ace7abc2d97913ab305ebe08248486a6c7234c27f01cfb5a43e1edf9",
+      "labels": [
+        {
+          "id": 0,
+          "name": "unchanged",
+          "color": "#FFFFFF",
+          "role": "empty"
+        },
+        {
+          "id": 1,
+          "name": "added",
+          "label_zh": "新增体素",
+          "color": "#17A673",
+          "role": "semantic"
+        },
+        {
+          "id": 2,
+          "name": "removed",
+          "label_zh": "删除体素",
+          "color": "#D1495B",
+          "role": "semantic"
+        },
+        {
+          "id": 3,
+          "name": "class-change",
+          "label_zh": "类别变化",
+          "color": "#F4B400",
+          "role": "semantic"
+        }
+      ],
+      "difference": {
+        "left_state": "condition",
+        "right_state": "original-seed-0002",
+        "counts": {
+          "1": 353,
+          "2": 56,
+          "3": 0
+        },
+        "total": 409
+      }
+    },
+    {
+      "id": "diff-correction-seed-0002",
+      "title": "原版 → 修正 seed 2",
+      "role": "difference",
+      "format": "voxel_points_json",
+      "path": "display/diff-correction-seed-0002.json",
+      "native_path": "source/diff-correction-seed-0002.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "9dfa1564326b48c966b6fd31f8d0716f09201605e8c23e977a12b91a77d94215",
+      "labels": [
+        {
+          "id": 0,
+          "name": "unchanged",
+          "color": "#FFFFFF",
+          "role": "empty"
+        },
+        {
+          "id": 1,
+          "name": "added",
+          "label_zh": "新增体素",
+          "color": "#17A673",
+          "role": "semantic"
+        },
+        {
+          "id": 2,
+          "name": "removed",
+          "label_zh": "删除体素",
+          "color": "#D1495B",
+          "role": "semantic"
+        },
+        {
+          "id": 3,
+          "name": "class-change",
+          "label_zh": "类别变化",
+          "color": "#F4B400",
+          "role": "semantic"
+        }
+      ],
+      "difference": {
+        "left_state": "original-seed-0002",
+        "right_state": "corrected-seed-0002",
+        "counts": {
+          "1": 154,
+          "2": 0,
+          "3": 0
+        },
+        "total": 154
+      }
+    }
+  ],
+  "regions": [
+    {
+      "id": "formal-boundary-mask",
+      "state_id": "condition",
+      "role": "mask",
+      "min_xyz": [
+        1.6,
+        -3.1999999999999993,
+        -2.0
+      ],
+      "max_xyz": [
+        8.0,
+        0.8000000000000007,
+        4.4
+      ],
+      "native_bounds_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ]
+    }
+  ]
+}

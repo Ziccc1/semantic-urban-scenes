@@ -1,0 +1,4828 @@
+{
+  "schema_version": "semcity-local-edit-v1",
+  "sequence": "08",
+  "selection": {
+    "spatial_block_length_m": 100,
+    "development_blocks": 3,
+    "formal_blocks_minimum": 12,
+    "formal_windows": 60,
+    "formal_blocks_actual": 15,
+    "formal_windows_per_scene_type": 20,
+    "maximum_windows_per_block_and_scene_type": 4,
+    "minimum_within_block_distance_m": 10,
+    "mask_shape_xyz": [
+      32,
+      20,
+      32
+    ],
+    "mask_start_stride_xy": 4,
+    "boundary_band_xy_voxels": 5,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "tasks": [
+    {
+      "sample_id": "08-000250",
+      "sequence": "08",
+      "frame_id": 250,
+      "condition": "08/voxels/000250.label",
+      "invalid": "08/voxels/000250.invalid",
+      "spatial_block": "seq08-002",
+      "trajectory_distance_m": 200.466,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          12,
+          44
+        ],
+        [
+          92,
+          112
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 20475,
+        "target_inside_bev": 548,
+        "target_outer_bev": 146,
+        "touched_sides": 4,
+        "road_inside_bev": 548,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000250",
+      "sequence": "08",
+      "frame_id": 250,
+      "condition": "08/voxels/000250.label",
+      "invalid": "08/voxels/000250.invalid",
+      "spatial_block": "seq08-002",
+      "trajectory_distance_m": 200.466,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          12,
+          44
+        ],
+        [
+          8,
+          28
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 20471,
+        "occupied_inside_bev": 14,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000285",
+      "sequence": "08",
+      "frame_id": 285,
+      "condition": "08/voxels/000285.label",
+      "invalid": "08/voxels/000285.invalid",
+      "spatial_block": "seq08-002",
+      "trajectory_distance_m": 237.427,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 20139,
+        "target_inside_bev": 640,
+        "target_outer_bev": 188,
+        "touched_sides": 4,
+        "road_inside_bev": 640,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000285",
+      "sequence": "08",
+      "frame_id": 285,
+      "condition": "08/voxels/000285.label",
+      "invalid": "08/voxels/000285.invalid",
+      "spatial_block": "seq08-002",
+      "trajectory_distance_m": 237.427,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          216,
+          248
+        ],
+        [
+          28,
+          48
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 20121,
+        "occupied_inside_bev": 12,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000305",
+      "sequence": "08",
+      "frame_id": 305,
+      "condition": "08/voxels/000305.label",
+      "invalid": "08/voxels/000305.invalid",
+      "spatial_block": "seq08-002",
+      "trajectory_distance_m": 262.219,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 20204,
+        "target_inside_bev": 608,
+        "target_outer_bev": 148,
+        "touched_sides": 4,
+        "road_inside_bev": 608,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000305",
+      "sequence": "08",
+      "frame_id": 305,
+      "condition": "08/voxels/000305.label",
+      "invalid": "08/voxels/000305.invalid",
+      "spatial_block": "seq08-002",
+      "trajectory_distance_m": 262.219,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          28,
+          60
+        ],
+        [
+          64,
+          84
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 20206,
+        "occupied_inside_bev": 620,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000335",
+      "sequence": "08",
+      "frame_id": 335,
+      "condition": "08/voxels/000335.label",
+      "invalid": "08/voxels/000335.invalid",
+      "spatial_block": "seq08-002",
+      "trajectory_distance_m": 299.215,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          20,
+          52
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 20066,
+        "target_inside_bev": 640,
+        "target_outer_bev": 151,
+        "touched_sides": 4,
+        "road_inside_bev": 640,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000335",
+      "sequence": "08",
+      "frame_id": 335,
+      "condition": "08/voxels/000335.label",
+      "invalid": "08/voxels/000335.invalid",
+      "spatial_block": "seq08-002",
+      "trajectory_distance_m": 299.215,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          88,
+          108
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19928,
+        "occupied_inside_bev": 636,
+        "target_inside_bev": 0,
+        "target_outer_bev": 72
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000340",
+      "sequence": "08",
+      "frame_id": 340,
+      "condition": "08/voxels/000340.label",
+      "invalid": "08/voxels/000340.invalid",
+      "spatial_block": "seq08-003",
+      "trajectory_distance_m": 305.382,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 20242,
+        "target_inside_bev": 640,
+        "target_outer_bev": 152,
+        "touched_sides": 4,
+        "road_inside_bev": 640,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000340",
+      "sequence": "08",
+      "frame_id": 340,
+      "condition": "08/voxels/000340.label",
+      "invalid": "08/voxels/000340.invalid",
+      "spatial_block": "seq08-003",
+      "trajectory_distance_m": 305.382,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          44,
+          76
+        ],
+        [
+          88,
+          108
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 20159,
+        "occupied_inside_bev": 640,
+        "target_inside_bev": 3,
+        "target_outer_bev": 74
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000370",
+      "sequence": "08",
+      "frame_id": 370,
+      "condition": "08/voxels/000370.label",
+      "invalid": "08/voxels/000370.invalid",
+      "spatial_block": "seq08-003",
+      "trajectory_distance_m": 342.767,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 20092,
+        "target_inside_bev": 640,
+        "target_outer_bev": 152,
+        "touched_sides": 4,
+        "road_inside_bev": 640,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000370",
+      "sequence": "08",
+      "frame_id": 370,
+      "condition": "08/voxels/000370.label",
+      "invalid": "08/voxels/000370.invalid",
+      "spatial_block": "seq08-003",
+      "trajectory_distance_m": 342.767,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          148,
+          180
+        ],
+        [
+          20,
+          40
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 20075,
+        "occupied_inside_bev": 640,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000390",
+      "sequence": "08",
+      "frame_id": 390,
+      "condition": "08/voxels/000390.label",
+      "invalid": "08/voxels/000390.invalid",
+      "spatial_block": "seq08-003",
+      "trajectory_distance_m": 364.168,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          72,
+          104
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 20429,
+        "target_inside_bev": 553,
+        "target_outer_bev": 141,
+        "touched_sides": 4,
+        "road_inside_bev": 553,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000390",
+      "sequence": "08",
+      "frame_id": 390,
+      "condition": "08/voxels/000390.label",
+      "invalid": "08/voxels/000390.invalid",
+      "spatial_block": "seq08-003",
+      "trajectory_distance_m": 364.168,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          132,
+          164
+        ],
+        [
+          48,
+          68
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 20429,
+        "occupied_inside_bev": 203,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000510",
+      "sequence": "08",
+      "frame_id": 510,
+      "condition": "08/voxels/000510.label",
+      "invalid": "08/voxels/000510.invalid",
+      "spatial_block": "seq08-003",
+      "trajectory_distance_m": 398.229,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 20191,
+        "target_inside_bev": 555,
+        "target_outer_bev": 142,
+        "touched_sides": 4,
+        "road_inside_bev": 555,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000510",
+      "sequence": "08",
+      "frame_id": 510,
+      "condition": "08/voxels/000510.label",
+      "invalid": "08/voxels/000510.invalid",
+      "spatial_block": "seq08-003",
+      "trajectory_distance_m": 398.229,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          72,
+          104
+        ],
+        [
+          72,
+          92
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19802,
+        "occupied_inside_bev": 640,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000515",
+      "sequence": "08",
+      "frame_id": 515,
+      "condition": "08/voxels/000515.label",
+      "invalid": "08/voxels/000515.invalid",
+      "spatial_block": "seq08-004",
+      "trajectory_distance_m": 401.844,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 20020,
+        "target_inside_bev": 640,
+        "target_outer_bev": 185,
+        "touched_sides": 4,
+        "road_inside_bev": 640,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000515",
+      "sequence": "08",
+      "frame_id": 515,
+      "condition": "08/voxels/000515.label",
+      "invalid": "08/voxels/000515.invalid",
+      "spatial_block": "seq08-004",
+      "trajectory_distance_m": 401.844,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          56,
+          88
+        ],
+        [
+          80,
+          100
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19666,
+        "occupied_inside_bev": 640,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000545",
+      "sequence": "08",
+      "frame_id": 545,
+      "condition": "08/voxels/000545.label",
+      "invalid": "08/voxels/000545.invalid",
+      "spatial_block": "seq08-004",
+      "trajectory_distance_m": 427.897,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19846,
+        "target_inside_bev": 638,
+        "target_outer_bev": 151,
+        "touched_sides": 4,
+        "road_inside_bev": 638,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000545",
+      "sequence": "08",
+      "frame_id": 545,
+      "condition": "08/voxels/000545.label",
+      "invalid": "08/voxels/000545.invalid",
+      "spatial_block": "seq08-004",
+      "trajectory_distance_m": 427.897,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          216,
+          248
+        ],
+        [
+          28,
+          48
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19926,
+        "occupied_inside_bev": 21,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000590",
+      "sequence": "08",
+      "frame_id": 590,
+      "condition": "08/voxels/000590.label",
+      "invalid": "08/voxels/000590.invalid",
+      "spatial_block": "seq08-004",
+      "trajectory_distance_m": 466.989,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          16,
+          48
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19793,
+        "target_inside_bev": 640,
+        "target_outer_bev": 209,
+        "touched_sides": 4,
+        "road_inside_bev": 640,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000590",
+      "sequence": "08",
+      "frame_id": 590,
+      "condition": "08/voxels/000590.label",
+      "invalid": "08/voxels/000590.invalid",
+      "spatial_block": "seq08-004",
+      "trajectory_distance_m": 466.989,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          36,
+          68
+        ],
+        [
+          144,
+          164
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 18734,
+        "occupied_inside_bev": 629,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000620",
+      "sequence": "08",
+      "frame_id": 620,
+      "condition": "08/voxels/000620.label",
+      "invalid": "08/voxels/000620.invalid",
+      "spatial_block": "seq08-004",
+      "trajectory_distance_m": 494.082,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19821,
+        "target_inside_bev": 635,
+        "target_outer_bev": 223,
+        "touched_sides": 4,
+        "road_inside_bev": 635,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000620",
+      "sequence": "08",
+      "frame_id": 620,
+      "condition": "08/voxels/000620.label",
+      "invalid": "08/voxels/000620.invalid",
+      "spatial_block": "seq08-004",
+      "trajectory_distance_m": 494.082,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          208,
+          240
+        ],
+        [
+          24,
+          44
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19796,
+        "occupied_inside_bev": 39,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000840",
+      "sequence": "08",
+      "frame_id": 840,
+      "condition": "08/voxels/000840.label",
+      "invalid": "08/voxels/000840.invalid",
+      "spatial_block": "seq08-006",
+      "trajectory_distance_m": 603.385,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          124,
+          144
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 20032,
+        "target_inside_bev": 633,
+        "target_outer_bev": 217,
+        "touched_sides": 4,
+        "road_inside_bev": 633,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000840",
+      "sequence": "08",
+      "frame_id": 840,
+      "condition": "08/voxels/000840.label",
+      "invalid": "08/voxels/000840.invalid",
+      "spatial_block": "seq08-006",
+      "trajectory_distance_m": 603.385,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          212,
+          244
+        ],
+        [
+          212,
+          232
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19128,
+        "occupied_inside_bev": 10,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000860",
+      "sequence": "08",
+      "frame_id": 860,
+      "condition": "08/voxels/000860.label",
+      "invalid": "08/voxels/000860.invalid",
+      "spatial_block": "seq08-006",
+      "trajectory_distance_m": 624.341,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19854,
+        "target_inside_bev": 640,
+        "target_outer_bev": 184,
+        "touched_sides": 4,
+        "road_inside_bev": 640,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000860",
+      "sequence": "08",
+      "frame_id": 860,
+      "condition": "08/voxels/000860.label",
+      "invalid": "08/voxels/000860.invalid",
+      "spatial_block": "seq08-006",
+      "trajectory_distance_m": 624.341,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          16,
+          48
+        ],
+        [
+          148,
+          168
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 18538,
+        "occupied_inside_bev": 624,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000905",
+      "sequence": "08",
+      "frame_id": 905,
+      "condition": "08/voxels/000905.label",
+      "invalid": "08/voxels/000905.invalid",
+      "spatial_block": "seq08-006",
+      "trajectory_distance_m": 662.397,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19953,
+        "target_inside_bev": 579,
+        "target_outer_bev": 144,
+        "touched_sides": 4,
+        "road_inside_bev": 579,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000905",
+      "sequence": "08",
+      "frame_id": 905,
+      "condition": "08/voxels/000905.label",
+      "invalid": "08/voxels/000905.invalid",
+      "spatial_block": "seq08-006",
+      "trajectory_distance_m": 662.397,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          12,
+          44
+        ],
+        [
+          92,
+          112
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19237,
+        "occupied_inside_bev": 640,
+        "target_inside_bev": 0,
+        "target_outer_bev": 3
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000935",
+      "sequence": "08",
+      "frame_id": 935,
+      "condition": "08/voxels/000935.label",
+      "invalid": "08/voxels/000935.invalid",
+      "spatial_block": "seq08-006",
+      "trajectory_distance_m": 690.341,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19667,
+        "target_inside_bev": 630,
+        "target_outer_bev": 191,
+        "touched_sides": 4,
+        "road_inside_bev": 630,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000935",
+      "sequence": "08",
+      "frame_id": 935,
+      "condition": "08/voxels/000935.label",
+      "invalid": "08/voxels/000935.invalid",
+      "spatial_block": "seq08-006",
+      "trajectory_distance_m": 690.341,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          92,
+          112
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 18871,
+        "occupied_inside_bev": 601,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000950",
+      "sequence": "08",
+      "frame_id": 950,
+      "condition": "08/voxels/000950.label",
+      "invalid": "08/voxels/000950.invalid",
+      "spatial_block": "seq08-007",
+      "trajectory_distance_m": 703.008,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          120,
+          140
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19889,
+        "target_inside_bev": 640,
+        "target_outer_bev": 184,
+        "touched_sides": 4,
+        "road_inside_bev": 640,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-000950",
+      "sequence": "08",
+      "frame_id": 950,
+      "condition": "08/voxels/000950.label",
+      "invalid": "08/voxels/000950.invalid",
+      "spatial_block": "seq08-007",
+      "trajectory_distance_m": 703.008,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          144,
+          164
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19163,
+        "occupied_inside_bev": 639,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001000",
+      "sequence": "08",
+      "frame_id": 1000,
+      "condition": "08/voxels/001000.label",
+      "invalid": "08/voxels/001000.invalid",
+      "spatial_block": "seq08-007",
+      "trajectory_distance_m": 740.367,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          12,
+          44
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19821,
+        "target_inside_bev": 550,
+        "target_outer_bev": 169,
+        "touched_sides": 4,
+        "road_inside_bev": 550,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001000",
+      "sequence": "08",
+      "frame_id": 1000,
+      "condition": "08/voxels/001000.label",
+      "invalid": "08/voxels/001000.invalid",
+      "spatial_block": "seq08-007",
+      "trajectory_distance_m": 740.367,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          216,
+          248
+        ],
+        [
+          28,
+          48
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19831,
+        "occupied_inside_bev": 255,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001100",
+      "sequence": "08",
+      "frame_id": 1100,
+      "condition": "08/voxels/001100.label",
+      "invalid": "08/voxels/001100.invalid",
+      "spatial_block": "seq08-007",
+      "trajectory_distance_m": 762.882,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          12,
+          44
+        ],
+        [
+          124,
+          144
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19947,
+        "target_inside_bev": 521,
+        "target_outer_bev": 138,
+        "touched_sides": 4,
+        "road_inside_bev": 521,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001100",
+      "sequence": "08",
+      "frame_id": 1100,
+      "condition": "08/voxels/001100.label",
+      "invalid": "08/voxels/001100.invalid",
+      "spatial_block": "seq08-007",
+      "trajectory_distance_m": 762.882,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          120,
+          152
+        ],
+        [
+          28,
+          48
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19951,
+        "occupied_inside_bev": 604,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001135",
+      "sequence": "08",
+      "frame_id": 1135,
+      "condition": "08/voxels/001135.label",
+      "invalid": "08/voxels/001135.invalid",
+      "spatial_block": "seq08-007",
+      "trajectory_distance_m": 797.273,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19924,
+        "target_inside_bev": 636,
+        "target_outer_bev": 216,
+        "touched_sides": 4,
+        "road_inside_bev": 636,
+        "building_inside_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001135",
+      "sequence": "08",
+      "frame_id": 1135,
+      "condition": "08/voxels/001135.label",
+      "invalid": "08/voxels/001135.invalid",
+      "spatial_block": "seq08-007",
+      "trajectory_distance_m": 797.273,
+      "scene_type": "road",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          80,
+          100
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19862,
+        "occupied_inside_bev": 638,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001145",
+      "sequence": "08",
+      "frame_id": 1145,
+      "condition": "08/voxels/001145.label",
+      "invalid": "08/voxels/001145.invalid",
+      "spatial_block": "seq08-008",
+      "trajectory_distance_m": 807.511,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          188,
+          220
+        ],
+        [
+          84,
+          104
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 10171,
+        "target_inside_bev": 319,
+        "target_outer_bev": 78,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 319
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001145",
+      "sequence": "08",
+      "frame_id": 1145,
+      "condition": "08/voxels/001145.label",
+      "invalid": "08/voxels/001145.invalid",
+      "spatial_block": "seq08-008",
+      "trajectory_distance_m": 807.511,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          180,
+          212
+        ],
+        [
+          52,
+          72
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 10004,
+        "occupied_inside_bev": 10,
+        "target_inside_bev": 10,
+        "target_outer_bev": 6
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001165",
+      "sequence": "08",
+      "frame_id": 1165,
+      "condition": "08/voxels/001165.label",
+      "invalid": "08/voxels/001165.invalid",
+      "spatial_block": "seq08-008",
+      "trajectory_distance_m": 827.806,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          176,
+          208
+        ],
+        [
+          168,
+          188
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 13465,
+        "target_inside_bev": 324,
+        "target_outer_bev": 98,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 324
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001165",
+      "sequence": "08",
+      "frame_id": 1165,
+      "condition": "08/voxels/001165.label",
+      "invalid": "08/voxels/001165.invalid",
+      "spatial_block": "seq08-008",
+      "trajectory_distance_m": 827.806,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          156,
+          188
+        ],
+        [
+          84,
+          104
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 14615,
+        "occupied_inside_bev": 583,
+        "target_inside_bev": 11,
+        "target_outer_bev": 30
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001210",
+      "sequence": "08",
+      "frame_id": 1210,
+      "condition": "08/voxels/001210.label",
+      "invalid": "08/voxels/001210.invalid",
+      "spatial_block": "seq08-008",
+      "trajectory_distance_m": 869.845,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          116,
+          148
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 12263,
+        "target_inside_bev": 371,
+        "target_outer_bev": 64,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 371
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001210",
+      "sequence": "08",
+      "frame_id": 1210,
+      "condition": "08/voxels/001210.label",
+      "invalid": "08/voxels/001210.invalid",
+      "spatial_block": "seq08-008",
+      "trajectory_distance_m": 869.845,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          212,
+          244
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 12167,
+        "occupied_inside_bev": 450,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001245",
+      "sequence": "08",
+      "frame_id": 1245,
+      "condition": "08/voxels/001245.label",
+      "invalid": "08/voxels/001245.invalid",
+      "spatial_block": "seq08-008",
+      "trajectory_distance_m": 891.042,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          84,
+          116
+        ],
+        [
+          40,
+          60
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 12805,
+        "target_inside_bev": 370,
+        "target_outer_bev": 38,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 370
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001245",
+      "sequence": "08",
+      "frame_id": 1245,
+      "condition": "08/voxels/001245.label",
+      "invalid": "08/voxels/001245.invalid",
+      "spatial_block": "seq08-008",
+      "trajectory_distance_m": 891.042,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          120,
+          152
+        ],
+        [
+          196,
+          216
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 12801,
+        "occupied_inside_bev": 439,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001265",
+      "sequence": "08",
+      "frame_id": 1265,
+      "condition": "08/voxels/001265.label",
+      "invalid": "08/voxels/001265.invalid",
+      "spatial_block": "seq08-009",
+      "trajectory_distance_m": 901.326,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          32,
+          64
+        ],
+        [
+          40,
+          60
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 15207,
+        "target_inside_bev": 392,
+        "target_outer_bev": 43,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 392
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001265",
+      "sequence": "08",
+      "frame_id": 1265,
+      "condition": "08/voxels/001265.label",
+      "invalid": "08/voxels/001265.invalid",
+      "spatial_block": "seq08-009",
+      "trajectory_distance_m": 901.326,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          52,
+          84
+        ],
+        [
+          12,
+          32
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 15199,
+        "occupied_inside_bev": 446,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001535",
+      "sequence": "08",
+      "frame_id": 1535,
+      "condition": "08/voxels/001535.label",
+      "invalid": "08/voxels/001535.invalid",
+      "spatial_block": "seq08-009",
+      "trajectory_distance_m": 932.988,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          108,
+          140
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 14866,
+        "target_inside_bev": 303,
+        "target_outer_bev": 106,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 303
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001535",
+      "sequence": "08",
+      "frame_id": 1535,
+      "condition": "08/voxels/001535.label",
+      "invalid": "08/voxels/001535.invalid",
+      "spatial_block": "seq08-009",
+      "trajectory_distance_m": 932.988,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          48,
+          80
+        ],
+        [
+          60,
+          80
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 14862,
+        "occupied_inside_bev": 435,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001650",
+      "sequence": "08",
+      "frame_id": 1650,
+      "condition": "08/voxels/001650.label",
+      "invalid": "08/voxels/001650.invalid",
+      "spatial_block": "seq08-009",
+      "trajectory_distance_m": 956.104,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          56,
+          88
+        ],
+        [
+          184,
+          204
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 12954,
+        "target_inside_bev": 507,
+        "target_outer_bev": 106,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 507
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001650",
+      "sequence": "08",
+      "frame_id": 1650,
+      "condition": "08/voxels/001650.label",
+      "invalid": "08/voxels/001650.invalid",
+      "spatial_block": "seq08-009",
+      "trajectory_distance_m": 956.104,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          16,
+          48
+        ],
+        [
+          228,
+          248
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 12955,
+        "occupied_inside_bev": 71,
+        "target_inside_bev": 0,
+        "target_outer_bev": 3
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001690",
+      "sequence": "08",
+      "frame_id": 1690,
+      "condition": "08/voxels/001690.label",
+      "invalid": "08/voxels/001690.invalid",
+      "spatial_block": "seq08-009",
+      "trajectory_distance_m": 990.539,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          104,
+          136
+        ],
+        [
+          184,
+          204
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 11981,
+        "target_inside_bev": 328,
+        "target_outer_bev": 58,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 328
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001690",
+      "sequence": "08",
+      "frame_id": 1690,
+      "condition": "08/voxels/001690.label",
+      "invalid": "08/voxels/001690.invalid",
+      "spatial_block": "seq08-009",
+      "trajectory_distance_m": 990.539,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          112,
+          144
+        ],
+        [
+          8,
+          28
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 12028,
+        "occupied_inside_bev": 633,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001700",
+      "sequence": "08",
+      "frame_id": 1700,
+      "condition": "08/voxels/001700.label",
+      "invalid": "08/voxels/001700.invalid",
+      "spatial_block": "seq08-010",
+      "trajectory_distance_m": 1001.186,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          200,
+          232
+        ],
+        [
+          196,
+          216
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 12641,
+        "target_inside_bev": 403,
+        "target_outer_bev": 46,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 403
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001700",
+      "sequence": "08",
+      "frame_id": 1700,
+      "condition": "08/voxels/001700.label",
+      "invalid": "08/voxels/001700.invalid",
+      "spatial_block": "seq08-010",
+      "trajectory_distance_m": 1001.186,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          68,
+          100
+        ],
+        [
+          16,
+          36
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 12632,
+        "occupied_inside_bev": 634,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001725",
+      "sequence": "08",
+      "frame_id": 1725,
+      "condition": "08/voxels/001725.label",
+      "invalid": "08/voxels/001725.invalid",
+      "spatial_block": "seq08-010",
+      "trajectory_distance_m": 1030.716,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          52,
+          84
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 11773,
+        "target_inside_bev": 358,
+        "target_outer_bev": 33,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 358
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001725",
+      "sequence": "08",
+      "frame_id": 1725,
+      "condition": "08/voxels/001725.label",
+      "invalid": "08/voxels/001725.invalid",
+      "spatial_block": "seq08-010",
+      "trajectory_distance_m": 1030.716,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          20,
+          52
+        ],
+        [
+          56,
+          76
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 12604,
+        "occupied_inside_bev": 632,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001755",
+      "sequence": "08",
+      "frame_id": 1755,
+      "condition": "08/voxels/001755.label",
+      "invalid": "08/voxels/001755.invalid",
+      "spatial_block": "seq08-010",
+      "trajectory_distance_m": 1068.486,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          128,
+          160
+        ],
+        [
+          220,
+          240
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 12891,
+        "target_inside_bev": 458,
+        "target_outer_bev": 94,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 458
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001755",
+      "sequence": "08",
+      "frame_id": 1755,
+      "condition": "08/voxels/001755.label",
+      "invalid": "08/voxels/001755.invalid",
+      "spatial_block": "seq08-010",
+      "trajectory_distance_m": 1068.486,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          124,
+          156
+        ],
+        [
+          164,
+          184
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 13514,
+        "occupied_inside_bev": 464,
+        "target_inside_bev": 0,
+        "target_outer_bev": 3
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001775",
+      "sequence": "08",
+      "frame_id": 1775,
+      "condition": "08/voxels/001775.label",
+      "invalid": "08/voxels/001775.invalid",
+      "spatial_block": "seq08-010",
+      "trajectory_distance_m": 1092.489,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          216,
+          236
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 13932,
+        "target_inside_bev": 455,
+        "target_outer_bev": 96,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 455
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001775",
+      "sequence": "08",
+      "frame_id": 1775,
+      "condition": "08/voxels/001775.label",
+      "invalid": "08/voxels/001775.invalid",
+      "spatial_block": "seq08-010",
+      "trajectory_distance_m": 1092.489,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          148,
+          180
+        ],
+        [
+          48,
+          68
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 13921,
+        "occupied_inside_bev": 640,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001785",
+      "sequence": "08",
+      "frame_id": 1785,
+      "condition": "08/voxels/001785.label",
+      "invalid": "08/voxels/001785.invalid",
+      "spatial_block": "seq08-011",
+      "trajectory_distance_m": 1103.47,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          204,
+          236
+        ],
+        [
+          196,
+          216
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 12289,
+        "target_inside_bev": 484,
+        "target_outer_bev": 93,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 484
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001785",
+      "sequence": "08",
+      "frame_id": 1785,
+      "condition": "08/voxels/001785.label",
+      "invalid": "08/voxels/001785.invalid",
+      "spatial_block": "seq08-011",
+      "trajectory_distance_m": 1103.47,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          88,
+          120
+        ],
+        [
+          44,
+          64
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 12247,
+        "occupied_inside_bev": 640,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001875",
+      "sequence": "08",
+      "frame_id": 1875,
+      "condition": "08/voxels/001875.label",
+      "invalid": "08/voxels/001875.invalid",
+      "spatial_block": "seq08-011",
+      "trajectory_distance_m": 1137.722,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          64,
+          96
+        ],
+        [
+          72,
+          92
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 13124,
+        "target_inside_bev": 362,
+        "target_outer_bev": 58,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 362
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001875",
+      "sequence": "08",
+      "frame_id": 1875,
+      "condition": "08/voxels/001875.label",
+      "invalid": "08/voxels/001875.invalid",
+      "spatial_block": "seq08-011",
+      "trajectory_distance_m": 1137.722,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          160,
+          192
+        ],
+        [
+          32,
+          52
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 13140,
+        "occupied_inside_bev": 434,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001995",
+      "sequence": "08",
+      "frame_id": 1995,
+      "condition": "08/voxels/001995.label",
+      "invalid": "08/voxels/001995.invalid",
+      "spatial_block": "seq08-011",
+      "trajectory_distance_m": 1159.786,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          152,
+          184
+        ],
+        [
+          180,
+          200
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 12042,
+        "target_inside_bev": 389,
+        "target_outer_bev": 61,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 389
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-001995",
+      "sequence": "08",
+      "frame_id": 1995,
+      "condition": "08/voxels/001995.label",
+      "invalid": "08/voxels/001995.invalid",
+      "spatial_block": "seq08-011",
+      "trajectory_distance_m": 1159.786,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          180,
+          212
+        ],
+        [
+          104,
+          124
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 12040,
+        "occupied_inside_bev": 164,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002045",
+      "sequence": "08",
+      "frame_id": 2045,
+      "condition": "08/voxels/002045.label",
+      "invalid": "08/voxels/002045.invalid",
+      "spatial_block": "seq08-011",
+      "trajectory_distance_m": 1193.004,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          16,
+          48
+        ],
+        [
+          160,
+          180
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 9160,
+        "target_inside_bev": 331,
+        "target_outer_bev": 114,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 331
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002045",
+      "sequence": "08",
+      "frame_id": 2045,
+      "condition": "08/voxels/002045.label",
+      "invalid": "08/voxels/002045.invalid",
+      "spatial_block": "seq08-011",
+      "trajectory_distance_m": 1193.004,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          52,
+          84
+        ],
+        [
+          12,
+          32
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 9165,
+        "occupied_inside_bev": 22,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002060",
+      "sequence": "08",
+      "frame_id": 2060,
+      "condition": "08/voxels/002060.label",
+      "invalid": "08/voxels/002060.invalid",
+      "spatial_block": "seq08-012",
+      "trajectory_distance_m": 1203.196,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          92,
+          124
+        ],
+        [
+          160,
+          180
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 11231,
+        "target_inside_bev": 321,
+        "target_outer_bev": 81,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 321
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002060",
+      "sequence": "08",
+      "frame_id": 2060,
+      "condition": "08/voxels/002060.label",
+      "invalid": "08/voxels/002060.invalid",
+      "spatial_block": "seq08-012",
+      "trajectory_distance_m": 1203.196,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          20,
+          52
+        ],
+        [
+          56,
+          76
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 11221,
+        "occupied_inside_bev": 452,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002105",
+      "sequence": "08",
+      "frame_id": 2105,
+      "condition": "08/voxels/002105.label",
+      "invalid": "08/voxels/002105.invalid",
+      "spatial_block": "seq08-012",
+      "trajectory_distance_m": 1233.578,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          44,
+          76
+        ],
+        [
+          160,
+          180
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 12297,
+        "target_inside_bev": 324,
+        "target_outer_bev": 67,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 324
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002105",
+      "sequence": "08",
+      "frame_id": 2105,
+      "condition": "08/voxels/002105.label",
+      "invalid": "08/voxels/002105.invalid",
+      "spatial_block": "seq08-012",
+      "trajectory_distance_m": 1233.578,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          40,
+          72
+        ],
+        [
+          84,
+          104
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 12300,
+        "occupied_inside_bev": 231,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002180",
+      "sequence": "08",
+      "frame_id": 2180,
+      "condition": "08/voxels/002180.label",
+      "invalid": "08/voxels/002180.invalid",
+      "spatial_block": "seq08-012",
+      "trajectory_distance_m": 1256.215,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          12,
+          44
+        ],
+        [
+          148,
+          168
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 13177,
+        "target_inside_bev": 294,
+        "target_outer_bev": 21,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 294
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002180",
+      "sequence": "08",
+      "frame_id": 2180,
+      "condition": "08/voxels/002180.label",
+      "invalid": "08/voxels/002180.invalid",
+      "spatial_block": "seq08-012",
+      "trajectory_distance_m": 1256.215,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          184,
+          216
+        ],
+        [
+          72,
+          92
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 13174,
+        "occupied_inside_bev": 192,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002655",
+      "sequence": "08",
+      "frame_id": 2655,
+      "condition": "08/voxels/002655.label",
+      "invalid": "08/voxels/002655.invalid",
+      "spatial_block": "seq08-012",
+      "trajectory_distance_m": 1288.309,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          132,
+          164
+        ],
+        [
+          44,
+          64
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 17116,
+        "target_inside_bev": 426,
+        "target_outer_bev": 55,
+        "touched_sides": 4,
+        "road_inside_bev": 0,
+        "building_inside_bev": 426
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002655",
+      "sequence": "08",
+      "frame_id": 2655,
+      "condition": "08/voxels/002655.label",
+      "invalid": "08/voxels/002655.invalid",
+      "spatial_block": "seq08-012",
+      "trajectory_distance_m": 1288.309,
+      "scene_type": "building",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          72,
+          104
+        ],
+        [
+          184,
+          204
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 17114,
+        "occupied_inside_bev": 640,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002710",
+      "sequence": "08",
+      "frame_id": 2710,
+      "condition": "08/voxels/002710.label",
+      "invalid": "08/voxels/002710.invalid",
+      "spatial_block": "seq08-013",
+      "trajectory_distance_m": 1345.695,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          216,
+          248
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19112,
+        "target_inside_bev": 355,
+        "target_outer_bev": 122,
+        "touched_sides": 4,
+        "road_inside_bev": 342,
+        "building_inside_bev": 13
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002710",
+      "sequence": "08",
+      "frame_id": 2710,
+      "condition": "08/voxels/002710.label",
+      "invalid": "08/voxels/002710.invalid",
+      "spatial_block": "seq08-013",
+      "trajectory_distance_m": 1345.695,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          104,
+          136
+        ],
+        [
+          156,
+          176
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19109,
+        "occupied_inside_bev": 640,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002720",
+      "sequence": "08",
+      "frame_id": 2720,
+      "condition": "08/voxels/002720.label",
+      "invalid": "08/voxels/002720.invalid",
+      "spatial_block": "seq08-013",
+      "trajectory_distance_m": 1357.679,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          156,
+          188
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 18458,
+        "target_inside_bev": 389,
+        "target_outer_bev": 126,
+        "touched_sides": 4,
+        "road_inside_bev": 379,
+        "building_inside_bev": 10
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002720",
+      "sequence": "08",
+      "frame_id": 2720,
+      "condition": "08/voxels/002720.label",
+      "invalid": "08/voxels/002720.invalid",
+      "spatial_block": "seq08-013",
+      "trajectory_distance_m": 1357.679,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          84,
+          116
+        ],
+        [
+          204,
+          224
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 18458,
+        "occupied_inside_bev": 639,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002740",
+      "sequence": "08",
+      "frame_id": 2740,
+      "condition": "08/voxels/002740.label",
+      "invalid": "08/voxels/002740.invalid",
+      "spatial_block": "seq08-013",
+      "trajectory_distance_m": 1381.07,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          32,
+          64
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19419,
+        "target_inside_bev": 390,
+        "target_outer_bev": 125,
+        "touched_sides": 4,
+        "road_inside_bev": 381,
+        "building_inside_bev": 9
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002740",
+      "sequence": "08",
+      "frame_id": 2740,
+      "condition": "08/voxels/002740.label",
+      "invalid": "08/voxels/002740.invalid",
+      "spatial_block": "seq08-013",
+      "trajectory_distance_m": 1381.07,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          180,
+          212
+        ],
+        [
+          28,
+          48
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19343,
+        "occupied_inside_bev": 8,
+        "target_inside_bev": 8,
+        "target_outer_bev": 12
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002750",
+      "sequence": "08",
+      "frame_id": 2750,
+      "condition": "08/voxels/002750.label",
+      "invalid": "08/voxels/002750.invalid",
+      "spatial_block": "seq08-013",
+      "trajectory_distance_m": 1392.311,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19696,
+        "target_inside_bev": 393,
+        "target_outer_bev": 128,
+        "touched_sides": 4,
+        "road_inside_bev": 385,
+        "building_inside_bev": 8
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002750",
+      "sequence": "08",
+      "frame_id": 2750,
+      "condition": "08/voxels/002750.label",
+      "invalid": "08/voxels/002750.invalid",
+      "spatial_block": "seq08-013",
+      "trajectory_distance_m": 1392.311,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          224,
+          244
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19690,
+        "occupied_inside_bev": 422,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002895",
+      "sequence": "08",
+      "frame_id": 2895,
+      "condition": "08/voxels/002895.label",
+      "invalid": "08/voxels/002895.invalid",
+      "spatial_block": "seq08-015",
+      "trajectory_distance_m": 1541.226,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          212,
+          244
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19151,
+        "target_inside_bev": 588,
+        "target_outer_bev": 171,
+        "touched_sides": 4,
+        "road_inside_bev": 575,
+        "building_inside_bev": 13
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002895",
+      "sequence": "08",
+      "frame_id": 2895,
+      "condition": "08/voxels/002895.label",
+      "invalid": "08/voxels/002895.invalid",
+      "spatial_block": "seq08-015",
+      "trajectory_distance_m": 1541.226,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          88,
+          120
+        ],
+        [
+          172,
+          192
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19152,
+        "occupied_inside_bev": 508,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002910",
+      "sequence": "08",
+      "frame_id": 2910,
+      "condition": "08/voxels/002910.label",
+      "invalid": "08/voxels/002910.invalid",
+      "spatial_block": "seq08-015",
+      "trajectory_distance_m": 1555.722,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          144,
+          176
+        ],
+        [
+          124,
+          144
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 18568,
+        "target_inside_bev": 503,
+        "target_outer_bev": 158,
+        "touched_sides": 4,
+        "road_inside_bev": 470,
+        "building_inside_bev": 36
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002910",
+      "sequence": "08",
+      "frame_id": 2910,
+      "condition": "08/voxels/002910.label",
+      "invalid": "08/voxels/002910.invalid",
+      "spatial_block": "seq08-015",
+      "trajectory_distance_m": 1555.722,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          88,
+          120
+        ],
+        [
+          148,
+          168
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 18576,
+        "occupied_inside_bev": 588,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002935",
+      "sequence": "08",
+      "frame_id": 2935,
+      "condition": "08/voxels/002935.label",
+      "invalid": "08/voxels/002935.invalid",
+      "spatial_block": "seq08-015",
+      "trajectory_distance_m": 1579.707,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          32,
+          64
+        ],
+        [
+          144,
+          164
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19192,
+        "target_inside_bev": 548,
+        "target_outer_bev": 180,
+        "touched_sides": 4,
+        "road_inside_bev": 498,
+        "building_inside_bev": 53
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-002935",
+      "sequence": "08",
+      "frame_id": 2935,
+      "condition": "08/voxels/002935.label",
+      "invalid": "08/voxels/002935.invalid",
+      "spatial_block": "seq08-015",
+      "trajectory_distance_m": 1579.707,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          48,
+          68
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19192,
+        "occupied_inside_bev": 635,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003035",
+      "sequence": "08",
+      "frame_id": 3035,
+      "condition": "08/voxels/003035.label",
+      "invalid": "08/voxels/003035.invalid",
+      "spatial_block": "seq08-015",
+      "trajectory_distance_m": 1590.986,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          76,
+          108
+        ],
+        [
+          48,
+          68
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 16120,
+        "target_inside_bev": 24,
+        "target_outer_bev": 62,
+        "touched_sides": 4,
+        "road_inside_bev": 10,
+        "building_inside_bev": 14
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003035",
+      "sequence": "08",
+      "frame_id": 3035,
+      "condition": "08/voxels/003035.label",
+      "invalid": "08/voxels/003035.invalid",
+      "spatial_block": "seq08-015",
+      "trajectory_distance_m": 1590.986,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          192,
+          224
+        ],
+        [
+          220,
+          240
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 16144,
+        "occupied_inside_bev": 21,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003065",
+      "sequence": "08",
+      "frame_id": 3065,
+      "condition": "08/voxels/003065.label",
+      "invalid": "08/voxels/003065.invalid",
+      "spatial_block": "seq08-016",
+      "trajectory_distance_m": 1603.417,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          80,
+          112
+        ],
+        [
+          24,
+          44
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 16449,
+        "target_inside_bev": 68,
+        "target_outer_bev": 59,
+        "touched_sides": 4,
+        "road_inside_bev": 55,
+        "building_inside_bev": 13
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003065",
+      "sequence": "08",
+      "frame_id": 3065,
+      "condition": "08/voxels/003065.label",
+      "invalid": "08/voxels/003065.invalid",
+      "spatial_block": "seq08-016",
+      "trajectory_distance_m": 1603.417,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          204,
+          236
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 16450,
+        "occupied_inside_bev": 570,
+        "target_inside_bev": 0,
+        "target_outer_bev": 1
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003120",
+      "sequence": "08",
+      "frame_id": 3120,
+      "condition": "08/voxels/003120.label",
+      "invalid": "08/voxels/003120.invalid",
+      "spatial_block": "seq08-016",
+      "trajectory_distance_m": 1626.907,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          128,
+          160
+        ],
+        [
+          96,
+          116
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 18251,
+        "target_inside_bev": 111,
+        "target_outer_bev": 92,
+        "touched_sides": 4,
+        "road_inside_bev": 103,
+        "building_inside_bev": 8
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003120",
+      "sequence": "08",
+      "frame_id": 3120,
+      "condition": "08/voxels/003120.label",
+      "invalid": "08/voxels/003120.invalid",
+      "spatial_block": "seq08-016",
+      "trajectory_distance_m": 1626.907,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          204,
+          236
+        ],
+        [
+          196,
+          216
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 18253,
+        "occupied_inside_bev": 183,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003210",
+      "sequence": "08",
+      "frame_id": 3210,
+      "condition": "08/voxels/003210.label",
+      "invalid": "08/voxels/003210.invalid",
+      "spatial_block": "seq08-016",
+      "trajectory_distance_m": 1673.152,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          216,
+          248
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 17577,
+        "target_inside_bev": 86,
+        "target_outer_bev": 97,
+        "touched_sides": 4,
+        "road_inside_bev": 71,
+        "building_inside_bev": 15
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003210",
+      "sequence": "08",
+      "frame_id": 3210,
+      "condition": "08/voxels/003210.label",
+      "invalid": "08/voxels/003210.invalid",
+      "spatial_block": "seq08-016",
+      "trajectory_distance_m": 1673.152,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          16,
+          48
+        ],
+        [
+          48,
+          68
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 17555,
+        "occupied_inside_bev": 598,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003255",
+      "sequence": "08",
+      "frame_id": 3255,
+      "condition": "08/voxels/003255.label",
+      "invalid": "08/voxels/003255.invalid",
+      "spatial_block": "seq08-016",
+      "trajectory_distance_m": 1695.018,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 19154,
+        "target_inside_bev": 153,
+        "target_outer_bev": 101,
+        "touched_sides": 4,
+        "road_inside_bev": 130,
+        "building_inside_bev": 23
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003255",
+      "sequence": "08",
+      "frame_id": 3255,
+      "condition": "08/voxels/003255.label",
+      "invalid": "08/voxels/003255.invalid",
+      "spatial_block": "seq08-016",
+      "trajectory_distance_m": 1695.018,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          208,
+          240
+        ],
+        [
+          8,
+          28
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 18998,
+        "occupied_inside_bev": 133,
+        "target_inside_bev": 1,
+        "target_outer_bev": 6
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003340",
+      "sequence": "08",
+      "frame_id": 3340,
+      "condition": "08/voxels/003340.label",
+      "invalid": "08/voxels/003340.invalid",
+      "spatial_block": "seq08-017",
+      "trajectory_distance_m": 1742.876,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          216,
+          248
+        ],
+        [
+          68,
+          88
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 14872,
+        "target_inside_bev": 191,
+        "target_outer_bev": 98,
+        "touched_sides": 4,
+        "road_inside_bev": 182,
+        "building_inside_bev": 9
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003340",
+      "sequence": "08",
+      "frame_id": 3340,
+      "condition": "08/voxels/003340.label",
+      "invalid": "08/voxels/003340.invalid",
+      "spatial_block": "seq08-017",
+      "trajectory_distance_m": 1742.876,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          212,
+          244
+        ],
+        [
+          132,
+          152
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 14874,
+        "occupied_inside_bev": 640,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003365",
+      "sequence": "08",
+      "frame_id": 3365,
+      "condition": "08/voxels/003365.label",
+      "invalid": "08/voxels/003365.invalid",
+      "spatial_block": "seq08-017",
+      "trajectory_distance_m": 1754.01,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          100,
+          132
+        ],
+        [
+          40,
+          60
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 16978,
+        "target_inside_bev": 266,
+        "target_outer_bev": 126,
+        "touched_sides": 4,
+        "road_inside_bev": 258,
+        "building_inside_bev": 8
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003365",
+      "sequence": "08",
+      "frame_id": 3365,
+      "condition": "08/voxels/003365.label",
+      "invalid": "08/voxels/003365.invalid",
+      "spatial_block": "seq08-017",
+      "trajectory_distance_m": 1754.01,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          212,
+          244
+        ],
+        [
+          96,
+          116
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 16993,
+        "occupied_inside_bev": 414,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003450",
+      "sequence": "08",
+      "frame_id": 3450,
+      "condition": "08/voxels/003450.label",
+      "invalid": "08/voxels/003450.invalid",
+      "spatial_block": "seq08-017",
+      "trajectory_distance_m": 1774.285,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          164,
+          196
+        ],
+        [
+          120,
+          140
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 18580,
+        "target_inside_bev": 294,
+        "target_outer_bev": 170,
+        "touched_sides": 4,
+        "road_inside_bev": 212,
+        "building_inside_bev": 82
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003450",
+      "sequence": "08",
+      "frame_id": 3450,
+      "condition": "08/voxels/003450.label",
+      "invalid": "08/voxels/003450.invalid",
+      "spatial_block": "seq08-017",
+      "trajectory_distance_m": 1774.285,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          36,
+          68
+        ],
+        [
+          64,
+          84
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 18623,
+        "occupied_inside_bev": 306,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003630",
+      "sequence": "08",
+      "frame_id": 3630,
+      "condition": "08/voxels/003630.label",
+      "invalid": "08/voxels/003630.invalid",
+      "spatial_block": "seq08-017",
+      "trajectory_distance_m": 1784.354,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          172,
+          204
+        ],
+        [
+          132,
+          152
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 15237,
+        "target_inside_bev": 217,
+        "target_outer_bev": 161,
+        "touched_sides": 4,
+        "road_inside_bev": 183,
+        "building_inside_bev": 34
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003630",
+      "sequence": "08",
+      "frame_id": 3630,
+      "condition": "08/voxels/003630.label",
+      "invalid": "08/voxels/003630.invalid",
+      "spatial_block": "seq08-017",
+      "trajectory_distance_m": 1784.354,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          128,
+          160
+        ],
+        [
+          32,
+          52
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 15238,
+        "occupied_inside_bev": 171,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003825",
+      "sequence": "08",
+      "frame_id": 3825,
+      "condition": "08/voxels/003825.label",
+      "invalid": "08/voxels/003825.invalid",
+      "spatial_block": "seq08-018",
+      "trajectory_distance_m": 1854.67,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          216,
+          248
+        ],
+        [
+          60,
+          80
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 17660,
+        "target_inside_bev": 483,
+        "target_outer_bev": 153,
+        "touched_sides": 4,
+        "road_inside_bev": 332,
+        "building_inside_bev": 151
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003825",
+      "sequence": "08",
+      "frame_id": 3825,
+      "condition": "08/voxels/003825.label",
+      "invalid": "08/voxels/003825.invalid",
+      "spatial_block": "seq08-018",
+      "trajectory_distance_m": 1854.67,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          56,
+          88
+        ],
+        [
+          92,
+          112
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 17659,
+        "occupied_inside_bev": 639,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003835",
+      "sequence": "08",
+      "frame_id": 3835,
+      "condition": "08/voxels/003835.label",
+      "invalid": "08/voxels/003835.invalid",
+      "spatial_block": "seq08-018",
+      "trajectory_distance_m": 1866.54,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          164,
+          196
+        ],
+        [
+          64,
+          84
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 17253,
+        "target_inside_bev": 496,
+        "target_outer_bev": 178,
+        "touched_sides": 4,
+        "road_inside_bev": 479,
+        "building_inside_bev": 17
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003835",
+      "sequence": "08",
+      "frame_id": 3835,
+      "condition": "08/voxels/003835.label",
+      "invalid": "08/voxels/003835.invalid",
+      "spatial_block": "seq08-018",
+      "trajectory_distance_m": 1866.54,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          44,
+          76
+        ],
+        [
+          152,
+          172
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 17253,
+        "occupied_inside_bev": 458,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003845",
+      "sequence": "08",
+      "frame_id": 3845,
+      "condition": "08/voxels/003845.label",
+      "invalid": "08/voxels/003845.invalid",
+      "spatial_block": "seq08-018",
+      "trajectory_distance_m": 1878.182,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          104,
+          136
+        ],
+        [
+          60,
+          80
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 16702,
+        "target_inside_bev": 492,
+        "target_outer_bev": 186,
+        "touched_sides": 4,
+        "road_inside_bev": 454,
+        "building_inside_bev": 38
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003845",
+      "sequence": "08",
+      "frame_id": 3845,
+      "condition": "08/voxels/003845.label",
+      "invalid": "08/voxels/003845.invalid",
+      "spatial_block": "seq08-018",
+      "trajectory_distance_m": 1878.182,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          52,
+          84
+        ],
+        [
+          96,
+          116
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 16704,
+        "occupied_inside_bev": 605,
+        "target_inside_bev": 0,
+        "target_outer_bev": 18
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003855",
+      "sequence": "08",
+      "frame_id": 3855,
+      "condition": "08/voxels/003855.label",
+      "invalid": "08/voxels/003855.invalid",
+      "spatial_block": "seq08-018",
+      "trajectory_distance_m": 1889.481,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "boundary",
+      "mask_role": "boundary",
+      "mask_half_open_xyz": [
+        [
+          44,
+          76
+        ],
+        [
+          56,
+          76
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 17836,
+        "target_inside_bev": 498,
+        "target_outer_bev": 183,
+        "touched_sides": 4,
+        "road_inside_bev": 480,
+        "building_inside_bev": 18
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    },
+    {
+      "sample_id": "08-003855",
+      "sequence": "08",
+      "frame_id": 3855,
+      "condition": "08/voxels/003855.label",
+      "invalid": "08/voxels/003855.invalid",
+      "spatial_block": "seq08-018",
+      "trajectory_distance_m": 1889.481,
+      "scene_type": "mixed",
+      "split": "formal",
+      "mask_id": "control",
+      "mask_role": "control",
+      "mask_half_open_xyz": [
+        [
+          144,
+          176
+        ],
+        [
+          160,
+          180
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_diagnostics": {
+        "valid_voxels": 17834,
+        "occupied_inside_bev": 638,
+        "target_inside_bev": 0,
+        "target_outer_bev": 0
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "formal": true
+    }
+  ]
+}

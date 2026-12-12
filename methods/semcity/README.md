@@ -65,6 +65,22 @@ python methods/semcity/run_inpainting.py \
 相对路径。统一坐标为米、右手系、`+Z` 向上，体素中心为
 `[0,-25.6,-2] + (index_xyz + 0.5) * 0.2`。
 
-当前仓库包含两个真实输出包；完整结果和未通过的 IS/Precision 门禁均如实
+当前仓库包含四个真实输出包；完整结果和未通过的 IS/Precision 门禁均如实
 记录在 [成果与交接](成果与交接.md) 与 `reproduction-results.json`。不得用
 挑选 seed、checkpoint 或改变渲染协议的方式覆盖未通过项。
+
+## 多场景局部编辑扩展
+
+冻结权重上追加的 SC-1 至 SC-4 已全部完成，参数仍为 100 diffusion steps、
+jump 20、resampling 5 和 FP32。正式协议使用 SemanticKITTI sequence 08 的
+60 个窗口、15 个空间块、两个等体积掩码和三个 seeds，共 360 个 SC-2 输出；
+SC-4 使用 24 个窗口完成 72 组 direct-B / A→B 配对和 216 次调用。sequence 08
+未参与梯度训练，但用于过 AE 验证，因此只称为验证序列泛化。
+
+代码位于 `reproduction/semcity/SemCity-repro/repro/scripts/`，冻结协议位于
+`protocols/`，逐输出机器可读结果位于 `results/local-editing/`。正式数值、
+负结果、资源开销和复跑边界见
+[多场景边界与重复编辑实验报告](../../docs/SemCity多场景边界与重复编辑实验报告.md)。
+网页第三个包为 `semkitti-08-000285-formal-boundary/`，第四个包为
+`semkitti-08-001210-sequential-overlap/`。前端按基础复现、SC-2、SC-3、SC-4
+四个页签组织，并提供局部聚焦与新增/删除/类别变化的差异高亮。

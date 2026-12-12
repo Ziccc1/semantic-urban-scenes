@@ -66,6 +66,41 @@
     "outside_changed_voxels": [0, 0, 0, 0, 0],
     "inside_changed_voxels": [2106, 2210, 1948, 2167, 1961]
   },
+  "local_editing_study": {
+    "sequence": "08",
+    "split_disclosure": "Excluded from gradient training, but used for autoencoder validation and monitoring.",
+    "formal_manifest_sha256": "f3501558cf84255ae48622877eabe0318035a12e0139243a0f5b770a50d14aa7",
+    "formal_windows": 60,
+    "spatial_blocks": 15,
+    "masks_per_window": 2,
+    "seeds": [0, 1, 2],
+    "sc2": {
+      "outputs": 360,
+      "failures": 0,
+      "outside_raw_changes": 0,
+      "occupancy_iou_inside": 0.5188605746776302,
+      "semantic_miou_inside": 0.34599134966788647,
+      "mean_pairwise_seed_agreement": 0.939026,
+      "mean_voxel_entropy_bits": 0.084579
+    },
+    "sc3": {
+      "triggered_outputs": 216,
+      "changed_voxels_inside_mask": 127313,
+      "occupancy_iou_delta": -0.0173949498505714,
+      "semantic_miou_delta": -0.0099098715075535,
+      "conclusion": "negative overall ablation"
+    },
+    "sc4": {
+      "manifest_sha256": "9b15d42fafb2eb67c9fd37385ae2cfd0130a9798858c41477ce161ba74433d94",
+      "pairs": 72,
+      "diffusion_calls": 216,
+      "failures": 0,
+      "protected_region_violations": 0,
+      "disjoint_semantic_miou_delta": 0.008154551829883333,
+      "overlap_semantic_miou_delta": -0.04780853183642278,
+      "overlap_first_edit_overwrite_rate": 0.052205265455007456
+    }
+  },
   "environment": {
     "os": "Linux 5.15.0-139-generic x86_64",
     "python": "3.10.22",

@@ -1,0 +1,415 @@
+{
+  "schema_version": "1.0",
+  "method": "semcity",
+  "sample_id": "08-001210",
+  "task": "sequential-overlap",
+  "provenance": {
+    "dataset": "SemanticKITTI sequence 08",
+    "code_version": "5d317202a662df312a8db8f919ae436e5573e03b",
+    "weights": {
+      "name": "ema_0.9999_050000.pt",
+      "sha256": "f42f2aa5a9829107bc66e82c687ed34a39b9249ee63bfa876cc25792c2c1e0a0"
+    },
+    "autoencoder": {
+      "name": "2_miou=80.351.pt",
+      "sha256": "f1a58fdc49815f4d7091e36686725ad5f8cb9ba89920454a7df85c8bea30cb3b"
+    },
+    "config_path": "source/semkitti-paper.json",
+    "protocol_path": "source/sequential-manifest.json",
+    "log_path": "source/run.json"
+  },
+  "coordinates": {
+    "unit": "m",
+    "handedness": "right",
+    "up": "+Z",
+    "grid_min_xyz": [
+      0,
+      -25.6,
+      -2
+    ],
+    "extent_xyz": [
+      51.2,
+      51.2,
+      6.4
+    ],
+    "conversion": "center = grid_min + (index_xyz + 0.5) * 0.2"
+  },
+  "labels": [
+    {
+      "id": 0,
+      "name": "empty",
+      "color": "#FFFFFF",
+      "role": "empty"
+    },
+    {
+      "id": 1,
+      "name": "car",
+      "color": "#6496F5",
+      "role": "semantic"
+    },
+    {
+      "id": 2,
+      "name": "bicycle",
+      "color": "#64E6F5",
+      "role": "semantic"
+    },
+    {
+      "id": 3,
+      "name": "motorcycle",
+      "color": "#1E3C96",
+      "role": "semantic"
+    },
+    {
+      "id": 4,
+      "name": "truck",
+      "color": "#501EB4",
+      "role": "semantic"
+    },
+    {
+      "id": 5,
+      "name": "other-vehicle",
+      "color": "#0000FF",
+      "role": "semantic"
+    },
+    {
+      "id": 6,
+      "name": "person",
+      "color": "#FF1E1E",
+      "role": "semantic"
+    },
+    {
+      "id": 7,
+      "name": "bicyclist",
+      "color": "#FF28C8",
+      "role": "semantic"
+    },
+    {
+      "id": 8,
+      "name": "motorcyclist",
+      "color": "#961E5A",
+      "role": "semantic"
+    },
+    {
+      "id": 9,
+      "name": "road",
+      "color": "#FF00FF",
+      "role": "semantic"
+    },
+    {
+      "id": 10,
+      "name": "parking",
+      "color": "#FF96FF",
+      "role": "semantic"
+    },
+    {
+      "id": 11,
+      "name": "sidewalk",
+      "color": "#4B004B",
+      "role": "semantic"
+    },
+    {
+      "id": 12,
+      "name": "other-ground",
+      "color": "#AF004B",
+      "role": "semantic"
+    },
+    {
+      "id": 13,
+      "name": "building",
+      "color": "#FFC800",
+      "role": "semantic"
+    },
+    {
+      "id": 14,
+      "name": "fence",
+      "color": "#FF7832",
+      "role": "semantic"
+    },
+    {
+      "id": 15,
+      "name": "vegetation",
+      "color": "#00AF00",
+      "role": "semantic"
+    },
+    {
+      "id": 16,
+      "name": "trunk",
+      "color": "#873C00",
+      "role": "semantic"
+    },
+    {
+      "id": 17,
+      "name": "terrain",
+      "color": "#96F050",
+      "role": "semantic"
+    },
+    {
+      "id": 18,
+      "name": "pole",
+      "color": "#FFF096",
+      "role": "semantic"
+    },
+    {
+      "id": 19,
+      "name": "traffic-sign",
+      "color": "#FF0000",
+      "role": "semantic"
+    }
+  ],
+  "states": [
+    {
+      "id": "condition",
+      "role": "condition",
+      "format": "voxel_points_json",
+      "path": "display/condition.json",
+      "native_path": "source/condition.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "9cb637025fe7becb1767d6f2b7a2228f7bbf8373b46fe116d2cb675ab5e5f9d7"
+    },
+    {
+      "id": "edit-a",
+      "role": "output",
+      "format": "voxel_points_json",
+      "path": "display/edit-a.json",
+      "native_path": "source/edit-a.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "be3f50978584976f3dc39152c82f76e2072993f4f654c61ce2e67d07024dd678"
+    },
+    {
+      "id": "direct-b",
+      "role": "output",
+      "format": "voxel_points_json",
+      "path": "display/direct-b.json",
+      "native_path": "source/direct-b.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "c362ace0e5b245351e46640fee5c3f582e1c6abcf2457b75118c061d3f98e42c"
+    },
+    {
+      "id": "a-then-b",
+      "role": "output",
+      "format": "voxel_points_json",
+      "path": "display/a-then-b.json",
+      "native_path": "source/a-then-b.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "6e8505067e935031409291b4d21c458740ab8c145c178a4a9db8d90b192d3b29"
+    },
+    {
+      "id": "diff-order",
+      "title": "Direct-B → A→B（仅 B 内）",
+      "role": "difference",
+      "format": "voxel_points_json",
+      "path": "display/diff-order.json",
+      "native_path": "source/diff-order.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "42ed886aabff5d86e7086885c7ad1fa031e31b2bd43bb27e6e9827b8757444e5",
+      "labels": [
+        {
+          "id": 0,
+          "name": "unchanged",
+          "color": "#FFFFFF",
+          "role": "empty"
+        },
+        {
+          "id": 1,
+          "name": "added",
+          "label_zh": "新增体素",
+          "color": "#17A673",
+          "role": "semantic"
+        },
+        {
+          "id": 2,
+          "name": "removed",
+          "label_zh": "删除体素",
+          "color": "#D1495B",
+          "role": "semantic"
+        },
+        {
+          "id": 3,
+          "name": "class-change",
+          "label_zh": "类别变化",
+          "color": "#F4B400",
+          "role": "semantic"
+        }
+      ],
+      "difference": {
+        "left_state": "direct-b",
+        "right_state": "a-then-b",
+        "counts": {
+          "1": 2008,
+          "2": 1203,
+          "3": 675
+        },
+        "total": 3886
+      }
+    },
+    {
+      "id": "diff-second-edit",
+      "title": "Edit-A → A→B",
+      "role": "difference",
+      "format": "voxel_points_json",
+      "path": "display/diff-second-edit.json",
+      "native_path": "source/diff-second-edit.label",
+      "native_dtype": "uint16",
+      "native_shape_xyz": [
+        256,
+        256,
+        32
+      ],
+      "native_axis_order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "native_sha256": "2add5f6783d0f2718588a6a973b92af2b9c2c10fe87da6ee0c9689a5e89baf83",
+      "labels": [
+        {
+          "id": 0,
+          "name": "unchanged",
+          "color": "#FFFFFF",
+          "role": "empty"
+        },
+        {
+          "id": 1,
+          "name": "added",
+          "label_zh": "新增体素",
+          "color": "#17A673",
+          "role": "semantic"
+        },
+        {
+          "id": 2,
+          "name": "removed",
+          "label_zh": "删除体素",
+          "color": "#D1495B",
+          "role": "semantic"
+        },
+        {
+          "id": 3,
+          "name": "class-change",
+          "label_zh": "类别变化",
+          "color": "#F4B400",
+          "role": "semantic"
+        }
+      ],
+      "difference": {
+        "left_state": "edit-a",
+        "right_state": "a-then-b",
+        "counts": {
+          "1": 1779,
+          "2": 1406,
+          "3": 604
+        },
+        "total": 3789
+      }
+    }
+  ],
+  "regions": [
+    {
+      "id": "mask-a",
+      "role": "mask",
+      "color": "#2364AA",
+      "min_xyz": [
+        23.200000000000003,
+        -10.4,
+        -2.0
+      ],
+      "max_xyz": [
+        29.6,
+        -6.399999999999999,
+        4.4
+      ],
+      "native_bounds_half_open_xyz": [
+        [
+          116,
+          148
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ]
+    },
+    {
+      "id": "mask-b",
+      "role": "mask",
+      "color": "#D1495B",
+      "min_xyz": [
+        26.400000000000002,
+        -10.4,
+        -2.0
+      ],
+      "max_xyz": [
+        32.800000000000004,
+        -6.399999999999999,
+        4.4
+      ],
+      "native_bounds_half_open_xyz": [
+        [
+          132,
+          164
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ]
+    }
+  ]
+}

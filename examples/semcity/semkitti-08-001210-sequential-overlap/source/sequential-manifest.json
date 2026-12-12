@@ -1,0 +1,1324 @@
+{
+  "schema_version": "semcity-sequential-edit-v1",
+  "source_formal_manifest": "/mnt/sdb/yqf/semcity/SemCity-repro/repro/runs/local-editing-protocol/formal-manifest.json",
+  "source_formal_manifest_sha256": "f3501558cf84255ae48622877eabe0318035a12e0139243a0f5b770a50d14aa7",
+  "mask_shape_xyz": [
+    32,
+    20,
+    32
+  ],
+  "task_count": 24,
+  "seed_pairs": [
+    [
+      0,
+      100
+    ],
+    [
+      1,
+      101
+    ],
+    [
+      2,
+      102
+    ]
+  ],
+  "maximum_diffusion_calls": 216,
+  "tasks": [
+    {
+      "sample_id": "08-000285",
+      "sequence": "08",
+      "frame_id": 285,
+      "condition": "08/voxels/000285.label",
+      "invalid": "08/voxels/000285.invalid",
+      "spatial_block": "seq08-002",
+      "trajectory_distance_m": 237.427,
+      "scene_type": "road",
+      "edit_relation": "disjoint",
+      "mask_a_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          48,
+          80
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 0,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-000305",
+      "sequence": "08",
+      "frame_id": 305,
+      "condition": "08/voxels/000305.label",
+      "invalid": "08/voxels/000305.invalid",
+      "spatial_block": "seq08-002",
+      "trajectory_distance_m": 262.219,
+      "scene_type": "road",
+      "edit_relation": "overlap",
+      "mask_a_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          24,
+          56
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 320,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-000370",
+      "sequence": "08",
+      "frame_id": 370,
+      "condition": "08/voxels/000370.label",
+      "invalid": "08/voxels/000370.invalid",
+      "spatial_block": "seq08-003",
+      "trajectory_distance_m": 342.767,
+      "scene_type": "road",
+      "edit_relation": "disjoint",
+      "mask_a_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          48,
+          80
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 0,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-000390",
+      "sequence": "08",
+      "frame_id": 390,
+      "condition": "08/voxels/000390.label",
+      "invalid": "08/voxels/000390.invalid",
+      "spatial_block": "seq08-003",
+      "trajectory_distance_m": 364.168,
+      "scene_type": "road",
+      "edit_relation": "overlap",
+      "mask_a_half_open_xyz": [
+        [
+          72,
+          104
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          88,
+          120
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 320,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-000545",
+      "sequence": "08",
+      "frame_id": 545,
+      "condition": "08/voxels/000545.label",
+      "invalid": "08/voxels/000545.invalid",
+      "spatial_block": "seq08-004",
+      "trajectory_distance_m": 427.897,
+      "scene_type": "road",
+      "edit_relation": "disjoint",
+      "mask_a_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          48,
+          80
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 0,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-000590",
+      "sequence": "08",
+      "frame_id": 590,
+      "condition": "08/voxels/000590.label",
+      "invalid": "08/voxels/000590.invalid",
+      "spatial_block": "seq08-004",
+      "trajectory_distance_m": 466.989,
+      "scene_type": "road",
+      "edit_relation": "overlap",
+      "mask_a_half_open_xyz": [
+        [
+          16,
+          48
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          32,
+          64
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 320,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-000860",
+      "sequence": "08",
+      "frame_id": 860,
+      "condition": "08/voxels/000860.label",
+      "invalid": "08/voxels/000860.invalid",
+      "spatial_block": "seq08-006",
+      "trajectory_distance_m": 624.341,
+      "scene_type": "road",
+      "edit_relation": "disjoint",
+      "mask_a_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          48,
+          80
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 0,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-000905",
+      "sequence": "08",
+      "frame_id": 905,
+      "condition": "08/voxels/000905.label",
+      "invalid": "08/voxels/000905.invalid",
+      "spatial_block": "seq08-006",
+      "trajectory_distance_m": 662.397,
+      "scene_type": "road",
+      "edit_relation": "overlap",
+      "mask_a_half_open_xyz": [
+        [
+          8,
+          40
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          24,
+          56
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 320,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-001165",
+      "sequence": "08",
+      "frame_id": 1165,
+      "condition": "08/voxels/001165.label",
+      "invalid": "08/voxels/001165.invalid",
+      "spatial_block": "seq08-008",
+      "trajectory_distance_m": 827.806,
+      "scene_type": "building",
+      "edit_relation": "disjoint",
+      "mask_a_half_open_xyz": [
+        [
+          176,
+          208
+        ],
+        [
+          168,
+          188
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          216,
+          248
+        ],
+        [
+          168,
+          188
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 0,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-001210",
+      "sequence": "08",
+      "frame_id": 1210,
+      "condition": "08/voxels/001210.label",
+      "invalid": "08/voxels/001210.invalid",
+      "spatial_block": "seq08-008",
+      "trajectory_distance_m": 869.845,
+      "scene_type": "building",
+      "edit_relation": "overlap",
+      "mask_a_half_open_xyz": [
+        [
+          116,
+          148
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          132,
+          164
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 320,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-001535",
+      "sequence": "08",
+      "frame_id": 1535,
+      "condition": "08/voxels/001535.label",
+      "invalid": "08/voxels/001535.invalid",
+      "spatial_block": "seq08-009",
+      "trajectory_distance_m": 932.988,
+      "scene_type": "building",
+      "edit_relation": "disjoint",
+      "mask_a_half_open_xyz": [
+        [
+          108,
+          140
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          148,
+          180
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 0,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-001650",
+      "sequence": "08",
+      "frame_id": 1650,
+      "condition": "08/voxels/001650.label",
+      "invalid": "08/voxels/001650.invalid",
+      "spatial_block": "seq08-009",
+      "trajectory_distance_m": 956.104,
+      "scene_type": "building",
+      "edit_relation": "overlap",
+      "mask_a_half_open_xyz": [
+        [
+          56,
+          88
+        ],
+        [
+          184,
+          204
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          72,
+          104
+        ],
+        [
+          184,
+          204
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 320,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-001725",
+      "sequence": "08",
+      "frame_id": 1725,
+      "condition": "08/voxels/001725.label",
+      "invalid": "08/voxels/001725.invalid",
+      "spatial_block": "seq08-010",
+      "trajectory_distance_m": 1030.716,
+      "scene_type": "building",
+      "edit_relation": "disjoint",
+      "mask_a_half_open_xyz": [
+        [
+          52,
+          84
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          92,
+          124
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 0,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-001755",
+      "sequence": "08",
+      "frame_id": 1755,
+      "condition": "08/voxels/001755.label",
+      "invalid": "08/voxels/001755.invalid",
+      "spatial_block": "seq08-010",
+      "trajectory_distance_m": 1068.486,
+      "scene_type": "building",
+      "edit_relation": "overlap",
+      "mask_a_half_open_xyz": [
+        [
+          128,
+          160
+        ],
+        [
+          220,
+          240
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          144,
+          176
+        ],
+        [
+          220,
+          240
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 320,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-001875",
+      "sequence": "08",
+      "frame_id": 1875,
+      "condition": "08/voxels/001875.label",
+      "invalid": "08/voxels/001875.invalid",
+      "spatial_block": "seq08-011",
+      "trajectory_distance_m": 1137.722,
+      "scene_type": "building",
+      "edit_relation": "disjoint",
+      "mask_a_half_open_xyz": [
+        [
+          64,
+          96
+        ],
+        [
+          72,
+          92
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          104,
+          136
+        ],
+        [
+          72,
+          92
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 0,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-001995",
+      "sequence": "08",
+      "frame_id": 1995,
+      "condition": "08/voxels/001995.label",
+      "invalid": "08/voxels/001995.invalid",
+      "spatial_block": "seq08-011",
+      "trajectory_distance_m": 1159.786,
+      "scene_type": "building",
+      "edit_relation": "overlap",
+      "mask_a_half_open_xyz": [
+        [
+          152,
+          184
+        ],
+        [
+          180,
+          200
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          168,
+          200
+        ],
+        [
+          180,
+          200
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 320,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-002720",
+      "sequence": "08",
+      "frame_id": 2720,
+      "condition": "08/voxels/002720.label",
+      "invalid": "08/voxels/002720.invalid",
+      "spatial_block": "seq08-013",
+      "trajectory_distance_m": 1357.679,
+      "scene_type": "mixed",
+      "edit_relation": "disjoint",
+      "mask_a_half_open_xyz": [
+        [
+          156,
+          188
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          196,
+          228
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 0,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-002740",
+      "sequence": "08",
+      "frame_id": 2740,
+      "condition": "08/voxels/002740.label",
+      "invalid": "08/voxels/002740.invalid",
+      "spatial_block": "seq08-013",
+      "trajectory_distance_m": 1381.07,
+      "scene_type": "mixed",
+      "edit_relation": "overlap",
+      "mask_a_half_open_xyz": [
+        [
+          32,
+          64
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          48,
+          80
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 320,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-002910",
+      "sequence": "08",
+      "frame_id": 2910,
+      "condition": "08/voxels/002910.label",
+      "invalid": "08/voxels/002910.invalid",
+      "spatial_block": "seq08-015",
+      "trajectory_distance_m": 1555.722,
+      "scene_type": "mixed",
+      "edit_relation": "disjoint",
+      "mask_a_half_open_xyz": [
+        [
+          144,
+          176
+        ],
+        [
+          124,
+          144
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          184,
+          216
+        ],
+        [
+          124,
+          144
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 0,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-002935",
+      "sequence": "08",
+      "frame_id": 2935,
+      "condition": "08/voxels/002935.label",
+      "invalid": "08/voxels/002935.invalid",
+      "spatial_block": "seq08-015",
+      "trajectory_distance_m": 1579.707,
+      "scene_type": "mixed",
+      "edit_relation": "overlap",
+      "mask_a_half_open_xyz": [
+        [
+          32,
+          64
+        ],
+        [
+          144,
+          164
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          48,
+          80
+        ],
+        [
+          144,
+          164
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 320,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-003120",
+      "sequence": "08",
+      "frame_id": 3120,
+      "condition": "08/voxels/003120.label",
+      "invalid": "08/voxels/003120.invalid",
+      "spatial_block": "seq08-016",
+      "trajectory_distance_m": 1626.907,
+      "scene_type": "mixed",
+      "edit_relation": "disjoint",
+      "mask_a_half_open_xyz": [
+        [
+          128,
+          160
+        ],
+        [
+          96,
+          116
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          168,
+          200
+        ],
+        [
+          96,
+          116
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 0,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-003210",
+      "sequence": "08",
+      "frame_id": 3210,
+      "condition": "08/voxels/003210.label",
+      "invalid": "08/voxels/003210.invalid",
+      "spatial_block": "seq08-016",
+      "trajectory_distance_m": 1673.152,
+      "scene_type": "mixed",
+      "edit_relation": "overlap",
+      "mask_a_half_open_xyz": [
+        [
+          216,
+          248
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          200,
+          232
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 320,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-003365",
+      "sequence": "08",
+      "frame_id": 3365,
+      "condition": "08/voxels/003365.label",
+      "invalid": "08/voxels/003365.invalid",
+      "spatial_block": "seq08-017",
+      "trajectory_distance_m": 1754.01,
+      "scene_type": "mixed",
+      "edit_relation": "disjoint",
+      "mask_a_half_open_xyz": [
+        [
+          100,
+          132
+        ],
+        [
+          40,
+          60
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          140,
+          172
+        ],
+        [
+          40,
+          60
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 0,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    },
+    {
+      "sample_id": "08-003450",
+      "sequence": "08",
+      "frame_id": 3450,
+      "condition": "08/voxels/003450.label",
+      "invalid": "08/voxels/003450.invalid",
+      "spatial_block": "seq08-017",
+      "trajectory_distance_m": 1774.285,
+      "scene_type": "mixed",
+      "edit_relation": "overlap",
+      "mask_a_half_open_xyz": [
+        [
+          164,
+          196
+        ],
+        [
+          120,
+          140
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "mask_b_half_open_xyz": [
+        [
+          180,
+          212
+        ],
+        [
+          120,
+          140
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "overlap_area_xy_voxels": 320,
+      "seed_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          101
+        ],
+        [
+          2,
+          102
+        ]
+      ]
+    }
+  ]
+}

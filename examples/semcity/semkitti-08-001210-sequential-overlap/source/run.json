@@ -1,0 +1,41 @@
+{
+  "task": "sequential-overlap",
+  "sample_id": "08-001210",
+  "pair_index": 1,
+  "seed_a": 1,
+  "seed_b": 101,
+  "diffusion_steps": 100,
+  "jump": 20,
+  "resampling": 5,
+  "metrics": {
+    "sample_id": "08-001210",
+    "spatial_block": "seq08-008",
+    "scene_type": "building",
+    "edit_relation": "overlap",
+    "pair_index": 1,
+    "seed_a": 1,
+    "seed_b": 101,
+    "union_outside_raw_changes": 0,
+    "a_minus_b_raw_changes_after_second": 0,
+    "overlap_first_edit_overwrite_rate": 0.11413843888070692,
+    "a_minus_b_learning_change_rate": 0.0,
+    "direct_vs_sequential_change_rate_in_b": 0.09672646569262068,
+    "direct_occupancy_iou_in_b": 0.7596816976127321,
+    "sequential_occupancy_iou_in_b": 0.4693766937669377,
+    "direct_semantic_miou_in_b": 0.46711729490343606,
+    "sequential_semantic_miou_in_b": 0.1702256326184285,
+    "occupancy_iou_delta_sequential_minus_direct": -0.2903050038457944,
+    "semantic_miou_delta_sequential_minus_direct": -0.2968916622850076,
+    "direct_vs_sequential_change_rate_b_ring": 0.11830535571542766,
+    "original_ae_roundtrip_learning_change_rate": 0.015512805104320829,
+    "edit_a_ae_roundtrip_learning_change_rate": 0.01553912327166402
+  },
+  "diffusion_checkpoint": {
+    "name": "ema_0.9999_050000.pt",
+    "sha256": "f42f2aa5a9829107bc66e82c687ed34a39b9249ee63bfa876cc25792c2c1e0a0"
+  },
+  "autoencoder_checkpoint": {
+    "name": "2_miou=80.351.pt",
+    "sha256": "f1a58fdc49815f4d7091e36686725ad5f8cb9ba89920454a7df85c8bea30cb3b"
+  }
+}

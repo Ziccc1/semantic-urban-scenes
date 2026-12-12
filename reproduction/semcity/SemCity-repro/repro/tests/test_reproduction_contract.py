@@ -87,5 +87,62 @@ class ContractTest(unittest.TestCase):
         self.assertEqual(count,2)
         np.testing.assert_array_equal(restored,np.array([11,253,99,44],dtype=np.uint16))
 
+    def test_formal_local_edit_mask_contract(self):
+        module=load("local_editing")
+        bounds=module.validate_bounds([[92,124],[108,128],[0,32]],require_formal_shape=True)
+        mask=module.make_mask(bounds)
+        self.assertEqual(mask.shape,(256,256,32))
+        self.assertEqual(int(mask.sum()),32*20*32)
+        with self.assertRaises(ValueError):
+            module.validate_bounds([[93,125],[108,128],[0,32]],require_formal_shape=True)
+        with self.assertRaises(ValueError):
+            module.validate_bounds([[92,124],[108,128],[1,32]],require_formal_shape=True)
+
+    def test_local_edit_rings_stay_on_correct_mask_side(self):
+        module=load("local_editing")
+        mask=module.make_mask(((92,124),(108,128),(0,32)))
+        inside,outside=module.mask_rings(mask,5)
+        self.assertFalse(np.any(inside & ~mask))
+        self.assertFalse(np.any(outside & mask))
+        self.assertGreater(int(inside.sum()),0)
+        self.assertGreater(int(outside.sum()),0)
+
+    def test_batch_manifest_expansion_is_deterministic(self):
+        module=load("inpaint_batch")
+        payload={"tasks":[{"sample_id":"08-000100","mask_id":"boundary","seeds":[0,1,2]}]}
+        tasks=module.expand_tasks(payload)
+        self.assertEqual([task["seed"] for task in tasks],[0,1,2])
+        with self.assertRaises(ValueError):
+            module.expand_tasks({"tasks":[payload["tasks"][0],payload["tasks"][0]]})
+
+    def test_boundary_correction_is_mask_internal_and_empty_only(self):
+        editing=load("local_editing"); correction=load("apply_boundary_correction")
+        mask=editing.make_mask(((92,124),(108,128),(0,32)))
+        condition=np.zeros((256,256,32),dtype=np.uint16)
+        prediction=np.zeros_like(condition)
+        condition[91,112,0]=9
+        prediction[93,112,0]=13
+        corrected,record=correction.correct(prediction,condition,mask,"road",5)
+        self.assertEqual(corrected[92,112,0],9)
+        self.assertEqual(corrected[93,112,0],13)
+        self.assertFalse(np.any((corrected!=prediction)&~mask))
+        self.assertGreater(record["changed_voxels"],0)
+
+    def test_distance_spaced_protocol_rejects_stationary_frames(self):
+        module=load("build_local_edit_protocol")
+        items=[{"trajectory_distance_m":value,"frame_id":index}
+               for index,value in enumerate([0.0,0.2,0.5,10.1,20.2])]
+        self.assertIsNone(module.spaced(items,4))
+        selected=module.spaced(items,3)
+        self.assertEqual([item["trajectory_distance_m"] for item in selected],[0.0,10.1,20.2])
+
+    def test_sequential_mask_relations(self):
+        module=load("build_sequential_protocol")
+        a=[[40,72],[100,120],[0,32]]
+        disjoint=module.shifted(((40,72),(100,120),(0,32)),"disjoint")
+        overlap=module.shifted(((40,72),(100,120),(0,32)),"overlap")
+        self.assertEqual(module.intersection(a,disjoint),0)
+        self.assertEqual(module.intersection(a,overlap),module.area(a)//2)
+
 
 if __name__=="__main__": unittest.main()

@@ -52,3 +52,61 @@ height); lower resolutions are diagnostic-only and fail the protocol gate.
 Resume AE only from `last.pt`. Resume diffusion only from raw
 `modelNNNNNN.pt`; the corresponding `optNNNNNN.pt` and EMA file must be in the
 same directory. EMA weights are for sampling, not resuming optimization.
+
+## Sequence-08 local-editing study
+
+The extended study keeps both checkpoints and all paper sampling parameters
+frozen.  It first selects distance-separated sequence-08 windows, then runs
+manifest-driven RePaint while saving canonical raw output before protection
+restore and byte-preserved raw output after restore.
+
+```bash
+python repro/scripts/build_local_edit_protocol.py --data-root "$DATA" \
+  --yaml dataset/semantic-kitti.yaml --output repro/runs/local-editing-protocol
+python repro/scripts/inpaint_batch.py \
+  --manifest repro/runs/local-editing-protocol/formal-manifest.json \
+  --data-root "$DATA" --ae "$AE" --diffusion "$DIFF" \
+  --output repro/runs/local-editing-formal --num-shards 5 --shard-index 0
+python repro/scripts/evaluate_local_editing.py \
+  --manifest repro/runs/local-editing-protocol/formal-manifest.json \
+  --data-root "$DATA" --run-root repro/runs/local-editing-formal \
+  --yaml dataset/semantic-kitti.yaml --output repro/runs/local-editing-formal-eval
+```
+
+Use shard indices `0..4` on independent GPUs.  The formal manifest contains
+60 windows, two paired masks and seeds 0, 1 and 2 (360 outputs).  Never merge
+outputs produced from different manifest hashes.
+
+Apply and evaluate the frozen SC-3 rule without new diffusion calls:
+
+```bash
+python repro/scripts/apply_boundary_correction.py \
+  --manifest repro/runs/local-editing-protocol/formal-manifest.json \
+  --data-root "$DATA" --run-root repro/runs/local-editing-formal \
+  --yaml dataset/semantic-kitti.yaml
+python repro/scripts/evaluate_local_editing.py \
+  --manifest repro/runs/local-editing-protocol/formal-manifest.json \
+  --data-root "$DATA" --run-root repro/runs/local-editing-formal \
+  --yaml dataset/semantic-kitti.yaml --prediction-name prediction-corrected.label \
+  --output repro/runs/local-editing-corrected-eval
+```
+
+Build and run SC-4 using the same five-way independent-sample sharding:
+
+```bash
+python repro/scripts/build_sequential_protocol.py \
+  --formal-manifest repro/runs/local-editing-protocol/formal-manifest.json \
+  --output repro/runs/local-editing-protocol/sequential-manifest.json
+python repro/scripts/run_sequential_edits.py \
+  --manifest repro/runs/local-editing-protocol/sequential-manifest.json \
+  --data-root "$DATA" --ae "$AE" --diffusion "$DIFF" \
+  --output repro/runs/sequential-formal --num-shards 5 --shard-index 0
+python repro/scripts/evaluate_sequential_edits.py \
+  --manifest repro/runs/local-editing-protocol/sequential-manifest.json \
+  --data-root "$DATA" --run-root repro/runs/sequential-formal \
+  --yaml dataset/semantic-kitti.yaml --output repro/runs/sequential-formal-eval
+```
+
+The delivered formal run completed 360/360 SC-2 outputs and 72/72 SC-4 pairs
+(216 diffusion calls), with zero protected-region violations. SC-3 is a
+negative ablation overall; do not describe it as a quality improvement.

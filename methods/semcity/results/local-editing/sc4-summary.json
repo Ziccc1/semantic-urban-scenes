@@ -1,0 +1,42 @@
+{
+  "disjoint": {
+    "pair_count": 36,
+    "block_count": 12,
+    "metrics": {
+      "overlap_first_edit_overwrite_rate": null,
+      "a_minus_b_learning_change_rate": 0.0,
+      "direct_vs_sequential_change_rate_in_b": 0.004694929039987066,
+      "direct_occupancy_iou_in_b": 0.72692656594782,
+      "sequential_occupancy_iou_in_b": 0.7221095096037939,
+      "direct_semantic_miou_in_b": 0.4731714159922595,
+      "sequential_semantic_miou_in_b": 0.4813259678221428,
+      "occupancy_iou_delta_sequential_minus_direct": -0.004817056344025967,
+      "semantic_miou_delta_sequential_minus_direct": 0.008154551829883333,
+      "direct_vs_sequential_change_rate_b_ring": 0.004647161905313282,
+      "original_ae_roundtrip_learning_change_rate": 0.018995205550954842,
+      "edit_a_ae_roundtrip_learning_change_rate": 0.019002527190135846
+    },
+    "union_outside_nonzero": 0,
+    "a_minus_b_nonzero": 0
+  },
+  "overlap": {
+    "pair_count": 36,
+    "block_count": 12,
+    "metrics": {
+      "overlap_first_edit_overwrite_rate": 0.052205265455007456,
+      "a_minus_b_learning_change_rate": 0.0,
+      "direct_vs_sequential_change_rate_in_b": 0.035405239335935576,
+      "direct_occupancy_iou_in_b": 0.6362142093629708,
+      "sequential_occupancy_iou_in_b": 0.5733423330451786,
+      "direct_semantic_miou_in_b": 0.3779059614701008,
+      "sequential_semantic_miou_in_b": 0.33009742963367805,
+      "occupancy_iou_delta_sequential_minus_direct": -0.06287187631779217,
+      "semantic_miou_delta_sequential_minus_direct": -0.04780853183642278,
+      "direct_vs_sequential_change_rate_b_ring": 0.03533878572505314,
+      "original_ae_roundtrip_learning_change_rate": 0.018731505142532745,
+      "edit_a_ae_roundtrip_learning_change_rate": 0.01872734774014472
+    },
+    "union_outside_nonzero": 0,
+    "a_minus_b_nonzero": 0
+  }
+}
