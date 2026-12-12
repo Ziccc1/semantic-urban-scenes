@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PDD 连续城市场景</title>
+  <link rel="stylesheet" href="project-site/style.css">
+  <link rel="stylesheet" href="project-site/pdd/showcase.css">
+  <link rel="stylesheet" href="project-site/pdd/infinite-viewer.css">
+  <script type="module" src="project-site/pdd/infinite-preview.js"></script>
+</head>
+<body class="project-home">
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="index.html?method=pdd#methods">团队主页 · PDD</a>
+    </div>
+  </header>
+  <main class="shell infinite-main">
+    <div class="infinite-heading">
+      <h1>PDD 连续城市场景</h1>
+      <label for="infinite-layout">城市布局
+        <select id="infinite-layout"><option value="2x1">2 × 1 · 两窗</option><option value="3x2">3 × 2 · 六窗</option><option value="4x4">4 × 4 · 十六窗</option></select>
+      </label>
+    </div>
+    <div class="pdd-showcase-stage" id="infinite-stage">
+      <figure class="pdd-scene" id="infinite-pane">
+        <canvas class="pdd-gl" tabindex="0" aria-label="连续语义城市。左键旋转，右键或中键平移，滚轮缩放，双击模型聚焦。" aria-describedby="infinite-help"></canvas>
+        <canvas class="pdd-overlay" aria-hidden="true"></canvas>
+        <figcaption></figcaption>
+      </figure>
+      <div class="infinite-modes" role="group" aria-label="观察模式">
+        <button type="button" data-city-mode="orbit" aria-pressed="true">全景观察</button>
+        <button type="button" data-city-mode="free" aria-pressed="false">自由探索</button>
+        <button type="button" data-city-mode="route" aria-pressed="false">道路漫游</button>
+      </div>
+      <details id="infinite-map-panel" class="infinite-map" open>
+        <summary>城市小地图</summary>
+        <canvas id="infinite-map" width="240" height="240" tabindex="0" aria-label="城市地图，Y 正向朝上。点击定位，也可用方向键和回车选点。"></canvas>
+        <p id="infinite-map-tip">点击地图定位</p>
+      </details>
+      <div class="infinite-stage-bottom">
+        <div id="infinite-free-tools" class="infinite-mode-tools" hidden>
+          <label>移动方式 <select id="infinite-free-kind"><option value="walk">街面行走</option><option value="fly">自由飞行</option></select></label>
+          <label>移动速度 <select id="infinite-move-speed"><option value="1.5">1.5 m/s</option><option value="3" selected>3 m/s</option><option value="6">6 m/s</option><option value="12">12 m/s</option></select></label>
+          <button type="button" id="infinite-lock-free" aria-pressed="false">锁定鼠标</button>
+        </div>
+        <div id="infinite-route-tools" class="infinite-mode-tools" hidden>
+          <button type="button" data-route-point="start" aria-pressed="false">选择起点</button>
+          <button type="button" data-route-point="end" aria-pressed="false">选择终点</button>
+          <button type="button" id="infinite-recommended">推荐路线</button>
+          <button type="button" id="infinite-play">播放</button>
+          <button type="button" id="infinite-stop">结束</button>
+          <button type="button" id="infinite-forward">面向前进方向</button>
+          <button type="button" id="infinite-lock-route" aria-pressed="false">锁定鼠标</button>
+          <label>播放速度 <select id="infinite-route-speed"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></label>
+          <label class="infinite-progress">进度 <input id="infinite-progress" type="range" min="0" max="1" step=".001" value="0"> <output id="infinite-distance">0 m</output></label>
+        </div>
+        <p id="infinite-status" role="status">正在读取场景…</p>
+      </div>
+      <button type="button" id="infinite-exit-fullscreen" class="infinite-exit">退出全屏</button>
+    </div>
+    <div class="pdd-showcase-toolbar method-toolbar infinite-toolbar">
+      <div class="pdd-scene-controls" aria-label="尺度">
+        <button type="button" data-scale="s1" aria-pressed="false">S1 粗</button>
+        <button type="button" data-scale="s2" aria-pressed="false">S2 中</button>
+        <button type="button" data-scale="s3" aria-pressed="true">S3 细</button>
+      </div>
+      <div class="pdd-camera-tools" aria-label="全景相机">
+        <button type="button" id="infinite-orbit">斜视</button>
+        <button type="button" id="infinite-top">俯视</button>
+        <button type="button" id="infinite-spin" aria-pressed="false">自动旋转</button>
+        <button type="button" id="infinite-reset">复位</button>
+        <button type="button" id="infinite-fullscreen">全屏</button>
+      </div>
+    </div>
+    <p id="infinite-help" class="scene-note">左键旋转 · 右键或中键平移 · 滚轮缩放 · 双击模型聚焦</p>
+    <details class="infinite-diagnostics">
+      <summary>图层与场景信息</summary>
+      <div class="infinite-controls">
+        <label><input id="infinite-windows" type="checkbox"> 窗口边界</label>
+        <label><input id="infinite-gaps" type="checkbox"> 覆盖缺口</label>
+        <label><input id="infinite-seams" type="checkbox"> 跨窗道路异常</label>
+      </div>
+      <p id="infinite-details" class="scene-note"></p>
+    </details>
+  </main>
+</body>
+</html>

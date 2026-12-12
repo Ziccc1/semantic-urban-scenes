@@ -1,0 +1,217 @@
+{
+  "status": "passed",
+  "display_payload": {
+    "2x1": {
+      "s1": {
+        "canonical_gzip_bytes": 396,
+        "number_of_voxels": 7424,
+        "occupied": 1456,
+        "render_chunks": 0,
+        "render_bytes": 0,
+        "unit_faces": null,
+        "exact_merged_quads": null
+      },
+      "s2": {
+        "canonical_gzip_bytes": 1101,
+        "number_of_voxels": 59392,
+        "occupied": 5540,
+        "render_chunks": 0,
+        "render_bytes": 0,
+        "unit_faces": null,
+        "exact_merged_quads": null
+      },
+      "s3": {
+        "canonical_gzip_bytes": 17310,
+        "number_of_voxels": 1900544,
+        "occupied": 75224,
+        "render_chunks": 0,
+        "render_bytes": 0,
+        "unit_faces": null,
+        "exact_merged_quads": null
+      }
+    },
+    "3x2": {
+      "s1": {
+        "canonical_gzip_bytes": 1459,
+        "number_of_voxels": 19488,
+        "occupied": 4795,
+        "render_chunks": 0,
+        "render_bytes": 0,
+        "unit_faces": null,
+        "exact_merged_quads": null
+      },
+      "s2": {
+        "canonical_gzip_bytes": 4479,
+        "number_of_voxels": 155904,
+        "occupied": 19307,
+        "render_chunks": 0,
+        "render_bytes": 0,
+        "unit_faces": null,
+        "exact_merged_quads": null
+      },
+      "s3": {
+        "canonical_gzip_bytes": 64908,
+        "number_of_voxels": 4988928,
+        "occupied": 272373,
+        "render_chunks": 0,
+        "render_bytes": 0,
+        "unit_faces": null,
+        "exact_merged_quads": null
+      }
+    },
+    "4x4": {
+      "s1": {
+        "canonical_gzip_bytes": 3858,
+        "number_of_voxels": 48400,
+        "occupied": 14814,
+        "render_chunks": 16,
+        "render_bytes": 31970,
+        "unit_faces": 31002,
+        "exact_merged_quads": 6431
+      },
+      "s2": {
+        "canonical_gzip_bytes": 13491,
+        "number_of_voxels": 387200,
+        "occupied": 64702,
+        "render_chunks": 16,
+        "render_bytes": 92175,
+        "unit_faces": 124988,
+        "exact_merged_quads": 18761
+      },
+      "s3": {
+        "canonical_gzip_bytes": 222159,
+        "number_of_voxels": 12390400,
+        "occupied": 973830,
+        "render_chunks": 16,
+        "render_bytes": 1624475,
+        "unit_faces": 1644180,
+        "exact_merged_quads": 366568
+      }
+    }
+  },
+  "browser_hardware": {
+    "navigation_to_measured_ms": 281.80000000074506,
+    "fetch_decode_surface_upload_ms": 101.80000000074506,
+    "webgl_renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "http_chunk_count": 16,
+    "compressed_bytes": 1624475,
+    "network_transfer_bytes": 1629275,
+    "chunk_request_span_ms": 31.100000001490116,
+    "css_canvas": [
+      1118,
+      576
+    ],
+    "backing_canvas": [
+      2236,
+      1152
+    ],
+    "voxel_instances": 973830,
+    "exterior_cell_faces": 1644180,
+    "total_quads": 366568,
+    "draw_quads": 366568,
+    "visible_chunks": 16,
+    "loaded_chunks": 16,
+    "msaa_samples": 4,
+    "gpu_timer_query_available": true
+  },
+  "js_heap": {
+    "JSHeapUsedSize": 13081300,
+    "JSHeapTotalSize": 42627072
+  },
+  "process_working_sets": [
+    {
+      "type": "browser",
+      "id": 48792,
+      "cpuTime": 6.937153,
+      "rss_bytes": 170119168
+    },
+    {
+      "type": "renderer",
+      "id": 24676,
+      "cpuTime": 0.270301,
+      "rss_bytes": 34594816
+    },
+    {
+      "type": "renderer",
+      "id": 45308,
+      "cpuTime": 2.152721,
+      "rss_bytes": 213614592
+    },
+    {
+      "type": "GPU",
+      "id": 3076,
+      "cpuTime": 2.875947,
+      "rss_bytes": 495783936
+    },
+    {
+      "type": "network.mojom.NetworkService",
+      "id": 11544,
+      "cpuTime": 1.099231,
+      "rss_bytes": 49532928
+    },
+    {
+      "type": "storage.mojom.StorageService",
+      "id": 40016,
+      "cpuTime": 0.225782,
+      "rss_bytes": 22433792
+    },
+    {
+      "type": "entity_extraction_service.mojom.Extractor",
+      "id": 35876,
+      "cpuTime": 0.105159,
+      "rss_bytes": 20365312
+    },
+    {
+      "type": "winrt_app_id.mojom.WinrtAppIdService",
+      "id": 32428,
+      "cpuTime": 0.749598,
+      "rss_bytes": 33435648
+    }
+  ],
+  "frame_latency": {
+    "rotation_frames_ms": {
+      "observations": 44,
+      "median_ms": 16.699999999999818,
+      "minimum_ms": 16.5,
+      "maximum_ms": 33.5,
+      "fps_from_median_frame_interval": 59.88023952095874
+    },
+    "street_frames_ms": {
+      "observations": 44,
+      "median_ms": 16.699999999999818,
+      "minimum_ms": 16.299999999999272,
+      "maximum_ms": 16.800000000000182,
+      "fps_from_median_frame_interval": 59.88023952095874
+    },
+    "zoom_frames_ms": {
+      "observations": 10,
+      "median_ms": 64.65000000037253,
+      "minimum_ms": 62.19999999925494,
+      "maximum_ms": 66.40000000223517
+    }
+  },
+  "local_culling": {
+    "visibleChunks": 4,
+    "loadedChunks": 16,
+    "drawQuads": 79659
+  },
+  "street_culling": {
+    "visibleChunks": 13,
+    "loadedChunks": 16,
+    "drawQuads": 317249
+  },
+  "capture": "archive/PDD/PDD-4/run-20261015-4x4/browser/hardware/browser_verification.json",
+  "screencast": {
+    "edge_frames": 451,
+    "mp4_frames": 315,
+    "fps": 18,
+    "seconds": 17.5,
+    "size": [
+      1200,
+      910
+    ],
+    "mp4_sha256": "7c925fbbc68f08cf6e988886f2273a4c911ccdc4b3d1bc5673fc998a5f43cf23",
+    "screencast_sha256": "8999b5a548d3ce1e8d0591a1a8f3b15b909e26f5de174607d64ec0a85ae29ca2"
+  },
+  "scope": "Cold HTTP resource cache on loopback. Wall times are one run and are not Internet throughput guarantees. Process working sets are not isolated GPU memory."
+}

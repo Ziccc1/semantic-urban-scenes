@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "historical_model_experiments": {
+    "lock_sha256": "b0672e31753579509b1710a0a1d60c76c489762ea3de5b03f1026b09d3332e28",
+    "locked_files": 156,
+    "weight_files": 3,
+    "historical_files": 257
+  },
+  "formal_windows": 5,
+  "formal_artifacts": 340,
+  "3c4_frozen_files": 60,
+  "prior_infinite_archive_files": {
+    "2x1": 131,
+    "3x2": 298
+  },
+  "single_window_web_freeze_state_count": 210,
+  "single_window_web_freeze_file_count": 250
+}

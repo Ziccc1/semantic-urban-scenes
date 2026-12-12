@@ -1,0 +1,1611 @@
+{
+  "cases": {
+    "town07": {
+      "per_variant": {
+        "F00": {
+          "all": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 823951,
+            "supported_xyz": 40873,
+            "retained_supported_xyz": 34509,
+            "native_road_retention": {
+              "n": 34509,
+              "d": 40873,
+              "value": 0.8442981919604629
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 30625,
+            "supported_in_gt_nonroad_xyz": 10248,
+            "correct_native_road_retention": {
+              "n": 26166,
+              "d": 30625,
+              "value": 0.8544
+            },
+            "wrong_native_road_retention": {
+              "n": 8343,
+              "d": 10248,
+              "value": 0.8141100702576113
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 0,
+              "d": 473,
+              "value": 0.0
+            }
+          },
+          "G2_seam": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 56867,
+            "supported_xyz": 2832,
+            "retained_supported_xyz": 2452,
+            "native_road_retention": {
+              "n": 2452,
+              "d": 2832,
+              "value": 0.865819209039548
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 2096,
+            "supported_in_gt_nonroad_xyz": 736,
+            "correct_native_road_retention": {
+              "n": 1865,
+              "d": 2096,
+              "value": 0.8897900763358778
+            },
+            "wrong_native_road_retention": {
+              "n": 587,
+              "d": 736,
+              "value": 0.7975543478260869
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 0,
+              "d": 39,
+              "value": 0.0
+            }
+          },
+          "G2_control": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 48773,
+            "supported_xyz": 2633,
+            "retained_supported_xyz": 2240,
+            "native_road_retention": {
+              "n": 2240,
+              "d": 2633,
+              "value": 0.850740600075959
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 2083,
+            "supported_in_gt_nonroad_xyz": 550,
+            "correct_native_road_retention": {
+              "n": 1825,
+              "d": 2083,
+              "value": 0.8761401824291887
+            },
+            "wrong_native_road_retention": {
+              "n": 415,
+              "d": 550,
+              "value": 0.7545454545454545
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 0,
+              "d": 13,
+              "value": 0.0
+            }
+          },
+          "historical_seam": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 150203,
+            "supported_xyz": 9990,
+            "retained_supported_xyz": 8655,
+            "native_road_retention": {
+              "n": 8655,
+              "d": 9990,
+              "value": 0.8663663663663663
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 7984,
+            "supported_in_gt_nonroad_xyz": 2006,
+            "correct_native_road_retention": {
+              "n": 7053,
+              "d": 7984,
+              "value": 0.8833917835671342
+            },
+            "wrong_native_road_retention": {
+              "n": 1602,
+              "d": 2006,
+              "value": 0.7986041874376869
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 0,
+              "d": 173,
+              "value": 0.0
+            }
+          },
+          "G2_outside_seam": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 767084,
+            "supported_xyz": 38041,
+            "retained_supported_xyz": 32057,
+            "native_road_retention": {
+              "n": 32057,
+              "d": 38041,
+              "value": 0.8426960384847927
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 28529,
+            "supported_in_gt_nonroad_xyz": 9512,
+            "correct_native_road_retention": {
+              "n": 24301,
+              "d": 28529,
+              "value": 0.8517999228854849
+            },
+            "wrong_native_road_retention": {
+              "n": 7756,
+              "d": 9512,
+              "value": 0.8153910849453322
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 0,
+              "d": 434,
+              "value": 0.0
+            }
+          },
+          "ssd_branch": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 55408,
+            "supported_xyz": 4571,
+            "retained_supported_xyz": 3880,
+            "native_road_retention": {
+              "n": 3880,
+              "d": 4571,
+              "value": 0.8488295777729162
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 3212,
+            "supported_in_gt_nonroad_xyz": 1359,
+            "correct_native_road_retention": {
+              "n": 2699,
+              "d": 3212,
+              "value": 0.8402864259028643
+            },
+            "wrong_native_road_retention": {
+              "n": 1181,
+              "d": 1359,
+              "value": 0.8690213392200147
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 0,
+              "d": 473,
+              "value": 0.0
+            }
+          },
+          "PDD1_473_recovery_coordinates": {
+            "count": 0,
+            "bounds_half_open_xyz": null,
+            "bounds_m_xyz": null,
+            "first_indices_xyz": []
+          }
+        },
+        "F10": {
+          "all": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 823951,
+            "supported_xyz": 40873,
+            "retained_supported_xyz": 34823,
+            "native_road_retention": {
+              "n": 34823,
+              "d": 40873,
+              "value": 0.8519805250409807
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 30625,
+            "supported_in_gt_nonroad_xyz": 10248,
+            "correct_native_road_retention": {
+              "n": 26437,
+              "d": 30625,
+              "value": 0.8632489795918368
+            },
+            "wrong_native_road_retention": {
+              "n": 8386,
+              "d": 10248,
+              "value": 0.8183060109289617
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 13,
+              "d": 473,
+              "value": 0.02748414376321353
+            }
+          },
+          "G2_seam": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 56867,
+            "supported_xyz": 2832,
+            "retained_supported_xyz": 2529,
+            "native_road_retention": {
+              "n": 2529,
+              "d": 2832,
+              "value": 0.8930084745762712
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 2096,
+            "supported_in_gt_nonroad_xyz": 736,
+            "correct_native_road_retention": {
+              "n": 1930,
+              "d": 2096,
+              "value": 0.9208015267175572
+            },
+            "wrong_native_road_retention": {
+              "n": 599,
+              "d": 736,
+              "value": 0.813858695652174
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 2,
+              "d": 39,
+              "value": 0.05128205128205128
+            }
+          },
+          "G2_control": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 48773,
+            "supported_xyz": 2633,
+            "retained_supported_xyz": 2276,
+            "native_road_retention": {
+              "n": 2276,
+              "d": 2633,
+              "value": 0.8644132168628941
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 2083,
+            "supported_in_gt_nonroad_xyz": 550,
+            "correct_native_road_retention": {
+              "n": 1857,
+              "d": 2083,
+              "value": 0.8915026404224676
+            },
+            "wrong_native_road_retention": {
+              "n": 419,
+              "d": 550,
+              "value": 0.7618181818181818
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 2,
+              "d": 13,
+              "value": 0.15384615384615385
+            }
+          },
+          "historical_seam": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 150203,
+            "supported_xyz": 9990,
+            "retained_supported_xyz": 8750,
+            "native_road_retention": {
+              "n": 8750,
+              "d": 9990,
+              "value": 0.8758758758758759
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 7984,
+            "supported_in_gt_nonroad_xyz": 2006,
+            "correct_native_road_retention": {
+              "n": 7136,
+              "d": 7984,
+              "value": 0.8937875751503006
+            },
+            "wrong_native_road_retention": {
+              "n": 1614,
+              "d": 2006,
+              "value": 0.8045862412761715
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 2,
+              "d": 173,
+              "value": 0.011560693641618497
+            }
+          },
+          "G2_outside_seam": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 767084,
+            "supported_xyz": 38041,
+            "retained_supported_xyz": 32294,
+            "native_road_retention": {
+              "n": 32294,
+              "d": 38041,
+              "value": 0.8489261586183329
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 28529,
+            "supported_in_gt_nonroad_xyz": 9512,
+            "correct_native_road_retention": {
+              "n": 24507,
+              "d": 28529,
+              "value": 0.8590206456588033
+            },
+            "wrong_native_road_retention": {
+              "n": 7787,
+              "d": 9512,
+              "value": 0.818650126156434
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 11,
+              "d": 434,
+              "value": 0.02534562211981567
+            }
+          },
+          "ssd_branch": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 55408,
+            "supported_xyz": 4571,
+            "retained_supported_xyz": 3895,
+            "native_road_retention": {
+              "n": 3895,
+              "d": 4571,
+              "value": 0.8521111354189456
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 3212,
+            "supported_in_gt_nonroad_xyz": 1359,
+            "correct_native_road_retention": {
+              "n": 2712,
+              "d": 3212,
+              "value": 0.8443337484433375
+            },
+            "wrong_native_road_retention": {
+              "n": 1183,
+              "d": 1359,
+              "value": 0.8704930095658573
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 13,
+              "d": 473,
+              "value": 0.02748414376321353
+            }
+          },
+          "PDD1_473_recovery_coordinates": {
+            "count": 13,
+            "bounds_half_open_xyz": [
+              [
+                97,
+                67,
+                0
+              ],
+              [
+                109,
+                78,
+                2
+              ]
+            ],
+            "bounds_m_xyz": [
+              [
+                -6.200000092387199,
+                -12.200000181794167,
+                -2.0
+              ],
+              [
+                -3.8000000566244125,
+                -10.000000149011612,
+                -1.625
+              ]
+            ],
+            "first_indices_xyz": [
+              [
+                97,
+                67,
+                0
+              ],
+              [
+                97,
+                68,
+                0
+              ],
+              [
+                98,
+                67,
+                0
+              ],
+              [
+                98,
+                70,
+                1
+              ],
+              [
+                100,
+                68,
+                0
+              ],
+              [
+                101,
+                76,
+                0
+              ],
+              [
+                103,
+                71,
+                1
+              ],
+              [
+                105,
+                73,
+                1
+              ]
+            ]
+          }
+        },
+        "F01": {
+          "all": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 823951,
+            "supported_xyz": 40873,
+            "retained_supported_xyz": 34645,
+            "native_road_retention": {
+              "n": 34645,
+              "d": 40873,
+              "value": 0.847625571893426
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 30625,
+            "supported_in_gt_nonroad_xyz": 10248,
+            "correct_native_road_retention": {
+              "n": 26302,
+              "d": 30625,
+              "value": 0.8588408163265306
+            },
+            "wrong_native_road_retention": {
+              "n": 8343,
+              "d": 10248,
+              "value": 0.8141100702576113
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 53,
+              "d": 473,
+              "value": 0.11205073995771671
+            }
+          },
+          "G2_seam": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 56867,
+            "supported_xyz": 2832,
+            "retained_supported_xyz": 2459,
+            "native_road_retention": {
+              "n": 2459,
+              "d": 2832,
+              "value": 0.8682909604519774
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 2096,
+            "supported_in_gt_nonroad_xyz": 736,
+            "correct_native_road_retention": {
+              "n": 1872,
+              "d": 2096,
+              "value": 0.8931297709923665
+            },
+            "wrong_native_road_retention": {
+              "n": 587,
+              "d": 736,
+              "value": 0.7975543478260869
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 0,
+              "d": 39,
+              "value": 0.0
+            }
+          },
+          "G2_control": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 48773,
+            "supported_xyz": 2633,
+            "retained_supported_xyz": 2253,
+            "native_road_retention": {
+              "n": 2253,
+              "d": 2633,
+              "value": 0.8556779339156856
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 2083,
+            "supported_in_gt_nonroad_xyz": 550,
+            "correct_native_road_retention": {
+              "n": 1838,
+              "d": 2083,
+              "value": 0.8823811809889582
+            },
+            "wrong_native_road_retention": {
+              "n": 415,
+              "d": 550,
+              "value": 0.7545454545454545
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 0,
+              "d": 13,
+              "value": 0.0
+            }
+          },
+          "historical_seam": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 150203,
+            "supported_xyz": 9990,
+            "retained_supported_xyz": 8704,
+            "native_road_retention": {
+              "n": 8704,
+              "d": 9990,
+              "value": 0.8712712712712712
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 7984,
+            "supported_in_gt_nonroad_xyz": 2006,
+            "correct_native_road_retention": {
+              "n": 7102,
+              "d": 7984,
+              "value": 0.8895290581162325
+            },
+            "wrong_native_road_retention": {
+              "n": 1602,
+              "d": 2006,
+              "value": 0.7986041874376869
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 22,
+              "d": 173,
+              "value": 0.12716763005780346
+            }
+          },
+          "G2_outside_seam": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 767084,
+            "supported_xyz": 38041,
+            "retained_supported_xyz": 32186,
+            "native_road_retention": {
+              "n": 32186,
+              "d": 38041,
+              "value": 0.8460871165321626
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 28529,
+            "supported_in_gt_nonroad_xyz": 9512,
+            "correct_native_road_retention": {
+              "n": 24430,
+              "d": 28529,
+              "value": 0.8563216376318833
+            },
+            "wrong_native_road_retention": {
+              "n": 7756,
+              "d": 9512,
+              "value": 0.8153910849453322
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 53,
+              "d": 434,
+              "value": 0.12211981566820276
+            }
+          },
+          "ssd_branch": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 55408,
+            "supported_xyz": 4571,
+            "retained_supported_xyz": 3933,
+            "native_road_retention": {
+              "n": 3933,
+              "d": 4571,
+              "value": 0.8604244147888864
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 3212,
+            "supported_in_gt_nonroad_xyz": 1359,
+            "correct_native_road_retention": {
+              "n": 2752,
+              "d": 3212,
+              "value": 0.8567870485678705
+            },
+            "wrong_native_road_retention": {
+              "n": 1181,
+              "d": 1359,
+              "value": 0.8690213392200147
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 53,
+              "d": 473,
+              "value": 0.11205073995771671
+            }
+          },
+          "PDD1_473_recovery_coordinates": {
+            "count": 53,
+            "bounds_half_open_xyz": [
+              [
+                106,
+                67,
+                0
+              ],
+              [
+                134,
+                78,
+                2
+              ]
+            ],
+            "bounds_m_xyz": [
+              [
+                -4.400000065565109,
+                -12.200000181794167,
+                -2.0
+              ],
+              [
+                1.2000000178813934,
+                -10.000000149011612,
+                -1.625
+              ]
+            ],
+            "first_indices_xyz": [
+              [
+                106,
+                74,
+                0
+              ],
+              [
+                106,
+                74,
+                1
+              ],
+              [
+                118,
+                70,
+                0
+              ],
+              [
+                118,
+                70,
+                1
+              ],
+              [
+                120,
+                72,
+                0
+              ],
+              [
+                120,
+                72,
+                1
+              ],
+              [
+                121,
+                71,
+                0
+              ],
+              [
+                121,
+                71,
+                1
+              ]
+            ]
+          }
+        },
+        "F11": {
+          "all": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 823951,
+            "supported_xyz": 40873,
+            "retained_supported_xyz": 34922,
+            "native_road_retention": {
+              "n": 34922,
+              "d": 40873,
+              "value": 0.8544026619039464
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 30625,
+            "supported_in_gt_nonroad_xyz": 10248,
+            "correct_native_road_retention": {
+              "n": 26536,
+              "d": 30625,
+              "value": 0.8664816326530612
+            },
+            "wrong_native_road_retention": {
+              "n": 8386,
+              "d": 10248,
+              "value": 0.8183060109289617
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 64,
+              "d": 473,
+              "value": 0.13530655391120508
+            }
+          },
+          "G2_seam": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 56867,
+            "supported_xyz": 2832,
+            "retained_supported_xyz": 2529,
+            "native_road_retention": {
+              "n": 2529,
+              "d": 2832,
+              "value": 0.8930084745762712
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 2096,
+            "supported_in_gt_nonroad_xyz": 736,
+            "correct_native_road_retention": {
+              "n": 1930,
+              "d": 2096,
+              "value": 0.9208015267175572
+            },
+            "wrong_native_road_retention": {
+              "n": 599,
+              "d": 736,
+              "value": 0.813858695652174
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 2,
+              "d": 39,
+              "value": 0.05128205128205128
+            }
+          },
+          "G2_control": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 48773,
+            "supported_xyz": 2633,
+            "retained_supported_xyz": 2284,
+            "native_road_retention": {
+              "n": 2284,
+              "d": 2633,
+              "value": 0.8674515761488796
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 2083,
+            "supported_in_gt_nonroad_xyz": 550,
+            "correct_native_road_retention": {
+              "n": 1865,
+              "d": 2083,
+              "value": 0.8953432549207874
+            },
+            "wrong_native_road_retention": {
+              "n": 419,
+              "d": 550,
+              "value": 0.7618181818181818
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 2,
+              "d": 13,
+              "value": 0.15384615384615385
+            }
+          },
+          "historical_seam": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 150203,
+            "supported_xyz": 9990,
+            "retained_supported_xyz": 8788,
+            "native_road_retention": {
+              "n": 8788,
+              "d": 9990,
+              "value": 0.8796796796796796
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 7984,
+            "supported_in_gt_nonroad_xyz": 2006,
+            "correct_native_road_retention": {
+              "n": 7174,
+              "d": 7984,
+              "value": 0.8985470941883767
+            },
+            "wrong_native_road_retention": {
+              "n": 1614,
+              "d": 2006,
+              "value": 0.8045862412761715
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 24,
+              "d": 173,
+              "value": 0.13872832369942195
+            }
+          },
+          "G2_outside_seam": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 767084,
+            "supported_xyz": 38041,
+            "retained_supported_xyz": 32393,
+            "native_road_retention": {
+              "n": 32393,
+              "d": 38041,
+              "value": 0.8515286138639888
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 28529,
+            "supported_in_gt_nonroad_xyz": 9512,
+            "correct_native_road_retention": {
+              "n": 24606,
+              "d": 28529,
+              "value": 0.8624907988362719
+            },
+            "wrong_native_road_retention": {
+              "n": 7787,
+              "d": 9512,
+              "value": 0.818650126156434
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 62,
+              "d": 434,
+              "value": 0.14285714285714285
+            }
+          },
+          "ssd_branch": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 55408,
+            "supported_xyz": 4571,
+            "retained_supported_xyz": 3946,
+            "native_road_retention": {
+              "n": 3946,
+              "d": 4571,
+              "value": 0.8632684314154452
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 3212,
+            "supported_in_gt_nonroad_xyz": 1359,
+            "correct_native_road_retention": {
+              "n": 2763,
+              "d": 3212,
+              "value": 0.8602117061021171
+            },
+            "wrong_native_road_retention": {
+              "n": 1183,
+              "d": 1359,
+              "value": 0.8704930095658573
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 64,
+              "d": 473,
+              "value": 0.13530655391120508
+            }
+          },
+          "PDD1_473_recovery_coordinates": {
+            "count": 64,
+            "bounds_half_open_xyz": [
+              [
+                97,
+                67,
+                0
+              ],
+              [
+                134,
+                78,
+                2
+              ]
+            ],
+            "bounds_m_xyz": [
+              [
+                -6.200000092387199,
+                -12.200000181794167,
+                -2.0
+              ],
+              [
+                1.2000000178813934,
+                -10.000000149011612,
+                -1.625
+              ]
+            ],
+            "first_indices_xyz": [
+              [
+                97,
+                67,
+                0
+              ],
+              [
+                97,
+                68,
+                0
+              ],
+              [
+                98,
+                67,
+                0
+              ],
+              [
+                98,
+                70,
+                1
+              ],
+              [
+                100,
+                68,
+                0
+              ],
+              [
+                101,
+                76,
+                0
+              ],
+              [
+                103,
+                71,
+                1
+              ],
+              [
+                105,
+                73,
+                1
+              ]
+            ]
+          }
+        },
+        "V3-reference": {
+          "all": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 823951,
+            "supported_xyz": 40873,
+            "retained_supported_xyz": 34656,
+            "native_road_retention": {
+              "n": 34656,
+              "d": 40873,
+              "value": 0.8478946982115333
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 30625,
+            "supported_in_gt_nonroad_xyz": 10248,
+            "correct_native_road_retention": {
+              "n": 26313,
+              "d": 30625,
+              "value": 0.8592
+            },
+            "wrong_native_road_retention": {
+              "n": 8343,
+              "d": 10248,
+              "value": 0.8141100702576113
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 56,
+              "d": 473,
+              "value": 0.11839323467230443
+            }
+          },
+          "G2_seam": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 56867,
+            "supported_xyz": 2832,
+            "retained_supported_xyz": 2459,
+            "native_road_retention": {
+              "n": 2459,
+              "d": 2832,
+              "value": 0.8682909604519774
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 2096,
+            "supported_in_gt_nonroad_xyz": 736,
+            "correct_native_road_retention": {
+              "n": 1872,
+              "d": 2096,
+              "value": 0.8931297709923665
+            },
+            "wrong_native_road_retention": {
+              "n": 587,
+              "d": 736,
+              "value": 0.7975543478260869
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 0,
+              "d": 39,
+              "value": 0.0
+            }
+          },
+          "G2_control": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 48773,
+            "supported_xyz": 2633,
+            "retained_supported_xyz": 2253,
+            "native_road_retention": {
+              "n": 2253,
+              "d": 2633,
+              "value": 0.8556779339156856
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 2083,
+            "supported_in_gt_nonroad_xyz": 550,
+            "correct_native_road_retention": {
+              "n": 1838,
+              "d": 2083,
+              "value": 0.8823811809889582
+            },
+            "wrong_native_road_retention": {
+              "n": 415,
+              "d": 550,
+              "value": 0.7545454545454545
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 0,
+              "d": 13,
+              "value": 0.0
+            }
+          },
+          "historical_seam": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 150203,
+            "supported_xyz": 9990,
+            "retained_supported_xyz": 8704,
+            "native_road_retention": {
+              "n": 8704,
+              "d": 9990,
+              "value": 0.8712712712712712
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 7984,
+            "supported_in_gt_nonroad_xyz": 2006,
+            "correct_native_road_retention": {
+              "n": 7102,
+              "d": 7984,
+              "value": 0.8895290581162325
+            },
+            "wrong_native_road_retention": {
+              "n": 1602,
+              "d": 2006,
+              "value": 0.7986041874376869
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 22,
+              "d": 173,
+              "value": 0.12716763005780346
+            }
+          },
+          "G2_outside_seam": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 767084,
+            "supported_xyz": 38041,
+            "retained_supported_xyz": 32197,
+            "native_road_retention": {
+              "n": 32197,
+              "d": 38041,
+              "value": 0.8463762782261245
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 28529,
+            "supported_in_gt_nonroad_xyz": 9512,
+            "correct_native_road_retention": {
+              "n": 24441,
+              "d": 28529,
+              "value": 0.8567072102071577
+            },
+            "wrong_native_road_retention": {
+              "n": 7756,
+              "d": 9512,
+              "value": 0.8153910849453322
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 56,
+              "d": 434,
+              "value": 0.12903225806451613
+            }
+          },
+          "ssd_branch": {
+            "domain": "native_gt_valid",
+            "domain_xyz": 55408,
+            "supported_xyz": 4571,
+            "retained_supported_xyz": 3938,
+            "native_road_retention": {
+              "n": 3938,
+              "d": 4571,
+              "value": 0.8615182673375629
+            },
+            "predicted_road_without_exact_xyz_support_count": 0,
+            "supported_in_gt_road_xyz": 3212,
+            "supported_in_gt_nonroad_xyz": 1359,
+            "correct_native_road_retention": {
+              "n": 2757,
+              "d": 3212,
+              "value": 0.8583437110834371
+            },
+            "wrong_native_road_retention": {
+              "n": 1181,
+              "d": 1359,
+              "value": 0.8690213392200147
+            },
+            "PDD1_fixed_lost_road_recovery": {
+              "n": 56,
+              "d": 473,
+              "value": 0.11839323467230443
+            }
+          },
+          "PDD1_473_recovery_coordinates": {
+            "count": 56,
+            "bounds_half_open_xyz": [
+              [
+                106,
+                67,
+                0
+              ],
+              [
+                136,
+                78,
+                2
+              ]
+            ],
+            "bounds_m_xyz": [
+              [
+                -4.400000065565109,
+                -12.200000181794167,
+                -2.0
+              ],
+              [
+                1.600000023841858,
+                -10.000000149011612,
+                -1.625
+              ]
+            ],
+            "first_indices_xyz": [
+              [
+                106,
+                74,
+                0
+              ],
+              [
+                106,
+                74,
+                1
+              ],
+              [
+                118,
+                70,
+                0
+              ],
+              [
+                118,
+                70,
+                1
+              ],
+              [
+                120,
+                72,
+                0
+              ],
+              [
+                120,
+                72,
+                1
+              ],
+              [
+                121,
+                71,
+                0
+              ],
+              [
+                121,
+                71,
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "branch_local_topology": {
+        "F00": {
+          "components_4": 11,
+          "largest_component_columns": 2272,
+          "reference_4_neighbor_edges_retained": {
+            "n": 3832,
+            "d": 4623,
+            "value": 0.8288989833441488
+          },
+          "reference_components_4": 1,
+          "largest_gt_component_columns": 2380,
+          "largest_gt_component_retained_columns": {
+            "n": 2104,
+            "d": 2380,
+            "value": 0.8840336134453781
+          },
+          "largest_preserved_within_gt_component": {
+            "n": 2095,
+            "d": 2380,
+            "value": 0.8802521008403361
+          },
+          "retained_fragments_inside_largest_gt_component": 10
+        },
+        "F10": {
+          "components_4": 11,
+          "largest_component_columns": 2272,
+          "reference_4_neighbor_edges_retained": {
+            "n": 3836,
+            "d": 4623,
+            "value": 0.8297642223664288
+          },
+          "reference_components_4": 1,
+          "largest_gt_component_columns": 2380,
+          "largest_gt_component_retained_columns": {
+            "n": 2105,
+            "d": 2380,
+            "value": 0.884453781512605
+          },
+          "largest_preserved_within_gt_component": {
+            "n": 2096,
+            "d": 2380,
+            "value": 0.880672268907563
+          },
+          "retained_fragments_inside_largest_gt_component": 10
+        },
+        "F01": {
+          "components_4": 11,
+          "largest_component_columns": 2299,
+          "reference_4_neighbor_edges_retained": {
+            "n": 3926,
+            "d": 4623,
+            "value": 0.8492321003677266
+          },
+          "reference_components_4": 1,
+          "largest_gt_component_columns": 2380,
+          "largest_gt_component_retained_columns": {
+            "n": 2131,
+            "d": 2380,
+            "value": 0.8953781512605042
+          },
+          "largest_preserved_within_gt_component": {
+            "n": 2122,
+            "d": 2380,
+            "value": 0.8915966386554622
+          },
+          "retained_fragments_inside_largest_gt_component": 10
+        },
+        "F11": {
+          "components_4": 11,
+          "largest_component_columns": 2298,
+          "reference_4_neighbor_edges_retained": {
+            "n": 3926,
+            "d": 4623,
+            "value": 0.8492321003677266
+          },
+          "reference_components_4": 1,
+          "largest_gt_component_columns": 2380,
+          "largest_gt_component_retained_columns": {
+            "n": 2131,
+            "d": 2380,
+            "value": 0.8953781512605042
+          },
+          "largest_preserved_within_gt_component": {
+            "n": 2122,
+            "d": 2380,
+            "value": 0.8915966386554622
+          },
+          "retained_fragments_inside_largest_gt_component": 10
+        },
+        "V3-reference": {
+          "components_4": 11,
+          "largest_component_columns": 2303,
+          "reference_4_neighbor_edges_retained": {
+            "n": 3941,
+            "d": 4623,
+            "value": 0.8524767467012763
+          },
+          "reference_components_4": 1,
+          "largest_gt_component_columns": 2380,
+          "largest_gt_component_retained_columns": {
+            "n": 2135,
+            "d": 2380,
+            "value": 0.8970588235294118
+          },
+          "largest_preserved_within_gt_component": {
+            "n": 2126,
+            "d": 2380,
+            "value": 0.8932773109243698
+          },
+          "retained_fragments_inside_largest_gt_component": 10
+        }
+      },
+      "same_473_mask_for_every_variant": true,
+      "coverage": 65536
+    },
+    "20261015": {
+      "per_variant": {
+        "F00": {
+          "all": {
+            "domain": "geometry_only",
+            "domain_xyz": 1048576,
+            "supported_xyz": 26000,
+            "retained_supported_xyz": 24355,
+            "native_road_retention": {
+              "n": 24355,
+              "d": 26000,
+              "value": 0.9367307692307693
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "G2_seam": {
+            "domain": "geometry_only",
+            "domain_xyz": 64512,
+            "supported_xyz": 1103,
+            "retained_supported_xyz": 945,
+            "native_road_retention": {
+              "n": 945,
+              "d": 1103,
+              "value": 0.85675430643699
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "G2_control": {
+            "domain": "geometry_only",
+            "domain_xyz": 56320,
+            "supported_xyz": 1720,
+            "retained_supported_xyz": 1608,
+            "native_road_retention": {
+              "n": 1608,
+              "d": 1720,
+              "value": 0.9348837209302325
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "historical_seam": {
+            "domain": "geometry_only",
+            "domain_xyz": 187392,
+            "supported_xyz": 6608,
+            "retained_supported_xyz": 6205,
+            "native_road_retention": {
+              "n": 6205,
+              "d": 6608,
+              "value": 0.9390133171912833
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "G2_outside_seam": {
+            "domain": "geometry_only",
+            "domain_xyz": 984064,
+            "supported_xyz": 24897,
+            "retained_supported_xyz": 23410,
+            "native_road_retention": {
+              "n": 23410,
+              "d": 24897,
+              "value": 0.9402739285857734
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          }
+        },
+        "F10": {
+          "all": {
+            "domain": "geometry_only",
+            "domain_xyz": 1048576,
+            "supported_xyz": 26000,
+            "retained_supported_xyz": 24464,
+            "native_road_retention": {
+              "n": 24464,
+              "d": 26000,
+              "value": 0.940923076923077
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "G2_seam": {
+            "domain": "geometry_only",
+            "domain_xyz": 64512,
+            "supported_xyz": 1103,
+            "retained_supported_xyz": 944,
+            "native_road_retention": {
+              "n": 944,
+              "d": 1103,
+              "value": 0.8558476881233001
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "G2_control": {
+            "domain": "geometry_only",
+            "domain_xyz": 56320,
+            "supported_xyz": 1720,
+            "retained_supported_xyz": 1625,
+            "native_road_retention": {
+              "n": 1625,
+              "d": 1720,
+              "value": 0.9447674418604651
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "historical_seam": {
+            "domain": "geometry_only",
+            "domain_xyz": 187392,
+            "supported_xyz": 6608,
+            "retained_supported_xyz": 6208,
+            "native_road_retention": {
+              "n": 6208,
+              "d": 6608,
+              "value": 0.9394673123486683
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "G2_outside_seam": {
+            "domain": "geometry_only",
+            "domain_xyz": 984064,
+            "supported_xyz": 24897,
+            "retained_supported_xyz": 23520,
+            "native_road_retention": {
+              "n": 23520,
+              "d": 24897,
+              "value": 0.9446921315821183
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          }
+        },
+        "F01": {
+          "all": {
+            "domain": "geometry_only",
+            "domain_xyz": 1048576,
+            "supported_xyz": 26000,
+            "retained_supported_xyz": 24402,
+            "native_road_retention": {
+              "n": 24402,
+              "d": 26000,
+              "value": 0.9385384615384615
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "G2_seam": {
+            "domain": "geometry_only",
+            "domain_xyz": 64512,
+            "supported_xyz": 1103,
+            "retained_supported_xyz": 949,
+            "native_road_retention": {
+              "n": 949,
+              "d": 1103,
+              "value": 0.8603807796917498
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "G2_control": {
+            "domain": "geometry_only",
+            "domain_xyz": 56320,
+            "supported_xyz": 1720,
+            "retained_supported_xyz": 1612,
+            "native_road_retention": {
+              "n": 1612,
+              "d": 1720,
+              "value": 0.9372093023255814
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "historical_seam": {
+            "domain": "geometry_only",
+            "domain_xyz": 187392,
+            "supported_xyz": 6608,
+            "retained_supported_xyz": 6219,
+            "native_road_retention": {
+              "n": 6219,
+              "d": 6608,
+              "value": 0.9411319612590799
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "G2_outside_seam": {
+            "domain": "geometry_only",
+            "domain_xyz": 984064,
+            "supported_xyz": 24897,
+            "retained_supported_xyz": 23453,
+            "native_road_retention": {
+              "n": 23453,
+              "d": 24897,
+              "value": 0.9420010443025264
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          }
+        },
+        "F11": {
+          "all": {
+            "domain": "geometry_only",
+            "domain_xyz": 1048576,
+            "supported_xyz": 26000,
+            "retained_supported_xyz": 24496,
+            "native_road_retention": {
+              "n": 24496,
+              "d": 26000,
+              "value": 0.9421538461538461
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "G2_seam": {
+            "domain": "geometry_only",
+            "domain_xyz": 64512,
+            "supported_xyz": 1103,
+            "retained_supported_xyz": 944,
+            "native_road_retention": {
+              "n": 944,
+              "d": 1103,
+              "value": 0.8558476881233001
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "G2_control": {
+            "domain": "geometry_only",
+            "domain_xyz": 56320,
+            "supported_xyz": 1720,
+            "retained_supported_xyz": 1627,
+            "native_road_retention": {
+              "n": 1627,
+              "d": 1720,
+              "value": 0.9459302325581396
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "historical_seam": {
+            "domain": "geometry_only",
+            "domain_xyz": 187392,
+            "supported_xyz": 6608,
+            "retained_supported_xyz": 6218,
+            "native_road_retention": {
+              "n": 6218,
+              "d": 6608,
+              "value": 0.9409806295399515
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "G2_outside_seam": {
+            "domain": "geometry_only",
+            "domain_xyz": 984064,
+            "supported_xyz": 24897,
+            "retained_supported_xyz": 23552,
+            "native_road_retention": {
+              "n": 23552,
+              "d": 24897,
+              "value": 0.9459774269992368
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          }
+        },
+        "V3-reference": {
+          "all": {
+            "domain": "geometry_only",
+            "domain_xyz": 1048576,
+            "supported_xyz": 26000,
+            "retained_supported_xyz": 24410,
+            "native_road_retention": {
+              "n": 24410,
+              "d": 26000,
+              "value": 0.9388461538461539
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "G2_seam": {
+            "domain": "geometry_only",
+            "domain_xyz": 64512,
+            "supported_xyz": 1103,
+            "retained_supported_xyz": 949,
+            "native_road_retention": {
+              "n": 949,
+              "d": 1103,
+              "value": 0.8603807796917498
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "G2_control": {
+            "domain": "geometry_only",
+            "domain_xyz": 56320,
+            "supported_xyz": 1720,
+            "retained_supported_xyz": 1614,
+            "native_road_retention": {
+              "n": 1614,
+              "d": 1720,
+              "value": 0.9383720930232559
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "historical_seam": {
+            "domain": "geometry_only",
+            "domain_xyz": 187392,
+            "supported_xyz": 6608,
+            "retained_supported_xyz": 6219,
+            "native_road_retention": {
+              "n": 6219,
+              "d": 6608,
+              "value": 0.9411319612590799
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          },
+          "G2_outside_seam": {
+            "domain": "geometry_only",
+            "domain_xyz": 984064,
+            "supported_xyz": 24897,
+            "retained_supported_xyz": 23461,
+            "native_road_retention": {
+              "n": 23461,
+              "d": 24897,
+              "value": 0.942322368156806
+            },
+            "predicted_road_without_exact_xyz_support_count": 0
+          }
+        }
+      },
+      "branch_local_topology": {},
+      "same_473_mask_for_every_variant": false,
+      "coverage": 65536
+    }
+  },
+  "fixed_domains_source": "PDD-1 evidence",
+  "topology_interface": {
+    "reference": "../PDD-1/team_reference/evaluate_structure.py:road_path",
+    "endpoints": "SSD helper takes inclusive global integer search bounds and XY integer endpoints",
+    "match": "Nearest road-center Euclidean distance, lexicographic first on ties; 2 SSD cells (0.8 m). On the PDD fine XY grid this is nominally 4 cells. Start with the same physical endpoint coordinates, not scaled raw integer tuples; SSD cell centers may fall between fine centers.",
+    "bounds": "Convert physical half-open windows by PDD-1 center inclusion, then convert to inclusive for SSD helper",
+    "length": "BFS 4-neighbor, current helper multiplies steps by a literal 0.4 m. PDD adaptation must use native XY steps",
+    "validity": "Road footprint requires any valid road voxel in a column. Clip both maps to the same polygon and exclude invalid cells before matching. Verify matched endpoint displacement and report unmatched separately.",
+    "scope": "Local continuity diagnostics only. No shared Town07 endpoint annotations in the pinned helper; the post-hoc branch box is not an endpoint pair."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "historical": {
+    "lock_sha256": "b0672e31753579509b1710a0a1d60c76c489762ea3de5b03f1026b09d3332e28",
+    "locked_files": 156,
+    "weight_files": 3,
+    "historical_files": 257
+  },
+  "formal_windows": 5,
+  "formal_run_artifacts": 340,
+  "3c4_frozen_files": 60
+}

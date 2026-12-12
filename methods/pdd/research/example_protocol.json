@@ -1,0 +1,1892 @@
+{
+  "geometry": {
+    "R0": {
+      "starts": [
+        0,
+        64,
+        128
+      ],
+      "phase": 0,
+      "stride": 64,
+      "tile_count": 9,
+      "linear_overlap_width_fine": 64,
+      "coverage_histogram_xy": {
+        "1": 16384,
+        "2": 32768,
+        "4": 16384
+      },
+      "coverage_total_xy": 65536,
+      "windows": [
+        {
+          "id": 0,
+          "origin_xy": [
+            0,
+            128
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            128
+          ],
+          "fine_global_hi_exclusive": [
+            128,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            0,
+            32
+          ],
+          "S2_clip_lo": [
+            0,
+            32
+          ],
+          "S2_clip_hi": [
+            32,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 1,
+          "origin_xy": [
+            64,
+            128
+          ],
+          "fine_global_lo_inclusive": [
+            64,
+            128
+          ],
+          "fine_global_hi_exclusive": [
+            192,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            16,
+            32
+          ],
+          "S2_clip_lo": [
+            16,
+            32
+          ],
+          "S2_clip_hi": [
+            48,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 2,
+          "origin_xy": [
+            128,
+            128
+          ],
+          "fine_global_lo_inclusive": [
+            128,
+            128
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            32,
+            32
+          ],
+          "S2_clip_lo": [
+            32,
+            32
+          ],
+          "S2_clip_hi": [
+            64,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 3,
+          "origin_xy": [
+            0,
+            64
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            64
+          ],
+          "fine_global_hi_exclusive": [
+            128,
+            192
+          ],
+          "S2_pre_pad_origin_xy": [
+            0,
+            16
+          ],
+          "S2_clip_lo": [
+            0,
+            16
+          ],
+          "S2_clip_hi": [
+            32,
+            48
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 4,
+          "origin_xy": [
+            64,
+            64
+          ],
+          "fine_global_lo_inclusive": [
+            64,
+            64
+          ],
+          "fine_global_hi_exclusive": [
+            192,
+            192
+          ],
+          "S2_pre_pad_origin_xy": [
+            16,
+            16
+          ],
+          "S2_clip_lo": [
+            16,
+            16
+          ],
+          "S2_clip_hi": [
+            48,
+            48
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 5,
+          "origin_xy": [
+            128,
+            64
+          ],
+          "fine_global_lo_inclusive": [
+            128,
+            64
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            192
+          ],
+          "S2_pre_pad_origin_xy": [
+            32,
+            16
+          ],
+          "S2_clip_lo": [
+            32,
+            16
+          ],
+          "S2_clip_hi": [
+            64,
+            48
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 6,
+          "origin_xy": [
+            0,
+            0
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            128,
+            128
+          ],
+          "S2_pre_pad_origin_xy": [
+            0,
+            0
+          ],
+          "S2_clip_lo": [
+            0,
+            0
+          ],
+          "S2_clip_hi": [
+            32,
+            32
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 7,
+          "origin_xy": [
+            64,
+            0
+          ],
+          "fine_global_lo_inclusive": [
+            64,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            192,
+            128
+          ],
+          "S2_pre_pad_origin_xy": [
+            16,
+            0
+          ],
+          "S2_clip_lo": [
+            16,
+            0
+          ],
+          "S2_clip_hi": [
+            48,
+            32
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 8,
+          "origin_xy": [
+            128,
+            0
+          ],
+          "fine_global_lo_inclusive": [
+            128,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            128
+          ],
+          "S2_pre_pad_origin_xy": [
+            32,
+            0
+          ],
+          "S2_clip_lo": [
+            32,
+            0
+          ],
+          "S2_clip_hi": [
+            64,
+            32
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        }
+      ],
+      "owner_edge_segments": 1024,
+      "seam_band_xy": 4032,
+      "control_band_xy": 3520,
+      "ownership_scope": "static F00 owners from frozen weight and clipped placement; no predictions for variants"
+    },
+    "G0": {
+      "starts": [
+        0,
+        64,
+        128
+      ],
+      "phase": 0,
+      "stride": 64,
+      "tile_count": 9,
+      "linear_overlap_width_fine": 64,
+      "coverage_histogram_xy": {
+        "1": 16384,
+        "2": 32768,
+        "4": 16384
+      },
+      "coverage_total_xy": 65536,
+      "windows": [
+        {
+          "id": 0,
+          "origin_xy": [
+            0,
+            128
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            128
+          ],
+          "fine_global_hi_exclusive": [
+            128,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            0,
+            32
+          ],
+          "S2_clip_lo": [
+            0,
+            32
+          ],
+          "S2_clip_hi": [
+            32,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 1,
+          "origin_xy": [
+            64,
+            128
+          ],
+          "fine_global_lo_inclusive": [
+            64,
+            128
+          ],
+          "fine_global_hi_exclusive": [
+            192,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            16,
+            32
+          ],
+          "S2_clip_lo": [
+            16,
+            32
+          ],
+          "S2_clip_hi": [
+            48,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 2,
+          "origin_xy": [
+            128,
+            128
+          ],
+          "fine_global_lo_inclusive": [
+            128,
+            128
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            32,
+            32
+          ],
+          "S2_clip_lo": [
+            32,
+            32
+          ],
+          "S2_clip_hi": [
+            64,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 3,
+          "origin_xy": [
+            0,
+            64
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            64
+          ],
+          "fine_global_hi_exclusive": [
+            128,
+            192
+          ],
+          "S2_pre_pad_origin_xy": [
+            0,
+            16
+          ],
+          "S2_clip_lo": [
+            0,
+            16
+          ],
+          "S2_clip_hi": [
+            32,
+            48
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 4,
+          "origin_xy": [
+            64,
+            64
+          ],
+          "fine_global_lo_inclusive": [
+            64,
+            64
+          ],
+          "fine_global_hi_exclusive": [
+            192,
+            192
+          ],
+          "S2_pre_pad_origin_xy": [
+            16,
+            16
+          ],
+          "S2_clip_lo": [
+            16,
+            16
+          ],
+          "S2_clip_hi": [
+            48,
+            48
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 5,
+          "origin_xy": [
+            128,
+            64
+          ],
+          "fine_global_lo_inclusive": [
+            128,
+            64
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            192
+          ],
+          "S2_pre_pad_origin_xy": [
+            32,
+            16
+          ],
+          "S2_clip_lo": [
+            32,
+            16
+          ],
+          "S2_clip_hi": [
+            64,
+            48
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 6,
+          "origin_xy": [
+            0,
+            0
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            128,
+            128
+          ],
+          "S2_pre_pad_origin_xy": [
+            0,
+            0
+          ],
+          "S2_clip_lo": [
+            0,
+            0
+          ],
+          "S2_clip_hi": [
+            32,
+            32
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 7,
+          "origin_xy": [
+            64,
+            0
+          ],
+          "fine_global_lo_inclusive": [
+            64,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            192,
+            128
+          ],
+          "S2_pre_pad_origin_xy": [
+            16,
+            0
+          ],
+          "S2_clip_lo": [
+            16,
+            0
+          ],
+          "S2_clip_hi": [
+            48,
+            32
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 8,
+          "origin_xy": [
+            128,
+            0
+          ],
+          "fine_global_lo_inclusive": [
+            128,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            128
+          ],
+          "S2_pre_pad_origin_xy": [
+            32,
+            0
+          ],
+          "S2_clip_lo": [
+            32,
+            0
+          ],
+          "S2_clip_hi": [
+            64,
+            32
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        }
+      ],
+      "owner_edge_segments": 1024,
+      "seam_band_xy": 4032,
+      "control_band_xy": 3520,
+      "ownership_scope": "static F00 owners from frozen weight and clipped placement; no predictions for variants"
+    },
+    "G1": {
+      "starts": [
+        -48,
+        16,
+        80,
+        144
+      ],
+      "phase": 16,
+      "stride": 64,
+      "tile_count": 16,
+      "linear_overlap_width_fine": 64,
+      "coverage_histogram_xy": {
+        "1": 4096,
+        "2": 24576,
+        "4": 36864
+      },
+      "coverage_total_xy": 65536,
+      "windows": [
+        {
+          "id": 0,
+          "origin_xy": [
+            -48,
+            144
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            144
+          ],
+          "fine_global_hi_exclusive": [
+            80,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            -12,
+            36
+          ],
+          "S2_clip_lo": [
+            0,
+            36
+          ],
+          "S2_clip_hi": [
+            20,
+            64
+          ],
+          "padding_fine_low_xy": [
+            48,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            16
+          ]
+        },
+        {
+          "id": 1,
+          "origin_xy": [
+            16,
+            144
+          ],
+          "fine_global_lo_inclusive": [
+            16,
+            144
+          ],
+          "fine_global_hi_exclusive": [
+            144,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            4,
+            36
+          ],
+          "S2_clip_lo": [
+            4,
+            36
+          ],
+          "S2_clip_hi": [
+            36,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            16
+          ]
+        },
+        {
+          "id": 2,
+          "origin_xy": [
+            80,
+            144
+          ],
+          "fine_global_lo_inclusive": [
+            80,
+            144
+          ],
+          "fine_global_hi_exclusive": [
+            208,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            20,
+            36
+          ],
+          "S2_clip_lo": [
+            20,
+            36
+          ],
+          "S2_clip_hi": [
+            52,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            16
+          ]
+        },
+        {
+          "id": 3,
+          "origin_xy": [
+            144,
+            144
+          ],
+          "fine_global_lo_inclusive": [
+            144,
+            144
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            36,
+            36
+          ],
+          "S2_clip_lo": [
+            36,
+            36
+          ],
+          "S2_clip_hi": [
+            64,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            16,
+            16
+          ]
+        },
+        {
+          "id": 4,
+          "origin_xy": [
+            -48,
+            80
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            80
+          ],
+          "fine_global_hi_exclusive": [
+            80,
+            208
+          ],
+          "S2_pre_pad_origin_xy": [
+            -12,
+            20
+          ],
+          "S2_clip_lo": [
+            0,
+            20
+          ],
+          "S2_clip_hi": [
+            20,
+            52
+          ],
+          "padding_fine_low_xy": [
+            48,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 5,
+          "origin_xy": [
+            16,
+            80
+          ],
+          "fine_global_lo_inclusive": [
+            16,
+            80
+          ],
+          "fine_global_hi_exclusive": [
+            144,
+            208
+          ],
+          "S2_pre_pad_origin_xy": [
+            4,
+            20
+          ],
+          "S2_clip_lo": [
+            4,
+            20
+          ],
+          "S2_clip_hi": [
+            36,
+            52
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 6,
+          "origin_xy": [
+            80,
+            80
+          ],
+          "fine_global_lo_inclusive": [
+            80,
+            80
+          ],
+          "fine_global_hi_exclusive": [
+            208,
+            208
+          ],
+          "S2_pre_pad_origin_xy": [
+            20,
+            20
+          ],
+          "S2_clip_lo": [
+            20,
+            20
+          ],
+          "S2_clip_hi": [
+            52,
+            52
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 7,
+          "origin_xy": [
+            144,
+            80
+          ],
+          "fine_global_lo_inclusive": [
+            144,
+            80
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            208
+          ],
+          "S2_pre_pad_origin_xy": [
+            36,
+            20
+          ],
+          "S2_clip_lo": [
+            36,
+            20
+          ],
+          "S2_clip_hi": [
+            64,
+            52
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            16,
+            0
+          ]
+        },
+        {
+          "id": 8,
+          "origin_xy": [
+            -48,
+            16
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            16
+          ],
+          "fine_global_hi_exclusive": [
+            80,
+            144
+          ],
+          "S2_pre_pad_origin_xy": [
+            -12,
+            4
+          ],
+          "S2_clip_lo": [
+            0,
+            4
+          ],
+          "S2_clip_hi": [
+            20,
+            36
+          ],
+          "padding_fine_low_xy": [
+            48,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 9,
+          "origin_xy": [
+            16,
+            16
+          ],
+          "fine_global_lo_inclusive": [
+            16,
+            16
+          ],
+          "fine_global_hi_exclusive": [
+            144,
+            144
+          ],
+          "S2_pre_pad_origin_xy": [
+            4,
+            4
+          ],
+          "S2_clip_lo": [
+            4,
+            4
+          ],
+          "S2_clip_hi": [
+            36,
+            36
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 10,
+          "origin_xy": [
+            80,
+            16
+          ],
+          "fine_global_lo_inclusive": [
+            80,
+            16
+          ],
+          "fine_global_hi_exclusive": [
+            208,
+            144
+          ],
+          "S2_pre_pad_origin_xy": [
+            20,
+            4
+          ],
+          "S2_clip_lo": [
+            20,
+            4
+          ],
+          "S2_clip_hi": [
+            52,
+            36
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 11,
+          "origin_xy": [
+            144,
+            16
+          ],
+          "fine_global_lo_inclusive": [
+            144,
+            16
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            144
+          ],
+          "S2_pre_pad_origin_xy": [
+            36,
+            4
+          ],
+          "S2_clip_lo": [
+            36,
+            4
+          ],
+          "S2_clip_hi": [
+            64,
+            36
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            16,
+            0
+          ]
+        },
+        {
+          "id": 12,
+          "origin_xy": [
+            -48,
+            -48
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            80,
+            80
+          ],
+          "S2_pre_pad_origin_xy": [
+            -12,
+            -12
+          ],
+          "S2_clip_lo": [
+            0,
+            0
+          ],
+          "S2_clip_hi": [
+            20,
+            20
+          ],
+          "padding_fine_low_xy": [
+            48,
+            48
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 13,
+          "origin_xy": [
+            16,
+            -48
+          ],
+          "fine_global_lo_inclusive": [
+            16,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            144,
+            80
+          ],
+          "S2_pre_pad_origin_xy": [
+            4,
+            -12
+          ],
+          "S2_clip_lo": [
+            4,
+            0
+          ],
+          "S2_clip_hi": [
+            36,
+            20
+          ],
+          "padding_fine_low_xy": [
+            0,
+            48
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 14,
+          "origin_xy": [
+            80,
+            -48
+          ],
+          "fine_global_lo_inclusive": [
+            80,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            208,
+            80
+          ],
+          "S2_pre_pad_origin_xy": [
+            20,
+            -12
+          ],
+          "S2_clip_lo": [
+            20,
+            0
+          ],
+          "S2_clip_hi": [
+            52,
+            20
+          ],
+          "padding_fine_low_xy": [
+            0,
+            48
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 15,
+          "origin_xy": [
+            144,
+            -48
+          ],
+          "fine_global_lo_inclusive": [
+            144,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            80
+          ],
+          "S2_pre_pad_origin_xy": [
+            36,
+            -12
+          ],
+          "S2_clip_lo": [
+            36,
+            0
+          ],
+          "S2_clip_hi": [
+            64,
+            20
+          ],
+          "padding_fine_low_xy": [
+            0,
+            48
+          ],
+          "padding_fine_high_xy": [
+            16,
+            0
+          ]
+        }
+      ],
+      "owner_edge_segments": 1536,
+      "seam_band_xy": 6000,
+      "control_band_xy": 4848,
+      "ownership_scope": "static F00 owners from frozen weight and clipped placement; no predictions for variants"
+    },
+    "G2": {
+      "starts": [
+        0,
+        48,
+        96,
+        144
+      ],
+      "phase": 0,
+      "stride": 48,
+      "tile_count": 16,
+      "linear_overlap_width_fine": 80,
+      "coverage_histogram_xy": {
+        "1": 6400,
+        "2": 17920,
+        "3": 10240,
+        "4": 12544,
+        "6": 14336,
+        "9": 4096
+      },
+      "coverage_total_xy": 65536,
+      "windows": [
+        {
+          "id": 0,
+          "origin_xy": [
+            0,
+            144
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            144
+          ],
+          "fine_global_hi_exclusive": [
+            128,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            0,
+            36
+          ],
+          "S2_clip_lo": [
+            0,
+            36
+          ],
+          "S2_clip_hi": [
+            32,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            16
+          ]
+        },
+        {
+          "id": 1,
+          "origin_xy": [
+            48,
+            144
+          ],
+          "fine_global_lo_inclusive": [
+            48,
+            144
+          ],
+          "fine_global_hi_exclusive": [
+            176,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            12,
+            36
+          ],
+          "S2_clip_lo": [
+            12,
+            36
+          ],
+          "S2_clip_hi": [
+            44,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            16
+          ]
+        },
+        {
+          "id": 2,
+          "origin_xy": [
+            96,
+            144
+          ],
+          "fine_global_lo_inclusive": [
+            96,
+            144
+          ],
+          "fine_global_hi_exclusive": [
+            224,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            24,
+            36
+          ],
+          "S2_clip_lo": [
+            24,
+            36
+          ],
+          "S2_clip_hi": [
+            56,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            16
+          ]
+        },
+        {
+          "id": 3,
+          "origin_xy": [
+            144,
+            144
+          ],
+          "fine_global_lo_inclusive": [
+            144,
+            144
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            36,
+            36
+          ],
+          "S2_clip_lo": [
+            36,
+            36
+          ],
+          "S2_clip_hi": [
+            64,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            16,
+            16
+          ]
+        },
+        {
+          "id": 4,
+          "origin_xy": [
+            0,
+            96
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            96
+          ],
+          "fine_global_hi_exclusive": [
+            128,
+            224
+          ],
+          "S2_pre_pad_origin_xy": [
+            0,
+            24
+          ],
+          "S2_clip_lo": [
+            0,
+            24
+          ],
+          "S2_clip_hi": [
+            32,
+            56
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 5,
+          "origin_xy": [
+            48,
+            96
+          ],
+          "fine_global_lo_inclusive": [
+            48,
+            96
+          ],
+          "fine_global_hi_exclusive": [
+            176,
+            224
+          ],
+          "S2_pre_pad_origin_xy": [
+            12,
+            24
+          ],
+          "S2_clip_lo": [
+            12,
+            24
+          ],
+          "S2_clip_hi": [
+            44,
+            56
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 6,
+          "origin_xy": [
+            96,
+            96
+          ],
+          "fine_global_lo_inclusive": [
+            96,
+            96
+          ],
+          "fine_global_hi_exclusive": [
+            224,
+            224
+          ],
+          "S2_pre_pad_origin_xy": [
+            24,
+            24
+          ],
+          "S2_clip_lo": [
+            24,
+            24
+          ],
+          "S2_clip_hi": [
+            56,
+            56
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 7,
+          "origin_xy": [
+            144,
+            96
+          ],
+          "fine_global_lo_inclusive": [
+            144,
+            96
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            224
+          ],
+          "S2_pre_pad_origin_xy": [
+            36,
+            24
+          ],
+          "S2_clip_lo": [
+            36,
+            24
+          ],
+          "S2_clip_hi": [
+            64,
+            56
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            16,
+            0
+          ]
+        },
+        {
+          "id": 8,
+          "origin_xy": [
+            0,
+            48
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            48
+          ],
+          "fine_global_hi_exclusive": [
+            128,
+            176
+          ],
+          "S2_pre_pad_origin_xy": [
+            0,
+            12
+          ],
+          "S2_clip_lo": [
+            0,
+            12
+          ],
+          "S2_clip_hi": [
+            32,
+            44
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 9,
+          "origin_xy": [
+            48,
+            48
+          ],
+          "fine_global_lo_inclusive": [
+            48,
+            48
+          ],
+          "fine_global_hi_exclusive": [
+            176,
+            176
+          ],
+          "S2_pre_pad_origin_xy": [
+            12,
+            12
+          ],
+          "S2_clip_lo": [
+            12,
+            12
+          ],
+          "S2_clip_hi": [
+            44,
+            44
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 10,
+          "origin_xy": [
+            96,
+            48
+          ],
+          "fine_global_lo_inclusive": [
+            96,
+            48
+          ],
+          "fine_global_hi_exclusive": [
+            224,
+            176
+          ],
+          "S2_pre_pad_origin_xy": [
+            24,
+            12
+          ],
+          "S2_clip_lo": [
+            24,
+            12
+          ],
+          "S2_clip_hi": [
+            56,
+            44
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 11,
+          "origin_xy": [
+            144,
+            48
+          ],
+          "fine_global_lo_inclusive": [
+            144,
+            48
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            176
+          ],
+          "S2_pre_pad_origin_xy": [
+            36,
+            12
+          ],
+          "S2_clip_lo": [
+            36,
+            12
+          ],
+          "S2_clip_hi": [
+            64,
+            44
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            16,
+            0
+          ]
+        },
+        {
+          "id": 12,
+          "origin_xy": [
+            0,
+            0
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            128,
+            128
+          ],
+          "S2_pre_pad_origin_xy": [
+            0,
+            0
+          ],
+          "S2_clip_lo": [
+            0,
+            0
+          ],
+          "S2_clip_hi": [
+            32,
+            32
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 13,
+          "origin_xy": [
+            48,
+            0
+          ],
+          "fine_global_lo_inclusive": [
+            48,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            176,
+            128
+          ],
+          "S2_pre_pad_origin_xy": [
+            12,
+            0
+          ],
+          "S2_clip_lo": [
+            12,
+            0
+          ],
+          "S2_clip_hi": [
+            44,
+            32
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 14,
+          "origin_xy": [
+            96,
+            0
+          ],
+          "fine_global_lo_inclusive": [
+            96,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            224,
+            128
+          ],
+          "S2_pre_pad_origin_xy": [
+            24,
+            0
+          ],
+          "S2_clip_lo": [
+            24,
+            0
+          ],
+          "S2_clip_hi": [
+            56,
+            32
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 15,
+          "origin_xy": [
+            144,
+            0
+          ],
+          "fine_global_lo_inclusive": [
+            144,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            128
+          ],
+          "S2_pre_pad_origin_xy": [
+            36,
+            0
+          ],
+          "S2_clip_lo": [
+            36,
+            0
+          ],
+          "S2_clip_hi": [
+            64,
+            32
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            16,
+            0
+          ]
+        }
+      ],
+      "owner_edge_segments": 1536,
+      "seam_band_xy": 6000,
+      "control_band_xy": 4848,
+      "ownership_scope": "static F00 owners from frozen weight and clipped placement; no predictions for variants"
+    }
+  },
+  "global_field": {
+    "lo_xy": [
+      -48,
+      -48
+    ],
+    "hi_xy": [
+      272,
+      272
+    ],
+    "xyz_z": [
+      0,
+      16
+    ],
+    "classes": 11,
+    "shape": [
+      1,
+      11,
+      320,
+      320,
+      16
+    ],
+    "dtype": "float32",
+    "distribution": "torch CUDA uniform [0,1)",
+    "key": "SHA256(scene seed, protocol ID, init OR reverse-timestep), fixed field layout and geometry-independent CUDA generator",
+    "id": "pdd-s3-coordinate-uniform-v1",
+    "coupling": "Shared values for all overlapping tile XYZ and class positions at a given draw site; within-tile marginals unchanged. The original sequential stream gives different draws to overlapping tiles."
+  },
+  "scene_seed": 20261015,
+  "s2": {
+    "S2_path": "input/S2.txt",
+    "S2_sha256": "a923b519272015ceb2473113fb45bc03027b87ebe5f9990b0491eda2cb835e67"
+  },
+  "s3": {
+    "config": "input/infer_s_2_to_s_3.yaml",
+    "config_sha256": "244ac592ed3b65b9257f024188e415293ea1271575751a719a83f137b38b58c6",
+    "checkpoint": {
+      "path": "input/infere_s_2_to_s_3.tar",
+      "sha256": "ffa9ca5f156774785663675eef82f9aaeb6a24cdb332b7bf7bd19850a459e214"
+    },
+    "context_width": 8
+  }
+}

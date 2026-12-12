@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fcfdfe">
+  <title>PDD 实验工作台 · 三维语义城市场景生成</title>
+  <link rel="stylesheet" href="project-site/style.css">
+  <link rel="stylesheet" href="project-site/pdd/workbench.css">
+  <script type="module" src="project-site/pdd/workbench.js"></script>
+</head>
+<body class="pdd-workbench">
+  <a class="skip" href="#workspace">跳至实验区域</a>
+  <header class="topbar"><div class="shell topbar-inner">
+    <a class="brand" href="index.html#methods"><span class="brand-mark" aria-hidden="true"></span>三维语义城市场景生成</a>
+    <nav aria-label="站点"><a href="index.html#methods">团队主页</a><a href="workbench.html">团队工作台</a></nav>
+  </div></header>
+  <main class="shell" id="workspace">
+    <header class="workspace-head"><div><p class="method-label">跨尺度细化 · CarlaSC</p><h1>PDD 实验工作台</h1></div>
+      <details class="downloads"><summary class="button button-outline">导出数据</summary><div id="downloads"></div></details></header>
+    <nav id="modules" class="module-nav" aria-label="PDD 实验模块">
+      <button data-mode="scales" aria-pressed="true">三尺度生成</button><button data-mode="fusion" aria-pressed="false">固定子块融合</button>
+      <button data-mode="coverage" aria-pressed="false">覆盖与拼缝</button><button data-mode="topology" aria-pressed="false">道路拓扑</button>
+      <button data-mode="seed" aria-pressed="false">种子鲁棒性</button><button data-mode="geometry" aria-pressed="false">布局鲁棒性</button>
+    </nav>
+    <div class="workspace-frame">
+      <div class="control-strip"><div id="controls"></div><div id="camera-controls" aria-label="视角控制">
+        <button id="top" type="button" aria-pressed="false">俯视</button><button id="reset" type="button">复位</button></div></div>
+      <div class="work-columns">
+        <section aria-label="实验场景" class="scene-section">
+          <div id="viewports" class="viewports">
+            <figure class="viewport" id="view-a"><figcaption><strong></strong><span></span></figcaption><div class="stage"><canvas class="webgl" tabindex="0" aria-label="左侧三维场景"></canvas><canvas class="map" width="640" height="640" aria-label="左侧俯视地图"></canvas><div class="view-hint" aria-hidden="true"></div></div></figure>
+            <figure class="viewport" id="view-b" hidden><figcaption><strong></strong><span></span></figcaption><div class="stage"><canvas class="webgl" tabindex="0" aria-label="右侧三维场景"></canvas><canvas class="map" width="640" height="640" aria-label="右侧俯视地图"></canvas><div class="view-hint" aria-hidden="true"></div></div></figure>
+          </div>
+          <p id="hover" class="hover-readout">拖动旋转 · 滚轮缩放</p>
+          <div class="load-row" role="status" aria-live="polite"><span id="status">正在读取冻结实验索引</span><progress id="progress" aria-label="体素资源加载"></progress><button id="retry" type="button" hidden>重试</button></div>
+        </section>
+        <aside class="inspector" aria-label="实验指标与图层"><div id="metrics"></div><div id="layers"></div><div id="legend"></div></aside>
+      </div>
+    </div>
+    <section id="comparison" class="comparison" aria-label="实验统计"></section>
+    <footer class="workspace-foot"><span>CarlaSC Cartesian XYZ · 米制坐标 · 冻结实验</span><a href="index.html#methods">返回团队主页</a></footer>
+  </main>
+</body>
+</html>

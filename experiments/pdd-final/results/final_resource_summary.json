@@ -1,0 +1,379 @@
+{
+  "scenes": {
+    "Town07_Light-001424": {
+      "G0": {
+        "setup_s": 2.6436542999999997,
+        "s3_wall_s": 134.9022549,
+        "uniform_generation_s": 48.02368039999979,
+        "uniform_transfer_and_hash_s": 22.816342999999378,
+        "field_workspace_bytes": 72089600,
+        "pytorch_peak_allocated_MiB": 875.97998046875,
+        "pytorch_peak_reserved_MiB": 1270.0,
+        "launcher_wall_s": 153.2731848000003,
+        "raw_tiles_bytes": 1541430,
+        "native_original_and_uniform_artifacts_bytes": 4204794,
+        "uniform_hash_bytes": 2297088,
+        "s3_s_per_tile": 14.989139433333333,
+        "tile_count": 9,
+        "offline_wall_s": 3.410116099999982,
+        "fusion_median_ms": {
+          "F00": 3.3986,
+          "F10": 187.7135
+        }
+      },
+      "G1": {
+        "setup_s": 2.5771715000000004,
+        "s3_wall_s": 232.5614826,
+        "uniform_generation_s": 86.51169229999944,
+        "uniform_transfer_and_hash_s": 39.808270699999156,
+        "field_workspace_bytes": 72089600,
+        "pytorch_peak_allocated_MiB": 875.97998046875,
+        "pytorch_peak_reserved_MiB": 1270.0,
+        "launcher_wall_s": 250.7498549999982,
+        "raw_tiles_bytes": 1942432,
+        "native_original_and_uniform_artifacts_bytes": 6127523,
+        "uniform_hash_bytes": 3597280,
+        "s3_s_per_tile": 14.5350926625,
+        "tile_count": 16,
+        "offline_wall_s": 3.351889700000015,
+        "fusion_median_ms": {
+          "F00": 5.4133,
+          "F10": 213.8612
+        }
+      },
+      "G2": {
+        "setup_s": 2.4776418000000007,
+        "s3_wall_s": 233.3503786,
+        "uniform_generation_s": 85.70055979999964,
+        "uniform_transfer_and_hash_s": 40.5584216000003,
+        "field_workspace_bytes": 72089600,
+        "pytorch_peak_allocated_MiB": 875.97998046875,
+        "pytorch_peak_reserved_MiB": 1270.0,
+        "launcher_wall_s": 250.78970889999982,
+        "raw_tiles_bytes": 2455304,
+        "native_original_and_uniform_artifacts_bytes": 5639407,
+        "uniform_hash_bytes": 2594914,
+        "s3_s_per_tile": 14.5843986625,
+        "tile_count": 16,
+        "offline_wall_s": 3.9671626000000515,
+        "fusion_median_ms": {
+          "F00": 5.5809,
+          "F10": 250.8397
+        }
+      }
+    },
+    "Town10_Light-000204": {
+      "G1": {
+        "setup_s": 1.1542908,
+        "s3_wall_s": 206.562424,
+        "uniform_generation_s": 142.54862880000024,
+        "uniform_transfer_and_hash_s": 23.49678980000052,
+        "field_workspace_bytes": 72089600,
+        "pytorch_peak_allocated_MiB": 875.97998046875,
+        "pytorch_peak_reserved_MiB": 1270.0,
+        "launcher_wall_s": 215.6101236,
+        "raw_tiles_bytes": 2945253,
+        "native_original_and_uniform_artifacts_bytes": 7307101,
+        "uniform_hash_bytes": 3597280,
+        "s3_s_per_tile": 12.9101515,
+        "tile_count": 16,
+        "offline_wall_s": 8.507582200000002,
+        "fusion_median_ms": {
+          "F00": 14.7201,
+          "F10": 505.8879
+        }
+      },
+      "G2": {
+        "setup_s": 2.048456999999999,
+        "s3_wall_s": 203.93182389999998,
+        "uniform_generation_s": 154.24932869999984,
+        "uniform_transfer_and_hash_s": 16.285694699999695,
+        "field_workspace_bytes": 72089600,
+        "pytorch_peak_allocated_MiB": 875.97998046875,
+        "pytorch_peak_reserved_MiB": 1270.0,
+        "launcher_wall_s": 217.57683140000006,
+        "raw_tiles_bytes": 3566904,
+        "native_original_and_uniform_artifacts_bytes": 6906328,
+        "uniform_hash_bytes": 2594914,
+        "s3_s_per_tile": 12.745738993749999,
+        "tile_count": 16,
+        "offline_wall_s": 9.01931460000003,
+        "fusion_median_ms": {
+          "F00": 13.3142,
+          "F10": 566.0918
+        }
+      },
+      "G0": {
+        "setup_s": 2.2484026999999998,
+        "s3_wall_s": 153.7333749,
+        "uniform_generation_s": 67.32369369999975,
+        "uniform_transfer_and_hash_s": 26.29148590000021,
+        "field_workspace_bytes": 72089600,
+        "pytorch_peak_allocated_MiB": 875.97998046875,
+        "pytorch_peak_reserved_MiB": 1270.0,
+        "launcher_wall_s": 167.13946119999991,
+        "raw_tiles_bytes": 2271269,
+        "native_original_and_uniform_artifacts_bytes": 5018536,
+        "uniform_hash_bytes": 2297088,
+        "s3_s_per_tile": 17.0814861,
+        "tile_count": 9,
+        "offline_wall_s": 5.448449299999993,
+        "fusion_median_ms": {
+          "F00": 2.7747,
+          "F10": 139.4317
+        }
+      }
+    },
+    "Town10_Light-000370": {
+      "G0": {
+        "setup_s": 1.0367835000000003,
+        "s3_wall_s": 113.7630511,
+        "uniform_generation_s": 87.36807569999989,
+        "uniform_transfer_and_hash_s": 9.056745799999872,
+        "field_workspace_bytes": 72089600,
+        "pytorch_peak_allocated_MiB": 875.97998046875,
+        "pytorch_peak_reserved_MiB": 1270.0,
+        "launcher_wall_s": null,
+        "raw_tiles_bytes": 2195847,
+        "native_original_and_uniform_artifacts_bytes": 4924038,
+        "uniform_hash_bytes": 2297088,
+        "s3_s_per_tile": 12.640339011111111,
+        "tile_count": 9,
+        "offline_wall_s": 7.777883100000054,
+        "fusion_median_ms": {
+          "F00": 9.736,
+          "F10": 413.5994
+        }
+      },
+      "G1": {
+        "setup_s": 2.230450600000001,
+        "s3_wall_s": 231.8284686,
+        "uniform_generation_s": 90.04062399999998,
+        "uniform_transfer_and_hash_s": 39.867526100000404,
+        "field_workspace_bytes": 72089600,
+        "pytorch_peak_allocated_MiB": 875.97998046875,
+        "pytorch_peak_reserved_MiB": 1270.0,
+        "launcher_wall_s": 250.57655670000003,
+        "raw_tiles_bytes": 2816096,
+        "native_original_and_uniform_artifacts_bytes": 7081799,
+        "uniform_hash_bytes": 3597280,
+        "s3_s_per_tile": 14.4892792875,
+        "tile_count": 16,
+        "offline_wall_s": 8.173267200000055,
+        "fusion_median_ms": {
+          "F00": 12.4617,
+          "F10": 484.8371
+        }
+      },
+      "G2": {
+        "setup_s": 2.7142289,
+        "s3_wall_s": 225.7764111,
+        "uniform_generation_s": 120.22264739999929,
+        "uniform_transfer_and_hash_s": 33.63811129999962,
+        "field_workspace_bytes": 72089600,
+        "pytorch_peak_allocated_MiB": 875.97998046875,
+        "pytorch_peak_reserved_MiB": 1270.0,
+        "launcher_wall_s": 243.2452399,
+        "raw_tiles_bytes": 3394459,
+        "native_original_and_uniform_artifacts_bytes": 6702184,
+        "uniform_hash_bytes": 2594914,
+        "s3_s_per_tile": 14.11102569375,
+        "tile_count": 16,
+        "offline_wall_s": 8.59115220000001,
+        "fusion_median_ms": {
+          "F00": 13.4334,
+          "F10": 531.1801
+        }
+      }
+    }
+  },
+  "by_layout": {
+    "G0": {
+      "s3_wall_s": {
+        "mean": 134.13289363333334,
+        "min": 113.7630511,
+        "max": 153.7333749,
+        "n": 3
+      },
+      "launcher_wall_s": {
+        "mean": 160.2063230000001,
+        "min": 153.2731848000003,
+        "max": 167.13946119999991,
+        "n": 2
+      },
+      "s3_s_per_tile": {
+        "mean": 14.903654848148149,
+        "min": 12.640339011111111,
+        "max": 17.0814861,
+        "n": 3
+      },
+      "pytorch_peak_allocated_MiB": {
+        "mean": 875.97998046875,
+        "min": 875.97998046875,
+        "max": 875.97998046875,
+        "n": 3
+      },
+      "uniform_generation_s": {
+        "mean": 67.5718165999998,
+        "min": 48.02368039999979,
+        "max": 87.36807569999989,
+        "n": 3
+      },
+      "uniform_transfer_and_hash_s": {
+        "mean": 19.388191566666485,
+        "min": 9.056745799999872,
+        "max": 26.29148590000021,
+        "n": 3
+      },
+      "raw_tiles_bytes": {
+        "mean": 2002848.6666666667,
+        "min": 1541430,
+        "max": 2271269,
+        "n": 3
+      },
+      "uniform_hash_bytes": {
+        "mean": 2297088,
+        "min": 2297088,
+        "max": 2297088,
+        "n": 3
+      }
+    },
+    "G1": {
+      "s3_wall_s": {
+        "mean": 223.65079173333334,
+        "min": 206.562424,
+        "max": 232.5614826,
+        "n": 3
+      },
+      "launcher_wall_s": {
+        "mean": 238.9788450999994,
+        "min": 215.6101236,
+        "max": 250.7498549999982,
+        "n": 3
+      },
+      "s3_s_per_tile": {
+        "mean": 13.978174483333333,
+        "min": 12.9101515,
+        "max": 14.5350926625,
+        "n": 3
+      },
+      "pytorch_peak_allocated_MiB": {
+        "mean": 875.97998046875,
+        "min": 875.97998046875,
+        "max": 875.97998046875,
+        "n": 3
+      },
+      "uniform_generation_s": {
+        "mean": 106.36698169999988,
+        "min": 86.51169229999944,
+        "max": 142.54862880000024,
+        "n": 3
+      },
+      "uniform_transfer_and_hash_s": {
+        "mean": 34.39086220000003,
+        "min": 23.49678980000052,
+        "max": 39.867526100000404,
+        "n": 3
+      },
+      "raw_tiles_bytes": {
+        "mean": 2567927,
+        "min": 1942432,
+        "max": 2945253,
+        "n": 3
+      },
+      "uniform_hash_bytes": {
+        "mean": 3597280,
+        "min": 3597280,
+        "max": 3597280,
+        "n": 3
+      }
+    },
+    "G2": {
+      "s3_wall_s": {
+        "mean": 221.01953786666667,
+        "min": 203.93182389999998,
+        "max": 233.3503786,
+        "n": 3
+      },
+      "launcher_wall_s": {
+        "mean": 237.2039267333333,
+        "min": 217.57683140000006,
+        "max": 250.78970889999982,
+        "n": 3
+      },
+      "s3_s_per_tile": {
+        "mean": 13.813721116666667,
+        "min": 12.745738993749999,
+        "max": 14.5843986625,
+        "n": 3
+      },
+      "pytorch_peak_allocated_MiB": {
+        "mean": 875.97998046875,
+        "min": 875.97998046875,
+        "max": 875.97998046875,
+        "n": 3
+      },
+      "uniform_generation_s": {
+        "mean": 120.05751196666625,
+        "min": 85.70055979999964,
+        "max": 154.24932869999984,
+        "n": 3
+      },
+      "uniform_transfer_and_hash_s": {
+        "mean": 30.160742533333206,
+        "min": 16.285694699999695,
+        "max": 40.5584216000003,
+        "n": 3
+      },
+      "raw_tiles_bytes": {
+        "mean": 3138889,
+        "min": 2455304,
+        "max": 3566904,
+        "n": 3
+      },
+      "uniform_hash_bytes": {
+        "mean": 2594914,
+        "min": 2594914,
+        "max": 2594914,
+        "n": 3
+      }
+    }
+  },
+  "same_window_comparisons": {
+    "G1": {
+      "Town07_Light-001424": {
+        "delta_s": 97.6592277,
+        "relative_increase": 0.7239258363204721
+      },
+      "Town10_Light-000204": {
+        "delta_s": 52.82904909999999,
+        "relative_increase": 0.3436407295056396
+      },
+      "Town10_Light-000370": {
+        "delta_s": 118.06541750000001,
+        "relative_increase": 1.0378186621965524
+      }
+    },
+    "G2": {
+      "Town07_Light-001424": {
+        "delta_s": 98.4481237,
+        "relative_increase": 0.7297737445009898
+      },
+      "Town10_Light-000204": {
+        "delta_s": 50.19844899999998,
+        "relative_increase": 0.3265292850862924
+      },
+      "Town10_Light-000370": {
+        "delta_s": 112.01335999999999,
+        "relative_increase": 0.9846198648587405
+      }
+    }
+  },
+  "sum_accepted_sampler_wall_s": 1736.4096697,
+  "excluded_incomplete_3C3_G0": {
+    "peak_MiB": null,
+    "terminal_sampler_wall_s": null
+  },
+  "000370_G0_system_exit_recorded": false,
+  "retry_exit_code": 0
+}

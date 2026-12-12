@@ -1,0 +1,4104 @@
+{
+  "status": "passed",
+  "official_source_sha256": {
+    "utils/generation_mask.py": "97413a307d7d2741c736cd931ba6ae48666d872042d3e5859ea56bf0e931a22d",
+    "utils/scene_fusion.py": "a7cd7fed5b5377ede35279a21306d4b34c7dbf66c643c2baca05345c365fda79",
+    "utils/mask_scene.py": "70d77e24d24820a02bdb7b6240128fc9c03b37228f2dea67b59cf7ac0556670c",
+    "train.py": "c9f2094d6575a875b5e81b5bcd7dd754cf2f344a56a13bb797d6a49d9256a2a1",
+    "datasets/carla_dataset.py": "2f8f600f7b1a9ea9547d7820aa8910d91dd6fa76c767c417c89179a83ce62894",
+    "utils/spilt_scenes.py": "e030eb84827eb88ad9efefbc9362fd763becbf5f8ea9cbe5315ab981adb18701",
+    "configs/train_s_1.yaml": "f3d724de15e4c64261b2b444cb02709370d82c305a898c807678289bea7606ff"
+  },
+  "synthetic_preflight": {
+    "status": "passed",
+    "official_condition_windows": 16,
+    "direct_edges": 24,
+    "four_window_intersections": 9,
+    "origin_xyz": [
+      -25.6,
+      -25.6,
+      -2.0
+    ],
+    "placement": [
+      {
+        "stage": "s1",
+        "voxel_size_m": [
+          1.6,
+          1.6,
+          0.75
+        ],
+        "stride": 26,
+        "offsets_xy": [
+          [
+            0,
+            0
+          ],
+          [
+            26,
+            0
+          ],
+          [
+            52,
+            0
+          ],
+          [
+            78,
+            0
+          ],
+          [
+            0,
+            26
+          ],
+          [
+            26,
+            26
+          ],
+          [
+            52,
+            26
+          ],
+          [
+            78,
+            26
+          ],
+          [
+            0,
+            52
+          ],
+          [
+            26,
+            52
+          ],
+          [
+            52,
+            52
+          ],
+          [
+            78,
+            52
+          ],
+          [
+            0,
+            78
+          ],
+          [
+            26,
+            78
+          ],
+          [
+            52,
+            78
+          ],
+          [
+            78,
+            78
+          ]
+        ],
+        "extent_xyz": [
+          110,
+          110,
+          4
+        ]
+      },
+      {
+        "stage": "s2",
+        "voxel_size_m": [
+          0.8,
+          0.8,
+          0.375
+        ],
+        "stride": 52,
+        "offsets_xy": [
+          [
+            0,
+            0
+          ],
+          [
+            52,
+            0
+          ],
+          [
+            104,
+            0
+          ],
+          [
+            156,
+            0
+          ],
+          [
+            0,
+            52
+          ],
+          [
+            52,
+            52
+          ],
+          [
+            104,
+            52
+          ],
+          [
+            156,
+            52
+          ],
+          [
+            0,
+            104
+          ],
+          [
+            52,
+            104
+          ],
+          [
+            104,
+            104
+          ],
+          [
+            156,
+            104
+          ],
+          [
+            0,
+            156
+          ],
+          [
+            52,
+            156
+          ],
+          [
+            104,
+            156
+          ],
+          [
+            156,
+            156
+          ]
+        ],
+        "extent_xyz": [
+          220,
+          220,
+          8
+        ]
+      },
+      {
+        "stage": "s3",
+        "voxel_size_m": [
+          0.2,
+          0.2,
+          0.1875
+        ],
+        "stride": 208,
+        "offsets_xy": [
+          [
+            0,
+            0
+          ],
+          [
+            208,
+            0
+          ],
+          [
+            416,
+            0
+          ],
+          [
+            624,
+            0
+          ],
+          [
+            0,
+            208
+          ],
+          [
+            208,
+            208
+          ],
+          [
+            416,
+            208
+          ],
+          [
+            624,
+            208
+          ],
+          [
+            0,
+            416
+          ],
+          [
+            208,
+            416
+          ],
+          [
+            416,
+            416
+          ],
+          [
+            624,
+            416
+          ],
+          [
+            0,
+            624
+          ],
+          [
+            208,
+            624
+          ],
+          [
+            416,
+            624
+          ],
+          [
+            624,
+            624
+          ]
+        ],
+        "extent_xyz": [
+          880,
+          880,
+          16
+        ]
+      }
+    ],
+    "variants": {
+      "official": {
+        "source_minus_target_global_cells": {
+          "x": {
+            "(4, 0)": 3072
+          },
+          "y": {
+            "(0, -56)": 2928
+          }
+        },
+        "dual_parent_window_y_x_counts": [
+          [
+            5,
+            240,
+            256
+          ],
+          [
+            6,
+            240,
+            256
+          ],
+          [
+            7,
+            240,
+            256
+          ],
+          [
+            9,
+            240,
+            256
+          ],
+          [
+            10,
+            240,
+            256
+          ],
+          [
+            11,
+            240,
+            256
+          ],
+          [
+            13,
+            240,
+            256
+          ],
+          [
+            14,
+            240,
+            256
+          ],
+          [
+            15,
+            240,
+            256
+          ]
+        ]
+      },
+      "direction": {
+        "source_minus_target_global_cells": {
+          "x": {
+            "(4, 0)": 3072
+          },
+          "y": {
+            "(0, -26)": 2928
+          }
+        },
+        "dual_parent_window_y_x_counts": [
+          [
+            5,
+            240,
+            256
+          ],
+          [
+            6,
+            240,
+            256
+          ],
+          [
+            7,
+            240,
+            256
+          ],
+          [
+            9,
+            240,
+            256
+          ],
+          [
+            10,
+            240,
+            256
+          ],
+          [
+            11,
+            240,
+            256
+          ],
+          [
+            13,
+            240,
+            256
+          ],
+          [
+            14,
+            240,
+            256
+          ],
+          [
+            15,
+            240,
+            256
+          ]
+        ]
+      },
+      "align": {
+        "source_minus_target_global_cells": {
+          "x": {
+            "(0, 0)": 3072
+          },
+          "y": {
+            "(0, -56)": 2928
+          }
+        },
+        "dual_parent_window_y_x_counts": [
+          [
+            5,
+            240,
+            256
+          ],
+          [
+            6,
+            240,
+            256
+          ],
+          [
+            7,
+            240,
+            256
+          ],
+          [
+            9,
+            240,
+            256
+          ],
+          [
+            10,
+            240,
+            256
+          ],
+          [
+            11,
+            240,
+            256
+          ],
+          [
+            13,
+            240,
+            256
+          ],
+          [
+            14,
+            240,
+            256
+          ],
+          [
+            15,
+            240,
+            256
+          ]
+        ]
+      },
+      "joint": {
+        "source_minus_target_global_cells": {
+          "x": {
+            "(0, 0)": 3072
+          },
+          "y": {
+            "(0, 0)": 2928
+          }
+        },
+        "dual_parent_window_y_x_counts": [
+          [
+            5,
+            240,
+            256
+          ],
+          [
+            6,
+            240,
+            256
+          ],
+          [
+            7,
+            240,
+            256
+          ],
+          [
+            9,
+            240,
+            256
+          ],
+          [
+            10,
+            240,
+            256
+          ],
+          [
+            11,
+            240,
+            256
+          ],
+          [
+            13,
+            240,
+            256
+          ],
+          [
+            14,
+            240,
+            256
+          ],
+          [
+            15,
+            240,
+            256
+          ]
+        ]
+      }
+    }
+  },
+  "scale_map": [
+    {
+      "stage": "s1",
+      "scale_ratio_xy_to_s1": 1,
+      "voxel_size_m": [
+        1.6,
+        1.6,
+        0.75
+      ],
+      "window_width": 32,
+      "placement_stride": 26,
+      "global_overlap_cells": 6,
+      "mapped_s1_condition_cells": 2,
+      "official_condition_mismatch_x_cells": 4,
+      "official_condition_mismatch_y_cells": -56,
+      "native_cross_window_copies_in_this_stage": true
+    },
+    {
+      "stage": "s2",
+      "scale_ratio_xy_to_s1": 2,
+      "voxel_size_m": [
+        0.8,
+        0.8,
+        0.375
+      ],
+      "window_width": 64,
+      "placement_stride": 52,
+      "global_overlap_cells": 12,
+      "mapped_s1_condition_cells": 4,
+      "official_condition_mismatch_x_cells": 8,
+      "official_condition_mismatch_y_cells": -112,
+      "native_cross_window_copies_in_this_stage": false
+    },
+    {
+      "stage": "s3",
+      "scale_ratio_xy_to_s1": 8,
+      "voxel_size_m": [
+        0.2,
+        0.2,
+        0.1875
+      ],
+      "window_width": 256,
+      "placement_stride": 208,
+      "global_overlap_cells": 48,
+      "mapped_s1_condition_cells": 16,
+      "official_condition_mismatch_x_cells": 32,
+      "official_condition_mismatch_y_cells": -448,
+      "native_cross_window_copies_in_this_stage": false
+    }
+  ],
+  "frozen_observations": {
+    "2x1": [
+      {
+        "axis": "x",
+        "source": 0,
+        "target": 1,
+        "source_local_index_half_open": [
+          30,
+          32
+        ],
+        "target_local_index_half_open": [
+          0,
+          2
+        ],
+        "source_global_m_half_open": [
+          22.4,
+          25.6
+        ],
+        "target_global_m_half_open": [
+          16.0,
+          19.2
+        ],
+        "placement_overlap_index_half_open": [
+          26,
+          32
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "x",
+            "all": [
+              250,
+              256
+            ],
+            "nonempty": [
+              27,
+              33
+            ],
+            "road": [
+              0,
+              2
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "x",
+            "all": [
+              250,
+              256
+            ],
+            "nonempty": [
+              27,
+              33
+            ],
+            "road": [
+              0,
+              2
+            ],
+            "changed_target_condition_values": 0
+          },
+          "align": {
+            "axis": "x",
+            "all": [
+              176,
+              256
+            ],
+            "nonempty": [
+              12,
+              82
+            ],
+            "road": [
+              0,
+              8
+            ],
+            "changed_target_condition_values": 74
+          },
+          "joint": {
+            "axis": "x",
+            "all": [
+              176,
+              256
+            ],
+            "nonempty": [
+              12,
+              82
+            ],
+            "road": [
+              0,
+              8
+            ],
+            "changed_target_condition_values": 74
+          },
+          "reverse_placement": {
+            "axis": "x",
+            "all": [
+              176,
+              256
+            ],
+            "nonempty": [
+              12,
+              82
+            ],
+            "road": [
+              0,
+              8
+            ],
+            "changed_target_condition_values": 74
+          }
+        }
+      }
+    ],
+    "3x2": [
+      {
+        "axis": "x",
+        "source": 0,
+        "target": 1,
+        "source_local_index_half_open": [
+          30,
+          32
+        ],
+        "target_local_index_half_open": [
+          0,
+          2
+        ],
+        "source_global_m_half_open": [
+          22.4,
+          25.6
+        ],
+        "target_global_m_half_open": [
+          16.0,
+          19.2
+        ],
+        "placement_overlap_index_half_open": [
+          26,
+          32
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "x",
+            "all": [
+              250,
+              256
+            ],
+            "nonempty": [
+              27,
+              33
+            ],
+            "road": [
+              0,
+              2
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "x",
+            "all": [
+              250,
+              256
+            ],
+            "nonempty": [
+              27,
+              33
+            ],
+            "road": [
+              0,
+              2
+            ],
+            "changed_target_condition_values": 0
+          },
+          "align": {
+            "axis": "x",
+            "all": [
+              176,
+              256
+            ],
+            "nonempty": [
+              12,
+              82
+            ],
+            "road": [
+              0,
+              8
+            ],
+            "changed_target_condition_values": 74
+          },
+          "joint": {
+            "axis": "x",
+            "all": [
+              176,
+              256
+            ],
+            "nonempty": [
+              12,
+              82
+            ],
+            "road": [
+              0,
+              8
+            ],
+            "changed_target_condition_values": 74
+          },
+          "reverse_placement": {
+            "axis": "x",
+            "all": [
+              176,
+              256
+            ],
+            "nonempty": [
+              12,
+              82
+            ],
+            "road": [
+              0,
+              8
+            ],
+            "changed_target_condition_values": 74
+          }
+        }
+      },
+      {
+        "axis": "x",
+        "source": 1,
+        "target": 2,
+        "source_local_index_half_open": [
+          30,
+          32
+        ],
+        "target_local_index_half_open": [
+          0,
+          2
+        ],
+        "source_global_m_half_open": [
+          64.0,
+          67.2
+        ],
+        "target_global_m_half_open": [
+          57.6,
+          60.8
+        ],
+        "placement_overlap_index_half_open": [
+          52,
+          58
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "x",
+            "all": [
+              256,
+              256
+            ],
+            "nonempty": [
+              31,
+              31
+            ],
+            "road": [
+              10,
+              10
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "x",
+            "all": [
+              256,
+              256
+            ],
+            "nonempty": [
+              31,
+              31
+            ],
+            "road": [
+              10,
+              10
+            ],
+            "changed_target_condition_values": 0
+          },
+          "align": {
+            "axis": "x",
+            "all": [
+              248,
+              256
+            ],
+            "nonempty": [
+              28,
+              33
+            ],
+            "road": [
+              10,
+              10
+            ],
+            "changed_target_condition_values": 8
+          },
+          "joint": {
+            "axis": "x",
+            "all": [
+              248,
+              256
+            ],
+            "nonempty": [
+              28,
+              33
+            ],
+            "road": [
+              10,
+              10
+            ],
+            "changed_target_condition_values": 8
+          },
+          "reverse_placement": {
+            "axis": "x",
+            "all": [
+              248,
+              256
+            ],
+            "nonempty": [
+              28,
+              33
+            ],
+            "road": [
+              10,
+              10
+            ],
+            "changed_target_condition_values": 8
+          }
+        }
+      },
+      {
+        "axis": "y",
+        "source": 0,
+        "target": 3,
+        "source_local_index_half_open": [
+          0,
+          2
+        ],
+        "target_local_index_half_open": [
+          30,
+          32
+        ],
+        "source_global_m_half_open": [
+          -25.6,
+          -22.4
+        ],
+        "target_global_m_half_open": [
+          64.0,
+          67.2
+        ],
+        "placement_overlap_index_half_open": [
+          26,
+          32
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "y",
+            "all": [
+              255,
+              256
+            ],
+            "nonempty": [
+              48,
+              49
+            ],
+            "road": [
+              32,
+              33
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "y",
+            "all": [
+              192,
+              256
+            ],
+            "nonempty": [
+              4,
+              62
+            ],
+            "road": [
+              0,
+              10
+            ],
+            "changed_target_condition_values": 62
+          },
+          "align": {
+            "axis": "y",
+            "all": [
+              255,
+              256
+            ],
+            "nonempty": [
+              48,
+              49
+            ],
+            "road": [
+              32,
+              33
+            ],
+            "changed_target_condition_values": 0
+          },
+          "joint": {
+            "axis": "y",
+            "all": [
+              199,
+              256
+            ],
+            "nonempty": [
+              5,
+              54
+            ],
+            "road": [
+              0,
+              10
+            ],
+            "changed_target_condition_values": 54
+          },
+          "reverse_placement": {
+            "axis": "y",
+            "all": [
+              215,
+              256
+            ],
+            "nonempty": [
+              23,
+              60
+            ],
+            "road": [
+              13,
+              14
+            ],
+            "changed_target_condition_values": 41
+          }
+        }
+      },
+      {
+        "axis": "y",
+        "source": 1,
+        "target": 4,
+        "source_local_index_half_open": [
+          0,
+          2
+        ],
+        "target_local_index_half_open": [
+          30,
+          32
+        ],
+        "source_global_m_half_open": [
+          -25.6,
+          -22.4
+        ],
+        "target_global_m_half_open": [
+          64.0,
+          67.2
+        ],
+        "placement_overlap_index_half_open": [
+          26,
+          32
+        ],
+        "corner_voxels_overwritten": 16,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "y",
+            "all": [
+              181,
+              240
+            ],
+            "nonempty": [
+              0,
+              0
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "y",
+            "all": [
+              142,
+              240
+            ],
+            "nonempty": [
+              1,
+              39
+            ],
+            "road": [
+              0,
+              14
+            ],
+            "changed_target_condition_values": 39
+          },
+          "align": {
+            "axis": "y",
+            "all": [
+              181,
+              240
+            ],
+            "nonempty": [
+              0,
+              0
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 0
+          },
+          "joint": {
+            "axis": "y",
+            "all": [
+              151,
+              240
+            ],
+            "nonempty": [
+              2,
+              23
+            ],
+            "road": [
+              0,
+              12
+            ],
+            "changed_target_condition_values": 23
+          },
+          "reverse_placement": {
+            "axis": "y",
+            "all": [
+              181,
+              240
+            ],
+            "nonempty": [
+              0,
+              0
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 0
+          }
+        }
+      },
+      {
+        "axis": "x",
+        "source": 3,
+        "target": 4,
+        "source_local_index_half_open": [
+          30,
+          32
+        ],
+        "target_local_index_half_open": [
+          0,
+          2
+        ],
+        "source_global_m_half_open": [
+          22.4,
+          25.6
+        ],
+        "target_global_m_half_open": [
+          16.0,
+          19.2
+        ],
+        "placement_overlap_index_half_open": [
+          26,
+          32
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "x",
+            "all": [
+              218,
+              256
+            ],
+            "nonempty": [
+              32,
+              32
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "x",
+            "all": [
+              218,
+              256
+            ],
+            "nonempty": [
+              32,
+              32
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 0
+          },
+          "align": {
+            "axis": "x",
+            "all": [
+              172,
+              256
+            ],
+            "nonempty": [
+              14,
+              52
+            ],
+            "road": [
+              0,
+              4
+            ],
+            "changed_target_condition_values": 63
+          },
+          "joint": {
+            "axis": "x",
+            "all": [
+              172,
+              256
+            ],
+            "nonempty": [
+              14,
+              52
+            ],
+            "road": [
+              0,
+              4
+            ],
+            "changed_target_condition_values": 63
+          },
+          "reverse_placement": {
+            "axis": "x",
+            "all": [
+              172,
+              256
+            ],
+            "nonempty": [
+              14,
+              52
+            ],
+            "road": [
+              0,
+              4
+            ],
+            "changed_target_condition_values": 63
+          }
+        }
+      },
+      {
+        "axis": "y",
+        "source": 2,
+        "target": 5,
+        "source_local_index_half_open": [
+          0,
+          2
+        ],
+        "target_local_index_half_open": [
+          30,
+          32
+        ],
+        "source_global_m_half_open": [
+          -25.6,
+          -22.4
+        ],
+        "target_global_m_half_open": [
+          64.0,
+          67.2
+        ],
+        "placement_overlap_index_half_open": [
+          26,
+          32
+        ],
+        "corner_voxels_overwritten": 16,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "y",
+            "all": [
+              240,
+              240
+            ],
+            "nonempty": [
+              29,
+              29
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "y",
+            "all": [
+              167,
+              240
+            ],
+            "nonempty": [
+              0,
+              24
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 24
+          },
+          "align": {
+            "axis": "y",
+            "all": [
+              240,
+              240
+            ],
+            "nonempty": [
+              29,
+              29
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 0
+          },
+          "joint": {
+            "axis": "y",
+            "all": [
+              153,
+              240
+            ],
+            "nonempty": [
+              0,
+              38
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 38
+          },
+          "reverse_placement": {
+            "axis": "y",
+            "all": [
+              193,
+              240
+            ],
+            "nonempty": [
+              17,
+              53
+            ],
+            "road": [
+              0,
+              1
+            ],
+            "changed_target_condition_values": 47
+          }
+        }
+      },
+      {
+        "axis": "x",
+        "source": 4,
+        "target": 5,
+        "source_local_index_half_open": [
+          30,
+          32
+        ],
+        "target_local_index_half_open": [
+          0,
+          2
+        ],
+        "source_global_m_half_open": [
+          64.0,
+          67.2
+        ],
+        "target_global_m_half_open": [
+          57.6,
+          60.8
+        ],
+        "placement_overlap_index_half_open": [
+          52,
+          58
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "x",
+            "all": [
+              233,
+              256
+            ],
+            "nonempty": [
+              54,
+              77
+            ],
+            "road": [
+              21,
+              22
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "x",
+            "all": [
+              233,
+              256
+            ],
+            "nonempty": [
+              54,
+              77
+            ],
+            "road": [
+              21,
+              22
+            ],
+            "changed_target_condition_values": 0
+          },
+          "align": {
+            "axis": "x",
+            "all": [
+              182,
+              256
+            ],
+            "nonempty": [
+              30,
+              87
+            ],
+            "road": [
+              18,
+              27
+            ],
+            "changed_target_condition_values": 63
+          },
+          "joint": {
+            "axis": "x",
+            "all": [
+              182,
+              256
+            ],
+            "nonempty": [
+              30,
+              87
+            ],
+            "road": [
+              18,
+              27
+            ],
+            "changed_target_condition_values": 63
+          },
+          "reverse_placement": {
+            "axis": "x",
+            "all": [
+              182,
+              256
+            ],
+            "nonempty": [
+              30,
+              87
+            ],
+            "road": [
+              18,
+              27
+            ],
+            "changed_target_condition_values": 63
+          }
+        }
+      }
+    ],
+    "4x4": [
+      {
+        "axis": "x",
+        "source": 0,
+        "target": 1,
+        "source_local_index_half_open": [
+          30,
+          32
+        ],
+        "target_local_index_half_open": [
+          0,
+          2
+        ],
+        "source_global_m_half_open": [
+          22.4,
+          25.6
+        ],
+        "target_global_m_half_open": [
+          16.0,
+          19.2
+        ],
+        "placement_overlap_index_half_open": [
+          26,
+          32
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "x",
+            "all": [
+              250,
+              256
+            ],
+            "nonempty": [
+              27,
+              33
+            ],
+            "road": [
+              0,
+              2
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "x",
+            "all": [
+              250,
+              256
+            ],
+            "nonempty": [
+              27,
+              33
+            ],
+            "road": [
+              0,
+              2
+            ],
+            "changed_target_condition_values": 0
+          },
+          "align": {
+            "axis": "x",
+            "all": [
+              176,
+              256
+            ],
+            "nonempty": [
+              12,
+              82
+            ],
+            "road": [
+              0,
+              8
+            ],
+            "changed_target_condition_values": 74
+          },
+          "joint": {
+            "axis": "x",
+            "all": [
+              176,
+              256
+            ],
+            "nonempty": [
+              12,
+              82
+            ],
+            "road": [
+              0,
+              8
+            ],
+            "changed_target_condition_values": 74
+          },
+          "reverse_placement": {
+            "axis": "x",
+            "all": [
+              176,
+              256
+            ],
+            "nonempty": [
+              12,
+              82
+            ],
+            "road": [
+              0,
+              8
+            ],
+            "changed_target_condition_values": 74
+          }
+        }
+      },
+      {
+        "axis": "x",
+        "source": 1,
+        "target": 2,
+        "source_local_index_half_open": [
+          30,
+          32
+        ],
+        "target_local_index_half_open": [
+          0,
+          2
+        ],
+        "source_global_m_half_open": [
+          64.0,
+          67.2
+        ],
+        "target_global_m_half_open": [
+          57.6,
+          60.8
+        ],
+        "placement_overlap_index_half_open": [
+          52,
+          58
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "x",
+            "all": [
+              256,
+              256
+            ],
+            "nonempty": [
+              31,
+              31
+            ],
+            "road": [
+              10,
+              10
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "x",
+            "all": [
+              256,
+              256
+            ],
+            "nonempty": [
+              31,
+              31
+            ],
+            "road": [
+              10,
+              10
+            ],
+            "changed_target_condition_values": 0
+          },
+          "align": {
+            "axis": "x",
+            "all": [
+              248,
+              256
+            ],
+            "nonempty": [
+              28,
+              33
+            ],
+            "road": [
+              10,
+              10
+            ],
+            "changed_target_condition_values": 8
+          },
+          "joint": {
+            "axis": "x",
+            "all": [
+              248,
+              256
+            ],
+            "nonempty": [
+              28,
+              33
+            ],
+            "road": [
+              10,
+              10
+            ],
+            "changed_target_condition_values": 8
+          },
+          "reverse_placement": {
+            "axis": "x",
+            "all": [
+              248,
+              256
+            ],
+            "nonempty": [
+              28,
+              33
+            ],
+            "road": [
+              10,
+              10
+            ],
+            "changed_target_condition_values": 8
+          }
+        }
+      },
+      {
+        "axis": "x",
+        "source": 2,
+        "target": 3,
+        "source_local_index_half_open": [
+          30,
+          32
+        ],
+        "target_local_index_half_open": [
+          0,
+          2
+        ],
+        "source_global_m_half_open": [
+          105.6,
+          108.8
+        ],
+        "target_global_m_half_open": [
+          99.2,
+          102.4
+        ],
+        "placement_overlap_index_half_open": [
+          78,
+          84
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "x",
+            "all": [
+              256,
+              256
+            ],
+            "nonempty": [
+              88,
+              88
+            ],
+            "road": [
+              20,
+              20
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "x",
+            "all": [
+              256,
+              256
+            ],
+            "nonempty": [
+              88,
+              88
+            ],
+            "road": [
+              20,
+              20
+            ],
+            "changed_target_condition_values": 0
+          },
+          "align": {
+            "axis": "x",
+            "all": [
+              178,
+              256
+            ],
+            "nonempty": [
+              21,
+              52
+            ],
+            "road": [
+              10,
+              12
+            ],
+            "changed_target_condition_values": 78
+          },
+          "joint": {
+            "axis": "x",
+            "all": [
+              178,
+              256
+            ],
+            "nonempty": [
+              21,
+              52
+            ],
+            "road": [
+              10,
+              12
+            ],
+            "changed_target_condition_values": 78
+          },
+          "reverse_placement": {
+            "axis": "x",
+            "all": [
+              178,
+              256
+            ],
+            "nonempty": [
+              21,
+              52
+            ],
+            "road": [
+              10,
+              12
+            ],
+            "changed_target_condition_values": 78
+          }
+        }
+      },
+      {
+        "axis": "y",
+        "source": 0,
+        "target": 4,
+        "source_local_index_half_open": [
+          0,
+          2
+        ],
+        "target_local_index_half_open": [
+          30,
+          32
+        ],
+        "source_global_m_half_open": [
+          -25.6,
+          -22.4
+        ],
+        "target_global_m_half_open": [
+          64.0,
+          67.2
+        ],
+        "placement_overlap_index_half_open": [
+          26,
+          32
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "y",
+            "all": [
+              250,
+              256
+            ],
+            "nonempty": [
+              49,
+              49
+            ],
+            "road": [
+              33,
+              33
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "y",
+            "all": [
+              182,
+              256
+            ],
+            "nonempty": [
+              11,
+              62
+            ],
+            "road": [
+              10,
+              10
+            ],
+            "changed_target_condition_values": 62
+          },
+          "align": {
+            "axis": "y",
+            "all": [
+              250,
+              256
+            ],
+            "nonempty": [
+              49,
+              49
+            ],
+            "road": [
+              33,
+              33
+            ],
+            "changed_target_condition_values": 0
+          },
+          "joint": {
+            "axis": "y",
+            "all": [
+              192,
+              256
+            ],
+            "nonempty": [
+              13,
+              54
+            ],
+            "road": [
+              10,
+              10
+            ],
+            "changed_target_condition_values": 54
+          },
+          "reverse_placement": {
+            "axis": "y",
+            "all": [
+              216,
+              256
+            ],
+            "nonempty": [
+              24,
+              60
+            ],
+            "road": [
+              14,
+              14
+            ],
+            "changed_target_condition_values": 41
+          }
+        }
+      },
+      {
+        "axis": "y",
+        "source": 1,
+        "target": 5,
+        "source_local_index_half_open": [
+          0,
+          2
+        ],
+        "target_local_index_half_open": [
+          30,
+          32
+        ],
+        "source_global_m_half_open": [
+          -25.6,
+          -22.4
+        ],
+        "target_global_m_half_open": [
+          64.0,
+          67.2
+        ],
+        "placement_overlap_index_half_open": [
+          26,
+          32
+        ],
+        "corner_voxels_overwritten": 16,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "y",
+            "all": [
+              161,
+              240
+            ],
+            "nonempty": [
+              0,
+              0
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "y",
+            "all": [
+              131,
+              240
+            ],
+            "nonempty": [
+              0,
+              39
+            ],
+            "road": [
+              0,
+              14
+            ],
+            "changed_target_condition_values": 39
+          },
+          "align": {
+            "axis": "y",
+            "all": [
+              161,
+              240
+            ],
+            "nonempty": [
+              0,
+              0
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 0
+          },
+          "joint": {
+            "axis": "y",
+            "all": [
+              145,
+              240
+            ],
+            "nonempty": [
+              0,
+              23
+            ],
+            "road": [
+              0,
+              12
+            ],
+            "changed_target_condition_values": 23
+          },
+          "reverse_placement": {
+            "axis": "y",
+            "all": [
+              161,
+              240
+            ],
+            "nonempty": [
+              0,
+              0
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 0
+          }
+        }
+      },
+      {
+        "axis": "x",
+        "source": 4,
+        "target": 5,
+        "source_local_index_half_open": [
+          30,
+          32
+        ],
+        "target_local_index_half_open": [
+          0,
+          2
+        ],
+        "source_global_m_half_open": [
+          22.4,
+          25.6
+        ],
+        "target_global_m_half_open": [
+          16.0,
+          19.2
+        ],
+        "placement_overlap_index_half_open": [
+          26,
+          32
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "x",
+            "all": [
+              255,
+              256
+            ],
+            "nonempty": [
+              93,
+              94
+            ],
+            "road": [
+              17,
+              17
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "x",
+            "all": [
+              255,
+              256
+            ],
+            "nonempty": [
+              93,
+              94
+            ],
+            "road": [
+              17,
+              17
+            ],
+            "changed_target_condition_values": 0
+          },
+          "align": {
+            "axis": "x",
+            "all": [
+              179,
+              256
+            ],
+            "nonempty": [
+              17,
+              64
+            ],
+            "road": [
+              17,
+              64
+            ],
+            "changed_target_condition_values": 77
+          },
+          "joint": {
+            "axis": "x",
+            "all": [
+              179,
+              256
+            ],
+            "nonempty": [
+              17,
+              64
+            ],
+            "road": [
+              17,
+              64
+            ],
+            "changed_target_condition_values": 77
+          },
+          "reverse_placement": {
+            "axis": "x",
+            "all": [
+              179,
+              256
+            ],
+            "nonempty": [
+              17,
+              64
+            ],
+            "road": [
+              17,
+              64
+            ],
+            "changed_target_condition_values": 77
+          }
+        }
+      },
+      {
+        "axis": "y",
+        "source": 2,
+        "target": 6,
+        "source_local_index_half_open": [
+          0,
+          2
+        ],
+        "target_local_index_half_open": [
+          30,
+          32
+        ],
+        "source_global_m_half_open": [
+          -25.6,
+          -22.4
+        ],
+        "target_global_m_half_open": [
+          64.0,
+          67.2
+        ],
+        "placement_overlap_index_half_open": [
+          26,
+          32
+        ],
+        "corner_voxels_overwritten": 16,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "y",
+            "all": [
+              236,
+              240
+            ],
+            "nonempty": [
+              25,
+              29
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "y",
+            "all": [
+              175,
+              240
+            ],
+            "nonempty": [
+              0,
+              24
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 24
+          },
+          "align": {
+            "axis": "y",
+            "all": [
+              236,
+              240
+            ],
+            "nonempty": [
+              25,
+              29
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 0
+          },
+          "joint": {
+            "axis": "y",
+            "all": [
+              170,
+              240
+            ],
+            "nonempty": [
+              5,
+              38
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 38
+          },
+          "reverse_placement": {
+            "axis": "y",
+            "all": [
+              190,
+              240
+            ],
+            "nonempty": [
+              14,
+              53
+            ],
+            "road": [
+              0,
+              1
+            ],
+            "changed_target_condition_values": 47
+          }
+        }
+      },
+      {
+        "axis": "x",
+        "source": 5,
+        "target": 6,
+        "source_local_index_half_open": [
+          30,
+          32
+        ],
+        "target_local_index_half_open": [
+          0,
+          2
+        ],
+        "source_global_m_half_open": [
+          64.0,
+          67.2
+        ],
+        "target_global_m_half_open": [
+          57.6,
+          60.8
+        ],
+        "placement_overlap_index_half_open": [
+          52,
+          58
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "x",
+            "all": [
+              244,
+              256
+            ],
+            "nonempty": [
+              54,
+              66
+            ],
+            "road": [
+              46,
+              46
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "x",
+            "all": [
+              244,
+              256
+            ],
+            "nonempty": [
+              54,
+              66
+            ],
+            "road": [
+              46,
+              46
+            ],
+            "changed_target_condition_values": 0
+          },
+          "align": {
+            "axis": "x",
+            "all": [
+              224,
+              256
+            ],
+            "nonempty": [
+              46,
+              76
+            ],
+            "road": [
+              46,
+              64
+            ],
+            "changed_target_condition_values": 32
+          },
+          "joint": {
+            "axis": "x",
+            "all": [
+              224,
+              256
+            ],
+            "nonempty": [
+              46,
+              76
+            ],
+            "road": [
+              46,
+              64
+            ],
+            "changed_target_condition_values": 32
+          },
+          "reverse_placement": {
+            "axis": "x",
+            "all": [
+              224,
+              256
+            ],
+            "nonempty": [
+              46,
+              76
+            ],
+            "road": [
+              46,
+              64
+            ],
+            "changed_target_condition_values": 32
+          }
+        }
+      },
+      {
+        "axis": "y",
+        "source": 3,
+        "target": 7,
+        "source_local_index_half_open": [
+          0,
+          2
+        ],
+        "target_local_index_half_open": [
+          30,
+          32
+        ],
+        "source_global_m_half_open": [
+          -25.6,
+          -22.4
+        ],
+        "target_global_m_half_open": [
+          64.0,
+          67.2
+        ],
+        "placement_overlap_index_half_open": [
+          26,
+          32
+        ],
+        "corner_voxels_overwritten": 16,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "y",
+            "all": [
+              222,
+              240
+            ],
+            "nonempty": [
+              77,
+              78
+            ],
+            "road": [
+              10,
+              10
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "y",
+            "all": [
+              178,
+              240
+            ],
+            "nonempty": [
+              0,
+              43
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 43
+          },
+          "align": {
+            "axis": "y",
+            "all": [
+              222,
+              240
+            ],
+            "nonempty": [
+              77,
+              78
+            ],
+            "road": [
+              10,
+              10
+            ],
+            "changed_target_condition_values": 0
+          },
+          "joint": {
+            "axis": "y",
+            "all": [
+              189,
+              240
+            ],
+            "nonempty": [
+              2,
+              34
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 34
+          },
+          "reverse_placement": {
+            "axis": "y",
+            "all": [
+              156,
+              240
+            ],
+            "nonempty": [
+              38,
+              73
+            ],
+            "road": [
+              8,
+              8
+            ],
+            "changed_target_condition_values": 74
+          }
+        }
+      },
+      {
+        "axis": "x",
+        "source": 6,
+        "target": 7,
+        "source_local_index_half_open": [
+          30,
+          32
+        ],
+        "target_local_index_half_open": [
+          0,
+          2
+        ],
+        "source_global_m_half_open": [
+          105.6,
+          108.8
+        ],
+        "target_global_m_half_open": [
+          99.2,
+          102.4
+        ],
+        "placement_overlap_index_half_open": [
+          78,
+          84
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "x",
+            "all": [
+              240,
+              256
+            ],
+            "nonempty": [
+              63,
+              66
+            ],
+            "road": [
+              10,
+              10
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "x",
+            "all": [
+              240,
+              256
+            ],
+            "nonempty": [
+              63,
+              66
+            ],
+            "road": [
+              10,
+              10
+            ],
+            "changed_target_condition_values": 0
+          },
+          "align": {
+            "axis": "x",
+            "all": [
+              212,
+              256
+            ],
+            "nonempty": [
+              47,
+              65
+            ],
+            "road": [
+              10,
+              10
+            ],
+            "changed_target_condition_values": 31
+          },
+          "joint": {
+            "axis": "x",
+            "all": [
+              212,
+              256
+            ],
+            "nonempty": [
+              47,
+              65
+            ],
+            "road": [
+              10,
+              10
+            ],
+            "changed_target_condition_values": 31
+          },
+          "reverse_placement": {
+            "axis": "x",
+            "all": [
+              212,
+              256
+            ],
+            "nonempty": [
+              47,
+              65
+            ],
+            "road": [
+              10,
+              10
+            ],
+            "changed_target_condition_values": 31
+          }
+        }
+      },
+      {
+        "axis": "y",
+        "source": 4,
+        "target": 8,
+        "source_local_index_half_open": [
+          0,
+          2
+        ],
+        "target_local_index_half_open": [
+          30,
+          32
+        ],
+        "source_global_m_half_open": [
+          16.0,
+          19.2
+        ],
+        "target_global_m_half_open": [
+          105.6,
+          108.8
+        ],
+        "placement_overlap_index_half_open": [
+          52,
+          58
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "y",
+            "all": [
+              250,
+              256
+            ],
+            "nonempty": [
+              49,
+              55
+            ],
+            "road": [
+              36,
+              36
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "y",
+            "all": [
+              222,
+              256
+            ],
+            "nonempty": [
+              34,
+              55
+            ],
+            "road": [
+              34,
+              39
+            ],
+            "changed_target_condition_values": 55
+          },
+          "align": {
+            "axis": "y",
+            "all": [
+              250,
+              256
+            ],
+            "nonempty": [
+              49,
+              55
+            ],
+            "road": [
+              36,
+              36
+            ],
+            "changed_target_condition_values": 0
+          },
+          "joint": {
+            "axis": "y",
+            "all": [
+              218,
+              256
+            ],
+            "nonempty": [
+              40,
+              69
+            ],
+            "road": [
+              37,
+              42
+            ],
+            "changed_target_condition_values": 69
+          },
+          "reverse_placement": {
+            "axis": "y",
+            "all": [
+              198,
+              256
+            ],
+            "nonempty": [
+              43,
+              97
+            ],
+            "road": [
+              36,
+              36
+            ],
+            "changed_target_condition_values": 60
+          }
+        }
+      },
+      {
+        "axis": "y",
+        "source": 5,
+        "target": 9,
+        "source_local_index_half_open": [
+          0,
+          2
+        ],
+        "target_local_index_half_open": [
+          30,
+          32
+        ],
+        "source_global_m_half_open": [
+          16.0,
+          19.2
+        ],
+        "target_global_m_half_open": [
+          105.6,
+          108.8
+        ],
+        "placement_overlap_index_half_open": [
+          52,
+          58
+        ],
+        "corner_voxels_overwritten": 16,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "y",
+            "all": [
+              240,
+              240
+            ],
+            "nonempty": [
+              93,
+              93
+            ],
+            "road": [
+              16,
+              16
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "y",
+            "all": [
+              154,
+              240
+            ],
+            "nonempty": [
+              22,
+              79
+            ],
+            "road": [
+              1,
+              25
+            ],
+            "changed_target_condition_values": 79
+          },
+          "align": {
+            "axis": "y",
+            "all": [
+              240,
+              240
+            ],
+            "nonempty": [
+              93,
+              93
+            ],
+            "road": [
+              16,
+              16
+            ],
+            "changed_target_condition_values": 0
+          },
+          "joint": {
+            "axis": "y",
+            "all": [
+              164,
+              240
+            ],
+            "nonempty": [
+              19,
+              66
+            ],
+            "road": [
+              0,
+              26
+            ],
+            "changed_target_condition_values": 66
+          },
+          "reverse_placement": {
+            "axis": "y",
+            "all": [
+              153,
+              240
+            ],
+            "nonempty": [
+              25,
+              76
+            ],
+            "road": [
+              16,
+              33
+            ],
+            "changed_target_condition_values": 87
+          }
+        }
+      },
+      {
+        "axis": "x",
+        "source": 8,
+        "target": 9,
+        "source_local_index_half_open": [
+          30,
+          32
+        ],
+        "target_local_index_half_open": [
+          0,
+          2
+        ],
+        "source_global_m_half_open": [
+          22.4,
+          25.6
+        ],
+        "target_global_m_half_open": [
+          16.0,
+          19.2
+        ],
+        "placement_overlap_index_half_open": [
+          26,
+          32
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "x",
+            "all": [
+              256,
+              256
+            ],
+            "nonempty": [
+              67,
+              67
+            ],
+            "road": [
+              61,
+              61
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "x",
+            "all": [
+              256,
+              256
+            ],
+            "nonempty": [
+              67,
+              67
+            ],
+            "road": [
+              61,
+              61
+            ],
+            "changed_target_condition_values": 0
+          },
+          "align": {
+            "axis": "x",
+            "all": [
+              250,
+              256
+            ],
+            "nonempty": [
+              61,
+              64
+            ],
+            "road": [
+              61,
+              64
+            ],
+            "changed_target_condition_values": 6
+          },
+          "joint": {
+            "axis": "x",
+            "all": [
+              250,
+              256
+            ],
+            "nonempty": [
+              61,
+              64
+            ],
+            "road": [
+              61,
+              64
+            ],
+            "changed_target_condition_values": 6
+          },
+          "reverse_placement": {
+            "axis": "x",
+            "all": [
+              250,
+              256
+            ],
+            "nonempty": [
+              61,
+              64
+            ],
+            "road": [
+              61,
+              64
+            ],
+            "changed_target_condition_values": 6
+          }
+        }
+      },
+      {
+        "axis": "y",
+        "source": 6,
+        "target": 10,
+        "source_local_index_half_open": [
+          0,
+          2
+        ],
+        "target_local_index_half_open": [
+          30,
+          32
+        ],
+        "source_global_m_half_open": [
+          16.0,
+          19.2
+        ],
+        "target_global_m_half_open": [
+          105.6,
+          108.8
+        ],
+        "placement_overlap_index_half_open": [
+          52,
+          58
+        ],
+        "corner_voxels_overwritten": 16,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "y",
+            "all": [
+              238,
+              240
+            ],
+            "nonempty": [
+              43,
+              43
+            ],
+            "road": [
+              8,
+              8
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "y",
+            "all": [
+              143,
+              240
+            ],
+            "nonempty": [
+              0,
+              29
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 29
+          },
+          "align": {
+            "axis": "y",
+            "all": [
+              238,
+              240
+            ],
+            "nonempty": [
+              43,
+              43
+            ],
+            "road": [
+              8,
+              8
+            ],
+            "changed_target_condition_values": 0
+          },
+          "joint": {
+            "axis": "y",
+            "all": [
+              150,
+              240
+            ],
+            "nonempty": [
+              0,
+              8
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 8
+          },
+          "reverse_placement": {
+            "axis": "y",
+            "all": [
+              162,
+              240
+            ],
+            "nonempty": [
+              19,
+              73
+            ],
+            "road": [
+              8,
+              8
+            ],
+            "changed_target_condition_values": 78
+          }
+        }
+      },
+      {
+        "axis": "x",
+        "source": 9,
+        "target": 10,
+        "source_local_index_half_open": [
+          30,
+          32
+        ],
+        "target_local_index_half_open": [
+          0,
+          2
+        ],
+        "source_global_m_half_open": [
+          64.0,
+          67.2
+        ],
+        "target_global_m_half_open": [
+          57.6,
+          60.8
+        ],
+        "placement_overlap_index_half_open": [
+          52,
+          58
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "x",
+            "all": [
+              256,
+              256
+            ],
+            "nonempty": [
+              72,
+              72
+            ],
+            "road": [
+              40,
+              40
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "x",
+            "all": [
+              256,
+              256
+            ],
+            "nonempty": [
+              72,
+              72
+            ],
+            "road": [
+              40,
+              40
+            ],
+            "changed_target_condition_values": 0
+          },
+          "align": {
+            "axis": "x",
+            "all": [
+              244,
+              256
+            ],
+            "nonempty": [
+              67,
+              76
+            ],
+            "road": [
+              40,
+              40
+            ],
+            "changed_target_condition_values": 12
+          },
+          "joint": {
+            "axis": "x",
+            "all": [
+              244,
+              256
+            ],
+            "nonempty": [
+              67,
+              76
+            ],
+            "road": [
+              40,
+              40
+            ],
+            "changed_target_condition_values": 12
+          },
+          "reverse_placement": {
+            "axis": "x",
+            "all": [
+              244,
+              256
+            ],
+            "nonempty": [
+              67,
+              76
+            ],
+            "road": [
+              40,
+              40
+            ],
+            "changed_target_condition_values": 12
+          }
+        }
+      },
+      {
+        "axis": "y",
+        "source": 7,
+        "target": 11,
+        "source_local_index_half_open": [
+          0,
+          2
+        ],
+        "target_local_index_half_open": [
+          30,
+          32
+        ],
+        "source_global_m_half_open": [
+          16.0,
+          19.2
+        ],
+        "target_global_m_half_open": [
+          105.6,
+          108.8
+        ],
+        "placement_overlap_index_half_open": [
+          52,
+          58
+        ],
+        "corner_voxels_overwritten": 16,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "y",
+            "all": [
+              227,
+              240
+            ],
+            "nonempty": [
+              11,
+              21
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "y",
+            "all": [
+              124,
+              240
+            ],
+            "nonempty": [
+              13,
+              95
+            ],
+            "road": [
+              0,
+              10
+            ],
+            "changed_target_condition_values": 95
+          },
+          "align": {
+            "axis": "y",
+            "all": [
+              227,
+              240
+            ],
+            "nonempty": [
+              11,
+              21
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 0
+          },
+          "joint": {
+            "axis": "y",
+            "all": [
+              119,
+              240
+            ],
+            "nonempty": [
+              14,
+              108
+            ],
+            "road": [
+              0,
+              6
+            ],
+            "changed_target_condition_values": 108
+          },
+          "reverse_placement": {
+            "axis": "y",
+            "all": [
+              195,
+              240
+            ],
+            "nonempty": [
+              4,
+              39
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 38
+          }
+        }
+      },
+      {
+        "axis": "x",
+        "source": 10,
+        "target": 11,
+        "source_local_index_half_open": [
+          30,
+          32
+        ],
+        "target_local_index_half_open": [
+          0,
+          2
+        ],
+        "source_global_m_half_open": [
+          105.6,
+          108.8
+        ],
+        "target_global_m_half_open": [
+          99.2,
+          102.4
+        ],
+        "placement_overlap_index_half_open": [
+          78,
+          84
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "x",
+            "all": [
+              235,
+              256
+            ],
+            "nonempty": [
+              70,
+              91
+            ],
+            "road": [
+              14,
+              21
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "x",
+            "all": [
+              235,
+              256
+            ],
+            "nonempty": [
+              70,
+              91
+            ],
+            "road": [
+              14,
+              21
+            ],
+            "changed_target_condition_values": 0
+          },
+          "align": {
+            "axis": "x",
+            "all": [
+              181,
+              256
+            ],
+            "nonempty": [
+              38,
+              88
+            ],
+            "road": [
+              13,
+              21
+            ],
+            "changed_target_condition_values": 64
+          },
+          "joint": {
+            "axis": "x",
+            "all": [
+              181,
+              256
+            ],
+            "nonempty": [
+              38,
+              88
+            ],
+            "road": [
+              13,
+              21
+            ],
+            "changed_target_condition_values": 64
+          },
+          "reverse_placement": {
+            "axis": "x",
+            "all": [
+              181,
+              256
+            ],
+            "nonempty": [
+              38,
+              88
+            ],
+            "road": [
+              13,
+              21
+            ],
+            "changed_target_condition_values": 64
+          }
+        }
+      },
+      {
+        "axis": "y",
+        "source": 8,
+        "target": 12,
+        "source_local_index_half_open": [
+          0,
+          2
+        ],
+        "target_local_index_half_open": [
+          30,
+          32
+        ],
+        "source_global_m_half_open": [
+          57.6,
+          60.8
+        ],
+        "target_global_m_half_open": [
+          147.2,
+          150.4
+        ],
+        "placement_overlap_index_half_open": [
+          78,
+          84
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "y",
+            "all": [
+              256,
+              256
+            ],
+            "nonempty": [
+              55,
+              55
+            ],
+            "road": [
+              39,
+              39
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "y",
+            "all": [
+              222,
+              256
+            ],
+            "nonempty": [
+              39,
+              55
+            ],
+            "road": [
+              38,
+              39
+            ],
+            "changed_target_condition_values": 55
+          },
+          "align": {
+            "axis": "y",
+            "all": [
+              256,
+              256
+            ],
+            "nonempty": [
+              55,
+              55
+            ],
+            "road": [
+              39,
+              39
+            ],
+            "changed_target_condition_values": 0
+          },
+          "joint": {
+            "axis": "y",
+            "all": [
+              235,
+              256
+            ],
+            "nonempty": [
+              51,
+              60
+            ],
+            "road": [
+              44,
+              45
+            ],
+            "changed_target_condition_values": 60
+          },
+          "reverse_placement": {
+            "axis": "y",
+            "all": [
+              249,
+              256
+            ],
+            "nonempty": [
+              51,
+              57
+            ],
+            "road": [
+              39,
+              44
+            ],
+            "changed_target_condition_values": 7
+          }
+        }
+      },
+      {
+        "axis": "y",
+        "source": 9,
+        "target": 13,
+        "source_local_index_half_open": [
+          0,
+          2
+        ],
+        "target_local_index_half_open": [
+          30,
+          32
+        ],
+        "source_global_m_half_open": [
+          57.6,
+          60.8
+        ],
+        "target_global_m_half_open": [
+          147.2,
+          150.4
+        ],
+        "placement_overlap_index_half_open": [
+          78,
+          84
+        ],
+        "corner_voxels_overwritten": 16,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "y",
+            "all": [
+              232,
+              240
+            ],
+            "nonempty": [
+              75,
+              75
+            ],
+            "road": [
+              1,
+              1
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "y",
+            "all": [
+              141,
+              240
+            ],
+            "nonempty": [
+              28,
+              93
+            ],
+            "road": [
+              0,
+              16
+            ],
+            "changed_target_condition_values": 93
+          },
+          "align": {
+            "axis": "y",
+            "all": [
+              232,
+              240
+            ],
+            "nonempty": [
+              75,
+              75
+            ],
+            "road": [
+              1,
+              1
+            ],
+            "changed_target_condition_values": 0
+          },
+          "joint": {
+            "axis": "y",
+            "all": [
+              169,
+              240
+            ],
+            "nonempty": [
+              32,
+              64
+            ],
+            "road": [
+              1,
+              15
+            ],
+            "changed_target_condition_values": 64
+          },
+          "reverse_placement": {
+            "axis": "y",
+            "all": [
+              191,
+              240
+            ],
+            "nonempty": [
+              49,
+              69
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 45
+          }
+        }
+      },
+      {
+        "axis": "x",
+        "source": 12,
+        "target": 13,
+        "source_local_index_half_open": [
+          30,
+          32
+        ],
+        "target_local_index_half_open": [
+          0,
+          2
+        ],
+        "source_global_m_half_open": [
+          22.4,
+          25.6
+        ],
+        "target_global_m_half_open": [
+          16.0,
+          19.2
+        ],
+        "placement_overlap_index_half_open": [
+          26,
+          32
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "x",
+            "all": [
+              256,
+              256
+            ],
+            "nonempty": [
+              64,
+              64
+            ],
+            "road": [
+              64,
+              64
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "x",
+            "all": [
+              256,
+              256
+            ],
+            "nonempty": [
+              64,
+              64
+            ],
+            "road": [
+              64,
+              64
+            ],
+            "changed_target_condition_values": 0
+          },
+          "align": {
+            "axis": "x",
+            "all": [
+              256,
+              256
+            ],
+            "nonempty": [
+              64,
+              64
+            ],
+            "road": [
+              64,
+              64
+            ],
+            "changed_target_condition_values": 0
+          },
+          "joint": {
+            "axis": "x",
+            "all": [
+              256,
+              256
+            ],
+            "nonempty": [
+              64,
+              64
+            ],
+            "road": [
+              64,
+              64
+            ],
+            "changed_target_condition_values": 0
+          },
+          "reverse_placement": {
+            "axis": "x",
+            "all": [
+              256,
+              256
+            ],
+            "nonempty": [
+              64,
+              64
+            ],
+            "road": [
+              64,
+              64
+            ],
+            "changed_target_condition_values": 0
+          }
+        }
+      },
+      {
+        "axis": "y",
+        "source": 10,
+        "target": 14,
+        "source_local_index_half_open": [
+          0,
+          2
+        ],
+        "target_local_index_half_open": [
+          30,
+          32
+        ],
+        "source_global_m_half_open": [
+          57.6,
+          60.8
+        ],
+        "target_global_m_half_open": [
+          147.2,
+          150.4
+        ],
+        "placement_overlap_index_half_open": [
+          78,
+          84
+        ],
+        "corner_voxels_overwritten": 16,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "y",
+            "all": [
+              236,
+              240
+            ],
+            "nonempty": [
+              85,
+              89
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "y",
+            "all": [
+              152,
+              240
+            ],
+            "nonempty": [
+              0,
+              45
+            ],
+            "road": [
+              0,
+              8
+            ],
+            "changed_target_condition_values": 45
+          },
+          "align": {
+            "axis": "y",
+            "all": [
+              236,
+              240
+            ],
+            "nonempty": [
+              85,
+              89
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 0
+          },
+          "joint": {
+            "axis": "y",
+            "all": [
+              149,
+              240
+            ],
+            "nonempty": [
+              4,
+              49
+            ],
+            "road": [
+              0,
+              10
+            ],
+            "changed_target_condition_values": 49
+          },
+          "reverse_placement": {
+            "axis": "y",
+            "all": [
+              179,
+              240
+            ],
+            "nonempty": [
+              50,
+              88
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 61
+          }
+        }
+      },
+      {
+        "axis": "x",
+        "source": 13,
+        "target": 14,
+        "source_local_index_half_open": [
+          30,
+          32
+        ],
+        "target_local_index_half_open": [
+          0,
+          2
+        ],
+        "source_global_m_half_open": [
+          64.0,
+          67.2
+        ],
+        "target_global_m_half_open": [
+          57.6,
+          60.8
+        ],
+        "placement_overlap_index_half_open": [
+          52,
+          58
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "x",
+            "all": [
+              255,
+              256
+            ],
+            "nonempty": [
+              102,
+              103
+            ],
+            "road": [
+              21,
+              21
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "x",
+            "all": [
+              255,
+              256
+            ],
+            "nonempty": [
+              102,
+              103
+            ],
+            "road": [
+              21,
+              21
+            ],
+            "changed_target_condition_values": 0
+          },
+          "align": {
+            "axis": "x",
+            "all": [
+              197,
+              256
+            ],
+            "nonempty": [
+              46,
+              72
+            ],
+            "road": [
+              16,
+              18
+            ],
+            "changed_target_condition_values": 58
+          },
+          "joint": {
+            "axis": "x",
+            "all": [
+              197,
+              256
+            ],
+            "nonempty": [
+              46,
+              72
+            ],
+            "road": [
+              16,
+              18
+            ],
+            "changed_target_condition_values": 58
+          },
+          "reverse_placement": {
+            "axis": "x",
+            "all": [
+              197,
+              256
+            ],
+            "nonempty": [
+              46,
+              72
+            ],
+            "road": [
+              16,
+              18
+            ],
+            "changed_target_condition_values": 58
+          }
+        }
+      },
+      {
+        "axis": "y",
+        "source": 11,
+        "target": 15,
+        "source_local_index_half_open": [
+          0,
+          2
+        ],
+        "target_local_index_half_open": [
+          30,
+          32
+        ],
+        "source_global_m_half_open": [
+          57.6,
+          60.8
+        ],
+        "target_global_m_half_open": [
+          147.2,
+          150.4
+        ],
+        "placement_overlap_index_half_open": [
+          78,
+          84
+        ],
+        "corner_voxels_overwritten": 16,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "y",
+            "all": [
+              220,
+              240
+            ],
+            "nonempty": [
+              42,
+              54
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "y",
+            "all": [
+              161,
+              240
+            ],
+            "nonempty": [
+              0,
+              24
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 24
+          },
+          "align": {
+            "axis": "y",
+            "all": [
+              220,
+              240
+            ],
+            "nonempty": [
+              42,
+              54
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 0
+          },
+          "joint": {
+            "axis": "y",
+            "all": [
+              180,
+              240
+            ],
+            "nonempty": [
+              0,
+              0
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 0
+          },
+          "reverse_placement": {
+            "axis": "y",
+            "all": [
+              183,
+              240
+            ],
+            "nonempty": [
+              15,
+              35
+            ],
+            "road": [
+              0,
+              0
+            ],
+            "changed_target_condition_values": 41
+          }
+        }
+      },
+      {
+        "axis": "x",
+        "source": 14,
+        "target": 15,
+        "source_local_index_half_open": [
+          30,
+          32
+        ],
+        "target_local_index_half_open": [
+          0,
+          2
+        ],
+        "source_global_m_half_open": [
+          105.6,
+          108.8
+        ],
+        "target_global_m_half_open": [
+          99.2,
+          102.4
+        ],
+        "placement_overlap_index_half_open": [
+          78,
+          84
+        ],
+        "corner_voxels_overwritten": 0,
+        "counterfactual_matches": {
+          "official": {
+            "axis": "x",
+            "all": [
+              256,
+              256
+            ],
+            "nonempty": [
+              101,
+              101
+            ],
+            "road": [
+              19,
+              19
+            ],
+            "changed_target_condition_values": 0
+          },
+          "direction": {
+            "axis": "x",
+            "all": [
+              256,
+              256
+            ],
+            "nonempty": [
+              101,
+              101
+            ],
+            "road": [
+              19,
+              19
+            ],
+            "changed_target_condition_values": 0
+          },
+          "align": {
+            "axis": "x",
+            "all": [
+              168,
+              256
+            ],
+            "nonempty": [
+              41,
+              91
+            ],
+            "road": [
+              16,
+              19
+            ],
+            "changed_target_condition_values": 88
+          },
+          "joint": {
+            "axis": "x",
+            "all": [
+              168,
+              256
+            ],
+            "nonempty": [
+              41,
+              91
+            ],
+            "road": [
+              16,
+              19
+            ],
+            "changed_target_condition_values": 88
+          },
+          "reverse_placement": {
+            "axis": "x",
+            "all": [
+              168,
+              256
+            ],
+            "nonempty": [
+              41,
+              91
+            ],
+            "road": [
+              16,
+              19
+            ],
+            "changed_target_condition_values": 88
+          }
+        }
+      }
+    ]
+  },
+  "checked_counterfactual_offsets": {
+    "official": {
+      "x": [
+        [
+          4,
+          0
+        ]
+      ],
+      "y": [
+        [
+          0,
+          -56
+        ]
+      ]
+    },
+    "direction": {
+      "x": [
+        [
+          4,
+          0
+        ]
+      ],
+      "y": [
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "align": {
+      "x": [
+        [
+          0,
+          0
+        ]
+      ],
+      "y": [
+        [
+          0,
+          -56
+        ]
+      ]
+    },
+    "joint": {
+      "x": [
+        [
+          0,
+          0
+        ]
+      ],
+      "y": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "reverse_placement": {
+      "x": [
+        [
+          0,
+          0
+        ]
+      ],
+      "y": [
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "preflight_direction_note": "The archived preflight direction fixture changed the Y source only. The checked direction proposal also moves the receiving band to low Y.",
+  "proposal_scope": "Counterfactual condition arrays versus the same archived outputs. No diffusion sampling or causal estimate.",
+  "orientation_alternative": {
+    "y_stride": -26,
+    "y_source": [
+      4,
+      6
+    ],
+    "y_target": [
+      30,
+      32
+    ],
+    "x_stride": 26,
+    "x_source": [
+      26,
+      28
+    ],
+    "x_target": [
+      0,
+      2
+    ],
+    "map_note": "Negative row offsets can be shifted by one shared translation. The final city would change the global arrangement."
+  }
+}

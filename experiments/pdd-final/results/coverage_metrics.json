@@ -1,0 +1,4329 @@
+{
+  "town07": {
+    "variants": {
+      "G0": {
+        "raw_layout": "default4",
+        "coverage_array": "coverage_default4",
+        "regions": {
+          "uncovered": {
+            "cells": 4032,
+            "fraction": 0.0615234375,
+            "area_m2": 161.2800048065186,
+            "predicted_nonempty_xy": 0,
+            "covered_empty_xy": 0,
+            "valid_voxels": 28794,
+            "valid_columns": 2947,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 411,
+                  "d": 4328,
+                  "value": 0.0949630314232902
+                },
+                "xy_columns": {
+                  "n": 34,
+                  "d": 329,
+                  "value": 0.1033434650455927
+                },
+                "locations": {
+                  "count": 411,
+                  "bounds_half_open_xyz": [
+                    [
+                      75,
+                      0,
+                      1
+                    ],
+                    [
+                      256,
+                      196,
+                      16
+                    ]
+                  ],
+                  "bounds_m_xyz": [
+                    [
+                      -10.600000157952309,
+                      -25.600000381469727,
+                      -1.8125
+                    ],
+                    [
+                      25.600000381469727,
+                      13.600000202655792,
+                      1.0
+                    ]
+                  ],
+                  "first_indices_xyz": [
+                    [
+                      75,
+                      0,
+                      1
+                    ],
+                    [
+                      75,
+                      0,
+                      2
+                    ],
+                    [
+                      75,
+                      0,
+                      3
+                    ],
+                    [
+                      75,
+                      0,
+                      4
+                    ],
+                    [
+                      75,
+                      0,
+                      5
+                    ],
+                    [
+                      75,
+                      0,
+                      6
+                    ],
+                    [
+                      75,
+                      0,
+                      7
+                    ],
+                    [
+                      75,
+                      0,
+                      8
+                    ]
+                  ]
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 818,
+                  "d": 34703,
+                  "value": 0.023571449154251793
+                },
+                "xy_columns": {
+                  "n": 564,
+                  "d": 23967,
+                  "value": 0.023532356990862435
+                },
+                "locations": {
+                  "count": 818,
+                  "bounds_half_open_xyz": [
+                    [
+                      248,
+                      51,
+                      0
+                    ],
+                    [
+                      256,
+                      150,
+                      2
+                    ]
+                  ],
+                  "bounds_m_xyz": [
+                    [
+                      24.00000035762787,
+                      -15.400000229477882,
+                      -2.0
+                    ],
+                    [
+                      25.600000381469727,
+                      4.400000065565109,
+                      -1.625
+                    ]
+                  ],
+                  "first_indices_xyz": [
+                    [
+                      248,
+                      90,
+                      0
+                    ],
+                    [
+                      248,
+                      91,
+                      0
+                    ],
+                    [
+                      248,
+                      92,
+                      0
+                    ],
+                    [
+                      248,
+                      93,
+                      0
+                    ],
+                    [
+                      248,
+                      94,
+                      0
+                    ],
+                    [
+                      248,
+                      95,
+                      0
+                    ],
+                    [
+                      248,
+                      96,
+                      0
+                    ],
+                    [
+                      248,
+                      97,
+                      0
+                    ]
+                  ]
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 81,
+                  "d": 6011,
+                  "value": 0.013475295291964732
+                },
+                "xy_columns": {
+                  "n": 81,
+                  "d": 5088,
+                  "value": 0.015919811320754717
+                },
+                "locations": {
+                  "count": 81,
+                  "bounds_half_open_xyz": [
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      250,
+                      89,
+                      2
+                    ]
+                  ],
+                  "bounds_m_xyz": [
+                    [
+                      -25.600000381469727,
+                      -25.600000381469727,
+                      -2.0
+                    ],
+                    [
+                      24.400000363588333,
+                      -7.800000116229057,
+                      -1.625
+                    ]
+                  ],
+                  "first_indices_xyz": [
+                    [
+                      0,
+                      1,
+                      0
+                    ],
+                    [
+                      0,
+                      2,
+                      0
+                    ],
+                    [
+                      0,
+                      3,
+                      0
+                    ],
+                    [
+                      0,
+                      4,
+                      0
+                    ],
+                    [
+                      0,
+                      5,
+                      0
+                    ],
+                    [
+                      0,
+                      6,
+                      0
+                    ],
+                    [
+                      0,
+                      7,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      0
+                    ]
+                  ]
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 63,
+                  "d": 650,
+                  "value": 0.09692307692307692
+                },
+                "xy_columns": {
+                  "n": 16,
+                  "d": 238,
+                  "value": 0.06722689075630252
+                },
+                "locations": {
+                  "count": 63,
+                  "bounds_half_open_xyz": [
+                    [
+                      254,
+                      135,
+                      1
+                    ],
+                    [
+                      256,
+                      145,
+                      8
+                    ]
+                  ],
+                  "bounds_m_xyz": [
+                    [
+                      25.200000375509262,
+                      1.4000000208616257,
+                      -1.8125
+                    ],
+                    [
+                      25.600000381469727,
+                      3.400000050663948,
+                      -0.5
+                    ]
+                  ],
+                  "first_indices_xyz": [
+                    [
+                      254,
+                      139,
+                      2
+                    ],
+                    [
+                      254,
+                      139,
+                      3
+                    ],
+                    [
+                      254,
+                      139,
+                      4
+                    ],
+                    [
+                      254,
+                      140,
+                      3
+                    ],
+                    [
+                      254,
+                      140,
+                      4
+                    ],
+                    [
+                      254,
+                      140,
+                      5
+                    ],
+                    [
+                      254,
+                      141,
+                      2
+                    ],
+                    [
+                      254,
+                      141,
+                      3
+                    ]
+                  ]
+                }
+              }
+            }
+          },
+          "single": {
+            "cells": 57600,
+            "fraction": 0.87890625,
+            "area_m2": 2304.0000686645512,
+            "predicted_nonempty_xy": 45965,
+            "covered_empty_xy": 11635,
+            "valid_voxels": 736463,
+            "valid_columns": 53385,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 3728,
+                  "d": 4328,
+                  "value": 0.8613678373382625
+                },
+                "xy_columns": {
+                  "n": 279,
+                  "d": 329,
+                  "value": 0.8480243161094225
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 28776,
+                  "d": 34703,
+                  "value": 0.8292078494654641
+                },
+                "xy_columns": {
+                  "n": 20449,
+                  "d": 23967,
+                  "value": 0.8532148370676347
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 5891,
+                  "d": 6011,
+                  "value": 0.9800365995674597
+                },
+                "xy_columns": {
+                  "n": 4976,
+                  "d": 5088,
+                  "value": 0.9779874213836478
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 587,
+                  "d": 650,
+                  "value": 0.9030769230769231
+                },
+                "xy_columns": {
+                  "n": 222,
+                  "d": 238,
+                  "value": 0.9327731092436975
+                }
+              }
+            }
+          },
+          "overlap": {
+            "cells": 3904,
+            "fraction": 0.0595703125,
+            "area_m2": 156.16000465393068,
+            "predicted_nonempty_xy": 3885,
+            "covered_empty_xy": 19,
+            "valid_voxels": 58694,
+            "valid_columns": 3880,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 189,
+                  "d": 4328,
+                  "value": 0.04366913123844732
+                },
+                "xy_columns": {
+                  "n": 16,
+                  "d": 329,
+                  "value": 0.0486322188449848
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 5109,
+                  "d": 34703,
+                  "value": 0.14722070138028412
+                },
+                "xy_columns": {
+                  "n": 2954,
+                  "d": 23967,
+                  "value": 0.1232528059415029
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 39,
+                  "d": 6011,
+                  "value": 0.006488105140575611
+                },
+                "xy_columns": {
+                  "n": 31,
+                  "d": 5088,
+                  "value": 0.006092767295597485
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 650,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 238,
+                  "value": 0.0
+                }
+              }
+            }
+          },
+          "covered": {
+            "cells": 61504,
+            "fraction": 0.9384765625,
+            "area_m2": 2460.160073318482,
+            "predicted_nonempty_xy": 49850,
+            "covered_empty_xy": 11654,
+            "valid_voxels": 795157,
+            "valid_columns": 57265,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 3917,
+                  "d": 4328,
+                  "value": 0.9050369685767098
+                },
+                "xy_columns": {
+                  "n": 295,
+                  "d": 329,
+                  "value": 0.8966565349544073
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 33885,
+                  "d": 34703,
+                  "value": 0.9764285508457482
+                },
+                "xy_columns": {
+                  "n": 23403,
+                  "d": 23967,
+                  "value": 0.9764676430091376
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 5930,
+                  "d": 6011,
+                  "value": 0.9865247047080352
+                },
+                "xy_columns": {
+                  "n": 5007,
+                  "d": 5088,
+                  "value": 0.9840801886792453
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 587,
+                  "d": 650,
+                  "value": 0.9030769230769231
+                },
+                "xy_columns": {
+                  "n": 222,
+                  "d": 238,
+                  "value": 0.9327731092436975
+                }
+              }
+            }
+          },
+          "exactly_2_tiles": {
+            "cells": 3840,
+            "fraction": 0.05859375,
+            "area_m2": 153.60000457763675,
+            "predicted_nonempty_xy": 3821,
+            "covered_empty_xy": 19,
+            "valid_voxels": 57908,
+            "valid_columns": 3816,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 189,
+                  "d": 4328,
+                  "value": 0.04366913123844732
+                },
+                "xy_columns": {
+                  "n": 16,
+                  "d": 329,
+                  "value": 0.0486322188449848
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 4993,
+                  "d": 34703,
+                  "value": 0.14387805088897213
+                },
+                "xy_columns": {
+                  "n": 2893,
+                  "d": 23967,
+                  "value": 0.12070763967121459
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 39,
+                  "d": 6011,
+                  "value": 0.006488105140575611
+                },
+                "xy_columns": {
+                  "n": 31,
+                  "d": 5088,
+                  "value": 0.006092767295597485
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 650,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 238,
+                  "value": 0.0
+                }
+              }
+            }
+          },
+          "exactly_3_tiles": {
+            "cells": 0,
+            "fraction": 0.0,
+            "area_m2": 0.0,
+            "predicted_nonempty_xy": 0,
+            "covered_empty_xy": 0,
+            "valid_voxels": 0,
+            "valid_columns": 0,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 4328,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 329,
+                  "value": 0.0
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 34703,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 23967,
+                  "value": 0.0
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 6011,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 5088,
+                  "value": 0.0
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 650,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 238,
+                  "value": 0.0
+                }
+              }
+            }
+          },
+          "exactly_4_tiles": {
+            "cells": 64,
+            "fraction": 0.0009765625,
+            "area_m2": 2.560000076293946,
+            "predicted_nonempty_xy": 64,
+            "covered_empty_xy": 0,
+            "valid_voxels": 786,
+            "valid_columns": 64,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 4328,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 329,
+                  "value": 0.0
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 116,
+                  "d": 34703,
+                  "value": 0.00334265049131199
+                },
+                "xy_columns": {
+                  "n": 61,
+                  "d": 23967,
+                  "value": 0.002545166270288313
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 6011,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 5088,
+                  "value": 0.0
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 650,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 238,
+                  "value": 0.0
+                }
+              }
+            }
+          }
+        },
+        "owner_change_unit_edge_count": 1217,
+        "owner_edges_shape": [
+          [
+            255,
+            256
+          ],
+          [
+            256,
+            255
+          ]
+        ],
+        "owner_edge_length_m": 243.40000362694263
+      },
+      "G1": {
+        "raw_layout": "border9",
+        "coverage_array": "coverage_border9",
+        "regions": {
+          "uncovered": {
+            "cells": 0,
+            "fraction": 0.0,
+            "area_m2": 0.0,
+            "predicted_nonempty_xy": 0,
+            "covered_empty_xy": 0,
+            "valid_voxels": 0,
+            "valid_columns": 0,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 4328,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 329,
+                  "value": 0.0
+                },
+                "locations": {
+                  "count": 0,
+                  "bounds_half_open_xyz": null,
+                  "bounds_m_xyz": null,
+                  "first_indices_xyz": []
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 34703,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 23967,
+                  "value": 0.0
+                },
+                "locations": {
+                  "count": 0,
+                  "bounds_half_open_xyz": null,
+                  "bounds_m_xyz": null,
+                  "first_indices_xyz": []
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 6011,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 5088,
+                  "value": 0.0
+                },
+                "locations": {
+                  "count": 0,
+                  "bounds_half_open_xyz": null,
+                  "bounds_m_xyz": null,
+                  "first_indices_xyz": []
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 650,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 238,
+                  "value": 0.0
+                },
+                "locations": {
+                  "count": 0,
+                  "bounds_half_open_xyz": null,
+                  "bounds_m_xyz": null,
+                  "first_indices_xyz": []
+                }
+              }
+            }
+          },
+          "single": {
+            "cells": 57600,
+            "fraction": 0.87890625,
+            "area_m2": 2304.0000686645512,
+            "predicted_nonempty_xy": 45787,
+            "covered_empty_xy": 11813,
+            "valid_voxels": 735464,
+            "valid_columns": 53406,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 3644,
+                  "d": 4328,
+                  "value": 0.8419593345656192
+                },
+                "xy_columns": {
+                  "n": 271,
+                  "d": 329,
+                  "value": 0.8237082066869301
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 28874,
+                  "d": 34703,
+                  "value": 0.8320318128115725
+                },
+                "xy_columns": {
+                  "n": 20603,
+                  "d": 23967,
+                  "value": 0.8596403387991822
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 5693,
+                  "d": 6011,
+                  "value": 0.9470969888537681
+                },
+                "xy_columns": {
+                  "n": 4789,
+                  "d": 5088,
+                  "value": 0.9412342767295597
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 647,
+                  "d": 650,
+                  "value": 0.9953846153846154
+                },
+                "xy_columns": {
+                  "n": 237,
+                  "d": 238,
+                  "value": 0.9957983193277311
+                }
+              }
+            }
+          },
+          "overlap": {
+            "cells": 7936,
+            "fraction": 0.12109375,
+            "area_m2": 317.4400094604493,
+            "predicted_nonempty_xy": 5929,
+            "covered_empty_xy": 2007,
+            "valid_voxels": 88487,
+            "valid_columns": 6806,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 684,
+                  "d": 4328,
+                  "value": 0.15804066543438078
+                },
+                "xy_columns": {
+                  "n": 58,
+                  "d": 329,
+                  "value": 0.1762917933130699
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 5829,
+                  "d": 34703,
+                  "value": 0.16796818718842751
+                },
+                "xy_columns": {
+                  "n": 3364,
+                  "d": 23967,
+                  "value": 0.1403596612008178
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 318,
+                  "d": 6011,
+                  "value": 0.05290301114623191
+                },
+                "xy_columns": {
+                  "n": 299,
+                  "d": 5088,
+                  "value": 0.05876572327044025
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 3,
+                  "d": 650,
+                  "value": 0.004615384615384616
+                },
+                "xy_columns": {
+                  "n": 1,
+                  "d": 238,
+                  "value": 0.004201680672268907
+                }
+              }
+            }
+          },
+          "covered": {
+            "cells": 65536,
+            "fraction": 1.0,
+            "area_m2": 2621.4400781250006,
+            "predicted_nonempty_xy": 51716,
+            "covered_empty_xy": 13820,
+            "valid_voxels": 823951,
+            "valid_columns": 60212,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 4328,
+                  "d": 4328,
+                  "value": 1.0
+                },
+                "xy_columns": {
+                  "n": 329,
+                  "d": 329,
+                  "value": 1.0
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 34703,
+                  "d": 34703,
+                  "value": 1.0
+                },
+                "xy_columns": {
+                  "n": 23967,
+                  "d": 23967,
+                  "value": 1.0
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 6011,
+                  "d": 6011,
+                  "value": 1.0
+                },
+                "xy_columns": {
+                  "n": 5088,
+                  "d": 5088,
+                  "value": 1.0
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 650,
+                  "d": 650,
+                  "value": 1.0
+                },
+                "xy_columns": {
+                  "n": 238,
+                  "d": 238,
+                  "value": 1.0
+                }
+              }
+            }
+          },
+          "exactly_2_tiles": {
+            "cells": 7680,
+            "fraction": 0.1171875,
+            "area_m2": 307.2000091552735,
+            "predicted_nonempty_xy": 5745,
+            "covered_empty_xy": 1935,
+            "valid_voxels": 86328,
+            "valid_columns": 6605,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 495,
+                  "d": 4328,
+                  "value": 0.11437153419593346
+                },
+                "xy_columns": {
+                  "n": 42,
+                  "d": 329,
+                  "value": 0.1276595744680851
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 5581,
+                  "d": 34703,
+                  "value": 0.16082183096562258
+                },
+                "xy_columns": {
+                  "n": 3235,
+                  "d": 23967,
+                  "value": 0.13497726039971628
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 308,
+                  "d": 6011,
+                  "value": 0.051239394443520214
+                },
+                "xy_columns": {
+                  "n": 291,
+                  "d": 5088,
+                  "value": 0.057193396226415096
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 3,
+                  "d": 650,
+                  "value": 0.004615384615384616
+                },
+                "xy_columns": {
+                  "n": 1,
+                  "d": 238,
+                  "value": 0.004201680672268907
+                }
+              }
+            }
+          },
+          "exactly_3_tiles": {
+            "cells": 0,
+            "fraction": 0.0,
+            "area_m2": 0.0,
+            "predicted_nonempty_xy": 0,
+            "covered_empty_xy": 0,
+            "valid_voxels": 0,
+            "valid_columns": 0,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 4328,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 329,
+                  "value": 0.0
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 34703,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 23967,
+                  "value": 0.0
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 6011,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 5088,
+                  "value": 0.0
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 650,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 238,
+                  "value": 0.0
+                }
+              }
+            }
+          },
+          "exactly_4_tiles": {
+            "cells": 256,
+            "fraction": 0.00390625,
+            "area_m2": 10.240000305175784,
+            "predicted_nonempty_xy": 184,
+            "covered_empty_xy": 72,
+            "valid_voxels": 2159,
+            "valid_columns": 201,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 189,
+                  "d": 4328,
+                  "value": 0.04366913123844732
+                },
+                "xy_columns": {
+                  "n": 16,
+                  "d": 329,
+                  "value": 0.0486322188449848
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 248,
+                  "d": 34703,
+                  "value": 0.007146356222804945
+                },
+                "xy_columns": {
+                  "n": 129,
+                  "d": 23967,
+                  "value": 0.005382400801101515
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 10,
+                  "d": 6011,
+                  "value": 0.0016636167027116952
+                },
+                "xy_columns": {
+                  "n": 8,
+                  "d": 5088,
+                  "value": 0.0015723270440251573
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 650,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 238,
+                  "value": 0.0
+                }
+              }
+            }
+          }
+        },
+        "owner_change_unit_edge_count": 1509,
+        "owner_edges_shape": [
+          [
+            255,
+            256
+          ],
+          [
+            256,
+            255
+          ]
+        ],
+        "owner_edge_length_m": 301.80000449717045
+      },
+      "G2": {
+        "raw_layout": "indomain9",
+        "coverage_array": "coverage_indomain9",
+        "regions": {
+          "uncovered": {
+            "cells": 0,
+            "fraction": 0.0,
+            "area_m2": 0.0,
+            "predicted_nonempty_xy": 0,
+            "covered_empty_xy": 0,
+            "valid_voxels": 0,
+            "valid_columns": 0,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 4328,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 329,
+                  "value": 0.0
+                },
+                "locations": {
+                  "count": 0,
+                  "bounds_half_open_xyz": null,
+                  "bounds_m_xyz": null,
+                  "first_indices_xyz": []
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 34703,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 23967,
+                  "value": 0.0
+                },
+                "locations": {
+                  "count": 0,
+                  "bounds_half_open_xyz": null,
+                  "bounds_m_xyz": null,
+                  "first_indices_xyz": []
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 6011,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 5088,
+                  "value": 0.0
+                },
+                "locations": {
+                  "count": 0,
+                  "bounds_half_open_xyz": null,
+                  "bounds_m_xyz": null,
+                  "first_indices_xyz": []
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 650,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 238,
+                  "value": 0.0
+                },
+                "locations": {
+                  "count": 0,
+                  "bounds_half_open_xyz": null,
+                  "bounds_m_xyz": null,
+                  "first_indices_xyz": []
+                }
+              }
+            }
+          },
+          "single": {
+            "cells": 16384,
+            "fraction": 0.25,
+            "area_m2": 655.3600195312501,
+            "predicted_nonempty_xy": 8184,
+            "covered_empty_xy": 8200,
+            "valid_voxels": 146468,
+            "valid_columns": 12316,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 1439,
+                  "d": 4328,
+                  "value": 0.33248613678373384
+                },
+                "xy_columns": {
+                  "n": 110,
+                  "d": 329,
+                  "value": 0.3343465045592705
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 2947,
+                  "d": 34703,
+                  "value": 0.08492061205083135
+                },
+                "xy_columns": {
+                  "n": 2831,
+                  "d": 23967,
+                  "value": 0.11812074936370844
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 775,
+                  "d": 6011,
+                  "value": 0.12893029446015639
+                },
+                "xy_columns": {
+                  "n": 759,
+                  "d": 5088,
+                  "value": 0.1491745283018868
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 650,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 238,
+                  "value": 0.0
+                }
+              }
+            }
+          },
+          "overlap": {
+            "cells": 49152,
+            "fraction": 0.75,
+            "area_m2": 1966.0800585937504,
+            "predicted_nonempty_xy": 43468,
+            "covered_empty_xy": 5684,
+            "valid_voxels": 677483,
+            "valid_columns": 47896,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 2889,
+                  "d": 4328,
+                  "value": 0.6675138632162662
+                },
+                "xy_columns": {
+                  "n": 219,
+                  "d": 329,
+                  "value": 0.6656534954407295
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 31756,
+                  "d": 34703,
+                  "value": 0.9150793879491687
+                },
+                "xy_columns": {
+                  "n": 21136,
+                  "d": 23967,
+                  "value": 0.8818792506362916
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 5236,
+                  "d": 6011,
+                  "value": 0.8710697055398436
+                },
+                "xy_columns": {
+                  "n": 4329,
+                  "d": 5088,
+                  "value": 0.8508254716981132
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 650,
+                  "d": 650,
+                  "value": 1.0
+                },
+                "xy_columns": {
+                  "n": 238,
+                  "d": 238,
+                  "value": 1.0
+                }
+              }
+            }
+          },
+          "covered": {
+            "cells": 65536,
+            "fraction": 1.0,
+            "area_m2": 2621.4400781250006,
+            "predicted_nonempty_xy": 51652,
+            "covered_empty_xy": 13884,
+            "valid_voxels": 823951,
+            "valid_columns": 60212,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 4328,
+                  "d": 4328,
+                  "value": 1.0
+                },
+                "xy_columns": {
+                  "n": 329,
+                  "d": 329,
+                  "value": 1.0
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 34703,
+                  "d": 34703,
+                  "value": 1.0
+                },
+                "xy_columns": {
+                  "n": 23967,
+                  "d": 23967,
+                  "value": 1.0
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 6011,
+                  "d": 6011,
+                  "value": 1.0
+                },
+                "xy_columns": {
+                  "n": 5088,
+                  "d": 5088,
+                  "value": 1.0
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 650,
+                  "d": 650,
+                  "value": 1.0
+                },
+                "xy_columns": {
+                  "n": 238,
+                  "d": 238,
+                  "value": 1.0
+                }
+              }
+            }
+          },
+          "exactly_2_tiles": {
+            "cells": 32768,
+            "fraction": 0.5,
+            "area_m2": 1310.7200390625003,
+            "predicted_nonempty_xy": 27711,
+            "covered_empty_xy": 5057,
+            "valid_voxels": 430099,
+            "valid_columns": 31512,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 2889,
+                  "d": 4328,
+                  "value": 0.6675138632162662
+                },
+                "xy_columns": {
+                  "n": 219,
+                  "d": 329,
+                  "value": 0.6656534954407295
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 18423,
+                  "d": 34703,
+                  "value": 0.5308762931158689
+                },
+                "xy_columns": {
+                  "n": 14186,
+                  "d": 23967,
+                  "value": 0.5918971919722953
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 3328,
+                  "d": 6011,
+                  "value": 0.5536516386624522
+                },
+                "xy_columns": {
+                  "n": 2803,
+                  "d": 5088,
+                  "value": 0.5509040880503144
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 650,
+                  "d": 650,
+                  "value": 1.0
+                },
+                "xy_columns": {
+                  "n": 238,
+                  "d": 238,
+                  "value": 1.0
+                }
+              }
+            }
+          },
+          "exactly_3_tiles": {
+            "cells": 0,
+            "fraction": 0.0,
+            "area_m2": 0.0,
+            "predicted_nonempty_xy": 0,
+            "covered_empty_xy": 0,
+            "valid_voxels": 0,
+            "valid_columns": 0,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 4328,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 329,
+                  "value": 0.0
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 34703,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 23967,
+                  "value": 0.0
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 6011,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 5088,
+                  "value": 0.0
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 650,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 238,
+                  "value": 0.0
+                }
+              }
+            }
+          },
+          "exactly_4_tiles": {
+            "cells": 16384,
+            "fraction": 0.25,
+            "area_m2": 655.3600195312501,
+            "predicted_nonempty_xy": 15757,
+            "covered_empty_xy": 627,
+            "valid_voxels": 247384,
+            "valid_columns": 16384,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 4328,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 329,
+                  "value": 0.0
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 13333,
+                  "d": 34703,
+                  "value": 0.38420309483329973
+                },
+                "xy_columns": {
+                  "n": 6950,
+                  "d": 23967,
+                  "value": 0.28998205866399634
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 1908,
+                  "d": 6011,
+                  "value": 0.31741806687739144
+                },
+                "xy_columns": {
+                  "n": 1526,
+                  "d": 5088,
+                  "value": 0.29992138364779874
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 650,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 238,
+                  "value": 0.0
+                }
+              }
+            }
+          }
+        },
+        "owner_change_unit_edge_count": 1024,
+        "owner_edges_shape": [
+          [
+            255,
+            256
+          ],
+          [
+            256,
+            255
+          ]
+        ],
+        "owner_edge_length_m": 204.8000030517578
+      },
+      "G3": {
+        "raw_layout": "indomain9",
+        "coverage_array": "coverage_indomain9",
+        "regions": {
+          "uncovered": {
+            "cells": 0,
+            "fraction": 0.0,
+            "area_m2": 0.0,
+            "predicted_nonempty_xy": 0,
+            "covered_empty_xy": 0,
+            "valid_voxels": 0,
+            "valid_columns": 0,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 4328,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 329,
+                  "value": 0.0
+                },
+                "locations": {
+                  "count": 0,
+                  "bounds_half_open_xyz": null,
+                  "bounds_m_xyz": null,
+                  "first_indices_xyz": []
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 34703,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 23967,
+                  "value": 0.0
+                },
+                "locations": {
+                  "count": 0,
+                  "bounds_half_open_xyz": null,
+                  "bounds_m_xyz": null,
+                  "first_indices_xyz": []
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 6011,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 5088,
+                  "value": 0.0
+                },
+                "locations": {
+                  "count": 0,
+                  "bounds_half_open_xyz": null,
+                  "bounds_m_xyz": null,
+                  "first_indices_xyz": []
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 650,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 238,
+                  "value": 0.0
+                },
+                "locations": {
+                  "count": 0,
+                  "bounds_half_open_xyz": null,
+                  "bounds_m_xyz": null,
+                  "first_indices_xyz": []
+                }
+              }
+            }
+          },
+          "single": {
+            "cells": 16384,
+            "fraction": 0.25,
+            "area_m2": 655.3600195312501,
+            "predicted_nonempty_xy": 8184,
+            "covered_empty_xy": 8200,
+            "valid_voxels": 146468,
+            "valid_columns": 12316,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 1439,
+                  "d": 4328,
+                  "value": 0.33248613678373384
+                },
+                "xy_columns": {
+                  "n": 110,
+                  "d": 329,
+                  "value": 0.3343465045592705
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 2947,
+                  "d": 34703,
+                  "value": 0.08492061205083135
+                },
+                "xy_columns": {
+                  "n": 2831,
+                  "d": 23967,
+                  "value": 0.11812074936370844
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 775,
+                  "d": 6011,
+                  "value": 0.12893029446015639
+                },
+                "xy_columns": {
+                  "n": 759,
+                  "d": 5088,
+                  "value": 0.1491745283018868
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 650,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 238,
+                  "value": 0.0
+                }
+              }
+            }
+          },
+          "overlap": {
+            "cells": 49152,
+            "fraction": 0.75,
+            "area_m2": 1966.0800585937504,
+            "predicted_nonempty_xy": 43547,
+            "covered_empty_xy": 5605,
+            "valid_voxels": 677483,
+            "valid_columns": 47896,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 2889,
+                  "d": 4328,
+                  "value": 0.6675138632162662
+                },
+                "xy_columns": {
+                  "n": 219,
+                  "d": 329,
+                  "value": 0.6656534954407295
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 31756,
+                  "d": 34703,
+                  "value": 0.9150793879491687
+                },
+                "xy_columns": {
+                  "n": 21136,
+                  "d": 23967,
+                  "value": 0.8818792506362916
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 5236,
+                  "d": 6011,
+                  "value": 0.8710697055398436
+                },
+                "xy_columns": {
+                  "n": 4329,
+                  "d": 5088,
+                  "value": 0.8508254716981132
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 650,
+                  "d": 650,
+                  "value": 1.0
+                },
+                "xy_columns": {
+                  "n": 238,
+                  "d": 238,
+                  "value": 1.0
+                }
+              }
+            }
+          },
+          "covered": {
+            "cells": 65536,
+            "fraction": 1.0,
+            "area_m2": 2621.4400781250006,
+            "predicted_nonempty_xy": 51731,
+            "covered_empty_xy": 13805,
+            "valid_voxels": 823951,
+            "valid_columns": 60212,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 4328,
+                  "d": 4328,
+                  "value": 1.0
+                },
+                "xy_columns": {
+                  "n": 329,
+                  "d": 329,
+                  "value": 1.0
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 34703,
+                  "d": 34703,
+                  "value": 1.0
+                },
+                "xy_columns": {
+                  "n": 23967,
+                  "d": 23967,
+                  "value": 1.0
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 6011,
+                  "d": 6011,
+                  "value": 1.0
+                },
+                "xy_columns": {
+                  "n": 5088,
+                  "d": 5088,
+                  "value": 1.0
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 650,
+                  "d": 650,
+                  "value": 1.0
+                },
+                "xy_columns": {
+                  "n": 238,
+                  "d": 238,
+                  "value": 1.0
+                }
+              }
+            }
+          },
+          "exactly_2_tiles": {
+            "cells": 32768,
+            "fraction": 0.5,
+            "area_m2": 1310.7200390625003,
+            "predicted_nonempty_xy": 27711,
+            "covered_empty_xy": 5057,
+            "valid_voxels": 430099,
+            "valid_columns": 31512,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 2889,
+                  "d": 4328,
+                  "value": 0.6675138632162662
+                },
+                "xy_columns": {
+                  "n": 219,
+                  "d": 329,
+                  "value": 0.6656534954407295
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 18423,
+                  "d": 34703,
+                  "value": 0.5308762931158689
+                },
+                "xy_columns": {
+                  "n": 14186,
+                  "d": 23967,
+                  "value": 0.5918971919722953
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 3328,
+                  "d": 6011,
+                  "value": 0.5536516386624522
+                },
+                "xy_columns": {
+                  "n": 2803,
+                  "d": 5088,
+                  "value": 0.5509040880503144
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 650,
+                  "d": 650,
+                  "value": 1.0
+                },
+                "xy_columns": {
+                  "n": 238,
+                  "d": 238,
+                  "value": 1.0
+                }
+              }
+            }
+          },
+          "exactly_3_tiles": {
+            "cells": 0,
+            "fraction": 0.0,
+            "area_m2": 0.0,
+            "predicted_nonempty_xy": 0,
+            "covered_empty_xy": 0,
+            "valid_voxels": 0,
+            "valid_columns": 0,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 4328,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 329,
+                  "value": 0.0
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 34703,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 23967,
+                  "value": 0.0
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 6011,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 5088,
+                  "value": 0.0
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 650,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 238,
+                  "value": 0.0
+                }
+              }
+            }
+          },
+          "exactly_4_tiles": {
+            "cells": 16384,
+            "fraction": 0.25,
+            "area_m2": 655.3600195312501,
+            "predicted_nonempty_xy": 15836,
+            "covered_empty_xy": 548,
+            "valid_voxels": 247384,
+            "valid_columns": 16384,
+            "truth_in_area": {
+              "building": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 4328,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 329,
+                  "value": 0.0
+                }
+              },
+              "road": {
+                "xyz_voxels": {
+                  "n": 13333,
+                  "d": 34703,
+                  "value": 0.38420309483329973
+                },
+                "xy_columns": {
+                  "n": 6950,
+                  "d": 23967,
+                  "value": 0.28998205866399634
+                }
+              },
+              "sidewalk": {
+                "xyz_voxels": {
+                  "n": 1908,
+                  "d": 6011,
+                  "value": 0.31741806687739144
+                },
+                "xy_columns": {
+                  "n": 1526,
+                  "d": 5088,
+                  "value": 0.29992138364779874
+                }
+              },
+              "vehicle": {
+                "xyz_voxels": {
+                  "n": 0,
+                  "d": 650,
+                  "value": 0.0
+                },
+                "xy_columns": {
+                  "n": 0,
+                  "d": 238,
+                  "value": 0.0
+                }
+              }
+            }
+          }
+        },
+        "owner_change_unit_edge_count": 1290,
+        "owner_edges_shape": [
+          [
+            255,
+            256
+          ],
+          [
+            256,
+            255
+          ]
+        ],
+        "owner_edge_length_m": 258.0000038444996
+      }
+    },
+    "expected": {
+      "G0_covered": 61504,
+      "G1_covered": 65536,
+      "uncovered_reduction": 4032
+    },
+    "observed": {
+      "G0_covered": 61504,
+      "G1_covered": 65536,
+      "uncovered_reduction": 4032
+    },
+    "expected_matches": true,
+    "raw_windows": {
+      "default4": [
+        {
+          "index": 0,
+          "offset_xy": [
+            0,
+            128
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              0,
+              128
+            ],
+            [
+              128,
+              256
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              0,
+              128
+            ],
+            [
+              128,
+              256
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -25.600000381469727,
+              0.0
+            ],
+            [
+              0.0,
+              25.600000381469727
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-default/generated/sample/Generated/result_0_0.txt"
+        },
+        {
+          "index": 1,
+          "offset_xy": [
+            120,
+            128
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              120,
+              128
+            ],
+            [
+              248,
+              256
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              120,
+              128
+            ],
+            [
+              248,
+              256
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -1.600000023841858,
+              0.0
+            ],
+            [
+              24.00000035762787,
+              25.600000381469727
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-default/generated/sample/Generated/result_0_1.txt"
+        },
+        {
+          "index": 2,
+          "offset_xy": [
+            0,
+            8
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              0,
+              8
+            ],
+            [
+              128,
+              136
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              0,
+              8
+            ],
+            [
+              128,
+              136
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -25.600000381469727,
+              -24.00000035762787
+            ],
+            [
+              0.0,
+              1.600000023841858
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-default/generated/sample/Generated/result_0_2.txt"
+        },
+        {
+          "index": 3,
+          "offset_xy": [
+            120,
+            8
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              120,
+              8
+            ],
+            [
+              248,
+              136
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              120,
+              8
+            ],
+            [
+              248,
+              136
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -1.600000023841858,
+              -24.00000035762787
+            ],
+            [
+              24.00000035762787,
+              1.600000023841858
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-default/generated/sample/Generated/result_0_3.txt"
+        }
+      ],
+      "border9": [
+        {
+          "index": 0,
+          "offset_xy": [
+            0,
+            128
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              0,
+              128
+            ],
+            [
+              128,
+              256
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              0,
+              128
+            ],
+            [
+              128,
+              256
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -25.600000381469727,
+              0.0
+            ],
+            [
+              0.0,
+              25.600000381469727
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-full-v1/generated/sample/Generated/result_0_0.txt"
+        },
+        {
+          "index": 1,
+          "offset_xy": [
+            120,
+            128
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              120,
+              128
+            ],
+            [
+              248,
+              256
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              120,
+              128
+            ],
+            [
+              248,
+              256
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -1.600000023841858,
+              0.0
+            ],
+            [
+              24.00000035762787,
+              25.600000381469727
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-full-v1/generated/sample/Generated/result_0_1.txt"
+        },
+        {
+          "index": 2,
+          "offset_xy": [
+            0,
+            8
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              0,
+              8
+            ],
+            [
+              128,
+              136
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              0,
+              8
+            ],
+            [
+              128,
+              136
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -25.600000381469727,
+              -24.00000035762787
+            ],
+            [
+              0.0,
+              1.600000023841858
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-full-v1/generated/sample/Generated/result_0_2.txt"
+        },
+        {
+          "index": 3,
+          "offset_xy": [
+            120,
+            8
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              120,
+              8
+            ],
+            [
+              248,
+              136
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              120,
+              8
+            ],
+            [
+              248,
+              136
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -1.600000023841858,
+              -24.00000035762787
+            ],
+            [
+              24.00000035762787,
+              1.600000023841858
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-full-v1/generated/sample/Generated/result_0_3.txt"
+        },
+        {
+          "index": 4,
+          "offset_xy": [
+            240,
+            128
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              240,
+              128
+            ],
+            [
+              368,
+              256
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              240,
+              128
+            ],
+            [
+              256,
+              256
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              22.40000033378601,
+              0.0
+            ],
+            [
+              48.00000071525574,
+              25.600000381469727
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-full-v1/generated/sample/Generated/result_0_4.txt"
+        },
+        {
+          "index": 5,
+          "offset_xy": [
+            240,
+            8
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              240,
+              8
+            ],
+            [
+              368,
+              136
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              240,
+              8
+            ],
+            [
+              256,
+              136
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              22.40000033378601,
+              -24.00000035762787
+            ],
+            [
+              48.00000071525574,
+              1.600000023841858
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-full-v1/generated/sample/Generated/result_0_5.txt"
+        },
+        {
+          "index": 6,
+          "offset_xy": [
+            0,
+            -112
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              0,
+              -112
+            ],
+            [
+              128,
+              16
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              0,
+              0
+            ],
+            [
+              128,
+              16
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -25.600000381469727,
+              -48.00000071525574
+            ],
+            [
+              0.0,
+              -22.40000033378601
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-full-v1/generated/sample/Generated/result_0_6.txt"
+        },
+        {
+          "index": 7,
+          "offset_xy": [
+            120,
+            -112
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              120,
+              -112
+            ],
+            [
+              248,
+              16
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              120,
+              0
+            ],
+            [
+              248,
+              16
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -1.600000023841858,
+              -48.00000071525574
+            ],
+            [
+              24.00000035762787,
+              -22.40000033378601
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-full-v1/generated/sample/Generated/result_0_7.txt"
+        },
+        {
+          "index": 8,
+          "offset_xy": [
+            240,
+            -112
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              240,
+              -112
+            ],
+            [
+              368,
+              16
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              240,
+              0
+            ],
+            [
+              256,
+              16
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              22.40000033378601,
+              -48.00000071525574
+            ],
+            [
+              48.00000071525574,
+              -22.40000033378601
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-full-v1/generated/sample/Generated/result_0_8.txt"
+        }
+      ],
+      "indomain9": [
+        {
+          "index": 0,
+          "offset_xy": [
+            0,
+            128
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              0,
+              128
+            ],
+            [
+              128,
+              256
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              0,
+              128
+            ],
+            [
+              128,
+              256
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -25.600000381469727,
+              0.0
+            ],
+            [
+              0.0,
+              25.600000381469727
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-seam-v2/generated/sample/Generated/result_0_0.txt"
+        },
+        {
+          "index": 1,
+          "offset_xy": [
+            64,
+            128
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              64,
+              128
+            ],
+            [
+              192,
+              256
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              64,
+              128
+            ],
+            [
+              192,
+              256
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -12.800000190734863,
+              0.0
+            ],
+            [
+              12.800000190734863,
+              25.600000381469727
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-seam-v2/generated/sample/Generated/result_0_1.txt"
+        },
+        {
+          "index": 2,
+          "offset_xy": [
+            128,
+            128
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              128,
+              128
+            ],
+            [
+              256,
+              256
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              128,
+              128
+            ],
+            [
+              256,
+              256
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              25.600000381469727,
+              25.600000381469727
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-seam-v2/generated/sample/Generated/result_0_2.txt"
+        },
+        {
+          "index": 3,
+          "offset_xy": [
+            0,
+            64
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              0,
+              64
+            ],
+            [
+              128,
+              192
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              0,
+              64
+            ],
+            [
+              128,
+              192
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -25.600000381469727,
+              -12.800000190734863
+            ],
+            [
+              0.0,
+              12.800000190734863
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-seam-v2/generated/sample/Generated/result_0_3.txt"
+        },
+        {
+          "index": 4,
+          "offset_xy": [
+            64,
+            64
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              64,
+              64
+            ],
+            [
+              192,
+              192
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              64,
+              64
+            ],
+            [
+              192,
+              192
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -12.800000190734863,
+              -12.800000190734863
+            ],
+            [
+              12.800000190734863,
+              12.800000190734863
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-seam-v2/generated/sample/Generated/result_0_4.txt"
+        },
+        {
+          "index": 5,
+          "offset_xy": [
+            128,
+            64
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              128,
+              64
+            ],
+            [
+              256,
+              192
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              128,
+              64
+            ],
+            [
+              256,
+              192
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              0.0,
+              -12.800000190734863
+            ],
+            [
+              25.600000381469727,
+              12.800000190734863
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-seam-v2/generated/sample/Generated/result_0_5.txt"
+        },
+        {
+          "index": 6,
+          "offset_xy": [
+            0,
+            0
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              0,
+              0
+            ],
+            [
+              128,
+              128
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              0,
+              0
+            ],
+            [
+              128,
+              128
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -25.600000381469727,
+              -25.600000381469727
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-seam-v2/generated/sample/Generated/result_0_6.txt"
+        },
+        {
+          "index": 7,
+          "offset_xy": [
+            64,
+            0
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              64,
+              0
+            ],
+            [
+              192,
+              128
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              64,
+              0
+            ],
+            [
+              192,
+              128
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -12.800000190734863,
+              -25.600000381469727
+            ],
+            [
+              12.800000190734863,
+              0.0
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-seam-v2/generated/sample/Generated/result_0_7.txt"
+        },
+        {
+          "index": 8,
+          "offset_xy": [
+            128,
+            0
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              128,
+              0
+            ],
+            [
+              256,
+              128
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              128,
+              0
+            ],
+            [
+              256,
+              128
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              0.0,
+              -25.600000381469727
+            ],
+            [
+              25.600000381469727,
+              0.0
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/real-town07/s3-seam-v2/generated/sample/Generated/result_0_8.txt"
+        }
+      ]
+    },
+    "bands": {
+      "all": {
+        "xy": 65536,
+        "valid_xyz": 823951,
+        "valid_xy": 60212
+      },
+      "G2_seam": {
+        "xy": 4032,
+        "valid_xyz": 56867,
+        "valid_xy": 3943
+      },
+      "G2_control": {
+        "xy": 3520,
+        "valid_xyz": 48773,
+        "valid_xy": 3431
+      },
+      "historical_seam": {
+        "xy": 11712,
+        "valid_xyz": 150203,
+        "valid_xy": 10770
+      },
+      "ssd_branch": {
+        "xy": 4408,
+        "valid_xyz": 55408,
+        "valid_xy": 3760
+      }
+    }
+  },
+  "20261015": {
+    "variants": {
+      "G0": {
+        "raw_layout": "default4",
+        "coverage_array": "coverage_default4",
+        "regions": {
+          "uncovered": {
+            "cells": 4032,
+            "fraction": 0.0615234375,
+            "area_m2": 161.2800048065186,
+            "predicted_nonempty_xy": 0,
+            "covered_empty_xy": 0
+          },
+          "single": {
+            "cells": 57600,
+            "fraction": 0.87890625,
+            "area_m2": 2304.0000686645512,
+            "predicted_nonempty_xy": 23400,
+            "covered_empty_xy": 34200
+          },
+          "overlap": {
+            "cells": 3904,
+            "fraction": 0.0595703125,
+            "area_m2": 156.16000465393068,
+            "predicted_nonempty_xy": 2999,
+            "covered_empty_xy": 905
+          },
+          "covered": {
+            "cells": 61504,
+            "fraction": 0.9384765625,
+            "area_m2": 2460.160073318482,
+            "predicted_nonempty_xy": 26399,
+            "covered_empty_xy": 35105
+          },
+          "exactly_2_tiles": {
+            "cells": 3840,
+            "fraction": 0.05859375,
+            "area_m2": 153.60000457763675,
+            "predicted_nonempty_xy": 2935,
+            "covered_empty_xy": 905
+          },
+          "exactly_3_tiles": {
+            "cells": 0,
+            "fraction": 0.0,
+            "area_m2": 0.0,
+            "predicted_nonempty_xy": 0,
+            "covered_empty_xy": 0
+          },
+          "exactly_4_tiles": {
+            "cells": 64,
+            "fraction": 0.0009765625,
+            "area_m2": 2.560000076293946,
+            "predicted_nonempty_xy": 64,
+            "covered_empty_xy": 0
+          }
+        },
+        "owner_change_unit_edge_count": 1018,
+        "owner_edges_shape": [
+          [
+            255,
+            256
+          ],
+          [
+            256,
+            255
+          ]
+        ],
+        "owner_edge_length_m": 203.60000303387642
+      },
+      "G1": {
+        "raw_layout": "border9",
+        "coverage_array": "coverage_border9",
+        "regions": {
+          "uncovered": {
+            "cells": 0,
+            "fraction": 0.0,
+            "area_m2": 0.0,
+            "predicted_nonempty_xy": 0,
+            "covered_empty_xy": 0
+          },
+          "single": {
+            "cells": 57600,
+            "fraction": 0.87890625,
+            "area_m2": 2304.0000686645512,
+            "predicted_nonempty_xy": 23183,
+            "covered_empty_xy": 34417
+          },
+          "overlap": {
+            "cells": 7936,
+            "fraction": 0.12109375,
+            "area_m2": 317.4400094604493,
+            "predicted_nonempty_xy": 4164,
+            "covered_empty_xy": 3772
+          },
+          "covered": {
+            "cells": 65536,
+            "fraction": 1.0,
+            "area_m2": 2621.4400781250006,
+            "predicted_nonempty_xy": 27347,
+            "covered_empty_xy": 38189
+          },
+          "exactly_2_tiles": {
+            "cells": 7680,
+            "fraction": 0.1171875,
+            "area_m2": 307.2000091552735,
+            "predicted_nonempty_xy": 4037,
+            "covered_empty_xy": 3643
+          },
+          "exactly_3_tiles": {
+            "cells": 0,
+            "fraction": 0.0,
+            "area_m2": 0.0,
+            "predicted_nonempty_xy": 0,
+            "covered_empty_xy": 0
+          },
+          "exactly_4_tiles": {
+            "cells": 256,
+            "fraction": 0.00390625,
+            "area_m2": 10.240000305175784,
+            "predicted_nonempty_xy": 127,
+            "covered_empty_xy": 129
+          }
+        },
+        "owner_change_unit_edge_count": 1201,
+        "owner_edges_shape": [
+          [
+            255,
+            256
+          ],
+          [
+            256,
+            255
+          ]
+        ],
+        "owner_edge_length_m": 240.20000357925892
+      },
+      "G2": {
+        "raw_layout": "indomain9",
+        "coverage_array": "coverage_indomain9",
+        "regions": {
+          "uncovered": {
+            "cells": 0,
+            "fraction": 0.0,
+            "area_m2": 0.0,
+            "predicted_nonempty_xy": 0,
+            "covered_empty_xy": 0
+          },
+          "single": {
+            "cells": 16384,
+            "fraction": 0.25,
+            "area_m2": 655.3600195312501,
+            "predicted_nonempty_xy": 2503,
+            "covered_empty_xy": 13881
+          },
+          "overlap": {
+            "cells": 49152,
+            "fraction": 0.75,
+            "area_m2": 1966.0800585937504,
+            "predicted_nonempty_xy": 24628,
+            "covered_empty_xy": 24524
+          },
+          "covered": {
+            "cells": 65536,
+            "fraction": 1.0,
+            "area_m2": 2621.4400781250006,
+            "predicted_nonempty_xy": 27131,
+            "covered_empty_xy": 38405
+          },
+          "exactly_2_tiles": {
+            "cells": 32768,
+            "fraction": 0.5,
+            "area_m2": 1310.7200390625003,
+            "predicted_nonempty_xy": 13672,
+            "covered_empty_xy": 19096
+          },
+          "exactly_3_tiles": {
+            "cells": 0,
+            "fraction": 0.0,
+            "area_m2": 0.0,
+            "predicted_nonempty_xy": 0,
+            "covered_empty_xy": 0
+          },
+          "exactly_4_tiles": {
+            "cells": 16384,
+            "fraction": 0.25,
+            "area_m2": 655.3600195312501,
+            "predicted_nonempty_xy": 10956,
+            "covered_empty_xy": 5428
+          }
+        },
+        "owner_change_unit_edge_count": 1024,
+        "owner_edges_shape": [
+          [
+            255,
+            256
+          ],
+          [
+            256,
+            255
+          ]
+        ],
+        "owner_edge_length_m": 204.8000030517578
+      },
+      "G3": {
+        "raw_layout": "indomain9",
+        "coverage_array": "coverage_indomain9",
+        "regions": {
+          "uncovered": {
+            "cells": 0,
+            "fraction": 0.0,
+            "area_m2": 0.0,
+            "predicted_nonempty_xy": 0,
+            "covered_empty_xy": 0
+          },
+          "single": {
+            "cells": 16384,
+            "fraction": 0.25,
+            "area_m2": 655.3600195312501,
+            "predicted_nonempty_xy": 2503,
+            "covered_empty_xy": 13881
+          },
+          "overlap": {
+            "cells": 49152,
+            "fraction": 0.75,
+            "area_m2": 1966.0800585937504,
+            "predicted_nonempty_xy": 24656,
+            "covered_empty_xy": 24496
+          },
+          "covered": {
+            "cells": 65536,
+            "fraction": 1.0,
+            "area_m2": 2621.4400781250006,
+            "predicted_nonempty_xy": 27159,
+            "covered_empty_xy": 38377
+          },
+          "exactly_2_tiles": {
+            "cells": 32768,
+            "fraction": 0.5,
+            "area_m2": 1310.7200390625003,
+            "predicted_nonempty_xy": 13672,
+            "covered_empty_xy": 19096
+          },
+          "exactly_3_tiles": {
+            "cells": 0,
+            "fraction": 0.0,
+            "area_m2": 0.0,
+            "predicted_nonempty_xy": 0,
+            "covered_empty_xy": 0
+          },
+          "exactly_4_tiles": {
+            "cells": 16384,
+            "fraction": 0.25,
+            "area_m2": 655.3600195312501,
+            "predicted_nonempty_xy": 10984,
+            "covered_empty_xy": 5400
+          }
+        },
+        "owner_change_unit_edge_count": 1132,
+        "owner_edges_shape": [
+          [
+            255,
+            256
+          ],
+          [
+            256,
+            255
+          ]
+        ],
+        "owner_edge_length_m": 226.4000033736229
+      }
+    },
+    "expected": {
+      "G0_covered": 61504,
+      "G1_covered": 65536,
+      "uncovered_reduction": 4032
+    },
+    "observed": {
+      "G0_covered": 61504,
+      "G1_covered": 65536,
+      "uncovered_reduction": 4032
+    },
+    "expected_matches": true,
+    "raw_windows": {
+      "default4": [
+        {
+          "index": 0,
+          "offset_xy": [
+            0,
+            128
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              0,
+              128
+            ],
+            [
+              128,
+              256
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              0,
+              128
+            ],
+            [
+              128,
+              256
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -25.600000381469727,
+              0.0
+            ],
+            [
+              0.0,
+              25.600000381469727
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/s3-20261126/generated/sample/Generated/result_0_0.txt"
+        },
+        {
+          "index": 1,
+          "offset_xy": [
+            120,
+            128
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              120,
+              128
+            ],
+            [
+              248,
+              256
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              120,
+              128
+            ],
+            [
+              248,
+              256
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -1.600000023841858,
+              0.0
+            ],
+            [
+              24.00000035762787,
+              25.600000381469727
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/s3-20261126/generated/sample/Generated/result_0_1.txt"
+        },
+        {
+          "index": 2,
+          "offset_xy": [
+            0,
+            8
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              0,
+              8
+            ],
+            [
+              128,
+              136
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              0,
+              8
+            ],
+            [
+              128,
+              136
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -25.600000381469727,
+              -24.00000035762787
+            ],
+            [
+              0.0,
+              1.600000023841858
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/s3-20261126/generated/sample/Generated/result_0_2.txt"
+        },
+        {
+          "index": 3,
+          "offset_xy": [
+            120,
+            8
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              120,
+              8
+            ],
+            [
+              248,
+              136
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              120,
+              8
+            ],
+            [
+              248,
+              136
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -1.600000023841858,
+              -24.00000035762787
+            ],
+            [
+              24.00000035762787,
+              1.600000023841858
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/s3-20261126/generated/sample/Generated/result_0_3.txt"
+        }
+      ],
+      "border9": [
+        {
+          "index": 0,
+          "offset_xy": [
+            0,
+            128
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              0,
+              128
+            ],
+            [
+              128,
+              256
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              0,
+              128
+            ],
+            [
+              128,
+              256
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -25.600000381469727,
+              0.0
+            ],
+            [
+              0.0,
+              25.600000381469727
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/s3-full-v1-seed20261015/generated/sample/Generated/result_0_0.txt"
+        },
+        {
+          "index": 1,
+          "offset_xy": [
+            120,
+            128
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              120,
+              128
+            ],
+            [
+              248,
+              256
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              120,
+              128
+            ],
+            [
+              248,
+              256
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -1.600000023841858,
+              0.0
+            ],
+            [
+              24.00000035762787,
+              25.600000381469727
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/s3-full-v1-seed20261015/generated/sample/Generated/result_0_1.txt"
+        },
+        {
+          "index": 2,
+          "offset_xy": [
+            0,
+            8
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              0,
+              8
+            ],
+            [
+              128,
+              136
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              0,
+              8
+            ],
+            [
+              128,
+              136
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -25.600000381469727,
+              -24.00000035762787
+            ],
+            [
+              0.0,
+              1.600000023841858
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/s3-full-v1-seed20261015/generated/sample/Generated/result_0_2.txt"
+        },
+        {
+          "index": 3,
+          "offset_xy": [
+            120,
+            8
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              120,
+              8
+            ],
+            [
+              248,
+              136
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              120,
+              8
+            ],
+            [
+              248,
+              136
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -1.600000023841858,
+              -24.00000035762787
+            ],
+            [
+              24.00000035762787,
+              1.600000023841858
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/s3-full-v1-seed20261015/generated/sample/Generated/result_0_3.txt"
+        },
+        {
+          "index": 4,
+          "offset_xy": [
+            240,
+            128
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              240,
+              128
+            ],
+            [
+              368,
+              256
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              240,
+              128
+            ],
+            [
+              256,
+              256
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              22.40000033378601,
+              0.0
+            ],
+            [
+              48.00000071525574,
+              25.600000381469727
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/s3-full-v1-seed20261015/generated/sample/Generated/result_0_4.txt"
+        },
+        {
+          "index": 5,
+          "offset_xy": [
+            240,
+            8
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              240,
+              8
+            ],
+            [
+              368,
+              136
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              240,
+              8
+            ],
+            [
+              256,
+              136
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              22.40000033378601,
+              -24.00000035762787
+            ],
+            [
+              48.00000071525574,
+              1.600000023841858
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/s3-full-v1-seed20261015/generated/sample/Generated/result_0_5.txt"
+        },
+        {
+          "index": 6,
+          "offset_xy": [
+            0,
+            -112
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              0,
+              -112
+            ],
+            [
+              128,
+              16
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              0,
+              0
+            ],
+            [
+              128,
+              16
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -25.600000381469727,
+              -48.00000071525574
+            ],
+            [
+              0.0,
+              -22.40000033378601
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/s3-full-v1-seed20261015/generated/sample/Generated/result_0_6.txt"
+        },
+        {
+          "index": 7,
+          "offset_xy": [
+            120,
+            -112
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              120,
+              -112
+            ],
+            [
+              248,
+              16
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              120,
+              0
+            ],
+            [
+              248,
+              16
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -1.600000023841858,
+              -48.00000071525574
+            ],
+            [
+              24.00000035762787,
+              -22.40000033378601
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/s3-full-v1-seed20261015/generated/sample/Generated/result_0_7.txt"
+        },
+        {
+          "index": 8,
+          "offset_xy": [
+            240,
+            -112
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              240,
+              -112
+            ],
+            [
+              368,
+              16
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              240,
+              0
+            ],
+            [
+              256,
+              16
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              22.40000033378601,
+              -48.00000071525574
+            ],
+            [
+              48.00000071525574,
+              -22.40000033378601
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/s3-full-v1-seed20261015/generated/sample/Generated/result_0_8.txt"
+        }
+      ],
+      "indomain9": [
+        {
+          "index": 0,
+          "offset_xy": [
+            0,
+            128
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              0,
+              128
+            ],
+            [
+              128,
+              256
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              0,
+              128
+            ],
+            [
+              128,
+              256
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -25.600000381469727,
+              0.0
+            ],
+            [
+              0.0,
+              25.600000381469727
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/seam-v2-seed20261015/generated/sample/Generated/result_0_0.txt"
+        },
+        {
+          "index": 1,
+          "offset_xy": [
+            64,
+            128
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              64,
+              128
+            ],
+            [
+              192,
+              256
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              64,
+              128
+            ],
+            [
+              192,
+              256
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -12.800000190734863,
+              0.0
+            ],
+            [
+              12.800000190734863,
+              25.600000381469727
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/seam-v2-seed20261015/generated/sample/Generated/result_0_1.txt"
+        },
+        {
+          "index": 2,
+          "offset_xy": [
+            128,
+            128
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              128,
+              128
+            ],
+            [
+              256,
+              256
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              128,
+              128
+            ],
+            [
+              256,
+              256
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              25.600000381469727,
+              25.600000381469727
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/seam-v2-seed20261015/generated/sample/Generated/result_0_2.txt"
+        },
+        {
+          "index": 3,
+          "offset_xy": [
+            0,
+            64
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              0,
+              64
+            ],
+            [
+              128,
+              192
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              0,
+              64
+            ],
+            [
+              128,
+              192
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -25.600000381469727,
+              -12.800000190734863
+            ],
+            [
+              0.0,
+              12.800000190734863
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/seam-v2-seed20261015/generated/sample/Generated/result_0_3.txt"
+        },
+        {
+          "index": 4,
+          "offset_xy": [
+            64,
+            64
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              64,
+              64
+            ],
+            [
+              192,
+              192
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              64,
+              64
+            ],
+            [
+              192,
+              192
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -12.800000190734863,
+              -12.800000190734863
+            ],
+            [
+              12.800000190734863,
+              12.800000190734863
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/seam-v2-seed20261015/generated/sample/Generated/result_0_4.txt"
+        },
+        {
+          "index": 5,
+          "offset_xy": [
+            128,
+            64
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              128,
+              64
+            ],
+            [
+              256,
+              192
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              128,
+              64
+            ],
+            [
+              256,
+              192
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              0.0,
+              -12.800000190734863
+            ],
+            [
+              25.600000381469727,
+              12.800000190734863
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/seam-v2-seed20261015/generated/sample/Generated/result_0_5.txt"
+        },
+        {
+          "index": 6,
+          "offset_xy": [
+            0,
+            0
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              0,
+              0
+            ],
+            [
+              128,
+              128
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              0,
+              0
+            ],
+            [
+              128,
+              128
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -25.600000381469727,
+              -25.600000381469727
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/seam-v2-seed20261015/generated/sample/Generated/result_0_6.txt"
+        },
+        {
+          "index": 7,
+          "offset_xy": [
+            64,
+            0
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              64,
+              0
+            ],
+            [
+              192,
+              128
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              64,
+              0
+            ],
+            [
+              192,
+              128
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              -12.800000190734863,
+              -25.600000381469727
+            ],
+            [
+              12.800000190734863,
+              0.0
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/seam-v2-seed20261015/generated/sample/Generated/result_0_7.txt"
+        },
+        {
+          "index": 8,
+          "offset_xy": [
+            128,
+            0
+          ],
+          "native_xyz_shape": [
+            128,
+            128,
+            16
+          ],
+          "xy_bounds_half_open": [
+            [
+              128,
+              0
+            ],
+            [
+              256,
+              128
+            ]
+          ],
+          "clipped_xy_bounds_half_open": [
+            [
+              128,
+              0
+            ],
+            [
+              256,
+              128
+            ]
+          ],
+          "xy_bounds_m": [
+            [
+              0.0,
+              -25.600000381469727
+            ],
+            [
+              25.600000381469727,
+              0.0
+            ]
+          ],
+          "raw_prediction": "archive/PDD/runs/seam-v2-seed20261015/generated/sample/Generated/result_0_8.txt"
+        }
+      ]
+    },
+    "bands": {
+      "all": {
+        "xy": 65536,
+        "valid_xyz": null,
+        "valid_xy": null
+      },
+      "G2_seam": {
+        "xy": 4032,
+        "valid_xyz": null,
+        "valid_xy": null
+      },
+      "G2_control": {
+        "xy": 3520,
+        "valid_xyz": null,
+        "valid_xy": null
+      },
+      "historical_seam": {
+        "xy": 11712,
+        "valid_xyz": null,
+        "valid_xy": null
+      }
+    }
+  }
+}

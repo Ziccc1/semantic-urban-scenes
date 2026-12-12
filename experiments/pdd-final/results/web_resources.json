@@ -1,0 +1,100 @@
+{
+  "job": "6afa659ddec14d29b5f32fbbd58c111b",
+  "elapsed_s": 127.96996780000336,
+  "before_packaging_s": 127.337841200002,
+  "stage_processes": {
+    "S2": {
+      "pid": 10156,
+      "started_at": "2026-12-12T03:06:59+00:00",
+      "argv": [
+        "PDD_PYTHON",
+        "-B",
+        "archive/PDD/run_pdd.py",
+        "s2",
+        "--checkpoint",
+        "archive/checkpoints/infere_s_1_to_s_2/infere_s_1_to_s_2.tar",
+        "--data",
+        "archive/PDD/PDD-5.1/runs/6afa659ddec14d29b5f32fbbd58c111b/loader/medium",
+        "--previous-data",
+        "archive/PDD/PDD-5.1/runs/6afa659ddec14d29b5f32fbbd58c111b/loader/coarse",
+        "--condition",
+        "archive/PDD/PDD-5.1/runs/6afa659ddec14d29b5f32fbbd58c111b/condition",
+        "--run-dir",
+        "archive/PDD/PDD-5.1/runs/6afa659ddec14d29b5f32fbbd58c111b/s2",
+        "--seed",
+        "20261015",
+        "--deterministic"
+      ],
+      "stdout_stderr": "S2.console.log",
+      "exit_code": 0,
+      "finished_at": "2026-12-12T03:07:14+00:00",
+      "wall_seconds": 14.76894120000361
+    },
+    "S3": {
+      "pid": 22068,
+      "started_at": "2026-12-12T03:07:14+00:00",
+      "argv": [
+        "PDD_PYTHON",
+        "-B",
+        "archive/PDD/refine_seams.py",
+        "--checkpoint",
+        "archive/checkpoints/infere_s_2_to_s_3/infere_s_2_to_s_3.tar",
+        "--medium",
+        "archive/PDD/PDD-5.1/runs/6afa659ddec14d29b5f32fbbd58c111b/s2/generated/sample/Generated/result_0_0.txt",
+        "--before",
+        "center-control",
+        "--output",
+        "archive/PDD/PDD-5.1/runs/6afa659ddec14d29b5f32fbbd58c111b/s3-seam-v2",
+        "--seed",
+        "20261015",
+        "--deterministic"
+      ],
+      "stdout_stderr": "S3.console.log",
+      "exit_code": 0,
+      "finished_at": "2026-12-12T03:08:59+00:00",
+      "wall_seconds": 104.98365270000068
+    }
+  },
+  "sampler_stage_metrics": {
+    "S2": {
+      "stage": "s2",
+      "seed": 20261015,
+      "deterministic_algorithms": true,
+      "checkpoint_sha256": "530a41ec772d00e2882c3046155c60df3ed4eab5e8f98b2901e5ea1e9c08e3ec",
+      "condition_sha256": "2fa650c66df600f252b29b0f81bf7fb0ed5ad88ddf42e5b7096aa1b4c0f82398",
+      "exit_code": 0,
+      "wall_time_seconds": 13.42,
+      "torch_cuda_peak_allocated_mib": 782.91,
+      "torch_cuda_peak_reserved_mib": 872.0,
+      "missing_outputs": []
+    },
+    "S3": {
+      "generation_seconds": 100.0,
+      "deterministic_algorithms": true,
+      "peak_allocated_mib": 878.23,
+      "checkpoint_sha256": "ffa9ca5f156774785663675eef82f9aaeb6a24cdb332b7bf7bd19850a459e214",
+      "condition_sha256": "0274639c579efcde7053287b7a2ce34011a573f7ffe7f6acf0b84cfcc6d588b8",
+      "stage": "s3",
+      "seed": 20261015,
+      "exit_code": 0,
+      "missing_outputs": [],
+      "variant": "in-domain-nine-tiles-center-v2",
+      "wall_time_seconds": 100.0,
+      "torch_cuda_peak_allocated_mib": 878.23,
+      "generated_xy_cells": 65536,
+      "output_sha256": "490722bfece4111a062af20001a2f36c7540b1d20bef7efd92896b88013cf00f"
+    }
+  },
+  "environment": {
+    "python": "PDD_PYTHON",
+    "torch": "2.7.1+cu118",
+    "cuda": "11.8",
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "free_bytes": 7451181056
+  },
+  "driver_sample_count": 51,
+  "driver_python_samples": 43,
+  "GPU_result_zip_sha256": "9dc75c9bfa07312bb35d094f17f9ec907e279b2e74f8fad53d94f1880a2a646b",
+  "GPU_result_zip_bytes": 1494376,
+  "raw_tile_count": 9
+}

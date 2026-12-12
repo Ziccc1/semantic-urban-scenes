@@ -1,0 +1,1233 @@
+{
+  "coverage": {
+    "town07": {
+      "G0_covered": 61504,
+      "G1_covered": 65536,
+      "uncovered_reduction": 4032
+    },
+    "20261015": {
+      "G0_covered": 61504,
+      "G1_covered": 65536,
+      "uncovered_reduction": 4032
+    }
+  },
+  "formal_road_macro": {
+    "F00": 0.6705399941458549,
+    "F10": 0.6882987089660232,
+    "F01": 0.67658193402623,
+    "F11": 0.692534103025364,
+    "V3-reference": 0.6769263947266748
+  },
+  "formal_paired": {
+    "Town07_Light-001424": {
+      "F00": {
+        "road_iou": 0.0,
+        "road_fp": 0.0,
+        "road_precision": 0.0,
+        "road_recall": 0.0,
+        "vehicle_iou": null,
+        "vehicle_recall": null,
+        "building_iou": 0.0,
+        "pole_iou": 0.0,
+        "semantic_miou": 0.0,
+        "occupancy_iou": 0.0
+      },
+      "F10": {
+        "road_iou": 0.012856618130648312,
+        "road_fp": 80.0,
+        "road_precision": -0.0006607467867654204,
+        "road_recall": 0.019200903571932826,
+        "vehicle_iou": null,
+        "vehicle_recall": null,
+        "building_iou": 0.0,
+        "pole_iou": -0.010939782851577047,
+        "semantic_miou": 0.001061611112845251,
+        "occupancy_iou": 0.002540663022950418
+      },
+      "F01": {
+        "road_iou": 0.0005514527120639157,
+        "road_fp": 4.0,
+        "road_precision": -5.669450763701178e-05,
+        "road_recall": 0.0008470986869970609,
+        "vehicle_iou": null,
+        "vehicle_recall": null,
+        "building_iou": 0.0,
+        "pole_iou": 0.0,
+        "semantic_miou": 9.19087853440137e-05,
+        "occupancy_iou": 0.0002486109258106328
+      },
+      "F11": {
+        "road_iou": 0.013383304684305597,
+        "road_fp": 83.0,
+        "road_precision": -0.0006737026749916719,
+        "road_recall": 0.01997741070168013,
+        "vehicle_iou": null,
+        "vehicle_recall": null,
+        "building_iou": 0.0,
+        "pole_iou": -0.010939782851577047,
+        "semantic_miou": 0.0011493922051214467,
+        "occupancy_iou": 0.002751521726606143
+      },
+      "V3-reference": {
+        "road_iou": 0.0017695331731710784,
+        "road_fp": 6.0,
+        "road_precision": 0.00014336568721406984,
+        "road_recall": 0.0024001129464916726,
+        "vehicle_iou": null,
+        "vehicle_recall": null,
+        "building_iou": 0.0,
+        "pole_iou": 0.0,
+        "semantic_miou": 0.00029492219552851306,
+        "occupancy_iou": 0.0006473815204084965
+      }
+    },
+    "Town10_Light-000609": {
+      "F00": {
+        "road_iou": 0.0,
+        "road_fp": 0.0,
+        "road_precision": 0.0,
+        "road_recall": 0.0,
+        "vehicle_iou": 0.0,
+        "vehicle_recall": 0.0,
+        "building_iou": 0.0,
+        "pole_iou": 0.0,
+        "semantic_miou": 0.0,
+        "occupancy_iou": 0.0
+      },
+      "F10": {
+        "road_iou": 0.0253929973967415,
+        "road_fp": 56.0,
+        "road_precision": -0.0004835515697847459,
+        "road_recall": 0.026770693648665134,
+        "vehicle_iou": 0.0035952918270719947,
+        "vehicle_recall": 0.0,
+        "building_iou": 0.000202851315124708,
+        "pole_iou": 0.00023274019846391495,
+        "semantic_miou": 0.003369510292978939,
+        "occupancy_iou": 0.015157381136314318
+      },
+      "F01": {
+        "road_iou": 0.012367014570891066,
+        "road_fp": 4.0,
+        "road_precision": 0.0006308878998619871,
+        "road_recall": 0.0127026697549677,
+        "vehicle_iou": 0.0,
+        "vehicle_recall": 0.0,
+        "building_iou": 0.0,
+        "pole_iou": 0.0,
+        "semantic_miou": 0.0012367014570891233,
+        "occupancy_iou": 0.006502037966286622
+      },
+      "F11": {
+        "road_iou": 0.03615067860151544,
+        "road_fp": 58.0,
+        "road_precision": 0.0001050337250433353,
+        "road_recall": 0.037815433378032504,
+        "vehicle_iou": 0.0035952918270719947,
+        "vehicle_recall": 0.0,
+        "building_iou": 0.000202851315124708,
+        "pole_iou": 0.00023274019846391495,
+        "semantic_miou": 0.004445278413456322,
+        "occupancy_iou": 0.020826882902017174
+      },
+      "V3-reference": {
+        "road_iou": 0.01281997790470113,
+        "road_fp": 4.0,
+        "road_precision": 0.0006589932223726169,
+        "road_recall": 0.013165914909179621,
+        "vehicle_iou": 0.0,
+        "vehicle_recall": 0.0,
+        "building_iou": 0.0,
+        "pole_iou": 0.0,
+        "semantic_miou": 0.001281997790470113,
+        "occupancy_iou": 0.006740025841430686
+      }
+    },
+    "Town10_Light-000370": {
+      "F00": {
+        "road_iou": 0.0,
+        "road_fp": 0.0,
+        "road_precision": 0.0,
+        "road_recall": 0.0,
+        "vehicle_iou": 0.0,
+        "vehicle_recall": 0.0,
+        "building_iou": 0.0,
+        "pole_iou": 0.0,
+        "semantic_miou": 0.0,
+        "occupancy_iou": 0.0
+      },
+      "F10": {
+        "road_iou": 0.01404999802718232,
+        "road_fp": 14.0,
+        "road_precision": 7.673259696538981e-05,
+        "road_recall": 0.014592813431664853,
+        "vehicle_iou": 0.0,
+        "vehicle_recall": 0.0,
+        "building_iou": -0.0009704033308206017,
+        "pole_iou": 0.0013284516385210117,
+        "semantic_miou": 0.0019136893682334954,
+        "occupancy_iou": 0.006784853351394005
+      },
+      "F01": {
+        "road_iou": 0.0031524719993849537,
+        "road_fp": 0.0,
+        "road_precision": 0.00012546138191771306,
+        "road_recall": 0.003216695433861605,
+        "vehicle_iou": 0.0,
+        "vehicle_recall": 0.0,
+        "building_iou": 0.0,
+        "pole_iou": 0.0,
+        "semantic_miou": 0.00035027466659831585,
+        "occupancy_iou": 0.0012428761974051517
+      },
+      "F11": {
+        "road_iou": 0.015689720299222443,
+        "road_fp": 14.0,
+        "road_precision": 0.00014065210030556052,
+        "road_recall": 0.016266541137088697,
+        "vehicle_iou": 0.0,
+        "vehicle_recall": 0.0,
+        "building_iou": -0.0009704033308206017,
+        "pole_iou": 0.0013284516385210117,
+        "semantic_miou": 0.002095880731793509,
+        "occupancy_iou": 0.007431768878377376
+      },
+      "V3-reference": {
+        "road_iou": 0.00320373170669197,
+        "road_fp": 0.0,
+        "road_precision": 0.00012749219817798085,
+        "road_recall": 0.0032689994246560827,
+        "vehicle_iou": 0.0,
+        "vehicle_recall": 0.0,
+        "building_iou": 0.0,
+        "pole_iou": 0.0,
+        "semantic_miou": 0.0003559701896324041,
+        "occupancy_iou": 0.0012630855664687024
+      }
+    },
+    "Town10_Light-000204": {
+      "F00": {
+        "road_iou": 0.0,
+        "road_fp": 0.0,
+        "road_precision": 0.0,
+        "road_recall": 0.0,
+        "vehicle_iou": 0.0,
+        "vehicle_recall": 0.0,
+        "building_iou": 0.0,
+        "pole_iou": 0.0,
+        "semantic_miou": 0.0,
+        "occupancy_iou": 0.0
+      },
+      "F10": {
+        "road_iou": 0.019710467706013368,
+        "road_fp": 0.0,
+        "road_precision": 0.0007629841240828217,
+        "road_recall": 0.020160371770923446,
+        "vehicle_iou": -0.0022620542117240405,
+        "vehicle_recall": -0.002942907592701549,
+        "building_iou": 0.0,
+        "pole_iou": -3.380895013067138e-05,
+        "semantic_miou": 0.0025638430663436074,
+        "occupancy_iou": 0.010246408834324039
+      },
+      "F01": {
+        "road_iou": 0.011609381272305708,
+        "road_fp": 1.0,
+        "road_precision": 0.0004264083931136975,
+        "road_recall": 0.011891202332680262,
+        "vehicle_iou": 0.0,
+        "vehicle_recall": 0.0,
+        "building_iou": 0.0,
+        "pole_iou": 0.0,
+        "semantic_miou": 0.0014511726590382135,
+        "occupancy_iou": 0.005274605390504394
+      },
+      "F11": {
+        "road_iou": 0.0265756403756664,
+        "road_fp": 1.0,
+        "road_precision": 0.0009923821411621514,
+        "road_recall": 0.027199416829923884,
+        "vehicle_iou": -0.0022620542117240405,
+        "vehicle_recall": -0.002942907592701549,
+        "building_iou": 0.0,
+        "pole_iou": -3.380895013067138e-05,
+        "semantic_miou": 0.00342198965005025,
+        "occupancy_iou": 0.013365609056870564
+      },
+      "V3-reference": {
+        "road_iou": 0.011609381272305708,
+        "road_fp": 1.0,
+        "road_precision": 0.0004264083931136975,
+        "road_recall": 0.011891202332680262,
+        "vehicle_iou": 0.0,
+        "vehicle_recall": 0.0,
+        "building_iou": 0.0,
+        "pole_iou": 0.0,
+        "semantic_miou": 0.0014511726590382135,
+        "occupancy_iou": 0.005274605390504394
+      }
+    },
+    "Town10_Medium-000000": {
+      "F00": {
+        "road_iou": 0.0,
+        "road_fp": 0.0,
+        "road_precision": 0.0,
+        "road_recall": 0.0,
+        "vehicle_iou": 0.0,
+        "vehicle_recall": 0.0,
+        "building_iou": 0.0,
+        "pole_iou": 0.0,
+        "semantic_miou": 0.0,
+        "occupancy_iou": 0.0
+      },
+      "F10": {
+        "road_iou": 0.01678349284025593,
+        "road_fp": 3.0,
+        "road_precision": 0.0005616332267911472,
+        "road_recall": 0.017200759395228582,
+        "vehicle_iou": -0.0035503957931856678,
+        "vehicle_recall": -0.00359304084720119,
+        "building_iou": 0.0,
+        "pole_iou": 0.0,
+        "semantic_miou": 0.001584074322220408,
+        "occupancy_iou": 0.007438837313525126
+      },
+      "F01": {
+        "road_iou": 0.002529378847229924,
+        "road_fp": 0.0,
+        "road_precision": 9.928076951404297e-05,
+        "road_recall": 0.0025846885793361363,
+        "vehicle_iou": 0.0,
+        "vehicle_recall": 0.0,
+        "building_iou": 0.0,
+        "pole_iou": 0.0,
+        "semantic_miou": 0.00028104209413670755,
+        "occupancy_iou": 0.0011390325279465596
+      },
+      "F11": {
+        "road_iou": 0.018171200436835955,
+        "road_fp": 3.0,
+        "road_precision": 0.0006139376688170106,
+        "road_recall": 0.018618907111324523,
+        "vehicle_iou": -0.0035503957931856678,
+        "vehicle_recall": -0.00359304084720119,
+        "building_iou": 0.0,
+        "pole_iou": 0.0,
+        "semantic_miou": 0.0017382640551737438,
+        "occupancy_iou": 0.008063610581290903
+      },
+      "V3-reference": {
+        "road_iou": 0.002529378847229924,
+        "road_fp": 0.0,
+        "road_precision": 9.928076951404297e-05,
+        "road_recall": 0.0025846885793361363,
+        "vehicle_iou": 0.0,
+        "vehicle_recall": 0.0,
+        "building_iou": 0.0,
+        "pole_iou": 0.0,
+        "semantic_miou": 0.00028104209413670755,
+        "occupancy_iou": 0.0011390325279465596
+      }
+    }
+  },
+  "formal_road_factorial_interaction": {
+    "Town07_Light-001424": -2.4766158406630545e-05,
+    "Town10_Light-000609": -0.0016093333661171272,
+    "Town10_Light-000370": -0.001512749727344831,
+    "Town10_Light-000204": -0.0047442086026526775,
+    "Town10_Medium-000000": -0.0011416712506499005
+  },
+  "formal_topology": {
+    "F00": {
+      "connectivity_success": {
+        "n": 16,
+        "d": 20,
+        "value": 0.8
+      },
+      "false_connections": {
+        "n": 0,
+        "d": 6,
+        "value": 0.0
+      },
+      "at_least_one_unmatched": 1,
+      "matched_positive_but_disconnected": 3,
+      "matched_negative_and_disconnected": 6,
+      "indeterminate_prediction": 0,
+      "indeterminate_reference": 0,
+      "detours": 0,
+      "all_expected_positive": 20,
+      "all_expected_negative": 6,
+      "record_count": 26,
+      "planned_pairs": 26,
+      "matched_path_length_errors_m": [
+        -0.3999999999999986,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1999999999999993,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean_absolute_matched_path_error_m": 0.03749999999999987,
+      "expected_connect_success": 16,
+      "expected_connect_unmatched": 1,
+      "expected_connect_matched_but_disconnected": 3,
+      "expected_separate_correctly_disconnected": 6,
+      "expected_separate_false_connection": 0,
+      "expected_separate_unmatched": 0,
+      "indeterminate": 0
+    },
+    "F10": {
+      "connectivity_success": {
+        "n": 17,
+        "d": 20,
+        "value": 0.85
+      },
+      "false_connections": {
+        "n": 0,
+        "d": 6,
+        "value": 0.0
+      },
+      "at_least_one_unmatched": 0,
+      "matched_positive_but_disconnected": 3,
+      "matched_negative_and_disconnected": 6,
+      "indeterminate_prediction": 0,
+      "indeterminate_reference": 0,
+      "detours": 0,
+      "all_expected_positive": 20,
+      "all_expected_negative": 6,
+      "record_count": 26,
+      "planned_pairs": 26,
+      "matched_path_length_errors_m": [
+        -0.3999999999999986,
+        0.0,
+        0.0,
+        0.0,
+        2.8000000000000007,
+        0.0,
+        0.1999999999999993,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean_absolute_matched_path_error_m": 0.19999999999999993,
+      "expected_connect_success": 17,
+      "expected_connect_unmatched": 0,
+      "expected_connect_matched_but_disconnected": 3,
+      "expected_separate_correctly_disconnected": 6,
+      "expected_separate_false_connection": 0,
+      "expected_separate_unmatched": 0,
+      "indeterminate": 0
+    },
+    "F01": {
+      "connectivity_success": {
+        "n": 16,
+        "d": 20,
+        "value": 0.8
+      },
+      "false_connections": {
+        "n": 0,
+        "d": 6,
+        "value": 0.0
+      },
+      "at_least_one_unmatched": 1,
+      "matched_positive_but_disconnected": 3,
+      "matched_negative_and_disconnected": 6,
+      "indeterminate_prediction": 0,
+      "indeterminate_reference": 0,
+      "detours": 0,
+      "all_expected_positive": 20,
+      "all_expected_negative": 6,
+      "record_count": 26,
+      "planned_pairs": 26,
+      "matched_path_length_errors_m": [
+        -0.3999999999999986,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1999999999999993,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean_absolute_matched_path_error_m": 0.03749999999999987,
+      "expected_connect_success": 16,
+      "expected_connect_unmatched": 1,
+      "expected_connect_matched_but_disconnected": 3,
+      "expected_separate_correctly_disconnected": 6,
+      "expected_separate_false_connection": 0,
+      "expected_separate_unmatched": 0,
+      "indeterminate": 0
+    },
+    "F11": {
+      "connectivity_success": {
+        "n": 18,
+        "d": 20,
+        "value": 0.9
+      },
+      "false_connections": {
+        "n": 0,
+        "d": 6,
+        "value": 0.0
+      },
+      "at_least_one_unmatched": 0,
+      "matched_positive_but_disconnected": 2,
+      "matched_negative_and_disconnected": 6,
+      "indeterminate_prediction": 0,
+      "indeterminate_reference": 0,
+      "detours": 0,
+      "all_expected_positive": 20,
+      "all_expected_negative": 6,
+      "record_count": 26,
+      "planned_pairs": 26,
+      "matched_path_length_errors_m": [
+        -0.3999999999999986,
+        0.0,
+        0.0,
+        0.0,
+        2.8000000000000007,
+        0.5999999999999979,
+        0.0,
+        0.1999999999999993,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean_absolute_matched_path_error_m": 0.22222222222222202,
+      "expected_connect_success": 18,
+      "expected_connect_unmatched": 0,
+      "expected_connect_matched_but_disconnected": 2,
+      "expected_separate_correctly_disconnected": 6,
+      "expected_separate_false_connection": 0,
+      "expected_separate_unmatched": 0,
+      "indeterminate": 0
+    },
+    "V3-reference": {
+      "connectivity_success": {
+        "n": 16,
+        "d": 20,
+        "value": 0.8
+      },
+      "false_connections": {
+        "n": 0,
+        "d": 6,
+        "value": 0.0
+      },
+      "at_least_one_unmatched": 1,
+      "matched_positive_but_disconnected": 3,
+      "matched_negative_and_disconnected": 6,
+      "indeterminate_prediction": 0,
+      "indeterminate_reference": 0,
+      "detours": 0,
+      "all_expected_positive": 20,
+      "all_expected_negative": 6,
+      "record_count": 26,
+      "planned_pairs": 26,
+      "matched_path_length_errors_m": [
+        -0.3999999999999986,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1999999999999993,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean_absolute_matched_path_error_m": 0.03749999999999987,
+      "expected_connect_success": 16,
+      "expected_connect_unmatched": 1,
+      "expected_connect_matched_but_disconnected": 3,
+      "expected_separate_correctly_disconnected": 6,
+      "expected_separate_false_connection": 0,
+      "expected_separate_unmatched": 0,
+      "indeterminate": 0
+    }
+  },
+  "formal_000609": {
+    "F00": {
+      "Town10_Light-000609-01": {
+        "status": "unmatched",
+        "length_m": null
+      },
+      "Town10_Light-000609-02": {
+        "status": "disconnected",
+        "length_m": null
+      },
+      "Town10_Light-000609-03": {
+        "status": "disconnected",
+        "length_m": null
+      },
+      "Town10_Light-000609-04": {
+        "status": "disconnected",
+        "length_m": null
+      }
+    },
+    "F10": {
+      "Town10_Light-000609-01": {
+        "status": "connected",
+        "length_m": 28.200000000000003
+      },
+      "Town10_Light-000609-02": {
+        "status": "disconnected",
+        "length_m": null
+      },
+      "Town10_Light-000609-03": {
+        "status": "disconnected",
+        "length_m": null
+      },
+      "Town10_Light-000609-04": {
+        "status": "disconnected",
+        "length_m": null
+      }
+    },
+    "F01": {
+      "Town10_Light-000609-01": {
+        "status": "unmatched",
+        "length_m": null
+      },
+      "Town10_Light-000609-02": {
+        "status": "disconnected",
+        "length_m": null
+      },
+      "Town10_Light-000609-03": {
+        "status": "disconnected",
+        "length_m": null
+      },
+      "Town10_Light-000609-04": {
+        "status": "disconnected",
+        "length_m": null
+      }
+    },
+    "F11": {
+      "Town10_Light-000609-01": {
+        "status": "connected",
+        "length_m": 28.200000000000003
+      },
+      "Town10_Light-000609-02": {
+        "status": "disconnected",
+        "length_m": null
+      },
+      "Town10_Light-000609-03": {
+        "status": "disconnected",
+        "length_m": null
+      },
+      "Town10_Light-000609-04": {
+        "status": "connected",
+        "length_m": 26.0
+      }
+    },
+    "V3-reference": {
+      "Town10_Light-000609-01": {
+        "status": "unmatched",
+        "length_m": null
+      },
+      "Town10_Light-000609-02": {
+        "status": "disconnected",
+        "length_m": null
+      },
+      "Town10_Light-000609-03": {
+        "status": "disconnected",
+        "length_m": null
+      },
+      "Town10_Light-000609-04": {
+        "status": "disconnected",
+        "length_m": null
+      }
+    }
+  },
+  "seed": {
+    "Town07_Light-001424": {
+      "pairs": {
+        "20261015": {
+          "road_iou": 0.013383304684305597,
+          "road_fp": 83.0,
+          "road_precision": -0.0006737026749916719,
+          "road_recall": 0.01997741070168013,
+          "vehicle_iou": null,
+          "vehicle_recall": null,
+          "building_iou": 0.0,
+          "pole_iou": -0.010939782851577047,
+          "semantic_miou": 0.0011493922051214467,
+          "occupancy_iou": 0.002751521726606143
+        },
+        "20261023": {
+          "road_iou": 0.018730166091010414,
+          "road_fp": 84.0,
+          "road_precision": 0.0012604803283606802,
+          "road_recall": 0.0261188761824086,
+          "vehicle_iou": null,
+          "vehicle_recall": null,
+          "building_iou": 0.0,
+          "pole_iou": -0.0003476141401253033,
+          "semantic_miou": 0.0001396139485824177,
+          "occupancy_iou": 0.0005828587471644608
+        },
+        "20261031": {
+          "road_iou": 0.004858313978838402,
+          "road_fp": -4.0,
+          "road_precision": 0.0012460114886203577,
+          "road_recall": 0.005647324579980295,
+          "vehicle_iou": null,
+          "vehicle_recall": null,
+          "building_iou": 0.0,
+          "pole_iou": 0.0,
+          "semantic_miou": -0.003799223239136784,
+          "occupancy_iou": -0.0046681743811678444
+        }
+      },
+      "ranges_by_strategy": {
+        "F00": 0.1171976577550291,
+        "F10": 0.10740131796423469,
+        "F01": 0.11355782643135781,
+        "F11": 0.1033258056428571,
+        "V3-reference": 0.11632107708212314
+      },
+      "sample_stdev_by_strategy": {
+        "F00": 0.05902320844447994,
+        "F10": 0.054476260241384925,
+        "F01": 0.057065650204479644,
+        "F11": 0.052275973752816715,
+        "V3-reference": 0.05851972556262437
+      }
+    },
+    "Town10_Light-000204": {
+      "pairs": {
+        "20261015": {
+          "road_iou": 0.0265756403756664,
+          "road_fp": 1.0,
+          "road_precision": 0.0009923821411621514,
+          "road_recall": 0.027199416829923884,
+          "vehicle_iou": -0.0022620542117240405,
+          "vehicle_recall": -0.002942907592701549,
+          "building_iou": 0.0,
+          "pole_iou": -3.380895013067138e-05,
+          "semantic_miou": 0.00342198965005025,
+          "occupancy_iou": 0.013365609056870564
+        },
+        "20261023": {
+          "road_iou": 0.024392953254666727,
+          "road_fp": 2.0,
+          "road_precision": 0.0008904359815635754,
+          "road_recall": 0.02503530912570051,
+          "vehicle_iou": -0.0027985638437972304,
+          "vehicle_recall": -0.004120070629782258,
+          "building_iou": 0.0,
+          "pole_iou": 0.007890353465801025,
+          "semantic_miou": 0.004923699908144563,
+          "occupancy_iou": 0.011878216887478366
+        },
+        "20261031": {
+          "road_iou": 0.016435281811253533,
+          "road_fp": 3.0,
+          "road_precision": 0.0006864476362783423,
+          "road_recall": 0.016902820174039768,
+          "vehicle_iou": -0.0009756097560975618,
+          "vehicle_recall": -0.0011771630370805974,
+          "building_iou": 0.0,
+          "pole_iou": 0.0005015422921077484,
+          "semantic_miou": 0.001071914194839041,
+          "occupancy_iou": 0.007992388977682952
+        }
+      },
+      "ranges_by_strategy": {
+        "F00": 0.06158596389678339,
+        "F10": 0.06691459275121714,
+        "F01": 0.06870576663505856,
+        "F11": 0.06954363534019659,
+        "V3-reference": 0.06870576663505856
+      },
+      "sample_stdev_by_strategy": {
+        "F00": 0.03081131876433439,
+        "F10": 0.03356487174522943,
+        "F01": 0.03456944225030622,
+        "F11": 0.03507742171119838,
+        "V3-reference": 0.03456944225030622
+      }
+    },
+    "Town10_Light-000370": {
+      "pairs": {
+        "20261015": {
+          "road_iou": 0.015689720299222443,
+          "road_fp": 14.0,
+          "road_precision": 0.00014065210030556052,
+          "road_recall": 0.016266541137088697,
+          "vehicle_iou": 0.0,
+          "vehicle_recall": 0.0,
+          "building_iou": -0.0009704033308206017,
+          "pole_iou": 0.0013284516385210117,
+          "semantic_miou": 0.002095880731793509,
+          "occupancy_iou": 0.007431768878377376
+        },
+        "20261023": {
+          "road_iou": 0.037279223481817336,
+          "road_fp": 20.0,
+          "road_precision": 0.000683774839333573,
+          "road_recall": 0.03831267325696952,
+          "vehicle_iou": 0.0,
+          "vehicle_recall": 0.0,
+          "building_iou": -2.6731884362557468e-05,
+          "pole_iou": 0.003969080826751806,
+          "semantic_miou": 0.004845299829966954,
+          "occupancy_iou": 0.015585750599848569
+        },
+        "20261031": {
+          "road_iou": 0.014486283160806246,
+          "road_fp": 4.0,
+          "road_precision": 0.0006102631556220706,
+          "road_recall": 0.014880485381034592,
+          "vehicle_iou": 0.0,
+          "vehicle_recall": 0.0,
+          "building_iou": -0.009866543206182549,
+          "pole_iou": 0.017259263527920246,
+          "semantic_miou": 0.0026448227576822414,
+          "occupancy_iou": 0.005137882889439727
+        }
+      },
+      "ranges_by_strategy": {
+        "F00": 0.06552082105883428,
+        "F10": 0.06601442603438157,
+        "F01": 0.0655948670943175,
+        "F11": 0.06672425819725047,
+        "V3-reference": 0.065518262644505
+      },
+      "sample_stdev_by_strategy": {
+        "F00": 0.03278450377430973,
+        "F10": 0.03601572707151739,
+        "F01": 0.032797713686301994,
+        "F11": 0.03620720694048554,
+        "V3-reference": 0.03275923862949104
+      }
+    }
+  },
+  "geometry": {
+    "Town07_Light-001424": {
+      "G0": {
+        "F00": {
+          "road_iou": 0.6740759240759241,
+          "road_fp": 1850,
+          "vehicle_iou": null,
+          "building_iou": 0.16093953892996954,
+          "delta_from_G0": 0.0
+        },
+        "F10": {
+          "road_iou": 0.6702649047707674,
+          "road_fp": 1953,
+          "vehicle_iou": null,
+          "building_iou": 0.16093953892996954,
+          "delta_from_G0": 0.0
+        }
+      },
+      "G1": {
+        "F00": {
+          "road_iou": 0.6185131471088972,
+          "road_fp": 1693,
+          "vehicle_iou": null,
+          "building_iou": 0.1836829836829837,
+          "delta_from_G0": -0.05556277696702694
+        },
+        "F10": {
+          "road_iou": 0.6317561130517625,
+          "road_fp": 1579,
+          "vehicle_iou": null,
+          "building_iou": 0.1836829836829837,
+          "delta_from_G0": -0.0385087917190049
+        }
+      },
+      "G2": {
+        "F00": {
+          "road_iou": 0.5607435688802653,
+          "road_fp": 1811,
+          "vehicle_iou": null,
+          "building_iou": 0.18185782817269952,
+          "delta_from_G0": -0.11333235519565876
+        },
+        "F10": {
+          "road_iou": 0.5940331627935647,
+          "road_fp": 2057,
+          "vehicle_iou": null,
+          "building_iou": 0.1834137779727951,
+          "delta_from_G0": -0.07623174197720273
+        }
+      }
+    },
+    "Town10_Light-000204": {
+      "G0": {
+        "F00": {
+          "road_iou": 0.643525411675815,
+          "road_fp": 1101,
+          "vehicle_iou": 0.2629151291512915,
+          "building_iou": 0.204796573875803,
+          "delta_from_G0": 0.0
+        },
+        "F10": {
+          "road_iou": 0.6547939117875792,
+          "road_fp": 1107,
+          "vehicle_iou": 0.2629151291512915,
+          "building_iou": 0.204796573875803,
+          "delta_from_G0": 0.0
+        }
+      },
+      "G1": {
+        "F00": {
+          "road_iou": 0.5132908685768305,
+          "road_fp": 531,
+          "vehicle_iou": 0.2456461961503208,
+          "building_iou": 0.2126118449083937,
+          "delta_from_G0": -0.13023454309898452
+        },
+        "F10": {
+          "road_iou": 0.5215541498773159,
+          "road_fp": 525,
+          "vehicle_iou": 0.24850711988975654,
+          "building_iou": 0.21253196930946291,
+          "delta_from_G0": -0.13323976191026332
+        }
+      },
+      "G2": {
+        "F00": {
+          "road_iou": 0.4950468238745346,
+          "road_fp": 417,
+          "vehicle_iou": 0.2726423902894491,
+          "building_iou": 0.20717711545049675,
+          "delta_from_G0": -0.14847858780128043
+        },
+        "F10": {
+          "road_iou": 0.503103066958543,
+          "road_fp": 413,
+          "vehicle_iou": 0.27251516565562295,
+          "building_iou": 0.2051657339647008,
+          "delta_from_G0": -0.15169084482903616
+        }
+      }
+    },
+    "Town10_Light-000370": {
+      "G0": {
+        "F00": {
+          "road_iou": 0.6065918294120662,
+          "road_fp": 780,
+          "vehicle_iou": 0.1995503091624508,
+          "building_iou": 0.18472566859663633,
+          "delta_from_G0": 0.0
+        },
+        "F10": {
+          "road_iou": 0.6184581475216566,
+          "road_fp": 780,
+          "vehicle_iou": 0.1995503091624508,
+          "building_iou": 0.18574677786201668,
+          "delta_from_G0": 0.0
+        }
+      },
+      "G1": {
+        "F00": {
+          "road_iou": 0.5777967284285603,
+          "road_fp": 459,
+          "vehicle_iou": 0.2052518756698821,
+          "building_iou": 0.1834274693483951,
+          "delta_from_G0": -0.028795100983505906
+        },
+        "F10": {
+          "road_iou": 0.6153667355371901,
+          "road_fp": 482,
+          "vehicle_iou": 0.20724560468833245,
+          "building_iou": 0.18324462569986866,
+          "delta_from_G0": -0.0030914119844664967
+        }
+      },
+      "G2": {
+        "F00": {
+          "road_iou": 0.5530894749052664,
+          "road_fp": 555,
+          "vehicle_iou": 0.1956882255389718,
+          "building_iou": 0.18360157491192927,
+          "delta_from_G0": -0.053502354506799854
+        },
+        "F10": {
+          "road_iou": 0.5996547637450405,
+          "road_fp": 576,
+          "vehicle_iou": 0.19587053571428573,
+          "building_iou": 0.18676205028476178,
+          "delta_from_G0": -0.018803383776616167
+        }
+      }
+    }
+  },
+  "layout_cost": {
+    "G0": {
+      "s3_wall_s": {
+        "mean": 134.13289363333334,
+        "min": 113.7630511,
+        "max": 153.7333749,
+        "n": 3
+      },
+      "launcher_wall_s": {
+        "mean": 160.2063230000001,
+        "min": 153.2731848000003,
+        "max": 167.13946119999991,
+        "n": 2
+      },
+      "s3_s_per_tile": {
+        "mean": 14.903654848148149,
+        "min": 12.640339011111111,
+        "max": 17.0814861,
+        "n": 3
+      },
+      "pytorch_peak_allocated_MiB": {
+        "mean": 875.97998046875,
+        "min": 875.97998046875,
+        "max": 875.97998046875,
+        "n": 3
+      },
+      "uniform_generation_s": {
+        "mean": 67.5718165999998,
+        "min": 48.02368039999979,
+        "max": 87.36807569999989,
+        "n": 3
+      },
+      "uniform_transfer_and_hash_s": {
+        "mean": 19.388191566666485,
+        "min": 9.056745799999872,
+        "max": 26.29148590000021,
+        "n": 3
+      },
+      "raw_tiles_bytes": {
+        "mean": 2002848.6666666667,
+        "min": 1541430,
+        "max": 2271269,
+        "n": 3
+      },
+      "uniform_hash_bytes": {
+        "mean": 2297088,
+        "min": 2297088,
+        "max": 2297088,
+        "n": 3
+      }
+    },
+    "G1": {
+      "s3_wall_s": {
+        "mean": 223.65079173333334,
+        "min": 206.562424,
+        "max": 232.5614826,
+        "n": 3
+      },
+      "launcher_wall_s": {
+        "mean": 238.9788450999994,
+        "min": 215.6101236,
+        "max": 250.7498549999982,
+        "n": 3
+      },
+      "s3_s_per_tile": {
+        "mean": 13.978174483333333,
+        "min": 12.9101515,
+        "max": 14.5350926625,
+        "n": 3
+      },
+      "pytorch_peak_allocated_MiB": {
+        "mean": 875.97998046875,
+        "min": 875.97998046875,
+        "max": 875.97998046875,
+        "n": 3
+      },
+      "uniform_generation_s": {
+        "mean": 106.36698169999988,
+        "min": 86.51169229999944,
+        "max": 142.54862880000024,
+        "n": 3
+      },
+      "uniform_transfer_and_hash_s": {
+        "mean": 34.39086220000003,
+        "min": 23.49678980000052,
+        "max": 39.867526100000404,
+        "n": 3
+      },
+      "raw_tiles_bytes": {
+        "mean": 2567927,
+        "min": 1942432,
+        "max": 2945253,
+        "n": 3
+      },
+      "uniform_hash_bytes": {
+        "mean": 3597280,
+        "min": 3597280,
+        "max": 3597280,
+        "n": 3
+      }
+    },
+    "G2": {
+      "s3_wall_s": {
+        "mean": 221.01953786666667,
+        "min": 203.93182389999998,
+        "max": 233.3503786,
+        "n": 3
+      },
+      "launcher_wall_s": {
+        "mean": 237.2039267333333,
+        "min": 217.57683140000006,
+        "max": 250.78970889999982,
+        "n": 3
+      },
+      "s3_s_per_tile": {
+        "mean": 13.813721116666667,
+        "min": 12.745738993749999,
+        "max": 14.5843986625,
+        "n": 3
+      },
+      "pytorch_peak_allocated_MiB": {
+        "mean": 875.97998046875,
+        "min": 875.97998046875,
+        "max": 875.97998046875,
+        "n": 3
+      },
+      "uniform_generation_s": {
+        "mean": 120.05751196666625,
+        "min": 85.70055979999964,
+        "max": 154.24932869999984,
+        "n": 3
+      },
+      "uniform_transfer_and_hash_s": {
+        "mean": 30.160742533333206,
+        "min": 16.285694699999695,
+        "max": 40.5584216000003,
+        "n": 3
+      },
+      "raw_tiles_bytes": {
+        "mean": 3138889,
+        "min": 2455304,
+        "max": 3566904,
+        "n": 3
+      },
+      "uniform_hash_bytes": {
+        "mean": 2594914,
+        "min": 2594914,
+        "max": 2594914,
+        "n": 3
+      }
+    }
+  },
+  "layout_paired_cost": {
+    "G1": {
+      "Town07_Light-001424": {
+        "delta_s": 97.6592277,
+        "relative_increase": 0.7239258363204721
+      },
+      "Town10_Light-000204": {
+        "delta_s": 52.82904909999999,
+        "relative_increase": 0.3436407295056396
+      },
+      "Town10_Light-000370": {
+        "delta_s": 118.06541750000001,
+        "relative_increase": 1.0378186621965524
+      }
+    },
+    "G2": {
+      "Town07_Light-001424": {
+        "delta_s": 98.4481237,
+        "relative_increase": 0.7297737445009898
+      },
+      "Town10_Light-000204": {
+        "delta_s": 50.19844899999998,
+        "relative_increase": 0.3265292850862924
+      },
+      "Town10_Light-000370": {
+        "delta_s": 112.01335999999999,
+        "relative_increase": 0.9846198648587405
+      }
+    }
+  },
+  "ledger": {
+    "PDD-3B": {
+      "planned_original_windows": 60,
+      "authorized_main_chains": 5,
+      "attempted": 5,
+      "accepted": 5,
+      "aborted_or_failed": 0,
+      "unique_spatial_groups": 5
+    },
+    "PDD-3C.1": {
+      "planned_original_repetitions": 40,
+      "authorized_new_seed_chains": 6,
+      "attempted": 6,
+      "accepted": 6,
+      "aborted_or_failed": 0,
+      "reused_main_chains": 3,
+      "unique_spatial_groups": 3
+    },
+    "PDD-3C.2": {
+      "authorized_S3_attempts": 4,
+      "attempted": 4,
+      "accepted": 4,
+      "aborted_or_failed": 0,
+      "shared_accepted": 3,
+      "native_R0_replay": 1
+    },
+    "PDD-3C.3": {
+      "authorized_S3_attempts": 6,
+      "attempted": 6,
+      "accepted": 5,
+      "aborted_or_failed": 1
+    },
+    "PDD-3C.4": {
+      "authorized_S3_attempts": 1,
+      "attempted": 1,
+      "accepted": 1,
+      "aborted_or_failed": 0,
+      "reused_shared_layouts": 8,
+      "new_S2_runs": 0
+    },
+    "shared_geometry": {
+      "unique_spatial_groups": 3,
+      "complete_baseline_comparison_groups": 3,
+      "planned_distinct_cells": 9,
+      "authorized_attempts_with_retry": 10,
+      "attempted": 10,
+      "accepted": 9,
+      "aborted_or_failed": 1,
+      "tiles": 123,
+      "fusions": 18,
+      "topology_records": 102,
+      "verified_random_pairs": 9,
+      "original_variant_target": 40,
+      "accepted_S3_variants": 6,
+      "reused_main_seed_S2": 3
+    }
+  },
+  "precision_note": "Binary floating point source values preserved. Ratios remain fractions. Reports format ratios as percentages, differences as percentage points, and count changes as counts. Means across scenes are unweighted."
+}

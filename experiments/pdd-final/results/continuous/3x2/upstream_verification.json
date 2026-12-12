@@ -1,0 +1,118 @@
+{
+  "repository": "yuhengliu02/pyramid-discrete-diffusion",
+  "revision": "964fca4bd56485e67e283ab56bc78bd11188bff6",
+  "files": {
+    "README.md": {
+      "upstream": "2a3f93de3bf7d041616004031691d58609060866f74d5df812b2902952da02ea",
+      "local": "2a3f93de3bf7d041616004031691d58609060866f74d5df812b2902952da02ea",
+      "prior": "2a3f93de3bf7d041616004031691d58609060866f74d5df812b2902952da02ea",
+      "exact": true,
+      "lf_normalized_equal": true
+    },
+    "launch.py": {
+      "upstream": "6c76697399bc23b9356724e087d50760ac3deef5adce1d585bc37134344a8188",
+      "local": "6c76697399bc23b9356724e087d50760ac3deef5adce1d585bc37134344a8188",
+      "prior": "6c76697399bc23b9356724e087d50760ac3deef5adce1d585bc37134344a8188",
+      "exact": true,
+      "lf_normalized_equal": true
+    },
+    "train.py": {
+      "upstream": "c9f2094d6575a875b5e81b5bcd7dd754cf2f344a56a13bb797d6a49d9256a2a1",
+      "local": "c9f2094d6575a875b5e81b5bcd7dd754cf2f344a56a13bb797d6a49d9256a2a1",
+      "prior": "c9f2094d6575a875b5e81b5bcd7dd754cf2f344a56a13bb797d6a49d9256a2a1",
+      "exact": true,
+      "lf_normalized_equal": true
+    },
+    "datasets/data.py": {
+      "upstream": "df44abb12d8b4884ccc7842076eff375c5eb0cb1230db8bb2b164d85b8cc1229",
+      "local": "df44abb12d8b4884ccc7842076eff375c5eb0cb1230db8bb2b164d85b8cc1229",
+      "prior": "df44abb12d8b4884ccc7842076eff375c5eb0cb1230db8bb2b164d85b8cc1229",
+      "exact": true,
+      "lf_normalized_equal": true
+    },
+    "datasets/carla_dataset.py": {
+      "upstream": "2f8f600f7b1a9ea9547d7820aa8910d91dd6fa76c767c417c89179a83ce62894",
+      "local": "2f8f600f7b1a9ea9547d7820aa8910d91dd6fa76c767c417c89179a83ce62894",
+      "prior": "2f8f600f7b1a9ea9547d7820aa8910d91dd6fa76c767c417c89179a83ce62894",
+      "exact": true,
+      "lf_normalized_equal": true
+    },
+    "utils/cuda.py": {
+      "upstream": "ebfbc399404b8320cafb4b52f4403b34ebb2111ddd1ee3ae33fe66fc763c4d5d",
+      "local": "ebfbc399404b8320cafb4b52f4403b34ebb2111ddd1ee3ae33fe66fc763c4d5d",
+      "prior": "ebfbc399404b8320cafb4b52f4403b34ebb2111ddd1ee3ae33fe66fc763c4d5d",
+      "exact": true,
+      "lf_normalized_equal": true
+    },
+    "utils/args_process.py": {
+      "upstream": "2247eb1e5204dccf27b05b8ed66ceff9c220703cbdc8eada08cbf28ada9533c7",
+      "local": "2247eb1e5204dccf27b05b8ed66ceff9c220703cbdc8eada08cbf28ada9533c7",
+      "prior": "2247eb1e5204dccf27b05b8ed66ceff9c220703cbdc8eada08cbf28ada9533c7",
+      "exact": true,
+      "lf_normalized_equal": true
+    },
+    "utils/generation_mask.py": {
+      "upstream": "97413a307d7d2741c736cd931ba6ae48666d872042d3e5859ea56bf0e931a22d",
+      "local": "97413a307d7d2741c736cd931ba6ae48666d872042d3e5859ea56bf0e931a22d",
+      "prior": "97413a307d7d2741c736cd931ba6ae48666d872042d3e5859ea56bf0e931a22d",
+      "exact": true,
+      "lf_normalized_equal": true
+    },
+    "utils/spilt_scenes.py": {
+      "upstream": "e030eb84827eb88ad9efefbc9362fd763becbf5f8ea9cbe5315ab981adb18701",
+      "local": "e030eb84827eb88ad9efefbc9362fd763becbf5f8ea9cbe5315ab981adb18701",
+      "prior": "e030eb84827eb88ad9efefbc9362fd763becbf5f8ea9cbe5315ab981adb18701",
+      "exact": true,
+      "lf_normalized_equal": true
+    },
+    "utils/scene_fusion.py": {
+      "upstream": "a7cd7fed5b5377ede35279a21306d4b34c7dbf66c643c2baca05345c365fda79",
+      "local": "a7cd7fed5b5377ede35279a21306d4b34c7dbf66c643c2baca05345c365fda79",
+      "prior": "a7cd7fed5b5377ede35279a21306d4b34c7dbf66c643c2baca05345c365fda79",
+      "exact": true,
+      "lf_normalized_equal": true
+    },
+    "utils/tables.py": {
+      "upstream": "621b2e109652dadd3f54bffe96d93f59dfd58f15f6a2d0da704d4b3179f22190",
+      "local": "621b2e109652dadd3f54bffe96d93f59dfd58f15f6a2d0da704d4b3179f22190",
+      "prior": "621b2e109652dadd3f54bffe96d93f59dfd58f15f6a2d0da704d4b3179f22190",
+      "exact": true,
+      "lf_normalized_equal": true
+    },
+    "models/conditional_diffusion/con_diffusion.py": {
+      "upstream": "f0cea61c9d5b58ec82d3d7bda1ec17be6c6a262b8e5eeacaaf0643ad168e0231",
+      "local": "f0cea61c9d5b58ec82d3d7bda1ec17be6c6a262b8e5eeacaaf0643ad168e0231",
+      "prior": "f0cea61c9d5b58ec82d3d7bda1ec17be6c6a262b8e5eeacaaf0643ad168e0231",
+      "exact": true,
+      "lf_normalized_equal": true
+    },
+    "Tools/visualize/visualizer.py": {
+      "upstream": "c25dcc56b84189563e42c52e624909f6165fbea1b7b69bfc942fcf92975c0640",
+      "local": "c25dcc56b84189563e42c52e624909f6165fbea1b7b69bfc942fcf92975c0640",
+      "prior": "c25dcc56b84189563e42c52e624909f6165fbea1b7b69bfc942fcf92975c0640",
+      "exact": true,
+      "lf_normalized_equal": true
+    },
+    "configs/infinite_s_1.yaml": {
+      "upstream": "e4cee6bc1aea2d612c1728b125c59af3a5e9d332c8f5bc90e1650ec012fa0da4",
+      "local": "e4cee6bc1aea2d612c1728b125c59af3a5e9d332c8f5bc90e1650ec012fa0da4",
+      "prior": "e4cee6bc1aea2d612c1728b125c59af3a5e9d332c8f5bc90e1650ec012fa0da4",
+      "exact": true,
+      "lf_normalized_equal": true
+    },
+    "configs/infer_s_1_to_s_2.yaml": {
+      "upstream": "c52e944a5d2142fe18d95c7d2c321329842ecb3f9894908ad52151cd7757160a",
+      "local": "c52e944a5d2142fe18d95c7d2c321329842ecb3f9894908ad52151cd7757160a",
+      "prior": "c52e944a5d2142fe18d95c7d2c321329842ecb3f9894908ad52151cd7757160a",
+      "exact": true,
+      "lf_normalized_equal": true
+    },
+    "configs/infinite_s_2_to_s_3.yaml": {
+      "upstream": "5101973179f69f27e6ee31edd5d13d71d78507a6c82d1062c6c7e30adc547b91",
+      "local": "5101973179f69f27e6ee31edd5d13d71d78507a6c82d1062c6c7e30adc547b91",
+      "prior": "5101973179f69f27e6ee31edd5d13d71d78507a6c82d1062c6c7e30adc547b91",
+      "exact": true,
+      "lf_normalized_equal": true
+    }
+  }
+}

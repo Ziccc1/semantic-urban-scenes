@@ -1,0 +1,14 @@
+#pdd-live-experiments [hidden] { display: none !important; }
+#pdd-job-service, #pdd-job-status, #pdd-job-metrics { margin: .55rem 0; }
+#pdd-live-experiments .pdd-showcase-tabs { margin-top: .2rem; }
+#pdd-live-experiments .pdd-job-form, #pdd-live-experiments .pdd-job-actions { gap: .6rem 1rem; }
+#pdd-live-experiments .pdd-job-actions:has([hidden]:only-child) { padding: 0; }
+#pdd-live-experiments button:disabled { cursor: default; opacity: .65; }
+#pdd-live-experiments input[type=file] { max-width: 100%; }
+#pdd-coarse-file { flex-basis: 100%; min-width: 0; overflow-wrap: anywhere; }
+#pdd-coarse-file p { margin: .35rem 0; }
+#pdd-job-id { overflow-wrap: anywhere; margin: .25rem 0; }
+#pdd-job-logs pre { max-height: 14rem; overflow: auto; background: var(--soft); padding: .6rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+#pdd-job-result { margin-top: .85rem; }
+#pdd-job-result .pdd-showcase-stage { margin-top: .45rem; }
+#pdd-job-result .pdd-scene { height: clamp(16rem, 40vw, 26rem); }

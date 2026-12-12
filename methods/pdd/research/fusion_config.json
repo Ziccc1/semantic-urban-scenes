@@ -1,0 +1,44 @@
+{
+  "protocol_id": "PDD-2-dev-20261210",
+  "team_main": "68ad6f95fdcb940cf5f326666f9a0aab849e8889",
+  "cases": ["town07", "20261015"],
+  "layout": "PDD-1 indomain9; preserve archived tile order and source offsets; XY tiling, each tile retains full Z",
+  "groups": {
+    "F00": {"base": "historical center", "road_constraint": false},
+    "F10": {"base": "edge distance weighted vote", "road_constraint": false},
+    "F01": {"base": "historical center", "road_constraint": true},
+    "F11": {"base": "edge distance weighted vote", "road_constraint": true},
+    "V3-reference": {"base": "historical center", "road_constraint": "historical V3, uses only archived S2 road mask"}
+  },
+  "weighted_vote": {
+    "dimensions": ["X", "Y"],
+    "weight": "1 + min(x, width-1-x, y, height-1-y) in tile-local XY; full-Z XY edge distance in cell-center layers",
+    "floor": 1,
+    "maximum_for_128_square": 64,
+    "normalization": "No intermediate normalization. Dividing all label sums at a voxel by the same positive total vote weight is equivalent and is not used.",
+    "votes": "One categorical vote per tile and XYZ position, including free label 0. No class probabilities or confidence.",
+    "tie": "Keep the PDD-1 center label if it is tied for maximum, otherwise choose the smallest tied label. Integer weights ensure reproducible ties."
+  },
+  "road_constraint": {
+    "candidate_xy": "Any road label over Z in the frozen S1 input, expanded by physical XY cell containment, intersected with the archived S2-derived road-column mask from PDD-1. S1 is real coarse for Town07 and generated coarse for the free sample.",
+    "existing_kernel": "Unmodified repair_overlap.support_repair; strict_stack=false. Historical V3 is the same kernel and parameters with the S2-derived mask alone.",
+    "allow": "G2 or F10 fully empty column, >=3 fine XY cells inside candidate mask, in an 8-connected component of at most 16 cells, at least 2 cells from the scene border, 8-neighbor ring at least 80% base road columns.",
+    "native_support": "Copy an entire road-only native column; each assigned column needs at least one selected road height with support from >=2 covering tiles (same or adjacent Z). All emitted road voxels must be members of a raw road column at their exact XYZ.",
+    "protect": "All columns with any existing nonzero label, and every column outside the rule's eligible area. Neither truth nor SSD inputs are arguments of the fusion or repair functions.",
+    "seam": "Eligible edits are allowed outside the evaluation seam band. Report seam, control and outside-candidate/eligible/protected changes separately."
+  },
+  "evaluation": {
+    "domains": ["all", "G2_seam", "G2_control", "historical_seam", "G2_outside_seam", "ssd_branch"],
+    "bands": "Reuse PDD-1 archived G2 owner seam <=0.4m and fixed 1.6–2.0m control bands; no boundary updates by treatment. The historical band is diagnostic only.",
+    "native_support": "A fine voxel has road support if >=1 covering raw tile predicts class 6 at its exact XYZ. For truth-road and truth-nonroad retention divide by the corresponding supported valid voxels. Precision/recall use TP/(TP+FP) and TP/(TP+FN). Zero denominator is null.",
+    "reference_473": "Use the exact archived PDD-1 mask scale_ssd_branch_road_G2_center_selection_with_raw_support. Count every group on this same 473-element denominator.",
+    "class_scope": "Town07 within the native fine valid mask; free sample geometry, source support and condition agreement only. mIoU and zero-GT handling are unchanged from PDD-1.",
+    "condition_xy_iou": "S1 road or archived S2 road versus a fused road footprint. For Town07 apply fine-valid XYZ before deriving footprint and then use only XY with any valid fine voxel; for free use complete coverage. This is agreement with input, not accuracy.",
+    "timing": "Three in-memory CPU repeats per base or repair kernel, median. For constrained variants report base plus repair (sum of medians); also report repair component separately. Timings exclude parsing and writing."
+  },
+  "effects": {
+    "contrasts": ["F10-F00", "F01-F00", "F11-F01", "F11-F10", "F11-F00", "F11-F10-F01+F00"],
+    "scale": "For fractional rates report raw difference and percentage-point difference. Simple contrasts also report relative percent (difference/base × 100) if nonzero base. Relative percent is undefined for the interaction. For counts and time report absolute differences in original units.",
+    "scope": "Two development examples only; no independence claim, pooling or significance test."
+  }
+}
