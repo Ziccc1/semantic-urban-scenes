@@ -1,0 +1,422 @@
+[
+  {
+    "原路径": "PDD-3A/frozen_protocol.json",
+    "预备路径": "experiments/pdd-final/provenance/PDD-3A/frozen_protocol.json",
+    "原件": {
+      "bytes": 15549,
+      "sha256": "31dd10b701d64a28a80055d0fb94682c9c336f794295de4250c063ddcae6d008"
+    },
+    "可移植版": {
+      "bytes": 15358,
+      "sha256": "3b709bf1bb367be5cc0848fa1c05c8fb9c7b361519b6374188e5eb9491d5e291"
+    },
+    "转换路径数": 5,
+    "变更": "JSON 重新序列化，绝对路径改为归档相对别名，保留数值、状态和文件哈希。"
+  },
+  {
+    "原路径": "PDD-3B_batch01/formal_batch_manifest.json",
+    "预备路径": "experiments/pdd-final/provenance/PDD-3B_batch01/formal_batch_manifest.json",
+    "原件": {
+      "bytes": 93502,
+      "sha256": "7bd571f0efa16bccb78c7473bed693f4ffa28e6e67afdd93099c29a67791900d"
+    },
+    "可移植版": {
+      "bytes": 91099,
+      "sha256": "b8b2bc286ebf5dee64ad32b907a7a62e52628dac7c2173f49675486915932870"
+    },
+    "转换路径数": 45,
+    "变更": "JSON 重新序列化，绝对路径改为归档相对别名，保留数值、状态和文件哈希。"
+  },
+  {
+    "原路径": "PDD-3B_batch02/formal_batch_manifest.json",
+    "预备路径": "experiments/pdd-final/provenance/PDD-3B_batch02/formal_batch_manifest.json",
+    "原件": {
+      "bytes": 61654,
+      "sha256": "3ffa578ddcf6a59193dedbb6089f97e229bb550a8c602789cdccbdc0ca75f779"
+    },
+    "可移植版": {
+      "bytes": 60052,
+      "sha256": "07edb7062ef545164dc5c6edf3ce4a97689ee3c9207319e9d02cc46898df2923"
+    },
+    "转换路径数": 30,
+    "变更": "JSON 重新序列化，绝对路径改为归档相对别名，保留数值、状态和文件哈希。"
+  },
+  {
+    "原路径": "PDD-3B_final/combined_manifest.json",
+    "预备路径": "experiments/pdd-final/provenance/PDD-3B_final/combined_manifest.json",
+    "原件": {
+      "bytes": 1435,
+      "sha256": "ef7b4c4bf41994bce04dd858f9549bd6a0d6fc8db46698cc0419128dd64a69d9"
+    },
+    "可移植版": {
+      "bytes": 1129,
+      "sha256": "6607cbc14a3ec2dd9c24d2f75f254e03b4f56a7aadb553da37a0f79e802c8390"
+    },
+    "转换路径数": 6,
+    "变更": "JSON 重新序列化，绝对路径改为归档相对别名，保留数值、状态和文件哈希。"
+  },
+  {
+    "原路径": "PDD-3A/formal_endpoint_annotations.json",
+    "预备路径": "experiments/pdd-final/provenance/PDD-3A/formal_endpoint_annotations.json",
+    "原件": {
+      "bytes": 136150,
+      "sha256": "aa0195248d602420d9ae4d18a917b732809e5679b3819fc185bd209edb6bfe13"
+    },
+    "可移植版": {
+      "bytes": 136150,
+      "sha256": "aa0195248d602420d9ae4d18a917b732809e5679b3819fc185bd209edb6bfe13"
+    },
+    "转换路径数": 0,
+    "变更": "JSON 重新序列化，无路径值修改"
+  },
+  {
+    "原路径": "PDD-3B_batch02/frozen_endpoint_annotations.json",
+    "预备路径": "experiments/pdd-final/provenance/PDD-3B_batch02/frozen_endpoint_annotations.json",
+    "原件": {
+      "bytes": 223958,
+      "sha256": "97a50194fff9d68f516871986d0d6e2bd20c5a2a242c2cabad910e6d69d35536"
+    },
+    "可移植版": {
+      "bytes": 223958,
+      "sha256": "97a50194fff9d68f516871986d0d6e2bd20c5a2a242c2cabad910e6d69d35536"
+    },
+    "转换路径数": 0,
+    "变更": "JSON 重新序列化，无路径值修改"
+  },
+  {
+    "原路径": "PDD-3_preflight/topology_protocol.json",
+    "预备路径": "experiments/pdd-final/provenance/PDD-3_preflight/topology_protocol.json",
+    "原件": {
+      "bytes": 2042,
+      "sha256": "0c76290f1a2c3101cf78af5e4ae07720eb9b4fdc10a1da999b8be291fc1ffeb9"
+    },
+    "可移植版": {
+      "bytes": 2057,
+      "sha256": "52a45d26bced2bc8e08def0dc5c3511447534e894bbdd35579ef7c896be410a5"
+    },
+    "转换路径数": 0,
+    "变更": "JSON 重新序列化，无路径值修改"
+  },
+  {
+    "原路径": "PDD-3C_seed/frozen_seed_protocol.json",
+    "预备路径": "experiments/pdd-final/provenance/PDD-3C_seed/frozen_seed_protocol.json",
+    "原件": {
+      "bytes": 37697,
+      "sha256": "8ff51e793ee1a4791531af5dc6440ffd774582242b41a6009ab0d5153a2218a0"
+    },
+    "可移植版": {
+      "bytes": 36323,
+      "sha256": "eafd89eb11a069c1ce31dfea9aad7f39efbd97dc10f52c7d89cb4a82e6072f8a"
+    },
+    "转换路径数": 37,
+    "变更": "JSON 重新序列化，绝对路径改为归档相对别名，保留数值、状态和文件哈希。"
+  },
+  {
+    "原路径": "PDD-3C_seed/random_state_audit.json",
+    "预备路径": "experiments/pdd-final/provenance/PDD-3C_seed/random_state_audit.json",
+    "原件": {
+      "bytes": 14028,
+      "sha256": "95fb2a529bbf07dd5a1753ab1ac880090a674dbac37c2e67897ebe6fbc5d45fb"
+    },
+    "可移植版": {
+      "bytes": 13776,
+      "sha256": "9992006e5ddbc8a0a17137dffa20f6e0235d989870d0781d1ef58af5ef7e96bc"
+    },
+    "转换路径数": 5,
+    "变更": "JSON 重新序列化，绝对路径改为归档相对别名，保留数值、状态和文件哈希。"
+  },
+  {
+    "原路径": "PDD-3C_geometry_pilot/random_pairing_protocol.json",
+    "预备路径": "experiments/pdd-final/provenance/PDD-3C_geometry_pilot/random_pairing_protocol.json",
+    "原件": {
+      "bytes": 54569,
+      "sha256": "a3b70deace7d2d4dfb33a51aee6eee3f50a2f0f6e37c0b8175ea40b2dcd71716"
+    },
+    "可移植版": {
+      "bytes": 51610,
+      "sha256": "c47bd08bd6d1043ae64f641a93cb44ecb0c4d59978c611f5371127e6bf0727e3"
+    },
+    "转换路径数": 60,
+    "变更": "JSON 重新序列化，绝对路径改为归档相对别名，保留数值、状态和文件哈希。"
+  },
+  {
+    "原路径": "PDD-3C_geometry_pilot/random_sampler_audit.json",
+    "预备路径": "experiments/pdd-final/provenance/PDD-3C_geometry_pilot/random_sampler_audit.json",
+    "原件": {
+      "bytes": 5175,
+      "sha256": "9d7716433a1c2745acca9666748d3350d653239097732df610bc972bd5acd6a5"
+    },
+    "可移植版": {
+      "bytes": 4922,
+      "sha256": "5ce3f30b9369f9321eefb5dd83d47b527e55b06fd178905fb20949e57fc1765d"
+    },
+    "转换路径数": 5,
+    "变更": "JSON 重新序列化，绝对路径改为归档相对别名，保留数值、状态和文件哈希。"
+  },
+  {
+    "原路径": "PDD-3C_geometry_final/frozen_final_protocol.json",
+    "预备路径": "experiments/pdd-final/provenance/PDD-3C_geometry_final/frozen_final_protocol.json",
+    "原件": {
+      "bytes": 185093,
+      "sha256": "d833998b124423a8f85f8f1a1136c9020490aae0d57fc02ac1a2a672706e034c"
+    },
+    "可移植版": {
+      "bytes": 172384,
+      "sha256": "e5bd1e30a78a01f240e2cca19c1030427d945d017f38290f61e67221815a4fd5"
+    },
+    "转换路径数": 249,
+    "变更": "JSON 重新序列化，绝对路径改为归档相对别名，保留数值、状态和文件哈希。"
+  },
+  {
+    "原路径": "PDD-3C_final_acceptance/final_freeze_hashes.json",
+    "预备路径": "experiments/pdd-final/provenance/PDD-3C_final_acceptance/final_freeze_hashes.json",
+    "原件": {
+      "bytes": 10823,
+      "sha256": "05f4b2f2f196e03ca48a06d6755107e8e291640413703d2060b7178b89ca168f"
+    },
+    "可移植版": {
+      "bytes": 10823,
+      "sha256": "05f4b2f2f196e03ca48a06d6755107e8e291640413703d2060b7178b89ca168f"
+    },
+    "转换路径数": 0,
+    "变更": "JSON 重新序列化，无路径值修改"
+  },
+  {
+    "原路径": "PDD-3C_final_acceptance/final_retry_manifest.json",
+    "预备路径": "experiments/pdd-final/provenance/PDD-3C_final_acceptance/final_retry_manifest.json",
+    "原件": {
+      "bytes": 8365,
+      "sha256": "a07e0f931d3a9caa41c6adca0b8000ff53069cf277d3bf4c7aba81cdf8e0b4c0"
+    },
+    "可移植版": {
+      "bytes": 8126,
+      "sha256": "ca8ded85e7144d518e754af17eff45c6042b2aa31c556331b6b64d4501c9ac5c"
+    },
+    "转换路径数": 5,
+    "变更": "JSON 重新序列化，绝对路径改为归档相对别名，保留数值、状态和文件哈希。"
+  },
+  {
+    "原路径": "PDD-3C_final_acceptance/interruption_audit.json",
+    "预备路径": "experiments/pdd-final/provenance/PDD-3C_final_acceptance/interruption_audit.json",
+    "原件": {
+      "bytes": 4362,
+      "sha256": "3dcb54e594fd4213583c8d128aab934abb0f35987a0283582a2084cb7a88e5e9"
+    },
+    "可移植版": {
+      "bytes": 4254,
+      "sha256": "abf4a1a9ae9fd1922c5cac2e23664cd20c990a315190b931fa964510cdb3307e"
+    },
+    "转换路径数": 2,
+    "变更": "JSON 重新序列化，绝对路径改为归档相对别名，保留数值、状态和文件哈希。"
+  },
+  {
+    "原路径": "PDD-3C_seed/robustness_manifest.json",
+    "预备路径": "experiments/pdd-final/provenance/PDD-3C_seed/robustness_manifest.json",
+    "原件": {
+      "bytes": 184726,
+      "sha256": "5a8d52cecabf12c4906854cfe411ecc1b4c2f9dc1f75c67d6a5d0f16129a2ba2"
+    },
+    "可移植版": {
+      "bytes": 179764,
+      "sha256": "afd10e6c2dd0d24e93789ecf31311c75a7338907e3446dfb0145f938e05a9cd3"
+    },
+    "转换路径数": 93,
+    "变更": "JSON 重新序列化，绝对路径改为归档相对别名，保留数值、状态和文件哈希。"
+  },
+  {
+    "原路径": "PDD-3C_geometry_final/geometry_final_manifest.json",
+    "预备路径": "experiments/pdd-final/provenance/PDD-3C_geometry_final/geometry_final_manifest.json",
+    "原件": {
+      "bytes": 11222,
+      "sha256": "b610f90f15751aff74577c0073f7b87ff0daabfa0e5f81f47b34b0892b27503e"
+    },
+    "可移植版": {
+      "bytes": 9806,
+      "sha256": "e0724bec341c4611e33b363fd19d32fedea0e53d5dae2639eda61d2ec6a6baee"
+    },
+    "转换路径数": 30,
+    "变更": "JSON 重新序列化，绝对路径改为归档相对别名，保留数值、状态和文件哈希。"
+  },
+  {
+    "原路径": "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424/s2/config.yaml",
+    "预备路径": "experiments/pdd-final/provenance/formal_configs/Town07_Light-001424/s2.json",
+    "原件": {
+      "bytes": 1534,
+      "sha256": "e9fb373c750411b1e268285ac3b5ef40b9004af7cded17efdce7b0f48db9d78b"
+    },
+    "可移植版": {
+      "bytes": 1695,
+      "sha256": "33f0d4f11522d9bc9c8d693b5b3dd6dc7eae31db1151ec38b9812034bf59f160"
+    },
+    "转换路径数": 4,
+    "变更": "实际 YAML 配置转存 JSON，路径换成相对归档别名。"
+  },
+  {
+    "原路径": "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424/s3-seam-v2/config.yaml",
+    "预备路径": "experiments/pdd-final/provenance/formal_configs/Town07_Light-001424/s3.json",
+    "原件": {
+      "bytes": 1668,
+      "sha256": "2e927b88a1f3873279f182aaea126ec4f8729d1d9a1f6536a2398c1edaf6fcef"
+    },
+    "可移植版": {
+      "bytes": 2101,
+      "sha256": "9b00adffecf3428fa3326571a59d5d5fad2baf312d67677f1d0130267a448bb0"
+    },
+    "转换路径数": 2,
+    "变更": "实际 YAML 配置转存 JSON，路径换成相对归档别名。"
+  },
+  {
+    "原路径": "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609/s2/config.yaml",
+    "预备路径": "experiments/pdd-final/provenance/formal_configs/Town10_Light-000609/s2.json",
+    "原件": {
+      "bytes": 1536,
+      "sha256": "25d4bc6b75909ecea54bf77f981f8e193e6eaea773d4b23e993279abac42e08a"
+    },
+    "可移植版": {
+      "bytes": 1697,
+      "sha256": "73b755811ecc365c73cee38fe4002694be7958ce0f4ea6f20c2c8c2f5cd6852b"
+    },
+    "转换路径数": 4,
+    "变更": "实际 YAML 配置转存 JSON，路径换成相对归档别名。"
+  },
+  {
+    "原路径": "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609/s3-seam-v2/config.yaml",
+    "预备路径": "experiments/pdd-final/provenance/formal_configs/Town10_Light-000609/s3.json",
+    "原件": {
+      "bytes": 1668,
+      "sha256": "fe9ffe085c0c942787da5a0fc8c4fcb222c9f6fd63a58619d69513737e993383"
+    },
+    "可移植版": {
+      "bytes": 2101,
+      "sha256": "c808d9a4fcd913f29d32453ca37dc660bfe1e4c38474407a7e5bf4ace0968726"
+    },
+    "转换路径数": 2,
+    "变更": "实际 YAML 配置转存 JSON，路径换成相对归档别名。"
+  },
+  {
+    "原路径": "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s2/config.yaml",
+    "预备路径": "experiments/pdd-final/provenance/formal_configs/Town10_Light-000370/s2.json",
+    "原件": {
+      "bytes": 1536,
+      "sha256": "b1b95e43a993aae6642b70dcfd762a740e49d022d90d011d497f26e699b73d27"
+    },
+    "可移植版": {
+      "bytes": 1697,
+      "sha256": "5edcbfb45b1b61a85a168c8d3259eba405da0ffd8f099c44a64cdb07374946da"
+    },
+    "转换路径数": 4,
+    "变更": "实际 YAML 配置转存 JSON，路径换成相对归档别名。"
+  },
+  {
+    "原路径": "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s3-seam-v2/config.yaml",
+    "预备路径": "experiments/pdd-final/provenance/formal_configs/Town10_Light-000370/s3.json",
+    "原件": {
+      "bytes": 1668,
+      "sha256": "f2952f9ab62dd680b1561dab5889703457a4a93a9ce4a675d58103416d21898e"
+    },
+    "可移植版": {
+      "bytes": 2101,
+      "sha256": "4c42c5107cb263db7429d08a739aa5e36c6b26b4674485f6466434a785f14053"
+    },
+    "转换路径数": 2,
+    "变更": "实际 YAML 配置转存 JSON，路径换成相对归档别名。"
+  },
+  {
+    "原路径": "PDD-3B_batch02/runs/batch02-1e31223623-01-Town10_Light-000204/s2/config.yaml",
+    "预备路径": "experiments/pdd-final/provenance/formal_configs/Town10_Light-000204/s2.json",
+    "原件": {
+      "bytes": 1536,
+      "sha256": "8c931ebb9e898865c60a624e29254aad262870984bf9c1db45f89b12c1c1d5e0"
+    },
+    "可移植版": {
+      "bytes": 1697,
+      "sha256": "896945a351e95605bb92f91287189539bfc1aaa536119df9e2436e7c68464c1e"
+    },
+    "转换路径数": 4,
+    "变更": "实际 YAML 配置转存 JSON，路径换成相对归档别名。"
+  },
+  {
+    "原路径": "PDD-3B_batch02/runs/batch02-1e31223623-01-Town10_Light-000204/s3-seam-v2/config.yaml",
+    "预备路径": "experiments/pdd-final/provenance/formal_configs/Town10_Light-000204/s3.json",
+    "原件": {
+      "bytes": 1668,
+      "sha256": "34f3d45683c05b637ebdd3ac3b5a91528049a0f99ed580dea93e6329206fe947"
+    },
+    "可移植版": {
+      "bytes": 2101,
+      "sha256": "47bc7b9a05917a1c1b21f61520d1247863edd092c667040a024a65787c19a783"
+    },
+    "转换路径数": 2,
+    "变更": "实际 YAML 配置转存 JSON，路径换成相对归档别名。"
+  },
+  {
+    "原路径": "PDD-3B_batch02/runs/batch02-1e31223623-02-Town10_Medium-000000/s2/config.yaml",
+    "预备路径": "experiments/pdd-final/provenance/formal_configs/Town10_Medium-000000/s2.json",
+    "原件": {
+      "bytes": 1539,
+      "sha256": "bb0cf3df6b171c5b0428025b64e6f487a441e085471ee2431e5f214a585e87cf"
+    },
+    "可移植版": {
+      "bytes": 1700,
+      "sha256": "a8ee013fb018fee0c50ae1700ed94f6402de2c8bdae7e705eac17a3efc4e296d"
+    },
+    "转换路径数": 4,
+    "变更": "实际 YAML 配置转存 JSON，路径换成相对归档别名。"
+  },
+  {
+    "原路径": "PDD-3B_batch02/runs/batch02-1e31223623-02-Town10_Medium-000000/s3-seam-v2/config.yaml",
+    "预备路径": "experiments/pdd-final/provenance/formal_configs/Town10_Medium-000000/s3.json",
+    "原件": {
+      "bytes": 1669,
+      "sha256": "fabb860a44f92666fa325efe9705898053f59c9d4e65acef694f1292a63e2692"
+    },
+    "可移植版": {
+      "bytes": 2102,
+      "sha256": "0b4249ac14ecd2bdf58504f48182ec11db1146f016bcf01cc208b6259c22fae5"
+    },
+    "转换路径数": 2,
+    "变更": "实际 YAML 配置转存 JSON，路径换成相对归档别名。"
+  },
+  {
+    "原路径": "runs/real-town07/s2/config.yaml",
+    "预备路径": "experiments/pdd-final/provenance/e2_reference_configs/Town07_Heavy-000000/s2.json",
+    "原件": {
+      "bytes": 1367,
+      "sha256": "f71e90808fd79b9d3fb6a34955b6e6de98301256a1bf02fdec9a7fc7f1e08c4d"
+    },
+    "可移植版": {
+      "bytes": 1523,
+      "sha256": "13c570fa5ee9be365fed6ec2b565b36c8268d5ed089959085df70dc860ca6509"
+    },
+    "转换路径数": 4,
+    "变更": "历史实际 YAML 配置转存 JSON，路径换成相对归档别名。"
+  },
+  {
+    "原路径": "runs/real-town07/s3-seam-v2/config.yaml",
+    "预备路径": "experiments/pdd-final/provenance/e2_reference_configs/Town07_Heavy-000000/s3.json",
+    "原件": {
+      "bytes": 1821,
+      "sha256": "07eb021a74ec7ce7f2e94e777f3a11e1808658b30ce61c3f516632aa81786043"
+    },
+    "可移植版": {
+      "bytes": 2067,
+      "sha256": "186191a1e654733460efe1d7997a691161ab14066aa9e3a2cede9f4168ec8e9a"
+    },
+    "转换路径数": 4,
+    "变更": "历史实际 YAML 配置转存 JSON，路径换成相对归档别名。"
+  },
+  {
+    "原路径": "PDD-3C_final_acceptance/final_pairing_verification.json",
+    "预备路径": "experiments/pdd-final/provenance/PDD-3C_final_acceptance/final_pairing_verification.json",
+    "原件": {
+      "bytes": 661536,
+      "sha256": "0e4339ac441309282c3c5ec850e95cf89c52d77b165b715c6e6f67740935489d"
+    },
+    "可移植版": {
+      "bytes": 640629,
+      "sha256": "c845585ba7b55c5f4ced6f0e9b634e8a6b14b1bb5d548e04ef520c484000d21f"
+    },
+    "转换路径数": 378,
+    "变更": "保留随机流配对检验字段，替换绝对归档路径。"
+  }
+]

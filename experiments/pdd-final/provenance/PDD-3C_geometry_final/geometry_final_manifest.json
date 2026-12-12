@@ -1,0 +1,175 @@
+{
+  "status": "partial",
+  "planned_S3_runs": 6,
+  "S2_runs": 0,
+  "frozen_sha256": "d833998b124423a8f85f8f1a1136c9020490aae0d57fc02ac1a2a672706e034c",
+  "scenes": {
+    "Town10_Light-000204": {
+      "status": "partial",
+      "protocol_sha256": "f5ad2bc3b3de2eee422d5ba4d0021401d72b672e2aad0cd3c2a4af7bce00ee8a",
+      "s2_sha256": "67afb53f5637b09185f184e29efbbdc4279d4b10a2987c4a73a83f3d1f37d23c",
+      "layouts": {
+        "G0": {
+          "status": "interrupted",
+          "command": [
+            "runtime/myenv/python.exe",
+            "-B",
+            "archive/pdd/PDD-3C_geometry_final/worker_entry.py",
+            "archive/pdd/PDD-3C_geometry_pilot/sample_shared.py",
+            "archive/pdd/PDD-3C_geometry_final/runs/Town10_Light-000204",
+            "G0"
+          ],
+          "log": "archive/pdd/PDD-3C_geometry_final/runs/Town10_Light-000204/runs/G0.log",
+          "run_id": "3C3/Town10_Light-000204/G0",
+          "exit_code": null,
+          "committed_tiles": 5,
+          "partial_hashes": {
+            "runtime_config.json": "425d8ce47a5b1ded2de265428244a723de796893bedaa802d7afaac1c0934a03",
+            "tile_progress.jsonl": "a7b8ab8a1851b758593dded2d4f39f2d913fa1e5aeda55c89b2a5a0f82ad19a4",
+            "masked_context\\tile-00.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "masked_context\\tile-01.txt": "55c89cae804feee95538a9dd930e1d0a9bfb175dca5d3bfa0a5a01b5c0930239",
+            "masked_context\\tile-02.txt": "a79ded332c3c33ea4c22c4cd022b8a1cb3170029cfcb8edb923d17a0584118ca",
+            "masked_context\\tile-03.txt": "6f61b0cba4ec9fe5a65a98130354b1b59c993b701bc74ef5c67988b09e4714a2",
+            "masked_context\\tile-04.txt": "4acc2c9133f21268d79fe920fb602f389b0b68f6935b05a5d5255efb7aad81fe",
+            "medium_context\\tile-00.txt": "8351545db32629e775b8029f3012c7ce3127116daf08e6d009bf203c045cecc9",
+            "medium_context\\tile-01.txt": "1f20916bad8e2ee67ed584b5d133d14f082d089866eed1e3eccfb2bbb2376358",
+            "medium_context\\tile-02.txt": "b9a4e28e78a47db3df7f801b41ac8e3a842feb43380e95b22d10a1580d7868fc",
+            "medium_context\\tile-03.txt": "f82d6fdebda237d106272f56f60e7f0e3aca494be2af12f71920aa10e5383b0d",
+            "medium_context\\tile-04.txt": "dcdacdd29e083c74d6b8849fdb6c0fa2c7d2b493422f7171def99acb3ff993d5",
+            "native\\tile-00.txt": "1f90a59365ca2475dac264d6ad0b99d41683ea4d290577b5e026f74725573e81",
+            "native\\tile-01.txt": "e8befa6f93f0f0a406a7e75cae615fa852c0449bbdd51056640590f63a739fa9",
+            "native\\tile-02.txt": "d4439eb4ca99a802b95e73ba7ecc7619da0bb4d9bc96e390967604a63c249045",
+            "native\\tile-03.txt": "a0e38c80e0002aea504c782d57f370fd60cab16ab2e1984e637b7aed3021b943",
+            "native\\tile-04.txt": "25f9e092250918beaae8c87a5867602e85a4ea018aec81a270bb0e1f2e90a05a"
+          },
+          "reason": "Launcher and worker exited without a captured status or complete coverage and actual-input trace. This attempt is counted and will not be repeated.",
+          "log_sha256": "21d7748df42df71406b2e97206ad89c98c7c323f7a09d94adbaa267b8f16ffbb"
+        },
+        "G1": {
+          "status": "passed",
+          "command": [
+            "runtime/myenv/python.exe",
+            "-B",
+            "archive/pdd/PDD-3C_geometry_final/worker_entry.py",
+            "archive/pdd/PDD-3C_geometry_pilot/sample_shared.py",
+            "archive/pdd/PDD-3C_geometry_final/runs/Town10_Light-000204",
+            "G1"
+          ],
+          "log": "archive/pdd/PDD-3C_geometry_final/runs/Town10_Light-000204/runs/G1.log",
+          "run_id": "3C3/Town10_Light-000204/G1",
+          "exit_code": 0,
+          "launcher_wall_s": 215.6101236,
+          "log_sha256": "a639f1b3974b4706e50ceef470321739f56481672c4cebfc34d03431577d7ba1",
+          "sample_manifest_sha256": "b63466ca87bf9bc5c8605ac3d90e732870677b81d07a418bc4ef02da88bcbed2"
+        },
+        "G2": {
+          "status": "passed",
+          "command": [
+            "runtime/myenv/python.exe",
+            "-B",
+            "archive/pdd/PDD-3C_geometry_final/worker_entry.py",
+            "archive/pdd/PDD-3C_geometry_pilot/sample_shared.py",
+            "archive/pdd/PDD-3C_geometry_final/runs/Town10_Light-000204",
+            "G2"
+          ],
+          "log": "archive/pdd/PDD-3C_geometry_final/runs/Town10_Light-000204/runs/G2.log",
+          "run_id": "3C3/Town10_Light-000204/G2",
+          "exit_code": 0,
+          "launcher_wall_s": 217.57683140000006,
+          "log_sha256": "44ad79f154fe2870cb0ce65c2dca7b37f8cfef83808d4d6cdb01a4b578083b99",
+          "sample_manifest_sha256": "3fef641034985532aa5f7d9a1bbba6b5445cfb8998961466d85df51715cb83b3"
+        }
+      }
+    },
+    "Town10_Light-000370": {
+      "status": "passed",
+      "protocol_sha256": "c4adb4d1ab6514c4ea001d29e53ca69f0f4eb18567ad127f293ed4a16cfe477c",
+      "s2_sha256": "53350547921bd0a781709eebe5fa09f1bf0337114615930d9911928820442070",
+      "layouts": {
+        "G0": {
+          "status": "passed",
+          "command": [
+            "runtime/myenv/python.exe",
+            "-B",
+            "archive/pdd/PDD-3C_geometry_final/worker_entry.py",
+            "archive/pdd/PDD-3C_geometry_pilot/sample_shared.py",
+            "archive/pdd/PDD-3C_geometry_final/runs/Town10_Light-000370",
+            "G0"
+          ],
+          "log": "archive/pdd/PDD-3C_geometry_final/runs/Town10_Light-000370/runs/G0.log",
+          "run_id": "3C3/Town10_Light-000370/G0",
+          "exit_code": null,
+          "launcher_wall_s": null,
+          "receipt": "All terminal worker artifacts verified. Supervising process disappeared before recording the OS exit status and launcher elapsed time.",
+          "log_sha256": "1147c6b3ce30ef0cc1ff4248c9dd1353de893eb0a05a34088d0e0ea44d8b590e",
+          "sample_manifest_sha256": "e0d26ab6a7806c71ab095b92be59924f71ca3c17a8964f13e113576f02998ecf"
+        },
+        "G1": {
+          "status": "passed",
+          "command": [
+            "runtime/myenv/python.exe",
+            "-B",
+            "archive/pdd/PDD-3C_geometry_final/worker_entry.py",
+            "archive/pdd/PDD-3C_geometry_pilot/sample_shared.py",
+            "archive/pdd/PDD-3C_geometry_final/runs/Town10_Light-000370",
+            "G1"
+          ],
+          "log": "archive/pdd/PDD-3C_geometry_final/runs/Town10_Light-000370/runs/G1.log",
+          "run_id": "3C3/Town10_Light-000370/G1",
+          "exit_code": 0,
+          "launcher_wall_s": 250.57655670000003,
+          "log_sha256": "a639f1b3974b4706e50ceef470321739f56481672c4cebfc34d03431577d7ba1",
+          "sample_manifest_sha256": "324726ccf6916ca57529e127d549c59f0bf3cbdb1f91c5c9d70a2e071dd61a59"
+        },
+        "G2": {
+          "status": "passed",
+          "command": [
+            "runtime/myenv/python.exe",
+            "-B",
+            "archive/pdd/PDD-3C_geometry_final/worker_entry.py",
+            "archive/pdd/PDD-3C_geometry_pilot/sample_shared.py",
+            "archive/pdd/PDD-3C_geometry_final/runs/Town10_Light-000370",
+            "G2"
+          ],
+          "log": "archive/pdd/PDD-3C_geometry_final/runs/Town10_Light-000370/runs/G2.log",
+          "run_id": "3C3/Town10_Light-000370/G2",
+          "exit_code": 0,
+          "launcher_wall_s": 243.2452399,
+          "log_sha256": "44ad79f154fe2870cb0ce65c2dca7b37f8cfef83808d4d6cdb01a4b578083b99",
+          "sample_manifest_sha256": "f2d7d38929c1f81197f52732987a542a031b77db2d11ac87070d06bb45648058"
+        }
+      }
+    }
+  },
+  "evaluation": {
+    "shared_layout_runs": 8,
+    "shared_native_subtiles": 114,
+    "core_policy_results": 16,
+    "topology_actual": 92,
+    "R0_excluded_from_shared_stats": true,
+    "shared_variant_runs": 6,
+    "shared_default_runs": 2
+  },
+  "prior_pilot_manifest_sha256": "65b27af977e6a069f5551c3d2d786f5fc762e2eb82233dd5aaa662dc17312a3e",
+  "submitted_attempts": 6,
+  "delivery": {
+    "e2_audit.py": "8eed502a0f0d0052c5362d7b0b7b6670d8144a2c4a990cc3213468aa9091089c",
+    "e2_status.json": "19fe0040bbf425d6696980d11d81e113fee6b58d2653389e521b0ec3afbefda2",
+    "evaluate_final.py": "20518f40c01d4f2e8a25bcd2d9d8eb763ad2867bf8d3eff3ebc9fd1821a17ce9",
+    "frozen_final_protocol.json": "d833998b124423a8f85f8f1a1136c9020490aae0d57fc02ac1a2a672706e034c",
+    "layout_diagnostics.json": "36eaa590ea500ef578298e3d67182f7ffa97106657ffa6ab6ffefaeec92037ce",
+    "model_pairing_verification.json": "3cd18323ddbf935b87c129f51c9704202ae1db253c60a1c480ef85e61860aa1f",
+    "paired_layout_effects.csv": "fe0bf8f0ce8660c5b471cbb862b804a0ee6584b67c9a3f6aa70186afae745acd",
+    "PDD-3C_三空间组几何鲁棒性报告.md": "e854f2c231c8448f39669629567f969f62802aced75f5c711b6bd862de14cb70",
+    "PDD_总体实验对账表.md": "987301ac3c28a21a2c1625128c5b3344aaaff66b3c81ce254f7a0b51e2d01b3e",
+    "per_layout_metrics.csv": "9751a149d1659616310b83f3294fb0cc8b4d8523737b62c9d7a5eacee2538940",
+    "plot_final.py": "ba808328fb833dad26d3f77e36aa124eba2d360ce763ea4a6e655f662fd19d71",
+    "resource_summary.json": "a94cf7724d0c69b146be54d1f08f5e12e606a55c08bc0a437ac52ddc87563f5f",
+    "run_final.py": "b056d7eaa3b21fa87cc9f1d8a4a16ebd6e6097b496126d26f9fc82fb909ff302",
+    "topology_geometry_results.json": "27db989e3d1965852ebb7d005fdb0eebea8c78e7e613bacf6a7058aa60bd88d0",
+    "unsupported_strategy_audit.json": "352f3527cfcf8b36c0a63bcfdd9df26368aaeb82c1d5fa6f8f3c05b1ccf4587a",
+    "verify_final.py": "a318415d91ba45d5d4ed627282efacd28cece3dae4e60d7eec6e85f6af9c8a38",
+    "worker_entry.py": "e37728703750037a52b50a64f2c0e858074be020630244e7d0d850621cbe78a7",
+    "write_final.py": "641122c362c475c2b924188b5dd9de6f5486db051056327054cb1ee17f600b27"
+  }
+}

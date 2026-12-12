@@ -1,0 +1,104 @@
+{
+  "prior_000204_G0": {
+    "cause": "unknown",
+    "exit_code": null,
+    "source": "archive/pdd/PDD-3C_geometry_final/runs/Town10_Light-000204/runs/G0",
+    "stdout_stderr_combined": "archive/pdd/PDD-3C_geometry_final/runs/Town10_Light-000204/runs/G0.log",
+    "combined_log_sha256": "21d7748df42df71406b2e97206ad89c98c7c323f7a09d94adbaa267b8f16ffbb",
+    "combined_log_ends_with": "G0: tile 5/9 passed 101 draws and preserved default streams",
+    "committed_tiles": 5,
+    "last_committed_tile_index_zero_based": 4,
+    "last_committed_origin_xy": [
+      64,
+      64
+    ],
+    "last_commit_seconds": 25.11354030000001,
+    "archive": {
+      "masked_context/tile-00.txt": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "masked_context/tile-01.txt": {
+        "bytes": 18079,
+        "sha256": "55c89cae804feee95538a9dd930e1d0a9bfb175dca5d3bfa0a5a01b5c0930239"
+      },
+      "masked_context/tile-02.txt": {
+        "bytes": 16817,
+        "sha256": "a79ded332c3c33ea4c22c4cd022b8a1cb3170029cfcb8edb923d17a0584118ca"
+      },
+      "masked_context/tile-03.txt": {
+        "bytes": 15625,
+        "sha256": "6f61b0cba4ec9fe5a65a98130354b1b59c993b701bc74ef5c67988b09e4714a2"
+      },
+      "masked_context/tile-04.txt": {
+        "bytes": 24809,
+        "sha256": "4acc2c9133f21268d79fe920fb602f389b0b68f6935b05a5d5255efb7aad81fe"
+      },
+      "medium_context/tile-00.txt": {
+        "bytes": 21321,
+        "sha256": "8351545db32629e775b8029f3012c7ce3127116daf08e6d009bf203c045cecc9"
+      },
+      "medium_context/tile-01.txt": {
+        "bytes": 22065,
+        "sha256": "1f20916bad8e2ee67ed584b5d133d14f082d089866eed1e3eccfb2bbb2376358"
+      },
+      "medium_context/tile-02.txt": {
+        "bytes": 19130,
+        "sha256": "b9a4e28e78a47db3df7f801b41ac8e3a842feb43380e95b22d10a1580d7868fc"
+      },
+      "medium_context/tile-03.txt": {
+        "bytes": 13399,
+        "sha256": "f82d6fdebda237d106272f56f60e7f0e3aca494be2af12f71920aa10e5383b0d"
+      },
+      "medium_context/tile-04.txt": {
+        "bytes": 12221,
+        "sha256": "dcdacdd29e083c74d6b8849fdb6c0fa2c7d2b493422f7171def99acb3ff993d5"
+      },
+      "native/tile-00.txt": {
+        "bytes": 263752,
+        "sha256": "1f90a59365ca2475dac264d6ad0b99d41683ea4d290577b5e026f74725573e81"
+      },
+      "native/tile-01.txt": {
+        "bytes": 286947,
+        "sha256": "e8befa6f93f0f0a406a7e75cae615fa852c0449bbdd51056640590f63a739fa9"
+      },
+      "native/tile-02.txt": {
+        "bytes": 245729,
+        "sha256": "d4439eb4ca99a802b95e73ba7ecc7619da0bb4d9bc96e390967604a63c249045"
+      },
+      "native/tile-03.txt": {
+        "bytes": 249650,
+        "sha256": "a0e38c80e0002aea504c782d57f370fd60cab16ab2e1984e637b7aed3021b943"
+      },
+      "native/tile-04.txt": {
+        "bytes": 206662,
+        "sha256": "25f9e092250918beaae8c87a5867602e85a4ea018aec81a270bb0e1f2e90a05a"
+      },
+      "runtime_config.json": {
+        "bytes": 2023,
+        "sha256": "425d8ce47a5b1ded2de265428244a723de796893bedaa802d7afaac1c0934a03"
+      },
+      "tile_progress.jsonl": {
+        "bytes": 15234,
+        "sha256": "a7b8ab8a1851b758593dded2d4f39f2d913fa1e5aeda55c89b2a5a0f82ad19a4"
+      }
+    },
+    "program_exception_or_OOM_logged": false,
+    "peak_allocation_MiB": null,
+    "has_terminal_coverage_or_random_input_trace": false,
+    "external_interruption_confirmed": false,
+    "host_event_query": "System and Application log reads for the attempt interval returned an access error.",
+    "sampling_policy": "Historical five tiles remain separate and do not enter the final layout."
+  },
+  "archived_000370_G0": {
+    "exit_code": null,
+    "launcher_wall_s": null,
+    "rechecked_tiles": 9,
+    "xy_covered": 65536,
+    "sampler_seconds": 113.7630511,
+    "peak_allocation_MiB": 875.97998046875,
+    "sample_manifest_sha256": "e0d26ab6a7806c71ab095b92be59924f71ca3c17a8964f13e113576f02998ecf",
+    "coverage_sha256": "e1b290e9b5ba251201101091ecab2497048c7d7fd80b4dc2db4bceceb873533a",
+    "actual_random_input_sha256": "022bac779d739bc4bf1dfa89643823524a600983a34d6b0de138942b60a2f407"
+  }
+}

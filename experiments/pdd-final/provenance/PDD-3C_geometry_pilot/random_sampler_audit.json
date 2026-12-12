@@ -1,0 +1,119 @@
+{
+  "sources": {
+    "archive/pdd/refine_seams.py": {
+      "sha256": "259ad0c6c9fb0ad0002b1bc9e55d071305664a57618b9c39fe1d5572ee677957",
+      "random_related_lines": [
+        {
+          "line": 10,
+          "code": "import random"
+        },
+        {
+          "line": 66,
+          "code": "parser.add_argument('--seed',type=int,required=True)"
+        },
+        {
+          "line": 75,
+          "code": "seed=args.seed"
+        },
+        {
+          "line": 76,
+          "code": "out=args.output or ROOT/f'runs/seam-v2-seed{seed}'"
+        },
+        {
+          "line": 77,
+          "code": "source=args.source or baseline('s3',seed)"
+        },
+        {
+          "line": 78,
+          "code": "medium_path=args.medium or baseline('s2',seed)/'generated/sample/Generated/result_0_0.txt'"
+        },
+        {
+          "line": 110,
+          "code": "seed=seed,tile_seed=seed+2000000,mask_width=8,deterministic_algorithms=args.deterministic,"
+        },
+        {
+          "line": 119,
+          "code": "random.seed(seed+2000000);np.random.seed(seed+2000000);torch.manual_seed(seed+2000000);torch.cuda.manual_seed_all(seed+2000000)"
+        },
+        {
+          "line": 145,
+          "code": "print(f'TILE {i+1}/9 seed={seed}',flush=True)"
+        },
+        {
+          "line": 170,
+          "code": "old = center if control_only else dense(args.before or ROOT/f'runs/s3-full-v1-seed{seed}/generated/sample/GeneratedFusion/merged_0.txt',(256,256,16))"
+        },
+        {
+          "line": 175,
+          "code": "report={'seed':seed,'coverage':65536,'conditions_verified':True,'neighbor_masks_verified':True,'center_native_columns_verified':True,"
+        },
+        {
+          "line": 180,
+          "code": "metrics=dict(runtime,stage='s3',seed=seed,exit_code=0,missing_outputs=[],"
+        }
+      ]
+    },
+    "archive/pdd/repair_overlap.py": {
+      "sha256": "4daedbb3fe5b3e8bc31c49a38a90c83e82f08d45fc8a1c3f6b8599369262b6f4",
+      "random_related_lines": [
+        {
+          "line": 175,
+          "code": "p=argparse.ArgumentParser(description=__doc__);p.add_argument('--seeds',nargs='+',type=int,default=[20261015,20261016,20261017]);p.add_argument('--real',action='store_true');a=p.parse_args()"
+        },
+        {
+          "line": 178,
+          "code": "for seed in a.seeds:experiment(ROOT/f'runs/seam-v2-seed{seed}',record/f'seed{seed}')"
+        }
+      ]
+    },
+    "archive/pdd/PDD-2/pdd2_fusion.py": {
+      "sha256": "ffef908e044a5a5d89663490dc840f24e45bb04304fcdfbd9849e8c5b12588b9",
+      "random_related_lines": []
+    },
+    "upstream/pdd/models/conditional_diffusion/con_diffusion.py": {
+      "sha256": "f0cea61c9d5b58ec82d3d7bda1ec17be6c6a262b8e5eeacaaf0643ad168e0231",
+      "random_related_lines": [
+        {
+          "line": 171,
+          "code": "uniform = torch.rand_like(logits)"
+        },
+        {
+          "line": 193,
+          "code": "def sample_time(self, b, device, method='uniform'):"
+        },
+        {
+          "line": 196,
+          "code": "return self.sample_time(b, device, method='uniform')"
+        },
+        {
+          "line": 209,
+          "code": "t = torch.randint(0, self.num_timesteps, (b,), device=device).long()"
+        },
+        {
+          "line": 219,
+          "code": "t, pt = self.sample_time(b, device, 'importance')"
+        },
+        {
+          "line": 236,
+          "code": "if self.training:"
+        },
+        {
+          "line": 279,
+          "code": "for i in reversed(range(0, num_steps)):"
+        }
+      ]
+    },
+    "upstream/pdd/models/conditional_diffusion/con_denoise.py": {
+      "sha256": "d3d502e893cb920b7b4938d16b487d675a0cee3240a76bea13708f718c0d838e",
+      "random_related_lines": []
+    }
+  },
+  "original": "Startup seeds Python, NumPy, Torch CPU and all CUDA to scene seed+2000000. Model construction may draw from the CPU generator. Full weights are then restored and model.eval() is entered. The original tile sequence consumes the native CUDA stream once per batch/class/XYZ random tensor.",
+  "categorical_path": "zeros logits, draw U via torch.rand_like, compute -log(-log(U+1e-30)+1e-30), add logits, take argmax on class axis. One initialization plus 100 reverse draws. Shape [1,11,128,128,16]. No Gaussian tensor.",
+  "training_exclusions": "sample_time torch.multinomial/torch.randint and q_sample are used by forward training, not sample(). The full-model sampler must preserve Python, NumPy and default Torch CPU/CUDA state per tile under the paired protocol.",
+  "three_distinct_controls": [
+    "identical seed reproduces the ordered native stream under identical layout",
+    "identical init tensor only pairs the initial categorical state",
+    "complete pairing includes init plus every reverse uniform field at every common global class/XYZ"
+  ]
+}

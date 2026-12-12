@@ -1066,5 +1066,20 @@
     }
   },
   "repository_baseline": "68ad6f95fdcb940cf5f326666f9a0aab849e8889",
-  "archive_lookup": "Paths inside archive refer to the local frozen project and are metadata, not web fetch URLs."
+  "archive_lookup": "Paths inside archive refer to the local frozen project and are metadata, not web fetch URLs.",
+  "supplemental_delivery": {
+    "path_base_for_supplement": "relative to experiments/pdd-final",
+    "formal_replay": "replay/README.md",
+    "formal_protocol": "provenance/PDD-3A/frozen_protocol.json",
+    "batch01": "provenance/PDD-3B_batch01/formal_batch_manifest.json",
+    "batch02": "provenance/PDD-3B_batch02/formal_batch_manifest.json",
+    "combined": "provenance/PDD-3B_final/combined_manifest.json",
+    "formal_run_receipts": "provenance/formal_run_receipts.json",
+    "formal_run_logs": "provenance/formal_run_logs.json",
+    "pairing_evidence": "provenance/PDD-3C_final_acceptance/final_pairing_verification.json",
+    "final_frozen_hashes": "provenance/PDD-3C_final_acceptance/final_freeze_hashes.json",
+    "path_alias_and_hash_map": "provenance/portable_sources.json",
+    "e2_index": "e2/交接总索引.json",
+    "e2_status": "E2_交接状态.md"
+  }
 }

@@ -1,0 +1,263 @@
+{
+  "files": {
+    "evaluated/Town10_Light-000204/G0/coverage_and_conflicts.npz": {
+      "bytes": 212529,
+      "sha256": "09d1ddca3b220eaad2bcf71154d4f1a1c9df0a5c8f755619222af8a724936166"
+    },
+    "evaluated/Town10_Light-000204/G0/F00.npy": {
+      "bytes": 1048704,
+      "sha256": "90e76955fb4cf18dd343304de9c7bc512a43737ca7b998034963a57cb6e86359"
+    },
+    "evaluated/Town10_Light-000204/G0/F00.txt": {
+      "bytes": 1069048,
+      "sha256": "7cb267c0a09c888661a82ad4121b73c70d6a89cd65ab3016533c2cd1cbea78a4"
+    },
+    "evaluated/Town10_Light-000204/G0/F10.npy": {
+      "bytes": 1048704,
+      "sha256": "6f63fc4a03159b8ea7d3572bf49e8e934f169a320bea391d7794dbcb4effb30d"
+    },
+    "evaluated/Town10_Light-000204/G0/F10.txt": {
+      "bytes": 1077244,
+      "sha256": "2b2540c1cab8025498ec85c163fb8f4d74acd5abd7086c4fc5b687fc98afbf2d"
+    },
+    "evaluated/Town10_Light-000204/G0/overlap.json": {
+      "bytes": 16807,
+      "sha256": "e2e08e93bd22c9f07f0eab180003f845cc385913b925ab2c122f806698194237"
+    },
+    "final_experiment_ledger.json": {
+      "bytes": 1380,
+      "sha256": "1022764d952834e39343ca3093d6b707db5b44bcfaff770b252739e5ada9ac5a"
+    },
+    "final_frozen_inputs.json": {
+      "bytes": 69177,
+      "sha256": "13683f6c729ea80522191972b1c69e33f122f39f8028b66390baff1ae39ba744"
+    },
+    "final_geometry_metrics.csv": {
+      "bytes": 209794,
+      "sha256": "46a7780cb14c82bce6f0f38a22f94d5f2ee8c1673702c9bffbd91cd0e6e1ddaf"
+    },
+    "final_layout_diagnostics.json": {
+      "bytes": 318805,
+      "sha256": "a08ccdf2c2ff84372fcdf732992981adcfdbb77da8fdc3805aabee8bdf3ae8cc"
+    },
+    "final_paired_layout_effects.csv": {
+      "bytes": 514768,
+      "sha256": "b359935e40f116fcbe21e3b698f4012c644c5c5c241b4241da4d9c9f6962fa77"
+    },
+    "final_pairing_verification.json": {
+      "bytes": 661536,
+      "sha256": "0e4339ac441309282c3c5ec850e95cf89c52d77b165b715c6e6f67740935489d"
+    },
+    "final_resource_summary.json": {
+      "bytes": 11738,
+      "sha256": "31d235f8529867e7ed87274ccddb7768c6230c2600a14a04529bcad28aeb6dcb"
+    },
+    "final_retry_manifest.json": {
+      "bytes": 8365,
+      "sha256": "a07e0f931d3a9caa41c6adca0b8000ff53069cf277d3bf4c7aba81cdf8e0b4c0"
+    },
+    "final_topology_results.json": {
+      "bytes": 1932744,
+      "sha256": "2121c9d7420f272e1ddfa0cd9ada0ebc23bb86a6c11beb913d27870294379bbf"
+    },
+    "finalize.py": {
+      "bytes": 9923,
+      "sha256": "25d6b5d2338ab627082a33c1db5a44c88ca413bad9df39ffb071a6c49a5629e5"
+    },
+    "formal_integrity_recheck.json": {
+      "bytes": 403,
+      "sha256": "0a08a255a26f4dd603d3a56695e04b7340f9dd593f2856f09214533500c6589b"
+    },
+    "interruption_audit.json": {
+      "bytes": 4362,
+      "sha256": "3dcb54e594fd4213583c8d128aab934abb0f35987a0283582a2084cb7a88e5e9"
+    },
+    "PDD_总体实验对账表.md": {
+      "bytes": 6290,
+      "sha256": "c53db005fe5ce32f0efd26e9989fd2c3b83f61d1047d65312fa3f8ecc7b46382"
+    },
+    "PDD_最终实验验收报告.md": {
+      "bytes": 6025,
+      "sha256": "44ab60ee7198c2a5cfde64cd4955b372ff9416f2750a862a9771fd847211c385"
+    },
+    "preflight_checks.json": {
+      "bytes": 347,
+      "sha256": "6618b1e55e7f6608e5c3afcdc3e35c3df9572a45ade8f1534f15e4c93bd7e00e"
+    },
+    "report.py": {
+      "bytes": 12204,
+      "sha256": "25fbe9c9e250f76495ae46a5b04e7a394551a98a8b429f21a352b79fe2c92e44"
+    },
+    "retry_g0.py": {
+      "bytes": 12862,
+      "sha256": "6e94f3786b2892fd373cf21421af74ec35a2161ad9ffa9e82dcb6e0ab177006c"
+    },
+    "retry_worker.py": {
+      "bytes": 490,
+      "sha256": "b1ee611f353d9708f7d30b3a4a56e655458f6db61ac93b8d0600ec8f27305c58"
+    },
+    "runs/Town10_Light-000204/random_pairing_protocol.json": {
+      "bytes": 48682,
+      "sha256": "f5ad2bc3b3de2eee422d5ba4d0021401d72b672e2aad0cd3c2a4af7bce00ee8a"
+    },
+    "runs/Town10_Light-000204/runs/G0/coverage.npy": {
+      "bytes": 65664,
+      "sha256": "e1b290e9b5ba251201101091ecab2497048c7d7fd80b4dc2db4bceceb873533a"
+    },
+    "runs/Town10_Light-000204/runs/G0/masked_context/tile-00.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs/Town10_Light-000204/runs/G0/masked_context/tile-01.txt": {
+      "bytes": 18079,
+      "sha256": "55c89cae804feee95538a9dd930e1d0a9bfb175dca5d3bfa0a5a01b5c0930239"
+    },
+    "runs/Town10_Light-000204/runs/G0/masked_context/tile-02.txt": {
+      "bytes": 16817,
+      "sha256": "a79ded332c3c33ea4c22c4cd022b8a1cb3170029cfcb8edb923d17a0584118ca"
+    },
+    "runs/Town10_Light-000204/runs/G0/masked_context/tile-03.txt": {
+      "bytes": 15625,
+      "sha256": "6f61b0cba4ec9fe5a65a98130354b1b59c993b701bc74ef5c67988b09e4714a2"
+    },
+    "runs/Town10_Light-000204/runs/G0/masked_context/tile-04.txt": {
+      "bytes": 24809,
+      "sha256": "4acc2c9133f21268d79fe920fb602f389b0b68f6935b05a5d5255efb7aad81fe"
+    },
+    "runs/Town10_Light-000204/runs/G0/masked_context/tile-05.txt": {
+      "bytes": 17708,
+      "sha256": "fda88c605c2c37d8a75170c03457bfe9891bb6d7c36140bd04a2ace35b3ec99a"
+    },
+    "runs/Town10_Light-000204/runs/G0/masked_context/tile-06.txt": {
+      "bytes": 17054,
+      "sha256": "d9307deae16d76d91740ba3813888e4789aa7d318cdf23ac57dcf5cfb528e4b8"
+    },
+    "runs/Town10_Light-000204/runs/G0/masked_context/tile-07.txt": {
+      "bytes": 31783,
+      "sha256": "ef69cdd18e679c2a09d6b0e6a40eb957c961d195022b401088d4b407be674175"
+    },
+    "runs/Town10_Light-000204/runs/G0/masked_context/tile-08.txt": {
+      "bytes": 30637,
+      "sha256": "973123ef058574df3ddb487000f46ecabdea4a96089b6f6afa98c44b513fc4ee"
+    },
+    "runs/Town10_Light-000204/runs/G0/medium_context/tile-00.txt": {
+      "bytes": 21321,
+      "sha256": "8351545db32629e775b8029f3012c7ce3127116daf08e6d009bf203c045cecc9"
+    },
+    "runs/Town10_Light-000204/runs/G0/medium_context/tile-01.txt": {
+      "bytes": 22065,
+      "sha256": "1f20916bad8e2ee67ed584b5d133d14f082d089866eed1e3eccfb2bbb2376358"
+    },
+    "runs/Town10_Light-000204/runs/G0/medium_context/tile-02.txt": {
+      "bytes": 19130,
+      "sha256": "b9a4e28e78a47db3df7f801b41ac8e3a842feb43380e95b22d10a1580d7868fc"
+    },
+    "runs/Town10_Light-000204/runs/G0/medium_context/tile-03.txt": {
+      "bytes": 13399,
+      "sha256": "f82d6fdebda237d106272f56f60e7f0e3aca494be2af12f71920aa10e5383b0d"
+    },
+    "runs/Town10_Light-000204/runs/G0/medium_context/tile-04.txt": {
+      "bytes": 12221,
+      "sha256": "dcdacdd29e083c74d6b8849fdb6c0fa2c7d2b493422f7171def99acb3ff993d5"
+    },
+    "runs/Town10_Light-000204/runs/G0/medium_context/tile-05.txt": {
+      "bytes": 12059,
+      "sha256": "f1bf1c25abb62d627de76912a2fd1fd57d7b65b6113bde09e9b19f4c4d8f10d7"
+    },
+    "runs/Town10_Light-000204/runs/G0/medium_context/tile-06.txt": {
+      "bytes": 14216,
+      "sha256": "2eb9946c1c23522441d9e9b89b14c3018f3fb5dd6c49aa2581df965066156506"
+    },
+    "runs/Town10_Light-000204/runs/G0/medium_context/tile-07.txt": {
+      "bytes": 14124,
+      "sha256": "b2d8b776f2356e280670d01e4f4fd7264d5c597723ab4fbd141ff017d2bd444b"
+    },
+    "runs/Town10_Light-000204/runs/G0/medium_context/tile-08.txt": {
+      "bytes": 13213,
+      "sha256": "018db28a5a26252c3a8c95a48fafd58ca7e4b6d5b48b34197000f1fac0ce857b"
+    },
+    "runs/Town10_Light-000204/runs/G0/native/tile-00.txt": {
+      "bytes": 263752,
+      "sha256": "1f90a59365ca2475dac264d6ad0b99d41683ea4d290577b5e026f74725573e81"
+    },
+    "runs/Town10_Light-000204/runs/G0/native/tile-01.txt": {
+      "bytes": 286947,
+      "sha256": "e8befa6f93f0f0a406a7e75cae615fa852c0449bbdd51056640590f63a739fa9"
+    },
+    "runs/Town10_Light-000204/runs/G0/native/tile-02.txt": {
+      "bytes": 245729,
+      "sha256": "d4439eb4ca99a802b95e73ba7ecc7619da0bb4d9bc96e390967604a63c249045"
+    },
+    "runs/Town10_Light-000204/runs/G0/native/tile-03.txt": {
+      "bytes": 249650,
+      "sha256": "a0e38c80e0002aea504c782d57f370fd60cab16ab2e1984e637b7aed3021b943"
+    },
+    "runs/Town10_Light-000204/runs/G0/native/tile-04.txt": {
+      "bytes": 206662,
+      "sha256": "25f9e092250918beaae8c87a5867602e85a4ea018aec81a270bb0e1f2e90a05a"
+    },
+    "runs/Town10_Light-000204/runs/G0/native/tile-05.txt": {
+      "bytes": 286062,
+      "sha256": "6f3f7e95e9a01eb97f537023c7a63efa383155c2915dbf21195a4908e0c3521f"
+    },
+    "runs/Town10_Light-000204/runs/G0/native/tile-06.txt": {
+      "bytes": 212006,
+      "sha256": "b003890adbff429ba2cb3ce34e3b01d329eab69d5733c9429a8be99d0075aeb0"
+    },
+    "runs/Town10_Light-000204/runs/G0/native/tile-07.txt": {
+      "bytes": 218181,
+      "sha256": "b55e013b8a361114321ca8b26e755250acd8c6d41b5c530bb2a4921c603e8c80"
+    },
+    "runs/Town10_Light-000204/runs/G0/native/tile-08.txt": {
+      "bytes": 302280,
+      "sha256": "88be9072dcd0a4593adfb4c87e4ea8d8fbf496146dca084130d0b073d6d236ad"
+    },
+    "runs/Town10_Light-000204/runs/G0/runtime_config.json": {
+      "bytes": 2023,
+      "sha256": "425d8ce47a5b1ded2de265428244a723de796893bedaa802d7afaac1c0934a03"
+    },
+    "runs/Town10_Light-000204/runs/G0/sample_manifest.json": {
+      "bytes": 40750,
+      "sha256": "3def8eea479c8dd962376c520905828863f93763f1b32e22215813806ef12d9b"
+    },
+    "runs/Town10_Light-000204/runs/G0/tile_progress.jsonl": {
+      "bytes": 27482,
+      "sha256": "9071d1134af441233e23aa9b1c4947356ceb77bbeb3f46f333007fa93b1c259b"
+    },
+    "runs/Town10_Light-000204/runs/G0/uniform_regions_sha256.json": {
+      "bytes": 2297088,
+      "sha256": "022bac779d739bc4bf1dfa89643823524a600983a34d6b0de138942b60a2f407"
+    },
+    "runs/Town10_Light-000204/stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs/Town10_Light-000204/stdout.log": {
+      "bytes": 549,
+      "sha256": "1147c6b3ce30ef0cc1ff4248c9dd1353de893eb0a05a34088d0e0ea44d8b590e"
+    },
+    "verify_frozen_package.py": {
+      "bytes": 1896,
+      "sha256": "9dd1da6beff69b795f58ed6a2fe22de3ecd41c7514f516eb3d37b5d2ba359a97"
+    }
+  },
+  "geometry": {
+    "unique_spatial_groups": 3,
+    "complete_baseline_comparison_groups": 3,
+    "planned_distinct_cells": 9,
+    "authorized_attempts_with_retry": 10,
+    "attempted": 10,
+    "accepted": 9,
+    "aborted_or_failed": 1,
+    "tiles": 123,
+    "fusions": 18,
+    "topology_records": 102,
+    "verified_random_pairs": 9,
+    "original_variant_target": 40,
+    "accepted_S3_variants": 6,
+    "reused_main_seed_S2": 3
+  },
+  "status": "frozen",
+  "frozen_task_ledger_sha256": "69153ce8944a33a7391d77d9e35a29ff008a8470b28f75f572af16199bfafe00",
+  "previous_3C3_archive_unchanged": true
+}

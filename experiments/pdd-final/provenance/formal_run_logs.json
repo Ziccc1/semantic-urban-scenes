@@ -1,0 +1,334 @@
+{
+  "encoding": "UTF-8",
+  "transform": "Host path aliases and LF line separators in JSON text. Original hashes are retained. An empty original log has empty text.",
+  "logs": {
+    "Town07_Light-001424": {
+      "job_stdout": {
+        "original": {
+          "archive_path": "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424-logs/stdout.log",
+          "bytes": 3220,
+          "sha256": "b87ffa621bc87f2804ffeedf9af12f69f39ff4cbb46a4719750cf30907ce99d6",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town07_Light-001424",
+            "job_stdout"
+          ]
+        },
+        "text": "(32, 32, 4)  occupied=1176  archive/pdd\\PDD-3B_batch01\\runs\\batch01-7bd963413a-01-Town07_Light-001424\\data\\CarlaSC_quantized_32_32_4\\Cartesian\\Val\\Town07_Light\\cartesian\\evaluation_fine\\quantized\\001424.npy\n(64, 64, 8)  occupied=4913  archive/pdd\\PDD-3B_batch01\\runs\\batch01-7bd963413a-01-Town07_Light-001424\\data\\CarlaSC_quantized_64_64_8\\Cartesian\\Val\\Town07_Light\\cartesian\\evaluation_fine\\quantized\\001424.npy\n(256, 256, 16)  occupied=47700  archive/pdd\\PDD-3B_batch01\\runs\\batch01-7bd963413a-01-Town07_Light-001424\\data\\CarlaSC_quantized_256_256_16\\Cartesian\\Val\\Town07_Light\\cartesian\\evaluation_fine\\quantized\\001424.npy\n{\n  \"stage\": \"s2\",\n  \"seed\": 20261015,\n  \"deterministic_algorithms\": true,\n  \"checkpoint_sha256\": \"530a41ec772d00e2882c3046155c60df3ed4eab5e8f98b2901e5ea1e9c08e3ec\",\n  \"condition_sha256\": \"c8f3f18cff2a0d32f854842cf1b7f366102ede7dfc02ee6d1676a09d487c3644\",\n  \"exit_code\": 0,\n  \"wall_time_seconds\": 16.91,\n  \"torch_cuda_peak_allocated_mib\": 782.91,\n  \"torch_cuda_peak_reserved_mib\": 872.0,\n  \"missing_outputs\": []\n}\narchive/pdd\\PDD-3B_batch01\\runs\\batch01-7bd963413a-01-Town07_Light-001424\\s2\\run.log\nTILE 1/9 seed=20261015\nTILE 2/9 seed=20261015\nTILE 3/9 seed=20261015\nTILE 4/9 seed=20261015\nTILE 5/9 seed=20261015\nTILE 6/9 seed=20261015\nTILE 7/9 seed=20261015\nTILE 8/9 seed=20261015\nTILE 9/9 seed=20261015\n{\n  \"seed\": 20261015,\n  \"coverage\": 65536,\n  \"conditions_verified\": true,\n  \"neighbor_masks_verified\": true,\n  \"center_native_columns_verified\": true,\n  \"metrics\": {\n    \"center_control\": {\n      \"condition_road_columns\": 15165,\n      \"candidate_empty_road_columns\": 823,\n      \"candidate_empty_road_ratio\": 0.05426969996702934,\n      \"common_seam_road_columns\": 2939,\n      \"common_seam_empty_road_columns\": 76,\n      \"road_column_condition_iou\": 0.9133690529985152,\n      \"vehicle_voxels_in_condition_roi\": 0,\n      \"vehicle_voxels_total\": 2,\n      \"occupied_voxels\": 49549\n    },\n    \"center\": {\n      \"condition_road_columns\": 15165,\n      \"candidate_empty_road_columns\": 823,\n      \"candidate_empty_road_ratio\": 0.05426969996702934,\n      \"common_seam_road_columns\": 2939,\n      \"common_seam_empty_road_columns\": 76,\n      \"road_column_condition_iou\": 0.9133690529985152,\n      \"vehicle_voxels_in_condition_roi\": 0,\n      \"vehicle_voxels_total\": 2,\n      \"occupied_voxels\": 49549\n    },\n    \"vote\": {\n      \"condition_road_columns\": 15165,\n      \"candidate_empty_road_columns\": 816,\n      \"candidate_empty_road_ratio\": 0.05380811078140455,\n      \"common_seam_road_columns\": 2939,\n      \"common_seam_empty_road_columns\": 75,\n      \"road_column_condition_iou\": 0.9144426494345719,\n      \"vehicle_voxels_in_condition_roi\": 0,\n      \"vehicle_voxels_total\": 2,\n      \"occupied_voxels\": 48814\n    }\n  },\n  \"note\": \"Diagnostics against coarse conditions, not GT accuracy or paper evaluator metrics.\"\n}\n{\n  \"source\": \"s3-seam-v2\",\n  \"replaced\": 45,\n  \"before_empty\": 823,\n  \"after_empty\": 778,\n  \"paired\": null\n}\nREAL_CONDITION_COMPLETE\n",
+        "portable_text_utf8_sha256": "cdb18d1ee09472f35b20771e357e0a4ca711897fed553e6b2aa98af74debb3ff"
+      },
+      "job_stderr": {
+        "original": {
+          "archive_path": "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424-logs/stderr.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town07_Light-001424",
+            "job_stderr"
+          ]
+        },
+        "text": "",
+        "portable_text_utf8_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "S2": {
+        "original": {
+          "archive_path": "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424/s2/run.log",
+          "bytes": 662,
+          "sha256": "5dbac480f881e9b64a0243a49e8ea1c500daaa0512843675d3a80184be8607ec",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town07_Light-001424",
+            "S2"
+          ]
+        },
+        "text": "SEED 20261015\nDETERMINISTIC_ALGORITHMS True\nENV Python 3.9.25, PyTorch 2.7.1+cu118, CUDA 11.8, NVIDIA GeForce RTX 4060 Laptop GPU\nupstream/pdd\\utils\\args_process.py:36: UserWarning: You have chosen a specific GPU. This will completely disable DDP.\n  warnings.warn('You have chosen a specific GPU. This will completely disable DDP.')\nStoring logs in: generated\\sample\n=> loaded checkpoint 'weights/pdd/infere_s_1_to_s_2.tar'\nScenes will be generated.\nWorking on generation process: 1 / 1\nGeneration process finished.\nCUDA_PEAK_ALLOCATED_MIB 782.91\nCUDA_PEAK_RESERVED_MIB 872.00\n",
+        "portable_text_utf8_sha256": "b4dd7405a8df7e9a418b602ee216289c1b3eea53f1b550fc09098c6b091cac78"
+      },
+      "S3": {
+        "original": {
+          "archive_path": "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424/s3-seam-v2/run.log",
+          "bytes": 1964,
+          "sha256": "8829e903ca13816a1b776328c4fbc4b407b677d9a61258fd7e4a7e0d84c58d31",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town07_Light-001424",
+            "S3"
+          ]
+        },
+        "text": "{\n  \"runtime\": {\n    \"generation_seconds\": 102.88,\n    \"deterministic_algorithms\": true,\n    \"peak_allocated_mib\": 878.23,\n    \"checkpoint_sha256\": \"ffa9ca5f156774785663675eef82f9aaeb6a24cdb332b7bf7bd19850a459e214\",\n    \"condition_sha256\": \"a923b519272015ceb2473113fb45bc03027b87ebe5f9990b0491eda2cb835e67\"\n  },\n  \"comparison\": {\n    \"seed\": 20261015,\n    \"coverage\": 65536,\n    \"conditions_verified\": true,\n    \"neighbor_masks_verified\": true,\n    \"center_native_columns_verified\": true,\n    \"metrics\": {\n      \"center_control\": {\n        \"condition_road_columns\": 15165,\n        \"candidate_empty_road_columns\": 823,\n        \"candidate_empty_road_ratio\": 0.05426969996702934,\n        \"common_seam_road_columns\": 2939,\n        \"common_seam_empty_road_columns\": 76,\n        \"road_column_condition_iou\": 0.9133690529985152,\n        \"vehicle_voxels_in_condition_roi\": 0,\n        \"vehicle_voxels_total\": 2,\n        \"occupied_voxels\": 49549\n      },\n      \"center\": {\n        \"condition_road_columns\": 15165,\n        \"candidate_empty_road_columns\": 823,\n        \"candidate_empty_road_ratio\": 0.05426969996702934,\n        \"common_seam_road_columns\": 2939,\n        \"common_seam_empty_road_columns\": 76,\n        \"road_column_condition_iou\": 0.9133690529985152,\n        \"vehicle_voxels_in_condition_roi\": 0,\n        \"vehicle_voxels_total\": 2,\n        \"occupied_voxels\": 49549\n      },\n      \"vote\": {\n        \"condition_road_columns\": 15165,\n        \"candidate_empty_road_columns\": 816,\n        \"candidate_empty_road_ratio\": 0.05380811078140455,\n        \"common_seam_road_columns\": 2939,\n        \"common_seam_empty_road_columns\": 75,\n        \"road_column_condition_iou\": 0.9144426494345719,\n        \"vehicle_voxels_in_condition_roi\": 0,\n        \"vehicle_voxels_total\": 2,\n        \"occupied_voxels\": 48814\n      }\n    },\n    \"note\": \"Diagnostics against coarse conditions, not GT accuracy or paper evaluator metrics.\"\n  }\n}",
+        "portable_text_utf8_sha256": "95c108cd3a6e59c6680fb20b882d57219cd29f65c82ec2b302d37f76c6a5b077"
+      }
+    },
+    "Town10_Light-000609": {
+      "job_stdout": {
+        "original": {
+          "archive_path": "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609-logs/stdout.log",
+          "bytes": 3244,
+          "sha256": "5a748c9f3ca76cb776097877ae4c9f0c8d267b401fe721b960d60d03e90cdf96",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town10_Light-000609",
+            "job_stdout"
+          ]
+        },
+        "text": "(32, 32, 4)  occupied=1226  archive/pdd\\PDD-3B_batch01\\runs\\batch01-7bd963413a-02-Town10_Light-000609\\data\\CarlaSC_quantized_32_32_4\\Cartesian\\Test\\Town10_Light\\cartesian\\evaluation_fine\\quantized\\000609.npy\n(64, 64, 8)  occupied=5171  archive/pdd\\PDD-3B_batch01\\runs\\batch01-7bd963413a-02-Town10_Light-000609\\data\\CarlaSC_quantized_64_64_8\\Cartesian\\Test\\Town10_Light\\cartesian\\evaluation_fine\\quantized\\000609.npy\n(256, 256, 16)  occupied=74243  archive/pdd\\PDD-3B_batch01\\runs\\batch01-7bd963413a-02-Town10_Light-000609\\data\\CarlaSC_quantized_256_256_16\\Cartesian\\Test\\Town10_Light\\cartesian\\evaluation_fine\\quantized\\000609.npy\n{\n  \"stage\": \"s2\",\n  \"seed\": 20261015,\n  \"deterministic_algorithms\": true,\n  \"checkpoint_sha256\": \"530a41ec772d00e2882c3046155c60df3ed4eab5e8f98b2901e5ea1e9c08e3ec\",\n  \"condition_sha256\": \"2fa650c66df600f252b29b0f81bf7fb0ed5ad88ddf42e5b7096aa1b4c0f82398\",\n  \"exit_code\": 0,\n  \"wall_time_seconds\": 17.52,\n  \"torch_cuda_peak_allocated_mib\": 782.91,\n  \"torch_cuda_peak_reserved_mib\": 872.0,\n  \"missing_outputs\": []\n}\narchive/pdd\\PDD-3B_batch01\\runs\\batch01-7bd963413a-02-Town10_Light-000609\\s2\\run.log\nTILE 1/9 seed=20261015\nTILE 2/9 seed=20261015\nTILE 3/9 seed=20261015\nTILE 4/9 seed=20261015\nTILE 5/9 seed=20261015\nTILE 6/9 seed=20261015\nTILE 7/9 seed=20261015\nTILE 8/9 seed=20261015\nTILE 9/9 seed=20261015\n{\n  \"seed\": 20261015,\n  \"coverage\": 65536,\n  \"conditions_verified\": true,\n  \"neighbor_masks_verified\": true,\n  \"center_native_columns_verified\": true,\n  \"metrics\": {\n    \"center_control\": {\n      \"condition_road_columns\": 33120,\n      \"candidate_empty_road_columns\": 2779,\n      \"candidate_empty_road_ratio\": 0.08390700483091787,\n      \"common_seam_road_columns\": 6416,\n      \"common_seam_empty_road_columns\": 746,\n      \"road_column_condition_iou\": 0.8977879024039326,\n      \"vehicle_voxels_in_condition_roi\": 656,\n      \"vehicle_voxels_total\": 657,\n      \"occupied_voxels\": 66437\n    },\n    \"center\": {\n      \"condition_road_columns\": 33120,\n      \"candidate_empty_road_columns\": 2779,\n      \"candidate_empty_road_ratio\": 0.08390700483091787,\n      \"common_seam_road_columns\": 6416,\n      \"common_seam_empty_road_columns\": 746,\n      \"road_column_condition_iou\": 0.8977879024039326,\n      \"vehicle_voxels_in_condition_roi\": 656,\n      \"vehicle_voxels_total\": 657,\n      \"occupied_voxels\": 66437\n    },\n    \"vote\": {\n      \"condition_road_columns\": 33120,\n      \"candidate_empty_road_columns\": 2401,\n      \"candidate_empty_road_ratio\": 0.07249396135265701,\n      \"common_seam_road_columns\": 6416,\n      \"common_seam_empty_road_columns\": 622,\n      \"road_column_condition_iou\": 0.9093824940047962,\n      \"vehicle_voxels_in_condition_roi\": 644,\n      \"vehicle_voxels_total\": 645,\n      \"occupied_voxels\": 67522\n    }\n  },\n  \"note\": \"Diagnostics against coarse conditions, not GT accuracy or paper evaluator metrics.\"\n}\n{\n  \"source\": \"s3-seam-v2\",\n  \"replaced\": 504,\n  \"before_empty\": 2779,\n  \"after_empty\": 2275,\n  \"paired\": null\n}\nREAL_CONDITION_COMPLETE\n",
+        "portable_text_utf8_sha256": "af2c0a1e42ddbaa9f675a78ae6bb7313cd4b5425f8bc02611731c4832fc6eb68"
+      },
+      "job_stderr": {
+        "original": {
+          "archive_path": "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609-logs/stderr.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town10_Light-000609",
+            "job_stderr"
+          ]
+        },
+        "text": "",
+        "portable_text_utf8_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "S2": {
+        "original": {
+          "archive_path": "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609/s2/run.log",
+          "bytes": 662,
+          "sha256": "5dbac480f881e9b64a0243a49e8ea1c500daaa0512843675d3a80184be8607ec",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town10_Light-000609",
+            "S2"
+          ]
+        },
+        "text": "SEED 20261015\nDETERMINISTIC_ALGORITHMS True\nENV Python 3.9.25, PyTorch 2.7.1+cu118, CUDA 11.8, NVIDIA GeForce RTX 4060 Laptop GPU\nupstream/pdd\\utils\\args_process.py:36: UserWarning: You have chosen a specific GPU. This will completely disable DDP.\n  warnings.warn('You have chosen a specific GPU. This will completely disable DDP.')\nStoring logs in: generated\\sample\n=> loaded checkpoint 'weights/pdd/infere_s_1_to_s_2.tar'\nScenes will be generated.\nWorking on generation process: 1 / 1\nGeneration process finished.\nCUDA_PEAK_ALLOCATED_MIB 782.91\nCUDA_PEAK_RESERVED_MIB 872.00\n",
+        "portable_text_utf8_sha256": "b4dd7405a8df7e9a418b602ee216289c1b3eea53f1b550fc09098c6b091cac78"
+      },
+      "S3": {
+        "original": {
+          "archive_path": "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609/s3-seam-v2/run.log",
+          "bytes": 1982,
+          "sha256": "68fda6a2a82a1cc36ba6935bc9f3aa0be8d27f0c35e5fe68811b52764f82f9e7",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town10_Light-000609",
+            "S3"
+          ]
+        },
+        "text": "{\n  \"runtime\": {\n    \"generation_seconds\": 104.05,\n    \"deterministic_algorithms\": true,\n    \"peak_allocated_mib\": 878.23,\n    \"checkpoint_sha256\": \"ffa9ca5f156774785663675eef82f9aaeb6a24cdb332b7bf7bd19850a459e214\",\n    \"condition_sha256\": \"0274639c579efcde7053287b7a2ce34011a573f7ffe7f6acf0b84cfcc6d588b8\"\n  },\n  \"comparison\": {\n    \"seed\": 20261015,\n    \"coverage\": 65536,\n    \"conditions_verified\": true,\n    \"neighbor_masks_verified\": true,\n    \"center_native_columns_verified\": true,\n    \"metrics\": {\n      \"center_control\": {\n        \"condition_road_columns\": 33120,\n        \"candidate_empty_road_columns\": 2779,\n        \"candidate_empty_road_ratio\": 0.08390700483091787,\n        \"common_seam_road_columns\": 6416,\n        \"common_seam_empty_road_columns\": 746,\n        \"road_column_condition_iou\": 0.8977879024039326,\n        \"vehicle_voxels_in_condition_roi\": 656,\n        \"vehicle_voxels_total\": 657,\n        \"occupied_voxels\": 66437\n      },\n      \"center\": {\n        \"condition_road_columns\": 33120,\n        \"candidate_empty_road_columns\": 2779,\n        \"candidate_empty_road_ratio\": 0.08390700483091787,\n        \"common_seam_road_columns\": 6416,\n        \"common_seam_empty_road_columns\": 746,\n        \"road_column_condition_iou\": 0.8977879024039326,\n        \"vehicle_voxels_in_condition_roi\": 656,\n        \"vehicle_voxels_total\": 657,\n        \"occupied_voxels\": 66437\n      },\n      \"vote\": {\n        \"condition_road_columns\": 33120,\n        \"candidate_empty_road_columns\": 2401,\n        \"candidate_empty_road_ratio\": 0.07249396135265701,\n        \"common_seam_road_columns\": 6416,\n        \"common_seam_empty_road_columns\": 622,\n        \"road_column_condition_iou\": 0.9093824940047962,\n        \"vehicle_voxels_in_condition_roi\": 644,\n        \"vehicle_voxels_total\": 645,\n        \"occupied_voxels\": 67522\n      }\n    },\n    \"note\": \"Diagnostics against coarse conditions, not GT accuracy or paper evaluator metrics.\"\n  }\n}",
+        "portable_text_utf8_sha256": "6bc730de0c9719f9d831e43909717124eeeac6ff49d6db30485589c71dd8f588"
+      }
+    },
+    "Town10_Light-000370": {
+      "job_stdout": {
+        "original": {
+          "archive_path": "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370-logs/stdout.log",
+          "bytes": 3248,
+          "sha256": "b6b97dcb24fcab741487cf4d7119f4f76934e40622e3eddec60098881e9d4446",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town10_Light-000370",
+            "job_stdout"
+          ]
+        },
+        "text": "(32, 32, 4)  occupied=1319  archive/pdd\\PDD-3B_batch01\\runs\\batch01-7bd963413a-03-Town10_Light-000370\\data\\CarlaSC_quantized_32_32_4\\Cartesian\\Test\\Town10_Light\\cartesian\\evaluation_fine\\quantized\\000370.npy\n(64, 64, 8)  occupied=6315  archive/pdd\\PDD-3B_batch01\\runs\\batch01-7bd963413a-03-Town10_Light-000370\\data\\CarlaSC_quantized_64_64_8\\Cartesian\\Test\\Town10_Light\\cartesian\\evaluation_fine\\quantized\\000370.npy\n(256, 256, 16)  occupied=94616  archive/pdd\\PDD-3B_batch01\\runs\\batch01-7bd963413a-03-Town10_Light-000370\\data\\CarlaSC_quantized_256_256_16\\Cartesian\\Test\\Town10_Light\\cartesian\\evaluation_fine\\quantized\\000370.npy\n{\n  \"stage\": \"s2\",\n  \"seed\": 20261015,\n  \"deterministic_algorithms\": true,\n  \"checkpoint_sha256\": \"530a41ec772d00e2882c3046155c60df3ed4eab5e8f98b2901e5ea1e9c08e3ec\",\n  \"condition_sha256\": \"91f646759b73a4b86f9499690a42f3a7ac9390df47af67fa0ee9e28a4d527fa6\",\n  \"exit_code\": 0,\n  \"wall_time_seconds\": 18.12,\n  \"torch_cuda_peak_allocated_mib\": 782.91,\n  \"torch_cuda_peak_reserved_mib\": 872.0,\n  \"missing_outputs\": []\n}\narchive/pdd\\PDD-3B_batch01\\runs\\batch01-7bd963413a-03-Town10_Light-000370\\s2\\run.log\nTILE 1/9 seed=20261015\nTILE 2/9 seed=20261015\nTILE 3/9 seed=20261015\nTILE 4/9 seed=20261015\nTILE 5/9 seed=20261015\nTILE 6/9 seed=20261015\nTILE 7/9 seed=20261015\nTILE 8/9 seed=20261015\nTILE 9/9 seed=20261015\n{\n  \"seed\": 20261015,\n  \"coverage\": 65536,\n  \"conditions_verified\": true,\n  \"neighbor_masks_verified\": true,\n  \"center_native_columns_verified\": true,\n  \"metrics\": {\n    \"center_control\": {\n      \"condition_road_columns\": 24816,\n      \"candidate_empty_road_columns\": 594,\n      \"candidate_empty_road_ratio\": 0.023936170212765957,\n      \"common_seam_road_columns\": 5584,\n      \"common_seam_empty_road_columns\": 116,\n      \"road_column_condition_iou\": 0.9527914122670498,\n      \"vehicle_voxels_in_condition_roi\": 1295,\n      \"vehicle_voxels_total\": 1295,\n      \"occupied_voxels\": 79931\n    },\n    \"center\": {\n      \"condition_road_columns\": 24816,\n      \"candidate_empty_road_columns\": 594,\n      \"candidate_empty_road_ratio\": 0.023936170212765957,\n      \"common_seam_road_columns\": 5584,\n      \"common_seam_empty_road_columns\": 116,\n      \"road_column_condition_iou\": 0.9527914122670498,\n      \"vehicle_voxels_in_condition_roi\": 1295,\n      \"vehicle_voxels_total\": 1295,\n      \"occupied_voxels\": 79931\n    },\n    \"vote\": {\n      \"condition_road_columns\": 24816,\n      \"candidate_empty_road_columns\": 554,\n      \"candidate_empty_road_ratio\": 0.022324306898774984,\n      \"common_seam_road_columns\": 5584,\n      \"common_seam_empty_road_columns\": 103,\n      \"road_column_condition_iou\": 0.9545490822027135,\n      \"vehicle_voxels_in_condition_roi\": 1295,\n      \"vehicle_voxels_total\": 1295,\n      \"occupied_voxels\": 80454\n    }\n  },\n  \"note\": \"Diagnostics against coarse conditions, not GT accuracy or paper evaluator metrics.\"\n}\n{\n  \"source\": \"s3-seam-v2\",\n  \"replaced\": 110,\n  \"before_empty\": 594,\n  \"after_empty\": 484,\n  \"paired\": null\n}\nREAL_CONDITION_COMPLETE\n",
+        "portable_text_utf8_sha256": "39b5a7b7c71176c1a68f5b9a692e1a7cf6acfdc271c60d6ee6937b37e788e9aa"
+      },
+      "job_stderr": {
+        "original": {
+          "archive_path": "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370-logs/stderr.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town10_Light-000370",
+            "job_stderr"
+          ]
+        },
+        "text": "",
+        "portable_text_utf8_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "S2": {
+        "original": {
+          "archive_path": "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s2/run.log",
+          "bytes": 662,
+          "sha256": "5dbac480f881e9b64a0243a49e8ea1c500daaa0512843675d3a80184be8607ec",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town10_Light-000370",
+            "S2"
+          ]
+        },
+        "text": "SEED 20261015\nDETERMINISTIC_ALGORITHMS True\nENV Python 3.9.25, PyTorch 2.7.1+cu118, CUDA 11.8, NVIDIA GeForce RTX 4060 Laptop GPU\nupstream/pdd\\utils\\args_process.py:36: UserWarning: You have chosen a specific GPU. This will completely disable DDP.\n  warnings.warn('You have chosen a specific GPU. This will completely disable DDP.')\nStoring logs in: generated\\sample\n=> loaded checkpoint 'weights/pdd/infere_s_1_to_s_2.tar'\nScenes will be generated.\nWorking on generation process: 1 / 1\nGeneration process finished.\nCUDA_PEAK_ALLOCATED_MIB 782.91\nCUDA_PEAK_RESERVED_MIB 872.00\n",
+        "portable_text_utf8_sha256": "b4dd7405a8df7e9a418b602ee216289c1b3eea53f1b550fc09098c6b091cac78"
+      },
+      "S3": {
+        "original": {
+          "archive_path": "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s3-seam-v2/run.log",
+          "bytes": 1988,
+          "sha256": "ac99a082a469be81e59218246a42d2fab1d643e3b451a0ecd6720cad3fd77996",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town10_Light-000370",
+            "S3"
+          ]
+        },
+        "text": "{\n  \"runtime\": {\n    \"generation_seconds\": 104.88,\n    \"deterministic_algorithms\": true,\n    \"peak_allocated_mib\": 878.23,\n    \"checkpoint_sha256\": \"ffa9ca5f156774785663675eef82f9aaeb6a24cdb332b7bf7bd19850a459e214\",\n    \"condition_sha256\": \"53350547921bd0a781709eebe5fa09f1bf0337114615930d9911928820442070\"\n  },\n  \"comparison\": {\n    \"seed\": 20261015,\n    \"coverage\": 65536,\n    \"conditions_verified\": true,\n    \"neighbor_masks_verified\": true,\n    \"center_native_columns_verified\": true,\n    \"metrics\": {\n      \"center_control\": {\n        \"condition_road_columns\": 24816,\n        \"candidate_empty_road_columns\": 594,\n        \"candidate_empty_road_ratio\": 0.023936170212765957,\n        \"common_seam_road_columns\": 5584,\n        \"common_seam_empty_road_columns\": 116,\n        \"road_column_condition_iou\": 0.9527914122670498,\n        \"vehicle_voxels_in_condition_roi\": 1295,\n        \"vehicle_voxels_total\": 1295,\n        \"occupied_voxels\": 79931\n      },\n      \"center\": {\n        \"condition_road_columns\": 24816,\n        \"candidate_empty_road_columns\": 594,\n        \"candidate_empty_road_ratio\": 0.023936170212765957,\n        \"common_seam_road_columns\": 5584,\n        \"common_seam_empty_road_columns\": 116,\n        \"road_column_condition_iou\": 0.9527914122670498,\n        \"vehicle_voxels_in_condition_roi\": 1295,\n        \"vehicle_voxels_total\": 1295,\n        \"occupied_voxels\": 79931\n      },\n      \"vote\": {\n        \"condition_road_columns\": 24816,\n        \"candidate_empty_road_columns\": 554,\n        \"candidate_empty_road_ratio\": 0.022324306898774984,\n        \"common_seam_road_columns\": 5584,\n        \"common_seam_empty_road_columns\": 103,\n        \"road_column_condition_iou\": 0.9545490822027135,\n        \"vehicle_voxels_in_condition_roi\": 1295,\n        \"vehicle_voxels_total\": 1295,\n        \"occupied_voxels\": 80454\n      }\n    },\n    \"note\": \"Diagnostics against coarse conditions, not GT accuracy or paper evaluator metrics.\"\n  }\n}",
+        "portable_text_utf8_sha256": "9685a63874c69bfb55788c332ce4d508df13c8b9dac22d7e208c9fd31215db6a"
+      }
+    },
+    "Town10_Light-000204": {
+      "job_stdout": {
+        "original": {
+          "archive_path": "PDD-3B_batch02/runs/batch02-1e31223623-01-Town10_Light-000204-logs/stdout.log",
+          "bytes": 3248,
+          "sha256": "e8c266e552c66486c6dffb527f6a4ce4d5bdbc585cfe4bfc9ed10a36bc61a697",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town10_Light-000204",
+            "job_stdout"
+          ]
+        },
+        "text": "(32, 32, 4)  occupied=1481  archive/pdd\\PDD-3B_batch02\\runs\\batch02-1e31223623-01-Town10_Light-000204\\data\\CarlaSC_quantized_32_32_4\\Cartesian\\Test\\Town10_Light\\cartesian\\evaluation_fine\\quantized\\000204.npy\n(64, 64, 8)  occupied=5944  archive/pdd\\PDD-3B_batch02\\runs\\batch02-1e31223623-01-Town10_Light-000204\\data\\CarlaSC_quantized_64_64_8\\Cartesian\\Test\\Town10_Light\\cartesian\\evaluation_fine\\quantized\\000204.npy\n(256, 256, 16)  occupied=91999  archive/pdd\\PDD-3B_batch02\\runs\\batch02-1e31223623-01-Town10_Light-000204\\data\\CarlaSC_quantized_256_256_16\\Cartesian\\Test\\Town10_Light\\cartesian\\evaluation_fine\\quantized\\000204.npy\n{\n  \"stage\": \"s2\",\n  \"seed\": 20261015,\n  \"deterministic_algorithms\": true,\n  \"checkpoint_sha256\": \"530a41ec772d00e2882c3046155c60df3ed4eab5e8f98b2901e5ea1e9c08e3ec\",\n  \"condition_sha256\": \"e40ad0c512b1d70bc218dae86efe541e9b1b987bce6a12e0ecd932fb58a0946d\",\n  \"exit_code\": 0,\n  \"wall_time_seconds\": 11.25,\n  \"torch_cuda_peak_allocated_mib\": 782.91,\n  \"torch_cuda_peak_reserved_mib\": 872.0,\n  \"missing_outputs\": []\n}\narchive/pdd\\PDD-3B_batch02\\runs\\batch02-1e31223623-01-Town10_Light-000204\\s2\\run.log\nTILE 1/9 seed=20261015\nTILE 2/9 seed=20261015\nTILE 3/9 seed=20261015\nTILE 4/9 seed=20261015\nTILE 5/9 seed=20261015\nTILE 6/9 seed=20261015\nTILE 7/9 seed=20261015\nTILE 8/9 seed=20261015\nTILE 9/9 seed=20261015\n{\n  \"seed\": 20261015,\n  \"coverage\": 65536,\n  \"conditions_verified\": true,\n  \"neighbor_masks_verified\": true,\n  \"center_native_columns_verified\": true,\n  \"metrics\": {\n    \"center_control\": {\n      \"condition_road_columns\": 22368,\n      \"candidate_empty_road_columns\": 768,\n      \"candidate_empty_road_ratio\": 0.034334763948497854,\n      \"common_seam_road_columns\": 4856,\n      \"common_seam_empty_road_columns\": 227,\n      \"road_column_condition_iou\": 0.9373534486572579,\n      \"vehicle_voxels_in_condition_roi\": 1595,\n      \"vehicle_voxels_total\": 1596,\n      \"occupied_voxels\": 87856\n    },\n    \"center\": {\n      \"condition_road_columns\": 22368,\n      \"candidate_empty_road_columns\": 768,\n      \"candidate_empty_road_ratio\": 0.034334763948497854,\n      \"common_seam_road_columns\": 4856,\n      \"common_seam_empty_road_columns\": 227,\n      \"road_column_condition_iou\": 0.9373534486572579,\n      \"vehicle_voxels_in_condition_roi\": 1595,\n      \"vehicle_voxels_total\": 1596,\n      \"occupied_voxels\": 87856\n    },\n    \"vote\": {\n      \"condition_road_columns\": 22368,\n      \"candidate_empty_road_columns\": 652,\n      \"candidate_empty_road_ratio\": 0.029148783977110158,\n      \"common_seam_road_columns\": 4856,\n      \"common_seam_empty_road_columns\": 175,\n      \"road_column_condition_iou\": 0.9425221238938053,\n      \"vehicle_voxels_in_condition_roi\": 1591,\n      \"vehicle_voxels_total\": 1592,\n      \"occupied_voxels\": 88639\n    }\n  },\n  \"note\": \"Diagnostics against coarse conditions, not GT accuracy or paper evaluator metrics.\"\n}\n{\n  \"source\": \"s3-seam-v2\",\n  \"replaced\": 288,\n  \"before_empty\": 768,\n  \"after_empty\": 480,\n  \"paired\": null\n}\nREAL_CONDITION_COMPLETE\n",
+        "portable_text_utf8_sha256": "bdbef9dc97fd0de41b0013c0bbc756c4d3c811337a41395d895b0b9f26171521"
+      },
+      "job_stderr": {
+        "original": {
+          "archive_path": "PDD-3B_batch02/runs/batch02-1e31223623-01-Town10_Light-000204-logs/stderr.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town10_Light-000204",
+            "job_stderr"
+          ]
+        },
+        "text": "",
+        "portable_text_utf8_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "S2": {
+        "original": {
+          "archive_path": "PDD-3B_batch02/runs/batch02-1e31223623-01-Town10_Light-000204/s2/run.log",
+          "bytes": 662,
+          "sha256": "5dbac480f881e9b64a0243a49e8ea1c500daaa0512843675d3a80184be8607ec",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town10_Light-000204",
+            "S2"
+          ]
+        },
+        "text": "SEED 20261015\nDETERMINISTIC_ALGORITHMS True\nENV Python 3.9.25, PyTorch 2.7.1+cu118, CUDA 11.8, NVIDIA GeForce RTX 4060 Laptop GPU\nupstream/pdd\\utils\\args_process.py:36: UserWarning: You have chosen a specific GPU. This will completely disable DDP.\n  warnings.warn('You have chosen a specific GPU. This will completely disable DDP.')\nStoring logs in: generated\\sample\n=> loaded checkpoint 'weights/pdd/infere_s_1_to_s_2.tar'\nScenes will be generated.\nWorking on generation process: 1 / 1\nGeneration process finished.\nCUDA_PEAK_ALLOCATED_MIB 782.91\nCUDA_PEAK_RESERVED_MIB 872.00\n",
+        "portable_text_utf8_sha256": "b4dd7405a8df7e9a418b602ee216289c1b3eea53f1b550fc09098c6b091cac78"
+      },
+      "S3": {
+        "original": {
+          "archive_path": "PDD-3B_batch02/runs/batch02-1e31223623-01-Town10_Light-000204/s3-seam-v2/run.log",
+          "bytes": 1987,
+          "sha256": "a4405ce5bd9e3e95cc03f53f78a7347470638d807b5cd583df6d541739f056df",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town10_Light-000204",
+            "S3"
+          ]
+        },
+        "text": "{\n  \"runtime\": {\n    \"generation_seconds\": 99.12,\n    \"deterministic_algorithms\": true,\n    \"peak_allocated_mib\": 878.23,\n    \"checkpoint_sha256\": \"ffa9ca5f156774785663675eef82f9aaeb6a24cdb332b7bf7bd19850a459e214\",\n    \"condition_sha256\": \"67afb53f5637b09185f184e29efbbdc4279d4b10a2987c4a73a83f3d1f37d23c\"\n  },\n  \"comparison\": {\n    \"seed\": 20261015,\n    \"coverage\": 65536,\n    \"conditions_verified\": true,\n    \"neighbor_masks_verified\": true,\n    \"center_native_columns_verified\": true,\n    \"metrics\": {\n      \"center_control\": {\n        \"condition_road_columns\": 22368,\n        \"candidate_empty_road_columns\": 768,\n        \"candidate_empty_road_ratio\": 0.034334763948497854,\n        \"common_seam_road_columns\": 4856,\n        \"common_seam_empty_road_columns\": 227,\n        \"road_column_condition_iou\": 0.9373534486572579,\n        \"vehicle_voxels_in_condition_roi\": 1595,\n        \"vehicle_voxels_total\": 1596,\n        \"occupied_voxels\": 87856\n      },\n      \"center\": {\n        \"condition_road_columns\": 22368,\n        \"candidate_empty_road_columns\": 768,\n        \"candidate_empty_road_ratio\": 0.034334763948497854,\n        \"common_seam_road_columns\": 4856,\n        \"common_seam_empty_road_columns\": 227,\n        \"road_column_condition_iou\": 0.9373534486572579,\n        \"vehicle_voxels_in_condition_roi\": 1595,\n        \"vehicle_voxels_total\": 1596,\n        \"occupied_voxels\": 87856\n      },\n      \"vote\": {\n        \"condition_road_columns\": 22368,\n        \"candidate_empty_road_columns\": 652,\n        \"candidate_empty_road_ratio\": 0.029148783977110158,\n        \"common_seam_road_columns\": 4856,\n        \"common_seam_empty_road_columns\": 175,\n        \"road_column_condition_iou\": 0.9425221238938053,\n        \"vehicle_voxels_in_condition_roi\": 1591,\n        \"vehicle_voxels_total\": 1592,\n        \"occupied_voxels\": 88639\n      }\n    },\n    \"note\": \"Diagnostics against coarse conditions, not GT accuracy or paper evaluator metrics.\"\n  }\n}",
+        "portable_text_utf8_sha256": "660711003d22b38f2e9ebb0e05d1b7959b1c75eb4071812590c8b7cee470f62f"
+      }
+    },
+    "Town10_Medium-000000": {
+      "job_stdout": {
+        "original": {
+          "archive_path": "PDD-3B_batch02/runs/batch02-1e31223623-02-Town10_Medium-000000-logs/stdout.log",
+          "bytes": 3249,
+          "sha256": "0d556eabf496ec3e97b182128da33035f1d3ae13b4dcd4036e7df95272b518a7",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town10_Medium-000000",
+            "job_stdout"
+          ]
+        },
+        "text": "(32, 32, 4)  occupied=1402  archive/pdd\\PDD-3B_batch02\\runs\\batch02-1e31223623-02-Town10_Medium-000000\\data\\CarlaSC_quantized_32_32_4\\Cartesian\\Test\\Town10_Medium\\cartesian\\evaluation_fine\\quantized\\000000.npy\n(64, 64, 8)  occupied=5887  archive/pdd\\PDD-3B_batch02\\runs\\batch02-1e31223623-02-Town10_Medium-000000\\data\\CarlaSC_quantized_64_64_8\\Cartesian\\Test\\Town10_Medium\\cartesian\\evaluation_fine\\quantized\\000000.npy\n(256, 256, 16)  occupied=92470  archive/pdd\\PDD-3B_batch02\\runs\\batch02-1e31223623-02-Town10_Medium-000000\\data\\CarlaSC_quantized_256_256_16\\Cartesian\\Test\\Town10_Medium\\cartesian\\evaluation_fine\\quantized\\000000.npy\n{\n  \"stage\": \"s2\",\n  \"seed\": 20261015,\n  \"deterministic_algorithms\": true,\n  \"checkpoint_sha256\": \"530a41ec772d00e2882c3046155c60df3ed4eab5e8f98b2901e5ea1e9c08e3ec\",\n  \"condition_sha256\": \"c2238ba1b32176d75bb83dee931c784b9b4a1b2ce66655c42da4fae7c9f4e45c\",\n  \"exit_code\": 0,\n  \"wall_time_seconds\": 11.06,\n  \"torch_cuda_peak_allocated_mib\": 782.91,\n  \"torch_cuda_peak_reserved_mib\": 872.0,\n  \"missing_outputs\": []\n}\narchive/pdd\\PDD-3B_batch02\\runs\\batch02-1e31223623-02-Town10_Medium-000000\\s2\\run.log\nTILE 1/9 seed=20261015\nTILE 2/9 seed=20261015\nTILE 3/9 seed=20261015\nTILE 4/9 seed=20261015\nTILE 5/9 seed=20261015\nTILE 6/9 seed=20261015\nTILE 7/9 seed=20261015\nTILE 8/9 seed=20261015\nTILE 9/9 seed=20261015\n{\n  \"seed\": 20261015,\n  \"coverage\": 65536,\n  \"conditions_verified\": true,\n  \"neighbor_masks_verified\": true,\n  \"center_native_columns_verified\": true,\n  \"metrics\": {\n    \"center_control\": {\n      \"condition_road_columns\": 23223,\n      \"candidate_empty_road_columns\": 496,\n      \"candidate_empty_road_ratio\": 0.02135813633036214,\n      \"common_seam_road_columns\": 4985,\n      \"common_seam_empty_road_columns\": 125,\n      \"road_column_condition_iou\": 0.934588997315379,\n      \"vehicle_voxels_in_condition_roi\": 4849,\n      \"vehicle_voxels_total\": 4849,\n      \"occupied_voxels\": 81133\n    },\n    \"center\": {\n      \"condition_road_columns\": 23223,\n      \"candidate_empty_road_columns\": 496,\n      \"candidate_empty_road_ratio\": 0.02135813633036214,\n      \"common_seam_road_columns\": 4985,\n      \"common_seam_empty_road_columns\": 125,\n      \"road_column_condition_iou\": 0.934588997315379,\n      \"vehicle_voxels_in_condition_roi\": 4849,\n      \"vehicle_voxels_total\": 4849,\n      \"occupied_voxels\": 81133\n    },\n    \"vote\": {\n      \"condition_road_columns\": 23223,\n      \"candidate_empty_road_columns\": 469,\n      \"candidate_empty_road_ratio\": 0.02019549584463678,\n      \"common_seam_road_columns\": 4985,\n      \"common_seam_empty_road_columns\": 119,\n      \"road_column_condition_iou\": 0.9365491967443644,\n      \"vehicle_voxels_in_condition_roi\": 4846,\n      \"vehicle_voxels_total\": 4846,\n      \"occupied_voxels\": 81735\n    }\n  },\n  \"note\": \"Diagnostics against coarse conditions, not GT accuracy or paper evaluator metrics.\"\n}\n{\n  \"source\": \"s3-seam-v2\",\n  \"replaced\": 73,\n  \"before_empty\": 496,\n  \"after_empty\": 423,\n  \"paired\": null\n}\nREAL_CONDITION_COMPLETE\n",
+        "portable_text_utf8_sha256": "b471fad8a357ef2af9382c9513cb64138f534c2ccf3c192fbe90f75b1a88e82e"
+      },
+      "job_stderr": {
+        "original": {
+          "archive_path": "PDD-3B_batch02/runs/batch02-1e31223623-02-Town10_Medium-000000-logs/stderr.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town10_Medium-000000",
+            "job_stderr"
+          ]
+        },
+        "text": "",
+        "portable_text_utf8_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "S2": {
+        "original": {
+          "archive_path": "PDD-3B_batch02/runs/batch02-1e31223623-02-Town10_Medium-000000/s2/run.log",
+          "bytes": 662,
+          "sha256": "5dbac480f881e9b64a0243a49e8ea1c500daaa0512843675d3a80184be8607ec",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town10_Medium-000000",
+            "S2"
+          ]
+        },
+        "text": "SEED 20261015\nDETERMINISTIC_ALGORITHMS True\nENV Python 3.9.25, PyTorch 2.7.1+cu118, CUDA 11.8, NVIDIA GeForce RTX 4060 Laptop GPU\nupstream/pdd\\utils\\args_process.py:36: UserWarning: You have chosen a specific GPU. This will completely disable DDP.\n  warnings.warn('You have chosen a specific GPU. This will completely disable DDP.')\nStoring logs in: generated\\sample\n=> loaded checkpoint 'weights/pdd/infere_s_1_to_s_2.tar'\nScenes will be generated.\nWorking on generation process: 1 / 1\nGeneration process finished.\nCUDA_PEAK_ALLOCATED_MIB 782.91\nCUDA_PEAK_RESERVED_MIB 872.00\n",
+        "portable_text_utf8_sha256": "b4dd7405a8df7e9a418b602ee216289c1b3eea53f1b550fc09098c6b091cac78"
+      },
+      "S3": {
+        "original": {
+          "archive_path": "PDD-3B_batch02/runs/batch02-1e31223623-02-Town10_Medium-000000/s3-seam-v2/run.log",
+          "bytes": 1983,
+          "sha256": "55a2576c8ef32eeb369076acde23bb1eb48771946459ae9d9e39ac43b3934be4",
+          "portable_copy": "formal_run_logs.json",
+          "portable_key": [
+            "Town10_Medium-000000",
+            "S3"
+          ]
+        },
+        "text": "{\n  \"runtime\": {\n    \"generation_seconds\": 100.01,\n    \"deterministic_algorithms\": true,\n    \"peak_allocated_mib\": 878.23,\n    \"checkpoint_sha256\": \"ffa9ca5f156774785663675eef82f9aaeb6a24cdb332b7bf7bd19850a459e214\",\n    \"condition_sha256\": \"bae081f24dcb25370a9014a52d008ba432652260866b74ca9007c644c19d0197\"\n  },\n  \"comparison\": {\n    \"seed\": 20261015,\n    \"coverage\": 65536,\n    \"conditions_verified\": true,\n    \"neighbor_masks_verified\": true,\n    \"center_native_columns_verified\": true,\n    \"metrics\": {\n      \"center_control\": {\n        \"condition_road_columns\": 23223,\n        \"candidate_empty_road_columns\": 496,\n        \"candidate_empty_road_ratio\": 0.02135813633036214,\n        \"common_seam_road_columns\": 4985,\n        \"common_seam_empty_road_columns\": 125,\n        \"road_column_condition_iou\": 0.934588997315379,\n        \"vehicle_voxels_in_condition_roi\": 4849,\n        \"vehicle_voxels_total\": 4849,\n        \"occupied_voxels\": 81133\n      },\n      \"center\": {\n        \"condition_road_columns\": 23223,\n        \"candidate_empty_road_columns\": 496,\n        \"candidate_empty_road_ratio\": 0.02135813633036214,\n        \"common_seam_road_columns\": 4985,\n        \"common_seam_empty_road_columns\": 125,\n        \"road_column_condition_iou\": 0.934588997315379,\n        \"vehicle_voxels_in_condition_roi\": 4849,\n        \"vehicle_voxels_total\": 4849,\n        \"occupied_voxels\": 81133\n      },\n      \"vote\": {\n        \"condition_road_columns\": 23223,\n        \"candidate_empty_road_columns\": 469,\n        \"candidate_empty_road_ratio\": 0.02019549584463678,\n        \"common_seam_road_columns\": 4985,\n        \"common_seam_empty_road_columns\": 119,\n        \"road_column_condition_iou\": 0.9365491967443644,\n        \"vehicle_voxels_in_condition_roi\": 4846,\n        \"vehicle_voxels_total\": 4846,\n        \"occupied_voxels\": 81735\n      }\n    },\n    \"note\": \"Diagnostics against coarse conditions, not GT accuracy or paper evaluator metrics.\"\n  }\n}",
+        "portable_text_utf8_sha256": "efd8b4a6bdb4a57938eb907ae0f006cb7f0169cfee231a6ef073659cb385bcd2"
+      }
+    },
+    "geometry": {
+      "000204_G0_original": {
+        "original": {
+          "archive_path": "PDD-3C_geometry_final/runs/Town10_Light-000204/runs/G0.log",
+          "bytes": 305,
+          "sha256": "21d7748df42df71406b2e97206ad89c98c7c323f7a09d94adbaa267b8f16ffbb"
+        },
+        "text": "G0: tile 1/9 passed 101 draws and preserved default streams\nG0: tile 2/9 passed 101 draws and preserved default streams\nG0: tile 3/9 passed 101 draws and preserved default streams\nG0: tile 4/9 passed 101 draws and preserved default streams\nG0: tile 5/9 passed 101 draws and preserved default streams\n",
+        "portable_text_utf8_sha256": "ec42824854fe05b87730e9842791f2b2730002b6dfbcd778664126d79e9e98b1"
+      },
+      "000204_G0_retry_stdout": {
+        "original": {
+          "archive_path": "PDD-3C_final_acceptance/runs/Town10_Light-000204/stdout.log",
+          "bytes": 549,
+          "sha256": "1147c6b3ce30ef0cc1ff4248c9dd1353de893eb0a05a34088d0e0ea44d8b590e"
+        },
+        "text": "G0: tile 1/9 passed 101 draws and preserved default streams\nG0: tile 2/9 passed 101 draws and preserved default streams\nG0: tile 3/9 passed 101 draws and preserved default streams\nG0: tile 4/9 passed 101 draws and preserved default streams\nG0: tile 5/9 passed 101 draws and preserved default streams\nG0: tile 6/9 passed 101 draws and preserved default streams\nG0: tile 7/9 passed 101 draws and preserved default streams\nG0: tile 8/9 passed 101 draws and preserved default streams\nG0: tile 9/9 passed 101 draws and preserved default streams\n",
+        "portable_text_utf8_sha256": "6ad515163fdccf3d03e6d3663e5aea2ef94615d1b4ddf79a95c212fbd41cf85d"
+      },
+      "000204_G0_retry_stderr": {
+        "original": {
+          "archive_path": "PDD-3C_final_acceptance/runs/Town10_Light-000204/stderr.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "text": "",
+        "portable_text_utf8_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "000370_G0": {
+        "original": {
+          "archive_path": "PDD-3C_geometry_final/runs/Town10_Light-000370/runs/G0.log",
+          "bytes": 549,
+          "sha256": "1147c6b3ce30ef0cc1ff4248c9dd1353de893eb0a05a34088d0e0ea44d8b590e"
+        },
+        "text": "G0: tile 1/9 passed 101 draws and preserved default streams\nG0: tile 2/9 passed 101 draws and preserved default streams\nG0: tile 3/9 passed 101 draws and preserved default streams\nG0: tile 4/9 passed 101 draws and preserved default streams\nG0: tile 5/9 passed 101 draws and preserved default streams\nG0: tile 6/9 passed 101 draws and preserved default streams\nG0: tile 7/9 passed 101 draws and preserved default streams\nG0: tile 8/9 passed 101 draws and preserved default streams\nG0: tile 9/9 passed 101 draws and preserved default streams\n",
+        "portable_text_utf8_sha256": "6ad515163fdccf3d03e6d3663e5aea2ef94615d1b4ddf79a95c212fbd41cf85d"
+      }
+    }
+  }
+}

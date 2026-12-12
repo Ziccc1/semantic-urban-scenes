@@ -1,0 +1,15 @@
+{
+  "id": "E1-PDD-development-v1",
+  "source_revision": "68ad6f95fdcb940cf5f326666f9a0aab849e8889",
+  "label": 6,
+  "endpoint_radius_m": 0.8,
+  "endpoint_distance": "Euclidean XY distance from physical endpoint to voxel center. Nearest wins, ties lexicographic XY. 4 fine cells or 2 SSD cells nominally; never carry indices between grids.",
+  "window": "Half-open metric box, centers inside. Crop before matching and routing. Report local connectivity only.",
+  "projection": "Any valid road voxel over Z. XY unknown when all Z are invalid. Endpoints and paths require valid road.",
+  "search": "SSD-compatible four-neighbor BFS; length uses physical XY step lengths. Return path coordinates.",
+  "guards": "If a failed route would connect through unknown cells, report unknown ambiguity. If a projected route cannot connect in a z-aware graph with at most one fine Z slice change per XY step, or projected path crosses XY columns with road tiers separated by three or more Z layers, report vertical ambiguity. Reference mismatch is excluded. No inference of road continuation beyond the search box.",
+  "denominators": "Connected success and erroneous connection are divided by reference-verified, prediction-decidable pairs of each expected relation. Unmatched valid endpoint failures and matched disconnected cases are separate. Indeterminate excluded with counts. Empty denominators are null.",
+  "detour": "When matched paths exist on both sides, flag length ratio >1.25 with excess >2.0 m. Always retain signed error and matched endpoint displacement.",
+  "counterfactual": "For each variant remove only the exact recovered PDD-1 473-set voxels, keep all other output fixed and rerun annotated paths. Report loss of route or length change and route proximity, distinguishing 3D recovery from XY footprint changes.",
+  "scope": "Two development examples; Town07 endpoint annotation uses reference only. Existing SSD branch ROI is post-hoc. Free example is descriptive only. Shared-grid/official E1 needs cross-review and SSD handoff."
+}

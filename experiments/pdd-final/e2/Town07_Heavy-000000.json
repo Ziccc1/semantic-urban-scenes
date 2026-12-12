@@ -1,0 +1,302 @@
+{
+  "case": "Town07_Heavy-000000",
+  "PDD_role": "PDD-1/2 development E2 reference; not a PDD-3 formal window",
+  "legacy_zip": "PDD-3_preflight/PDD_E2_Town07_Heavy_000000.zip",
+  "legacy_zip_sha256": "71580589afc2e8134bafc1a05635424e4379058262e68879e39caf3db0e4fb36",
+  "legacy_zip_has_11_arrays": true,
+  "remote_arrays": {
+    "S1": {
+      "path": "docs/project-site/pdd/data/grids/4c50dd0c5ec0cf74921e3e12.u8.gz",
+      "sha256": "b7db44d2f9e0a5bb0242e3f3e3702ee51c665c4cc67e8a02295ee0ae11882275",
+      "bytes": 325,
+      "decoded_sha256": "4c50dd0c5ec0cf74921e3e12150fb98fb5d08f9ec9bf24957d264f00ec92817d",
+      "shape": [
+        32,
+        32,
+        4
+      ],
+      "restore_dtype": "uint8",
+      "display_dtype": "uint8",
+      "metadata_source": {
+        "path": "PDD-1/evidence/town07.npz",
+        "sha256": "ad4f16622c65e983402fb9627c2d08713ba645874325c79b6a0fe98de6f71bbd",
+        "array": "S1"
+      },
+      "lossless_equal": true
+    },
+    "S2": {
+      "path": "docs/project-site/pdd/data/grids/f83ff03b3b14943927f93129.u8.gz",
+      "sha256": "7315bfce7933049b35932ab6f5c193646d3113a138699cae3ff8822cc2f10c1a",
+      "bytes": 1136,
+      "decoded_sha256": "f83ff03b3b14943927f9312986163af2fbe4553b1fa77af8ffc501c60c0bab69",
+      "shape": [
+        64,
+        64,
+        8
+      ],
+      "restore_dtype": "uint8",
+      "display_dtype": "uint8",
+      "metadata_source": {
+        "path": "PDD-1/evidence/town07.npz",
+        "sha256": "ad4f16622c65e983402fb9627c2d08713ba645874325c79b6a0fe98de6f71bbd",
+        "array": "S2"
+      },
+      "lossless_equal": true
+    },
+    "GT": {
+      "path": "docs/project-site/pdd/data/grids/71cd87eb2c8240f5d21e282b.u8.gz",
+      "sha256": "4ca4ce1a1bc548346b312ef9ebfeefdb643fdc72f6cb2c7f8b3e78cb90a0e9b9",
+      "bytes": 18565,
+      "decoded_sha256": "71cd87eb2c8240f5d21e282b24bced636cf28b484eb438333f13ecb8292bc6eb",
+      "shape": [
+        256,
+        256,
+        16
+      ],
+      "restore_dtype": "uint8",
+      "display_dtype": "uint8",
+      "metadata_source": {
+        "path": "PDD-1/evidence/town07.npz",
+        "sha256": "ad4f16622c65e983402fb9627c2d08713ba645874325c79b6a0fe98de6f71bbd",
+        "array": "fine_truth"
+      },
+      "lossless_equal": true
+    },
+    "F00": {
+      "path": "docs/project-site/pdd/data/grids/f184e914fc29d743d8aa3e6d.u8.gz",
+      "sha256": "aec2c7646134971a06c8e08f647257e921127f386e8f0a93a7a269c0ee0ff130",
+      "bytes": 21382,
+      "decoded_sha256": "f184e914fc29d743d8aa3e6dc84bc482f02cd5e13c742686d041190eaf2d35d8",
+      "shape": [
+        256,
+        256,
+        16
+      ],
+      "restore_dtype": "uint8",
+      "display_dtype": "uint8",
+      "metadata_source": {
+        "path": "PDD-2/native/town07/F00.npy",
+        "sha256": "420f7a6af869d2924e16f7f9185a4ff4aac77c831fad867e9597d2e459a9fbc4"
+      },
+      "lossless_equal": true
+    },
+    "F10": {
+      "path": "docs/project-site/pdd/data/grids/95d6336c2d26e792c86fec74.u8.gz",
+      "sha256": "82d217d5d08f12c61ca8ce932d6be5b4194f8c87bf1e16a49821557c0787cd3c",
+      "bytes": 20907,
+      "decoded_sha256": "95d6336c2d26e792c86fec742c6f020f1767f3f72110982a7b3d8a1b8ac55f3a",
+      "shape": [
+        256,
+        256,
+        16
+      ],
+      "restore_dtype": "uint8",
+      "display_dtype": "uint8",
+      "metadata_source": {
+        "path": "PDD-2/native/town07/F10.npy",
+        "sha256": "17a04717d2e7e044039abc643d1f67e9fb373e31373c073860ac61d69e110a0f"
+      },
+      "lossless_equal": true
+    },
+    "F01": {
+      "path": "docs/project-site/pdd/data/grids/6e69ab4078db9427186a79a7.u8.gz",
+      "sha256": "12d5b9a7551093c2f417cc888ae989a8dedcba51b5c8489840f2b15d3a69caf7",
+      "bytes": 21318,
+      "decoded_sha256": "6e69ab4078db9427186a79a7199fa9cb9321e20a6da9b90de7322c6808f9af35",
+      "shape": [
+        256,
+        256,
+        16
+      ],
+      "restore_dtype": "uint8",
+      "display_dtype": "uint8",
+      "metadata_source": {
+        "path": "PDD-2/native/town07/F01.npy",
+        "sha256": "a7421742e78d73cf672a69891e2a21d5e18e66f3b00a8db37102f3e1596d7a81"
+      },
+      "lossless_equal": true
+    },
+    "F11": {
+      "path": "docs/project-site/pdd/data/grids/3ba95e35286dffe618a6f2cb.u8.gz",
+      "sha256": "6e356d28284237698684ea79749d2cb0f162a2c69ff9bc86f5c1fe61e0347467",
+      "bytes": 20857,
+      "decoded_sha256": "3ba95e35286dffe618a6f2cb1fb0d3b5a62e9c4ac9bfa008364136afc94b224c",
+      "shape": [
+        256,
+        256,
+        16
+      ],
+      "restore_dtype": "uint8",
+      "display_dtype": "uint8",
+      "metadata_source": {
+        "path": "PDD-2/native/town07/F11.npy",
+        "sha256": "8e34aeca4b8b0ecd93a46f88572e990eafa774bc6248421efc55b9b978e3980b"
+      },
+      "lossless_equal": true
+    },
+    "V3-reference": {
+      "path": "docs/project-site/pdd/data/grids/8608dd4785d20c271b08092c.u8.gz",
+      "sha256": "341d3641378a87a6885e0f4cab8f136a1d401050c51a954b7fad4830a791107d",
+      "bytes": 21310,
+      "decoded_sha256": "8608dd4785d20c271b08092c98e2a74df631dc456f868976534b2e1a949fbb60",
+      "shape": [
+        256,
+        256,
+        16
+      ],
+      "restore_dtype": "uint8",
+      "display_dtype": "uint8",
+      "metadata_source": {
+        "path": "PDD-2/native/town07/V3-reference.npy",
+        "sha256": "70b392c3915ff4a7819e8af994452faaecc74f5d0798c4e17aaa392ad30fc0c0"
+      },
+      "lossless_equal": true
+    }
+  },
+  "valid_remote_exact_matches": [],
+  "fine_valid": 823951,
+  "projected_support": 115203,
+  "generation_xy": 65536,
+  "support_verified_by_reprojection": true,
+  "frozen_native_sources": {
+    "S1": {
+      "path": "runs/real-town07/real-condition/real_0.txt",
+      "sha256": "53b2e4a94a33a93a30ceb85609a8988f139e7feb6df00ea9239ac072b755e53f"
+    },
+    "S2": {
+      "path": "runs/real-town07/s2/generated/sample/Generated/result_0_0.txt",
+      "sha256": "2ac398770ba03db701a47772b97be6389c4a72735394736d584111e19f09e81c"
+    },
+    "S2.config.yaml": {
+      "path": "runs/real-town07/s2/config.yaml",
+      "sha256": "f71e90808fd79b9d3fb6a34955b6e6de98301256a1bf02fdec9a7fc7f1e08c4d"
+    },
+    "G2.comparison": {
+      "path": "runs/real-town07/s3-seam-v2/comparison.npz",
+      "sha256": "0512046c71ef0b165fca9d370ca4cbf54320b3589e1d77673bfb59fbb4508d40"
+    },
+    "S3.config.yaml": {
+      "path": "runs/real-town07/s3-seam-v2/config.yaml",
+      "sha256": "07eb021a74ec7ce7f2e94e777f3a11e1808658b30ce61c3f516632aa81786043"
+    }
+  },
+  "tiles": [
+    {
+      "origin_xy": [
+        0,
+        128
+      ],
+      "source": "runs/real-town07/s3-seam-v2/generated/sample/Generated/result_0_0.txt",
+      "source_sha256": "a374ef9be003fc158c099fd3a44bc620a56fbad5e2364c970d886d44b14e2b0b",
+      "decoded_sha256": "a2d80e283f0d9e987e7815cf6535320e547f4b2c650a234ab1bff05fbf38bbd7",
+      "remote": null
+    },
+    {
+      "origin_xy": [
+        64,
+        128
+      ],
+      "source": "runs/real-town07/s3-seam-v2/generated/sample/Generated/result_0_1.txt",
+      "source_sha256": "d445050118bcc534e9996a896ecfea0c3419244ce9749f93acc07b88607ae1fb",
+      "decoded_sha256": "6e8edd66fd847a52fe5512c60d54fe2fc7d52bb54b7b04c48a3faa7b1ee60fde",
+      "remote": null
+    },
+    {
+      "origin_xy": [
+        128,
+        128
+      ],
+      "source": "runs/real-town07/s3-seam-v2/generated/sample/Generated/result_0_2.txt",
+      "source_sha256": "b1bc8e52c7f7238c157e02d7d210fabf4bd68f2ed007b5cf72aa3bd72ece8c90",
+      "decoded_sha256": "08487aea1c4fa275814fe055a45b4be0ccdc1a3f37e336aa4824df980399c9f5",
+      "remote": null
+    },
+    {
+      "origin_xy": [
+        0,
+        64
+      ],
+      "source": "runs/real-town07/s3-seam-v2/generated/sample/Generated/result_0_3.txt",
+      "source_sha256": "958741f34bb295626612ae1cfc73fdbc3abc6baa051d8d2dbe01f7ba9aff555e",
+      "decoded_sha256": "c4806416e79b35443a5c1baf0fade8dbf8ff5ec58baec11d03faeb9c1e679683",
+      "remote": null
+    },
+    {
+      "origin_xy": [
+        64,
+        64
+      ],
+      "source": "runs/real-town07/s3-seam-v2/generated/sample/Generated/result_0_4.txt",
+      "source_sha256": "bdc3fe647c9dae711e1362b5e59acf5601235105f3d44889728b2597338f534e",
+      "decoded_sha256": "7382bbff913fa4d9e5c65ec2e8e307eafeeb892c1af4cb804be128faa3fa576b",
+      "remote": null
+    },
+    {
+      "origin_xy": [
+        128,
+        64
+      ],
+      "source": "runs/real-town07/s3-seam-v2/generated/sample/Generated/result_0_5.txt",
+      "source_sha256": "2942982b1df6143ced7ca194ea1c8f75ed8615178d3595212ee78275be45e653",
+      "decoded_sha256": "5fbcd2dc88a73328146ab0d44d07b13cc315b00adfd21d831234629b25010a58",
+      "remote": null
+    },
+    {
+      "origin_xy": [
+        0,
+        0
+      ],
+      "source": "runs/real-town07/s3-seam-v2/generated/sample/Generated/result_0_6.txt",
+      "source_sha256": "f54dfb735deb2b193b614eda1c7f7199c6ed52937331609904ee61a0fb502e42",
+      "decoded_sha256": "94f70dbb228fa45f634fe0c4bdff1f139c62524e7997bd1cc71d6707dadb4f49",
+      "remote": null
+    },
+    {
+      "origin_xy": [
+        64,
+        0
+      ],
+      "source": "runs/real-town07/s3-seam-v2/generated/sample/Generated/result_0_7.txt",
+      "source_sha256": "da66160e40902d81fc3086ae51368e09a150cad2f0dbb302b99168d0a6561b4b",
+      "decoded_sha256": "33b0831e6d38b9d8e6529936d996cff7d43b168da8cc7d89d7c51aa0e08818ee",
+      "remote": null
+    },
+    {
+      "origin_xy": [
+        128,
+        0
+      ],
+      "source": "runs/real-town07/s3-seam-v2/generated/sample/Generated/result_0_8.txt",
+      "source_sha256": "b15f064829b889b6eda18efeab65caa58fcc39ff2bb1e974ca6c9e869f70403c",
+      "decoded_sha256": "3e0dd498314af1d484ba059fadf0f9fd642b952cb0928d0926f4e3660332ffe7",
+      "remote": null
+    }
+  ],
+  "raw_evaluation_sources": {
+    "fine_mask": {
+      "source": "Val/Town07_Heavy/cartesian/evaluation_fine/000000.bin",
+      "sha256": "b0a532124b4faaf03d94546d31c1591b8df3734e0a7249cd16b0b16f73c9cebe",
+      "bytes": 1048576
+    },
+    "truth_label": {
+      "source": "Val/Town07_Heavy/cartesian/evaluation_fine/000000.label",
+      "sha256": "7df2f546e3af40f9cb78b84ea783bff29da980c943ba3d389509978e78c3d032",
+      "bytes": 1048576
+    },
+    "geometry": {
+      "source": "Val/Town07_Heavy/cartesian/evaluation_fine/params.json",
+      "sha256": "815d5c7cabc4511745fdfc1758b4b184be61553a037981edd27f8a559f6b1d27",
+      "bytes": 206
+    }
+  },
+  "common_mask": null,
+  "paired_scores": null,
+  "delivery_index": "交接总索引.json",
+  "pdd_availability": {
+    "pdd_material_prepared": true,
+    "shared_archive_uploaded": false,
+    "shared_archive_access_verified": null,
+    "common_mask_verified": false,
+    "public_evaluation_completed": false
+  }
+}

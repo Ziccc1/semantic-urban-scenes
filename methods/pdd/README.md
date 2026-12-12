@@ -12,6 +12,8 @@ PDD 用公开权重逐级生成 CarlaSC 语义体素。同一个种子保留粗�
 
 [作者权重与数据入口](https://github.com/yuhengliu02/pyramid-discrete-diffusion#datasets-and-pretrained-models)
 
+正式五窗可以离线复算五种冻结融合，配置、样本运行凭证、端点、布局与交接文件均可回查。 [五窗 CPU 复算](../../experiments/pdd-final/replay/README.md) · [研究归档](../../experiments/pdd-final/artifact_references.json) · [E2 四窗](../../experiments/pdd-final/e2/README.md)
+
 ## 复跑与导出
 
 取得组内 `PDD_复现代码.zip` 后，在解压根目录运行。代码包内有上游源码快照、依赖版本和用于官方加载器的一帧三尺度预处理数据。按 `PDD_最小测试/运行说明.md` 配置 CUDA 环境，并将 `$weights` 改为三份权重所在目录。
