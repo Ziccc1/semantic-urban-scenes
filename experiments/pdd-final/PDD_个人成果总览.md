@@ -14,3 +14,5 @@
 | 后续公共评价 | E1 本人侧已完成，E2 本人资产已准备，PrITTI 评价代码及摘要核查已保留。共同评价待全员交付后开展。 |
 
 [完整研究报告](PDD_完整研究报告.md) · [运行说明](../../methods/pdd/research/README.md) · [冻结原始证据](artifact_references.json) · [网页验收](supplement/网页任务验收.md)
+
+五个正式窗的 25 组融合均可用固定九块在 CPU 上核验。运行和交接入口包括正式协议、批次与随机输入证据、E2 四窗获取方式。 [五窗离线复算](replay/README.md) · [正式冻结协议](provenance/PDD-3A/frozen_protocol.json) · [实际运行凭证](provenance/formal_run_receipts.json) · [E2 四窗索引](e2/README.md)

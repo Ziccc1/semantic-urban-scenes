@@ -1,0 +1,583 @@
+{
+  "formal_protocol_sha256": "31dd10b701d64a28a80055d0fb94682c9c336f794295de4250c063ddcae6d008",
+  "robustness_plan_sha256": "a5a0eca6556522540a8e9f11e28482b0a8541b5f1bc4839b8032c9b82480b655",
+  "selection_rule": "Reserve the sole Town07 Val group and take the first two Town10 Test window IDs in lexicographic order. Extend to the remaining two by the same order only after review. No prediction or score is used.",
+  "fallback_not_used": true,
+  "main_seed": 20261015,
+  "extra_seeds": [
+    20261023,
+    20261031
+  ],
+  "scenes_in_order": [
+    "Town07_Light-001424",
+    "Town10_Light-000204",
+    "Town10_Light-000370"
+  ],
+  "windows": {
+    "Town07_Light-001424": {
+      "spatial_group": "Town07-PDD3A-01",
+      "split": "Val",
+      "coarse_sha256": "c8f3f18cff2a0d32f854842cf1b7f366102ede7dfc02ee6d1676a09d487c3644",
+      "main_medium_sha256": "a923b519272015ceb2473113fb45bc03027b87ebe5f9990b0491eda2cb835e67",
+      "reference": {
+        "original_inputs": {
+          "ready": true,
+          "label": "dataset/CarlaSC/Cartesian/Val/Town07_Light/cartesian/evaluation_fine/001424.label",
+          "label_sha256": "faa4eaf7391bcf256bfc7456320a1db0751c20b4e74f3dffe34d184abf4b9262",
+          "mask": "dataset/CarlaSC/Cartesian/Val/Town07_Light/cartesian/evaluation_fine/001424.bin",
+          "mask_sha256": "a3cddc2a55352552c95e08e3b25febcb8f83f3fa4e62c9d6835fc40fbb12b1d7",
+          "fine_valid_count": 287636,
+          "scales": [
+            [
+              32,
+              32,
+              4
+            ],
+            [
+              64,
+              64,
+              8
+            ],
+            [
+              256,
+              256,
+              16
+            ]
+          ],
+          "policy": "official raw ID learning map then nonzero majority directly from the full fine reference"
+        },
+        "scales": {
+          "coarse_condition": {
+            "ref": "archive/pdd/PDD-3A/reference_inputs/Town07_Light-001424/CarlaSC_quantized_32_32_4/Cartesian/Val/Town07_Light/cartesian/evaluation_fine/quantized/001424.npy",
+            "sha256": "e4e8be7801289c269529ba2218456a593d3a5e1f16437206676fee9334ce546a",
+            "shape_xyz": [
+              32,
+              32,
+              4
+            ],
+            "class_counts": [
+              2920,
+              46,
+              17,
+              0,
+              0,
+              24,
+              220,
+              132,
+              0,
+              737,
+              0
+            ],
+            "valid_count": 2371,
+            "valid_path": "archive/pdd/PDD-3A/reference_inputs/Town07_Light-001424/32_32_4-support.npy",
+            "valid_sha256": "1ff246d5f213e9639d9fac713cd7beffccde92a6016f14335a8b6ec87419e39f"
+          },
+          "medium_reference": {
+            "ref": "archive/pdd/PDD-3A/reference_inputs/Town07_Light-001424/CarlaSC_quantized_64_64_8/Cartesian/Val/Town07_Light/cartesian/evaluation_fine/quantized/001424.npy",
+            "sha256": "17e99aab5351952788adb7c70f9cefbe979da7646933bac052bf701ca80ff988",
+            "shape_xyz": [
+              64,
+              64,
+              8
+            ],
+            "class_counts": [
+              27855,
+              197,
+              47,
+              0,
+              0,
+              76,
+              890,
+              557,
+              0,
+              3146,
+              0
+            ],
+            "valid_count": 16472,
+            "valid_path": "archive/pdd/PDD-3A/reference_inputs/Town07_Light-001424/64_64_8-support.npy",
+            "valid_sha256": "b2ae1ae5c6cfe8a5e593a1a3e628e5257e86a7c48d5d567f75d38ec31805deef"
+          },
+          "fine_reference": {
+            "ref": "archive/pdd/PDD-3A/reference_inputs/Town07_Light-001424/CarlaSC_quantized_256_256_16/Cartesian/Val/Town07_Light/cartesian/evaluation_fine/quantized/001424.npy",
+            "sha256": "c1125213f12ddd82be8b7dcd4fd51ca3511cd2d6ec3ec38ad651d06ec39baab1",
+            "shape_xyz": [
+              256,
+              256,
+              16
+            ],
+            "class_counts": [
+              1000876,
+              1901,
+              252,
+              0,
+              0,
+              408,
+              14166,
+              7635,
+              0,
+              23338,
+              0
+            ],
+            "valid_count": 287636,
+            "valid_path": "dataset/CarlaSC/Cartesian/Val/Town07_Light/cartesian/evaluation_fine/001424.bin",
+            "valid_sha256": "a3cddc2a55352552c95e08e3b25febcb8f83f3fa4e62c9d6835fc40fbb12b1d7"
+          }
+        }
+      },
+      "endpoint_count": 8
+    },
+    "Town10_Light-000204": {
+      "spatial_group": "Town10-PDD3A-04",
+      "split": "Test",
+      "coarse_sha256": "e40ad0c512b1d70bc218dae86efe541e9b1b987bce6a12e0ecd932fb58a0946d",
+      "main_medium_sha256": "67afb53f5637b09185f184e29efbbdc4279d4b10a2987c4a73a83f3d1f37d23c",
+      "reference": {
+        "original_inputs": {
+          "ready": true,
+          "label": "dataset/CarlaSC/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/000204.label",
+          "label_sha256": "b5f97c1c069ac56a5e9b05727e2e23db0b5bfb800bb4c21408343ecc7b417f1c",
+          "mask": "dataset/CarlaSC/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/000204.bin",
+          "mask_sha256": "e123293d260a52b8896f23f7a7d57b0e72f7ea360193e11d66ca8f3ff5681920",
+          "fine_valid_count": 809401,
+          "scales": [
+            [
+              32,
+              32,
+              4
+            ],
+            [
+              64,
+              64,
+              8
+            ],
+            [
+              256,
+              256,
+              16
+            ]
+          ],
+          "policy": "official raw ID learning map then nonzero majority directly from the full fine reference",
+          "params": "dataset/CarlaSC/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/params.json",
+          "params_sha256": "815d5c7cabc4511745fdfc1758b4b184be61553a037981edd27f8a559f6b1d27"
+        },
+        "scales": {
+          "coarse_condition": {
+            "ref": "archive/pdd/PDD-3B_batch02/reference_inputs/Town10_Light-000204/CarlaSC_quantized_32_32_4/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/quantized/000204.npy",
+            "sha256": "5b238a5902127f53be8785fa82efcaa57588ad71f427635f5b1081b8937cc915",
+            "shape_xyz": [
+              32,
+              32,
+              4
+            ],
+            "valid_path": "archive/pdd/PDD-3B_batch02/reference_inputs/Town10_Light-000204/coarse_condition_support.npy",
+            "valid_sha256": "ef89d1af8cb24962186a872633f2a7d41c515dfa525e53abe6522996df185a4e",
+            "valid_count": 3931
+          },
+          "medium_reference": {
+            "ref": "archive/pdd/PDD-3B_batch02/reference_inputs/Town10_Light-000204/CarlaSC_quantized_64_64_8/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/quantized/000204.npy",
+            "sha256": "c02e5fdd6c5c1ccbcee691d8568a51d031e4b32eaa7ad0e7eddf7e63e3708bf7",
+            "shape_xyz": [
+              64,
+              64,
+              8
+            ],
+            "valid_path": "archive/pdd/PDD-3B_batch02/reference_inputs/Town10_Light-000204/medium_reference_support.npy",
+            "valid_sha256": "6a6e9fbe6b8ffc6fc371a6a132b8537dd3f4e3d8fc3933fb126bcd9f58882ce6",
+            "valid_count": 30592
+          },
+          "fine_reference": {
+            "ref": "archive/pdd/PDD-3B_batch02/reference_inputs/Town10_Light-000204/CarlaSC_quantized_256_256_16/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/quantized/000204.npy",
+            "sha256": "bf4b5a2c7b8ba672b21088b42eaf944761c2ad0085b673e879f92179086bc85d",
+            "shape_xyz": [
+              256,
+              256,
+              16
+            ],
+            "valid_path": "dataset/CarlaSC/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/000204.bin",
+            "valid_sha256": "e123293d260a52b8896f23f7a7d57b0e72f7ea360193e11d66ca8f3ff5681920",
+            "valid_count": 809401
+          }
+        }
+      },
+      "endpoint_count": 5
+    },
+    "Town10_Light-000370": {
+      "spatial_group": "Town10-PDD3A-03",
+      "split": "Test",
+      "coarse_sha256": "91f646759b73a4b86f9499690a42f3a7ac9390df47af67fa0ee9e28a4d527fa6",
+      "main_medium_sha256": "53350547921bd0a781709eebe5fa09f1bf0337114615930d9911928820442070",
+      "reference": {
+        "original_inputs": {
+          "ready": true,
+          "label": "dataset/CarlaSC/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/000370.label",
+          "label_sha256": "8b88b43876fc0f39ca9fe35d00ab974baaab0df7cd26f7461cd557abded59cda",
+          "mask": "dataset/CarlaSC/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/000370.bin",
+          "mask_sha256": "c419382a95255da80ee058b60ea1ca12aa81a1e64cf249b510ecb876841b7284",
+          "fine_valid_count": 834637,
+          "scales": [
+            [
+              32,
+              32,
+              4
+            ],
+            [
+              64,
+              64,
+              8
+            ],
+            [
+              256,
+              256,
+              16
+            ]
+          ],
+          "policy": "official raw ID learning map then nonzero majority directly from the full fine reference"
+        },
+        "scales": {
+          "coarse_condition": {
+            "ref": "archive/pdd/PDD-3A/reference_inputs/Town10_Light-000370/CarlaSC_quantized_32_32_4/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/quantized/000370.npy",
+            "sha256": "3c8bee601bb3c04047b54640600d094d1690a7283836224bbedbe49848ee2dd3",
+            "shape_xyz": [
+              32,
+              32,
+              4
+            ],
+            "class_counts": [
+              2777,
+              315,
+              0,
+              32,
+              4,
+              18,
+              379,
+              72,
+              443,
+              26,
+              30
+            ],
+            "valid_count": 3975,
+            "valid_path": "archive/pdd/PDD-3A/reference_inputs/Town10_Light-000370/32_32_4-support.npy",
+            "valid_sha256": "2a2e84a6465153d87b10269ae5c285cc968b8590df5b2723033a37f684b64fa2"
+          },
+          "medium_reference": {
+            "ref": "archive/pdd/PDD-3A/reference_inputs/Town10_Light-000370/CarlaSC_quantized_64_64_8/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/quantized/000370.npy",
+            "sha256": "3c46933869bd7fa02f12e793cef0957c3c7235bedbf971f07fd7e6560d5b57dd",
+            "shape_xyz": [
+              64,
+              64,
+              8
+            ],
+            "class_counts": [
+              26453,
+              1343,
+              0,
+              117,
+              14,
+              60,
+              1526,
+              538,
+              2459,
+              113,
+              145
+            ],
+            "valid_count": 31076,
+            "valid_path": "archive/pdd/PDD-3A/reference_inputs/Town10_Light-000370/64_64_8-support.npy",
+            "valid_sha256": "d3674629f547de486caae71a9df1caae61ebe2a01a49b5851812c9adb4878c12"
+          },
+          "fine_reference": {
+            "ref": "archive/pdd/PDD-3A/reference_inputs/Town10_Light-000370/CarlaSC_quantized_256_256_16/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/quantized/000370.npy",
+            "sha256": "41298b4582b978b8983d508ff8136cf38ea5264151bb28c0115bd59863e421a4",
+            "shape_xyz": [
+              256,
+              256,
+              16
+            ],
+            "class_counts": [
+              953960,
+              12073,
+              0,
+              853,
+              126,
+              242,
+              38238,
+              6249,
+              34302,
+              1296,
+              1237
+            ],
+            "valid_count": 834637,
+            "valid_path": "dataset/CarlaSC/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/000370.bin",
+            "valid_sha256": "c419382a95255da80ee058b60ea1ca12aa81a1e64cf249b510ecb876841b7284"
+          }
+        }
+      },
+      "endpoint_count": 4
+    }
+  },
+  "endpoint_source": "archive/pdd/PDD-3B_batch02/frozen_endpoint_annotations.json",
+  "endpoint_sha256": "97a50194fff9d68f516871986d0d6e2bd20c5a2a242c2cabad910e6d69d35536",
+  "sampling": {
+    "input": "Real coarse from full Finer labels plus official learning map via original prepare_pyramid.py. Unknown/valid masks are evaluation assets. Independently save input and do not sample random S1.",
+    "shape_xyz": {
+      "S1": [
+        32,
+        32,
+        4
+      ],
+      "S2": [
+        64,
+        64,
+        8
+      ],
+      "S3": [
+        256,
+        256,
+        16
+      ]
+    },
+    "tile_shape_xyz": [
+      128,
+      128,
+      16
+    ],
+    "tile_starts_each_axis": [
+      0,
+      64,
+      128
+    ],
+    "tile_order": "descending Y, ascending X; read historical context for 8 fine-cell strips",
+    "denoising_steps_per_stage": 100,
+    "main_seed": 20261015,
+    "S3_seed_offset": 2000000,
+    "stage_order": [
+      "S2",
+      "S3",
+      "fixed-five-group replay"
+    ],
+    "deterministic": true,
+    "python": "runtime/myenv/python.exe",
+    "seed_repeats": [
+      20261023,
+      20261031
+    ],
+    "seed_subset": "After Stage B approval, one window per approved group first, round robin by city and reference road topology, max 20. Additional same-group draws remain repetitions.",
+    "geometry_plan_sha256": "253395c819c072c842a4b660e24a9daaa8da40a8a16fe327701c84591ffc9fff",
+    "weights": {
+      "s1": {
+        "path": "weights/pdd/infere_s_1.tar",
+        "bytes": 687373220,
+        "sha256": "818931725ac8b1b497c5e0fca57ca56293629e4902eaff9d6df2b9d3238d4a61"
+      },
+      "s2": {
+        "path": "weights/pdd/infere_s_1_to_s_2.tar",
+        "bytes": 687373156,
+        "sha256": "530a41ec772d00e2882c3046155c60df3ed4eab5e8f98b2901e5ea1e9c08e3ec"
+      },
+      "s3": {
+        "path": "weights/pdd/infere_s_2_to_s_3.tar",
+        "bytes": 687324111,
+        "sha256": "ffa9ca5f156774785663675eef82f9aaeb6a24cdb332b7bf7bd19850a459e214"
+      }
+    }
+  },
+  "fusion_config_sha256": "a3a4f65406e41381d82c4df30dea88f8cbed872b25e44b4759ba3e5a2bfe04f6",
+  "evaluator_sha256": "a4cfe3adaff4c072d98e86e52e6a054d1dfc86ce117e49d1a9bcdb7230fe46aa",
+  "main_and_history": {
+    "lock_sha256": "b0672e31753579509b1710a0a1d60c76c489762ea3de5b03f1026b09d3332e28",
+    "locked_files": 156,
+    "weight_files": 3,
+    "historical_files": 257
+  },
+  "read_documents_and_results": {
+    "PDD_TASKS.md": "fe48e5543a63e4867cf57604724d0028dbb1524751d267f81c3285a3be04dce9",
+    "PDD-3A/audit_e2.py": "7f5dd4ebd11791fb530c440130986b19fbe0b2f7ebe2b8f8251e0bb6fbb1005e",
+    "PDD-3A/audit_space.py": "412262ec2011481b542c3ce4f24c51557c19d6708b689e4c4401ad08f65e01d1",
+    "PDD-3A/capacity.py": "cc8c18ac5297bf0976a21034d23d68bdbd3cd76468560c3f9dd7a50514e26885",
+    "PDD-3A/e2_status.json": "e958d29570d2a331e2a9b2a3e4e907d17a6f141f29244ac9a673b6ba7916b20a",
+    "PDD-3A/fetch_pose_metadata.py": "876d951848aca3cb1e09e89a8eadf826f8ddf286c48a07e221e2332a8d2ed0c0",
+    "PDD-3A/footprints.py": "75f76aba52d55fc81506f6d480b388ba58c968a41742dd891a7f0c9bc2e1af0a",
+    "PDD-3A/footprint_pairwise.csv": "6877cf234ffdf90991934206abab303b4a38498b4daddb78f375216517cce5a9",
+    "PDD-3A/formal_batch_plan.json": "9c6023db3a65b7342c2aa12c5b6c69ecc6a7e47f87775d15bd7550e317b548a1",
+    "PDD-3A/formal_candidate_windows.csv": "898dace1654e705fc5906de15be94969c975f278719e388b696b9660954af5fc",
+    "PDD-3A/formal_endpoint_annotations.json": "aa0195248d602420d9ae4d18a917b732809e5679b3819fc185bd209edb6bfe13",
+    "PDD-3A/formal_exclusion_log.csv": "f3aa413793334dba0e825747a9528434c0b34fbd2ef8e208c5e473343ed91705",
+    "PDD-3A/formal_input_references.json": "45df934617463b91e4906317149ebb74e9b616164272dbb2c6734070c89f6413",
+    "PDD-3A/freeze_endpoints.py": "bdfff4b91cbc36a135a6ddac284c7137975054668be898d28f55d807af1135b4",
+    "PDD-3A/freeze_protocol.py": "6c34f3593cd55954e4e23ea6a8cfb7cfaa078192be56b9557b63d01bfff37fd9",
+    "PDD-3A/frozen_hashes.json": "b0672e31753579509b1710a0a1d60c76c489762ea3de5b03f1026b09d3332e28",
+    "PDD-3A/frozen_protocol.json": "31dd10b701d64a28a80055d0fb94682c9c336f794295de4250c063ddcae6d008",
+    "PDD-3A/geometry_preflight.py": "32af5e9c14b4a86e015abd3220d10f1e2aea4e2c5b743d26f63ebcbb7c9d01f0",
+    "PDD-3A/geometry_variant_plan.json": "253395c819c072c842a4b660e24a9daaa8da40a8a16fe327701c84591ffc9fff",
+    "PDD-3A/PDD-3A_空间准入审计报告.md": "a308acb6be0c6b410b6e3b1bb47443764da46b2a8792e271c0a62391249e4636",
+    "PDD-3A/plot_footprints.py": "9e2446462f2dde5e93aaa020464aa0888faeb3292f0d1e8a9a179aa51e5ae91c",
+    "PDD-3A/poses_inventory.json": "a845ac4d89f7016fce4279ed59e0166574497b01db3b2d490ddf236be310a9bf",
+    "PDD-3A/prepare_reference_inputs.py": "6645b2bce04740aa7ea69222288e8d4d166819d33fb17016c5b51ced0f857060",
+    "PDD-3A/spatial_groups.json": "d41ccacf63e267c8f3a040fa4db7e6353507b634ec0ad26240931640f12e0559",
+    "PDD-3A/world_footprints.json": "9f02bb3200da7277d1a94db897d8c0b134447afdf18da9438b1f3886a9cf5b22",
+    "PDD-3A/metadata/fetch.log": "95eca705cedf5bf0392cb582887c6ba2565b0cd92ce76860c19c74de16d6ce0b",
+    "PDD-3A/metadata/range_transfer.json": "be6068261ac35f10643c430eec5f101229c2be9f9cacbf9862f85b51917fbc74",
+    "PDD-3A/metadata/Town07_Heavy-frames.json": "a670ba110a1039e90c0cca52782599712959bab3aee1f9be8aed28a2e291c128",
+    "PDD-3A/metadata/Town07_Heavy-params.json": "ec8c0c2d59b6434cdfc8ba3a96cf0c4e8743d5d2219822659326d146abc88a4f",
+    "PDD-3A/metadata/Town07_Heavy-poses.txt": "edbf445272f9653f2533759dbf61e08e4605034f08d9e14ecc98e660c254d814",
+    "PDD-3A/metadata/Town07_Light-frames.json": "b3fa7cd4678fb74f55c36e30053f2c302833c0876f827fbb9efa2abd9bf66a63",
+    "PDD-3A/metadata/Town07_Light-params.json": "ec8c0c2d59b6434cdfc8ba3a96cf0c4e8743d5d2219822659326d146abc88a4f",
+    "PDD-3A/metadata/Town07_Light-poses.txt": "954ad19896da8815e9ea9e5bb38379b319ab455df07a54ae34732d3f4109c457",
+    "PDD-3A/metadata/Town07_Medium-frames.json": "13d35e4c99af23c5c884ff92d844a8ae3df9790ba7e9d512d545191263cf6217",
+    "PDD-3A/metadata/Town07_Medium-params.json": "ec8c0c2d59b6434cdfc8ba3a96cf0c4e8743d5d2219822659326d146abc88a4f",
+    "PDD-3A/metadata/Town07_Medium-poses.txt": "7cf9c72ebf00c76be41c39bfe5612be4cb4687f0135557292d6845c174d80cba",
+    "PDD-3A/metadata/Town10_Heavy-frames.json": "9f815a7d491ad07f5dc6d7159dea9e379feb3690cfbe6914bf7f2daf09a486b0",
+    "PDD-3A/metadata/Town10_Heavy-params.json": "ec8c0c2d59b6434cdfc8ba3a96cf0c4e8743d5d2219822659326d146abc88a4f",
+    "PDD-3A/metadata/Town10_Heavy-poses.txt": "c781e9de02a21d4ca246102e6ff082305bbe3d752a6adfafc0e2753d79fce17d",
+    "PDD-3A/metadata/Town10_Light-frames.json": "617c5cda0387318d5758dd976e9b591177becf7e031def852bf91244a6e28606",
+    "PDD-3A/metadata/Town10_Light-params.json": "ec8c0c2d59b6434cdfc8ba3a96cf0c4e8743d5d2219822659326d146abc88a4f",
+    "PDD-3A/metadata/Town10_Light-poses.txt": "ba23c0c1a8c2dbfcbb4c4b52b45f82639b83d9392d9938933284c709059cdee2",
+    "PDD-3A/metadata/Town10_Medium-frames.json": "2e4ee0e7a97c67638588a5b147097d3619ebc69e6dffe255bb199d04c7fec66e",
+    "PDD-3A/metadata/Town10_Medium-params.json": "ec8c0c2d59b6434cdfc8ba3a96cf0c4e8743d5d2219822659326d146abc88a4f",
+    "PDD-3A/metadata/Town10_Medium-poses.txt": "2bc7f69c4f106b9a525bf5b0292f3b595d5b8430373b148db6ee7bc5df7b7e97",
+    "PDD-3A/team_reference/audit_carlasc_coordinates.py": "1e661a3475d28a38789cf82cc99f5509a44d709c5fe7a24fa4ce2f02ee501484",
+    "PDD-3A/team_reference/coordinate-audit.json": "8e60f248c7e6f9569ce12859efeb23ec516699f6af8f602a9b6099a06ea37c3e",
+    "PDD-3A/team_reference/fetch_completion_frame.py": "4d1f4ea07f3b629b8d6e2c3b697319cccff2d0967b2e9cc99690f2cdfb02d1ee",
+    "PDD-3A/team_reference/fused-registration.json": "61c89e5b56f97c876f34ece0771db3e59e886e3e35290563e0ed2649a8813699",
+    "PDD-3A/team_reference/multiframe-registration.json": "b0671ae3cf8dcb3ef6ece996bd9692a47d1265e4ef3ea02e493b1271d9932249",
+    "PDD-3A/team_reference/plan_ssd_holdout.py": "e39ce4231c941aac8ff7b5e6ee3b22293740e51fe2e1736687bced90129acb6a",
+    "PDD-3A/team_reference/register_carlasc_routes.py": "981e4c1404758e3f5d2d2074c439c74b1bb445afca7791974d83e4fc5db8503c",
+    "PDD-3A/team_reference/route-audit-manifest.json": "d3758bf8b0c224490bc34aea6b0acba8e64e0334e2bec126be3102cd4fb843b9",
+    "PDD-3A/team_reference/route-audit-results.json": "1b15380a072e0be50852801d9c33c4ce18777eabd50d4cc088764cb139b0edee",
+    "PDD-3A/team_reference/screen_town10_footprints.py": "250fc3b6babea2fa2d111bb4459f8fdbf452887bffd519d954b12ffd0fce185f",
+    "PDD-3A/team_reference/source_tree.json": "eca686cdb89b1d5a3b11384cbd03fb1e6e17c464a09d376eaebf753dd14f371f",
+    "PDD-3A/team_reference/ssd4-remaining-coverage.json": "22077199c082a0bed61bcbcfd55e6ad60276f59690a487b030d063c17ba36bf8",
+    "PDD-3A/team_reference/ssd4-town07-light-groups-manifest.json": "df259cdcd75f85ca9a988037ec5591f3baa468b29f4759002265e0cf7dadf2b0",
+    "PDD-3A/team_reference/ssd4-town07-light-groups-results.json": "3f2d3b348d8b61f88a623f38ceec367ce0e09adb2ce17065964e7a3b70ce0aee",
+    "PDD-3A/team_reference/town10-footprint-screen.json": "90ed9d304f328741eb570a44d2260401e5e3cf47f9c253f922f336524f6d049d",
+    "PDD-3A/tests/space_run.log": "79cf551e1baa8ff7697cd27f887777d6625ae4ab7ce77d10fcc1dec4e325c25d",
+    "PDD-3A/tests/test_admission.py": "ea2aa330956e10f040928d8d52f76e39ae3d9300ce5b27524cd300e35f1ef13b",
+    "PDD-3A/tests/test_run.log": "2bf06cfa8b0345410d7d8b6c71b97733825e7fc50b05156f50e70dd1f5e0dbfc",
+    "PDD-3A/tests/verification.log": "438387390543b7d284f2ea9bd39e739572bac2a7332df5d74a4bbb9075c93b31",
+    "PDD-3B_batch01/descriptive_summary.json": "959d74245a2d31467c9bf8fc0ff5770cf4b7d25dfc450747a75b43c70893ed88",
+    "PDD-3B_batch01/e2_status.json": "a255a09811d1057fa7854ecb7874505c51e19e1fe66d2427d5e70fdce9f723f3",
+    "PDD-3B_batch01/endpoint_results.json": "13b01d0005811241e5b3d6eeb7bcec438f29d8f7926b97d4c83ae33f75551c6f",
+    "PDD-3B_batch01/evaluate_batch.py": "a4cfe3adaff4c072d98e86e52e6a054d1dfc86ce117e49d1a9bcdb7230fe46aa",
+    "PDD-3B_batch01/factorial_effects.csv": "97c75709d47f3af870dc206957bf20d4080b2837472a29fabf18892f34a46f68",
+    "PDD-3B_batch01/formal_batch_manifest.json": "7bd571f0efa16bccb78c7473bed693f4ffa28e6e67afdd93099c29a67791900d",
+    "PDD-3B_batch01/frozen_protocol_verification.json": "2d959055d440ee180765ca9de43a1fe6aa501bb5d406a6c2f9241fc0e37723bf",
+    "PDD-3B_batch01/mechanism_cases.json": "23428394304e7cb17eee49cdd93a196c70dafc78a29bfbf342de2d013f41a76a",
+    "PDD-3B_batch01/offline_evaluation.log": "b695477ac8558ef621c603fd07a49b0bf64e69dc0c400a06f4fe36d94c1ad208",
+    "PDD-3B_batch01/paired_changes.json": "5dc536020bd46d636375dc6721e8472ae6e5af7b91908dbb50f8434a05c9b7f1",
+    "PDD-3B_batch01/PDD-3B_首批正式实验报告.md": "b4563910123a9dc66a29f26269c5ed5083d33fa751d17a6b917d33ae07309a7c",
+    "PDD-3B_batch01/per_class_metrics.csv": "0f48514facd2d803b3b8191071dd6dce5e39921ea56547e9d484dea0a613488b",
+    "PDD-3B_batch01/per_window_metrics.csv": "3b0b0ab6495d48a1aeadee6c2e82027953596f42cd869d9b543ba50d32ad01fa",
+    "PDD-3B_batch01/plot_batch.py": "89115c28aa94d5993f2b171894bdcb7e6fcd718fbdff011192bcda39023e9658",
+    "PDD-3B_batch01/precheck_attempt01.json": "cbbeb352574a9480c12e8d5ee8727285925e63b73acf0d0761843a85195e56a8",
+    "PDD-3B_batch01/prepare_e2.py": "432156da935183c9e0d1a278d88aaf455851276f991c22e4dce085933da926e6",
+    "PDD-3B_batch01/resource_summary.json": "ad82304686c9c36beff57d991ef3e090dad9861b1aff0c19e8578fe36796ba65",
+    "PDD-3B_batch01/run_batch.py": "34643c5c0df638c54f95128028a9a3a9e940ef61c2ad6dad05abfdb5133f4640",
+    "PDD-3B_batch01/run_status.csv": "6cb9cc1714807cd0fb4071565967b03c4cf549214abf5e25750d9a5d30a1d19e",
+    "PDD-3B_batch01/structural_failure_analysis.json": "2c2876735060b91c498e3934b37d7cddfb46d5dbbeeb5200087249465f865d46",
+    "PDD-3B_batch01/summary_batch.py": "82e2586d0dd7e68259fba8f9ed9ec316626626db88654271d22a7c130f831759",
+    "PDD-3B_batch01/topology_metrics.csv": "1b95868a371828a86f4d51f0422dc27d0dc3e1bc72b7b88fc4fb5b978667ac3c",
+    "PDD-3B_batch01/figures/figure_manifest.json": "22e6477114358e951abc9d0e0342697af658366d10cd2a2437bfba1818866636",
+    "PDD-3B_batch01/tests/delivery_verification.log": "100e90eae912f6a57307605a078c7143707258c147e06a92a2ecfda121daa732",
+    "PDD-3B_batch01/tests/e1_regression.log": "0019d7f5015fa27c02fb8b4a1eda3e36c879d2480387ec96efce650b7a8e8e31",
+    "PDD-3B_batch01/tests/pdd1_regression.log": "d97d6e8a8a4a624af8254ef2cd1c3683b3d7da431aa31c29952c1e6ada7facd8",
+    "PDD-3B_batch01/tests/pdd2_regression.log": "fad0642e147869ed79ab13fceaa320134ba6a3bd7d6af8f52839f878d529892f",
+    "PDD-3B_batch01/tests/test_batch.py": "e157df1fcb20936fe7f2244c13010f27c8650941ce81a2a0cc32426aa20d235f",
+    "PDD-3B_batch01/tests/test_run.log": "49ee9cfec2768f44a1d9d639437ef79fb9a7eacb3b376bc5403d1b9d74da05f8",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424/experiment.json": "dcf6f77d96e940f7d0cdca97aaa484e46dd3bee3534f714ddbeaad552cdfeaa2",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424/request.json": "ccfd94903b0738e47213718d646e758fe6fe21b27e28506ff50c6d23abd4b2a8",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424-logs/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424-logs/stdout.log": "b87ffa621bc87f2804ffeedf9af12f69f39ff4cbb46a4719750cf30907ce99d6",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609/experiment.json": "1d427b8d41a9ec8ff626d62077764802c155eff54c976ab97375feee2dcf4bf7",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609/request.json": "cca42b77013115f49c1f4bd0bfd85f2a16194d6227eb5fff1a56161f85c20e8e",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609-logs/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609-logs/stdout.log": "5a748c9f3ca76cb776097877ae4c9f0c8d267b401fe721b960d60d03e90cdf96",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/experiment.json": "33562e11c02bc78cafc80c52a01abdba87dc60ea88b8b97179b48c1f4a8bbeca",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/request.json": "e9480327287fbcbba9d72ae1763aafe5c5595fa6320013dde8b301a1e07d95fb",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370-logs/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370-logs/stdout.log": "b6b97dcb24fcab741487cf4d7119f4f76934e40622e3eddec60098881e9d4446",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/offline/offline_records.json": "ed3d165a068a826e951219dc57aadb1894ea6eae0dee5907605fed5a8c7d5548",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/offline/overlap_conflicts.json": "b273c722df8ae89c91b944c554c141bbf32250f459311ce4381cd9b5c2fe2d02",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s2/config.yaml": "b1b95e43a993aae6642b70dcfd762a740e49d022d90d011d497f26e699b73d27",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s2/metrics.json": "ce7ae176e59f0a8dd14f740aafd80d78e3cbe2386f07c6566fe7db1a68fb5528",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s2/run.log": "5dbac480f881e9b64a0243a49e8ea1c500daaa0512843675d3a80184be8607ec",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s3-seam-v2/comparison.json": "d1a0cb7ab6408f16b7192e44d2f012f8dc272b6e4f410be395c694979eb5a30e",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s3-seam-v2/config.yaml": "f2952f9ab62dd680b1561dab5889703457a4a93a9ce4a675d58103416d21898e",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s3-seam-v2/metrics.json": "c71acfb3bd8d5cfca18ed1a1938d28f3dc35eda70a10a39cbcdf8a093a1853ea",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s3-seam-v2/run.log": "ac99a082a469be81e59218246a42d2fab1d643e3b451a0ecd6720cad3fd77996",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s3-seam-v2/runtime.json": "534c5e06fc823a07a28c504228a262c62e00080917eb4c35930c033732d511b9",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s3-v3/metrics.json": "b0bc9d6007ce51d533ed2505a226563ea7f13767098fffc09952b6703131d3ce",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609/offline/offline_records.json": "f37ad45c00e60914ca9fc86ee91614dbe964762ba3f43304f5c82c5e59bd8f72",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609/offline/overlap_conflicts.json": "8d4fc0d7522b34da43ee25dd5e10dd9d0b9a21e4d5497527cde84d09d18c591d",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609/s2/config.yaml": "25d4bc6b75909ecea54bf77f981f8e193e6eaea773d4b23e993279abac42e08a",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609/s2/metrics.json": "d681c256a3b1a23a473e061b503b620cb37e3ec6055f77cbca720a44415580dd",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609/s2/run.log": "5dbac480f881e9b64a0243a49e8ea1c500daaa0512843675d3a80184be8607ec",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609/s3-seam-v2/comparison.json": "6a8d78e1b854ef7aad88b1ec431c59a67d460d28402805741b656858dd4d2acf",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609/s3-seam-v2/config.yaml": "fe9ffe085c0c942787da5a0fc8c4fcb222c9f6fd63a58619d69513737e993383",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609/s3-seam-v2/metrics.json": "358a2d4580351226a4680a32bb5d908daacbfd31dfe440c46f1d6cb8ce159a53",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609/s3-seam-v2/run.log": "68fda6a2a82a1cc36ba6935bc9f3aa0be8d27f0c35e5fe68811b52764f82f9e7",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609/s3-seam-v2/runtime.json": "357f6cbe955e9e5140eeb9af4ad33c4823837724abe5d9d48477da9f7734729b",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609/s3-v3/metrics.json": "dceccfee1dee8d557e6b23e34f50f5831587f3932673a948afcd3577a8e44bb4",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424/offline/offline_records.json": "a852970832d173d9045c06b90e66643f997c96cfddc0e2d910ca0192a47a334d",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424/offline/overlap_conflicts.json": "8a52c293ef1f905614240df3d9c22f83754d3f284d47334502ad783fbc0995e5",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424/s2/config.yaml": "e9fb373c750411b1e268285ac3b5ef40b9004af7cded17efdce7b0f48db9d78b",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424/s2/metrics.json": "f944e086adeaaaf04360069c7d3ed6f588aed151efa8270ecdc754aed0930ac0",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424/s2/run.log": "5dbac480f881e9b64a0243a49e8ea1c500daaa0512843675d3a80184be8607ec",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424/s3-seam-v2/comparison.json": "e71b5e25348637217e00378b1c0f647f65c6f4ae246a76273ac01a677f8b6a2c",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424/s3-seam-v2/config.yaml": "2e927b88a1f3873279f182aaea126ec4f8729d1d9a1f6536a2398c1edaf6fcef",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424/s3-seam-v2/metrics.json": "8bd07f971b074549e03fa5531157f99ed68cbcee5fbb405c5ff7a135a4bc15d3",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424/s3-seam-v2/run.log": "8829e903ca13816a1b776328c4fbc4b407b677d9a61258fd7e4a7e0d84c58d31",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424/s3-seam-v2/runtime.json": "a2c99bd76ceb5b984bd8b19a0a7c71760c59b6c24041aee4376d4dc7d53fcef8",
+    "PDD-3B_batch01/runs/batch01-7bd963413a-01-Town07_Light-001424/s3-v3/metrics.json": "e5f3fd1cfc16252db57692d1278134e863ee0d78f814ffd523f48062159a7383",
+    "PDD-3B_batch01/e2_inputs/Town07_Light-000397/metadata.json": "c8bd0752bfcdbde014428435a48446309f24348637c56ee9f3979694cc7575f7",
+    "PDD-3B_batch01/e2_inputs/Town07_Light-001424/metadata.json": "3b66bd8e668045543edbf790a5c97c9fa4f12687630869309e2743e5ce794078",
+    "PDD-3B_batch01/e2_inputs/Town10_Heavy-000846/metadata.json": "f1d08e593e9cf0b808de567c6001096f09335a079a377ca46b4f09e8acb170fc",
+    "PDD-3B_batch01/e2_inputs/Town10_Light-000609/metadata.json": "d3780940feb93afad5ee69f849d4fc23633c2320c395b40f8d1c240decb91123",
+    "PDD-3B_final/combined_descriptive_statistics.json": "44ed1d2ef05003b28386689f66f70f250f53d0d9d326877a2279d648a55c0d47",
+    "PDD-3B_final/combined_five_window_metrics.csv": "f55e24a4a9c33446fb11feddc08479c1900a1f60db789f274d0a0b209d2cc110",
+    "PDD-3B_final/combined_manifest.json": "ef7b4c4bf41994bce04dd858f9549bd6a0d6fc8db46698cc0419128dd64a69d9",
+    "PDD-3B_final/combined_topology_results.json": "b407f7dd899240218c207a332c48e9bdb143668e1ea171191e8cc210209e2f0b",
+    "PDD-3B_final/delivery_verification.json": "f232a23a791e280ce1221f9d7e81c7389725b486ab10c6ad8a71d5549e626b43",
+    "PDD-3B_final/e2_status.json": "16bb63c693fcd120382bad41a5575327c02d2045c86b0ed06f0f7dde88848c17",
+    "PDD-3B_final/factorial_effects.csv": "733d63bf86cced8dfc5147c98a561df56fb244d7b79f6d9f620b3ec9fd11051a",
+    "PDD-3B_final/mechanism_cases.json": "f5dd225c7b41bd28da1d7455b74916817cc00569e7024352e1abf1bb8bc82702",
+    "PDD-3B_final/paired_changes.json": "9da9cdddd36b80b79959b892c9db61d06c5090b001cdd2ed32c9c463cdf94eae",
+    "PDD-3B_final/PDD-3B_五空间组正式实验报告.md": "7134806471dba44575de4b7075bd3524b89fe945f3c4b09eeb215d3c62cb1bb7",
+    "PDD-3B_final/per_class_metrics.csv": "9fad54181da2af31537d23c0c769cba9cd4d43be1f172de8cb83717328f3f27c",
+    "PDD-3B_final/per_window_metrics.csv": "f55e24a4a9c33446fb11feddc08479c1900a1f60db789f274d0a0b209d2cc110",
+    "PDD-3B_final/resource_summary.json": "c7eea90d95f7f7a9fac61ebcccbab58313162a756d952d603c94bfd45d65f1f1",
+    "PDD-3B_final/robustness_plan.json": "a5a0eca6556522540a8e9f11e28482b0a8541b5f1bc4839b8032c9b82480b655",
+    "PDD-3B_final/run_status.csv": "a88b42949ad3995821b2618c54e58ff1e7da2e3e8d983437aa70a71415b2ecb0",
+    "PDD-3B_final/small_object_figure_cases.json": "cedf2f8729aee678363aaa7401486cc771bc8005e4a7cb54cb6906a325e2bf71",
+    "PDD-3B_final/structural_failure_analysis.json": "9cec4c69cec1ac4d953cec7964bab104a576aa4ef4f94ca8be6a717b9f549567",
+    "PDD-3B_final/topology_metrics.csv": "9a06c9358a085f36bc562690fafab7710c9280d7d45f015baff9e3a5372c2274"
+  },
+  "inference_environment": {
+    "executable": "runtime/myenv/python.exe",
+    "python": "3.9.25 (main, Nov  3 2025, 22:44:01) [MSC v.1929 64 bit (AMD64)]",
+    "torch": "2.7.1+cu118",
+    "cuda": "11.8",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "memory": [
+      7451181056,
+      8585216000
+    ]
+  },
+  "outer_environment": {
+    "executable": "runtime/Python313/python.exe",
+    "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+    "packages": {
+      "numpy": "2.2.3",
+      "scipy": "1.17.1",
+      "PyYAML": "6.0.3",
+      "Shapely": "2.1.2",
+      "matplotlib": "3.10.1",
+      "pillow": "11.1.0"
+    }
+  },
+  "rng_source_hashes": {
+    "archive/pdd/run_pdd.py": "7d50a2430f0b4c1d6b04cc4fe4c3bec28fc03462b5c6e212c8e9a3284a9e5d37",
+    "archive/pdd/refine_seams.py": "259ad0c6c9fb0ad0002b1bc9e55d071305664a57618b9c39fe1d5572ee677957",
+    "upstream/pdd/models/conditional_diffusion/con_diffusion.py": "f0cea61c9d5b58ec82d3d7bda1ec17be6c6a262b8e5eeacaaf0643ad168e0231",
+    "upstream/pdd/launch.py": "6c76697399bc23b9356724e087d50760ac3deef5adce1d585bc37134344a8188",
+    "upstream/pdd/models/latent_diffusion/stage2/gen_diffusion.py": "24e245a9d94c9ba7ba0c00cdae68432212b8ffd07ae4314f00c223ae604e20cb"
+  }
+}

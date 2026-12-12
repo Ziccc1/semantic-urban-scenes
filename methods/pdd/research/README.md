@@ -46,4 +46,4 @@ python -B experiments/pdd-final/test_smoke.py
 python -B experiments/pdd-final/summarize.py
 ```
 
-复现代码、调用协议和主要研究表均可由此仓库查阅。运行大场景及种子复验所需的完整原生状态按 [归档引用](../../../experiments/pdd-final/artifact_references.json) 向作者取得，权重和 CarlaSC 完整数据按官方渠道获取。候选数据仅含运行 CPU 融合需要的一个小样例和页面展示资源。
+复现代码、调用协议和主要研究表均可由此仓库查阅。运行大场景及种子复验所需的完整原生状态按 [归档引用](../../../experiments/pdd-final/artifact_references.json) 向作者取得，权重和 CarlaSC 完整数据按官方渠道获取。正式五窗的 25 组融合可用独立 CPU 入口复算。该入口复用现有 000609 完整样例，四份增量包提供其余窗口的九块和道路约束区域。 [五窗复算及依赖](../../../experiments/pdd-final/replay/README.md) · [冻结协议](../../../experiments/pdd-final/provenance/PDD-3A/frozen_protocol.json) · [运行凭证](../../../experiments/pdd-final/provenance/formal_run_receipts.json) · [E2 交接](../../../experiments/pdd-final/e2/README.md)

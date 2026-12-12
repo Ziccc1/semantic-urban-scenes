@@ -1,0 +1,554 @@
+{
+  "source_repository_commit": "0edf1746d9b6c6c4c6962ebca3f6c615755ac0c8",
+  "official_cartesian_finer_source": "https://umich-curly.github.io/CarlaSC.github.io/download/",
+  "team_transfer": {
+    "shared_drive_uploaded": false,
+    "verified_member_access": null,
+    "request_route": "向 PDD 归档维护人按下列原包名称申请。取得材料后按 SHA256.json 和复核脚本检验。"
+  },
+  "e2_common_domain_verified": false,
+  "public_evaluation_completed": false,
+  "windows": {
+    "Town07_Heavy-000000": {
+      "index": "Town07_Heavy-000000.json",
+      "split": "Val",
+      "sequence": "Town07_Heavy",
+      "frame": "000000",
+      "status": {
+        "pdd_material_prepared": true,
+        "shared_archive_uploaded": false,
+        "shared_archive_access_verified": null,
+        "common_mask_verified": false,
+        "public_evaluation_completed": false
+      },
+      "carlasc_member_directory": "Cartesian/Val/Town07_Heavy/cartesian/evaluation_fine",
+      "owner_archive": {
+        "filename": "PDD_E2_Town07_Heavy_000000.zip",
+        "bytes": 163630,
+        "sha256": "71580589afc2e8134bafc1a05635424e4379058262e68879e39caf3db0e4fb36",
+        "payload_members": 18,
+        "manifest_sha256": "bc98d8c07d210b0cc291f9c893d5ce619ae5e0b764b63292469b5e96d5813eaf",
+        "array_count": 11,
+        "sha256_map_member": "SHA256.json"
+      },
+      "provenance": "PDD-1/2 真实条件开发首帧的旧 E2 包",
+      "fine_valid_xyz": 823951,
+      "projected_pdd_support_xyz": 115203,
+      "original_carlasc": {
+        "fine_mask": {
+          "source": "Val/Town07_Heavy/cartesian/evaluation_fine/000000.bin",
+          "sha256": "b0a532124b4faaf03d94546d31c1591b8df3734e0a7249cd16b0b16f73c9cebe",
+          "bytes": 1048576
+        },
+        "truth_label": {
+          "source": "Val/Town07_Heavy/cartesian/evaluation_fine/000000.label",
+          "sha256": "7df2f546e3af40f9cb78b84ea783bff29da980c943ba3d389509978e78c3d032",
+          "bytes": 1048576
+        },
+        "geometry": {
+          "source": "Val/Town07_Heavy/cartesian/evaluation_fine/params.json",
+          "sha256": "815d5c7cabc4511745fdfc1758b4b184be61553a037981edd27f8a559f6b1d27",
+          "bytes": 206
+        }
+      }
+    },
+    "Town07_Light-001424": {
+      "index": "Town07_Light-001424.json",
+      "split": "Val",
+      "sequence": "Town07_Light",
+      "frame": "001424",
+      "status": {
+        "pdd_material_prepared": true,
+        "shared_archive_uploaded": false,
+        "shared_archive_access_verified": null,
+        "common_mask_verified": false,
+        "public_evaluation_completed": false
+      },
+      "carlasc_member_directory": "Cartesian/Val/Town07_Light/cartesian/evaluation_fine",
+      "owner_archive": {
+        "filename": "PDD_E2_Town07_Light_001424.zip",
+        "bytes": 796717,
+        "sha256": "db6e3bda60b1d5c92dd3f2971bb6622ac7077d6c088c18e94f86b5f0f657bc7c",
+        "payload_members": 46,
+        "manifest_sha256": "1c3bc4732a37e232b7ed9f7c0ed34bfaef1ff3030808141c97ee85656ea54979",
+        "array_count": 26,
+        "sha256_map_member": "SHA256.json"
+      },
+      "provenance": "PDD-3B 正式主种子运行 batch01-7bd963413a-01-Town07_Light-001424",
+      "fine_valid_xyz": 287636,
+      "projected_pdd_support_xyz": 56582,
+      "original_carlasc": {
+        "truth_label": {
+          "filename": "001424.label",
+          "bytes": 1048576,
+          "sha256": "faa4eaf7391bcf256bfc7456320a1db0751c20b4e74f3dffe34d184abf4b9262"
+        },
+        "fine_mask": {
+          "filename": "001424.bin",
+          "bytes": 1048576,
+          "sha256": "a3cddc2a55352552c95e08e3b25febcb8f83f3fa4e62c9d6835fc40fbb12b1d7"
+        },
+        "geometry": {
+          "filename": "params.json",
+          "bytes": 206,
+          "sha256": "815d5c7cabc4511745fdfc1758b4b184be61553a037981edd27f8a559f6b1d27"
+        }
+      }
+    },
+    "Town10_Medium-000000": {
+      "index": "Town10_Medium-000000.json",
+      "split": "Test",
+      "sequence": "Town10_Medium",
+      "frame": "000000",
+      "status": {
+        "pdd_material_prepared": true,
+        "shared_archive_uploaded": false,
+        "shared_archive_access_verified": null,
+        "common_mask_verified": false,
+        "public_evaluation_completed": false
+      },
+      "carlasc_member_directory": "Cartesian/Test/Town10_Medium/cartesian/evaluation_fine",
+      "owner_archive": {
+        "filename": "PDD_E2_Town10_Medium_000000.zip",
+        "bytes": 942889,
+        "sha256": "ee943d793d4e0d0fa546f3a8cb0ef6257b52f2cff2b4af8c3a13e4dc07bf4889",
+        "payload_members": 46,
+        "manifest_sha256": "409831207e911519359f0a259b88f473539f81b4d719e0a3f97f58c57fc08699",
+        "array_count": 26,
+        "sha256_map_member": "SHA256.json"
+      },
+      "provenance": "PDD-3B 正式主种子运行 batch02-1e31223623-02-Town10_Medium-000000",
+      "fine_valid_xyz": 745245,
+      "projected_pdd_support_xyz": 105282,
+      "original_carlasc": {
+        "truth_label": {
+          "filename": "000000.label",
+          "bytes": 1048576,
+          "sha256": "5683bd758ae95e3696b8c16ad5e1097317899a5827604a1c508bd7d240ab6f3e"
+        },
+        "fine_mask": {
+          "filename": "000000.bin",
+          "bytes": 1048576,
+          "sha256": "89569d5cf00861538cee552ec0b50c6f1aea93269432cd6d15e7e6e69ececebe"
+        },
+        "geometry": {
+          "filename": "params.json",
+          "bytes": 206,
+          "sha256": "815d5c7cabc4511745fdfc1758b4b184be61553a037981edd27f8a559f6b1d27"
+        }
+      }
+    },
+    "Town10_Light-000609": {
+      "index": "Town10_Light-000609.json",
+      "split": "Test",
+      "sequence": "Town10_Light",
+      "frame": "000609",
+      "status": {
+        "pdd_material_prepared": true,
+        "shared_archive_uploaded": false,
+        "shared_archive_access_verified": null,
+        "common_mask_verified": false,
+        "public_evaluation_completed": false
+      },
+      "carlasc_member_directory": "Cartesian/Test/Town10_Light/cartesian/evaluation_fine",
+      "owner_archive": {
+        "name": "Town10_Light-000609 现有 E2 目录",
+        "array_count": 23,
+        "metadata": {
+          "bytes": 10689,
+          "sha256": "d3780940feb93afad5ee69f849d4fc23633c2320c395b40f8d1c240decb91123"
+        },
+        "arrays": {
+          "fine_valid": {
+            "path": "fine_valid.npy",
+            "shape_xyz": [
+              256,
+              256,
+              16
+            ],
+            "dtype": "bool",
+            "sha256": "53c50df0133db822b3793b9964db9f4d33007546c34cbc4c4a517a4da6d4de70",
+            "bytes": 1048704,
+            "voxel_xyz_m": [
+              0.2,
+              0.2,
+              0.1875
+            ]
+          },
+          "fine_reference": {
+            "path": "fine_reference.npy",
+            "shape_xyz": [
+              256,
+              256,
+              16
+            ],
+            "dtype": "int64",
+            "sha256": "7888184cc7b1e2a6fc1f9db13167f932f76e777196b9a3c5cf439410497b5c13",
+            "bytes": 8388736,
+            "voxel_xyz_m": [
+              0.2,
+              0.2,
+              0.1875
+            ]
+          },
+          "coarse_input": {
+            "path": "coarse_input.npy",
+            "shape_xyz": [
+              32,
+              32,
+              4
+            ],
+            "dtype": "uint8",
+            "sha256": "d6c9e41ab363a22863bcbbfad8e27a3aa60ac048ff3c5895bcde317b25d432a3",
+            "bytes": 4224,
+            "voxel_xyz_m": [
+              1.6,
+              1.6,
+              0.75
+            ]
+          },
+          "medium_prediction": {
+            "path": "medium_prediction.npy",
+            "shape_xyz": [
+              64,
+              64,
+              8
+            ],
+            "dtype": "uint8",
+            "sha256": "91d5706e1cc5a3c54e21e345c08603869824bb3395643debe96e5d0f7c0c6d12",
+            "bytes": 32896,
+            "voxel_xyz_m": [
+              0.8,
+              0.8,
+              0.375
+            ]
+          },
+          "medium_reference": {
+            "path": "medium_reference.npy",
+            "shape_xyz": [
+              64,
+              64,
+              8
+            ],
+            "dtype": "int64",
+            "sha256": "83b883b9c438a3ac1cf6dbe06bd50efb169e75de985062bf1edd77d0354b8bc3",
+            "bytes": 262272,
+            "voxel_xyz_m": [
+              0.8,
+              0.8,
+              0.375
+            ]
+          },
+          "F00": {
+            "path": "F00.npy",
+            "shape_xyz": [
+              256,
+              256,
+              16
+            ],
+            "dtype": "uint8",
+            "sha256": "48d069c3104b1c85c92dad7954b300d9af8cabef3839d82e3e1eb92eab84e2de",
+            "bytes": 1048704,
+            "voxel_xyz_m": [
+              0.2,
+              0.2,
+              0.1875
+            ]
+          },
+          "F10": {
+            "path": "F10.npy",
+            "shape_xyz": [
+              256,
+              256,
+              16
+            ],
+            "dtype": "uint8",
+            "sha256": "7a1a18107947c46b2a056d01b6bce92842482ed345f772ef08c4ad77dd4b27f1",
+            "bytes": 1048704,
+            "voxel_xyz_m": [
+              0.2,
+              0.2,
+              0.1875
+            ]
+          },
+          "F01": {
+            "path": "F01.npy",
+            "shape_xyz": [
+              256,
+              256,
+              16
+            ],
+            "dtype": "uint8",
+            "sha256": "2bacc050c23b51379356d465ff9c445f79ba2e0a473512a50b8674d824569296",
+            "bytes": 1048704,
+            "voxel_xyz_m": [
+              0.2,
+              0.2,
+              0.1875
+            ]
+          },
+          "F11": {
+            "path": "F11.npy",
+            "shape_xyz": [
+              256,
+              256,
+              16
+            ],
+            "dtype": "uint8",
+            "sha256": "b6bc346179e7b6a5c25e8c9129f2c3fd4919b35fd3009a030d768b2ae6e7e068",
+            "bytes": 1048704,
+            "voxel_xyz_m": [
+              0.2,
+              0.2,
+              0.1875
+            ]
+          },
+          "V3-reference": {
+            "path": "V3-reference.npy",
+            "shape_xyz": [
+              256,
+              256,
+              16
+            ],
+            "dtype": "uint8",
+            "sha256": "d1803a9a1e25da30ce8df539ed229a9defd8107a6c85ab8f95fda94c337a50a3",
+            "bytes": 1048704,
+            "voxel_xyz_m": [
+              0.2,
+              0.2,
+              0.1875
+            ]
+          },
+          "pdd_fine_support_on_ssd_grid": {
+            "path": "pdd_fine_support_on_ssd_grid.npy",
+            "shape_xyz": [
+              128,
+              128,
+              8
+            ],
+            "dtype": "bool",
+            "sha256": "0f2758020ae3d4be8f77752772a26f189e456317a5b9bade264b2d0d914ae7fe",
+            "bytes": 131200,
+            "voxel_xyz_m": [
+              0.4,
+              0.4,
+              0.375
+            ]
+          },
+          "fine_reference_semantic_on_ssd_grid": {
+            "path": "fine_reference_semantic_on_ssd_grid.npy",
+            "shape_xyz": [
+              128,
+              128,
+              8
+            ],
+            "dtype": "uint8",
+            "sha256": "0167dce52d6e49bac80af817f4697c00c70a578171f7516a41deb4338c600811",
+            "bytes": 131200,
+            "voxel_xyz_m": [
+              0.4,
+              0.4,
+              0.375
+            ]
+          },
+          "fine_reference_occupancy_on_ssd_grid": {
+            "path": "fine_reference_occupancy_on_ssd_grid.npy",
+            "shape_xyz": [
+              128,
+              128,
+              8
+            ],
+            "dtype": "bool",
+            "sha256": "e97c20ec335caa05aba30c960e0ee1042c71eb51f94a36da3527a56e22ede067",
+            "bytes": 131200,
+            "voxel_xyz_m": [
+              0.4,
+              0.4,
+              0.375
+            ]
+          },
+          "F00_semantic_on_ssd_grid": {
+            "path": "F00_semantic_on_ssd_grid.npy",
+            "shape_xyz": [
+              128,
+              128,
+              8
+            ],
+            "dtype": "uint8",
+            "sha256": "6ea8cc18eb3fc7015f805b53a3b76b4fb6ce7c127a4bc2b0a90843f2d1e07bd3",
+            "bytes": 131200,
+            "voxel_xyz_m": [
+              0.4,
+              0.4,
+              0.375
+            ]
+          },
+          "F00_occupancy_on_ssd_grid": {
+            "path": "F00_occupancy_on_ssd_grid.npy",
+            "shape_xyz": [
+              128,
+              128,
+              8
+            ],
+            "dtype": "bool",
+            "sha256": "1ccaee8eea1d238a4ed6a84c689e5f3f019a6e9b2021b696bf18f0a39229290f",
+            "bytes": 131200,
+            "voxel_xyz_m": [
+              0.4,
+              0.4,
+              0.375
+            ]
+          },
+          "F10_semantic_on_ssd_grid": {
+            "path": "F10_semantic_on_ssd_grid.npy",
+            "shape_xyz": [
+              128,
+              128,
+              8
+            ],
+            "dtype": "uint8",
+            "sha256": "b3e624fa339c2a312a2371b5ae535cf3152bcaf7fa672507e778743726741953",
+            "bytes": 131200,
+            "voxel_xyz_m": [
+              0.4,
+              0.4,
+              0.375
+            ]
+          },
+          "F10_occupancy_on_ssd_grid": {
+            "path": "F10_occupancy_on_ssd_grid.npy",
+            "shape_xyz": [
+              128,
+              128,
+              8
+            ],
+            "dtype": "bool",
+            "sha256": "c31aaaf8015476d4a0ac28f7534d71706c96fe5c50f090b3a345956a2a556095",
+            "bytes": 131200,
+            "voxel_xyz_m": [
+              0.4,
+              0.4,
+              0.375
+            ]
+          },
+          "F01_semantic_on_ssd_grid": {
+            "path": "F01_semantic_on_ssd_grid.npy",
+            "shape_xyz": [
+              128,
+              128,
+              8
+            ],
+            "dtype": "uint8",
+            "sha256": "c00fa495378210e8f415e3e42f8913db32bdc856d92170ab908e4af0c685b727",
+            "bytes": 131200,
+            "voxel_xyz_m": [
+              0.4,
+              0.4,
+              0.375
+            ]
+          },
+          "F01_occupancy_on_ssd_grid": {
+            "path": "F01_occupancy_on_ssd_grid.npy",
+            "shape_xyz": [
+              128,
+              128,
+              8
+            ],
+            "dtype": "bool",
+            "sha256": "97c5a171213aba5df0eefb3a418a4473191b28683ab0a2aba571b78741c6f71a",
+            "bytes": 131200,
+            "voxel_xyz_m": [
+              0.4,
+              0.4,
+              0.375
+            ]
+          },
+          "F11_semantic_on_ssd_grid": {
+            "path": "F11_semantic_on_ssd_grid.npy",
+            "shape_xyz": [
+              128,
+              128,
+              8
+            ],
+            "dtype": "uint8",
+            "sha256": "fe110c4b8cfed0046187c8bfca88c9bf2681d0056ab0132df58faf00f6b9d48f",
+            "bytes": 131200,
+            "voxel_xyz_m": [
+              0.4,
+              0.4,
+              0.375
+            ]
+          },
+          "F11_occupancy_on_ssd_grid": {
+            "path": "F11_occupancy_on_ssd_grid.npy",
+            "shape_xyz": [
+              128,
+              128,
+              8
+            ],
+            "dtype": "bool",
+            "sha256": "4bcfee84953043b9cff13402156a2506b13ab23d76126e37358cdf4dc18a4186",
+            "bytes": 131200,
+            "voxel_xyz_m": [
+              0.4,
+              0.4,
+              0.375
+            ]
+          },
+          "V3-reference_semantic_on_ssd_grid": {
+            "path": "V3-reference_semantic_on_ssd_grid.npy",
+            "shape_xyz": [
+              128,
+              128,
+              8
+            ],
+            "dtype": "uint8",
+            "sha256": "eb7f2174d27024f29c1119ad67c201b11dc7226b4df9b0e9e0fb743e61ebe66c",
+            "bytes": 131200,
+            "voxel_xyz_m": [
+              0.4,
+              0.4,
+              0.375
+            ]
+          },
+          "V3-reference_occupancy_on_ssd_grid": {
+            "path": "V3-reference_occupancy_on_ssd_grid.npy",
+            "shape_xyz": [
+              128,
+              128,
+              8
+            ],
+            "dtype": "bool",
+            "sha256": "ae2c6b487acac515f63c7e75aa5e873a7b420fc364fb3204d8a7db22f565ecd8",
+            "bytes": 131200,
+            "voxel_xyz_m": [
+              0.4,
+              0.4,
+              0.375
+            ]
+          }
+        }
+      },
+      "provenance": "PDD-3B 首批正式运行原件，CPU 包由 PR #10 已提交",
+      "fine_valid_xyz": 759568,
+      "projected_pdd_support_xyz": 105652,
+      "original_carlasc": {
+        "truth_label": {
+          "filename": "000609.label",
+          "bytes": 1048576,
+          "sha256": "25fba0039eef42000d3a0a9fbda21b36c6fc0819118b9a57750e1136cb58cbb1"
+        },
+        "fine_mask": {
+          "filename": "000609.bin",
+          "bytes": 1048576,
+          "sha256": "01a0bf943ebd08a6fb617a933e9c65432ba046b046674edc98f2835a0c5384ce"
+        },
+        "geometry": {
+          "filename": "params.json",
+          "bytes": 206,
+          "sha256": "815d5c7cabc4511745fdfc1758b4b184be61553a037981edd27f8a559f6b1d27"
+        }
+      }
+    }
+  }
+}

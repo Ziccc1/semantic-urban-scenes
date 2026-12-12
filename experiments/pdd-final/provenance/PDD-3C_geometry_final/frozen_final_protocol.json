@@ -1,0 +1,6111 @@
+{
+  "status": "frozen",
+  "scene_order": [
+    "Town10_Light-000204",
+    "Town10_Light-000370"
+  ],
+  "pilot": "archive/pdd/PDD-3C_geometry_pilot",
+  "pilot_worker_sha256": "cff6b1f169db308c447b0a6de30f952deb9c1cf7e40d61b146de4b088eb6f374",
+  "pilot_adapter_sha256": "00402a7125182f3a69362df285e06ec2b10c078576f57a7769009e06473c54cf",
+  "pilot_random_proof_sha256": "cb36f0ec74f8992cef4c884800f1120de11b7a7141dd377b6d197ed5c2952a2c",
+  "F00_placement_sha256": "a9ffd683bc5fce3216e67343d31c3ac0e4239b8b877538711ece0b7882747f4d",
+  "F10_frozen_sha256": "ffef908e044a5a5d89663490dc840f24e45bb04304fcdfbd9849e8c5b12588b9",
+  "formal_protocol_sha256": "31dd10b701d64a28a80055d0fb94682c9c336f794295de4250c063ddcae6d008",
+  "historical_lock": {
+    "lock_sha256": "b0672e31753579509b1710a0a1d60c76c489762ea3de5b03f1026b09d3332e28",
+    "locked_files": 156,
+    "weight_files": 3,
+    "historical_files": 257
+  },
+  "official_weights": {
+    "s1": {
+      "path": "weights/pdd/infere_s_1.tar",
+      "bytes": 687373220,
+      "sha256": "818931725ac8b1b497c5e0fca57ca56293629e4902eaff9d6df2b9d3238d4a61"
+    },
+    "s2": {
+      "path": "weights/pdd/infere_s_1_to_s_2.tar",
+      "bytes": 687373156,
+      "sha256": "530a41ec772d00e2882c3046155c60df3ed4eab5e8f98b2901e5ea1e9c08e3ec"
+    },
+    "s3": {
+      "path": "weights/pdd/infere_s_2_to_s_3.tar",
+      "bytes": 687324111,
+      "sha256": "ffa9ca5f156774785663675eef82f9aaeb6a24cdb332b7bf7bd19850a459e214"
+    }
+  },
+  "frozen_annotations_path": "archive/pdd/PDD-3B_batch02/frozen_endpoint_annotations.json",
+  "frozen_annotations_sha256": "97a50194fff9d68f516871986d0d6e2bd20c5a2a242c2cabad910e6d69d35536",
+  "actual_reads": {
+    "archive/pdd/PDD_TASKS.md": "13b8ebe5abc15627385f7ffa765e90eb56a12bf16102a26b4582ccaae361ca86",
+    "archive/pdd/PDD-3A/frozen_protocol.json": "31dd10b701d64a28a80055d0fb94682c9c336f794295de4250c063ddcae6d008",
+    "archive/pdd/PDD-3C_seed/cross_seed_consistency.json": "dba96e8ffc5bb6917b27bf6f30ab1241a469fe501204d23b19dfec665750fc0d",
+    "archive/pdd/PDD-3C_seed/delivery_verification.json": "920a60265076dc1bd0b45f08e39f09b60c9eba3bdede50728a455358874d4324",
+    "archive/pdd/PDD-3C_seed/e2_audit.py": "e5dc56ad2c1e35a04eee82510bb219a0cc2f1233682decf967f802e6d33129a2",
+    "archive/pdd/PDD-3C_seed/e2_status.json": "6eae29038e4854b05967bcf94a445c16755a6d5cb1fb4fd712becfe4ee4e5c35",
+    "archive/pdd/PDD-3C_seed/evaluate_seeds.py": "e085fe492b2ed30cecc838bdea4e73c078a4426f5033c0bd7bdd8941c0a709ae",
+    "archive/pdd/PDD-3C_seed/frozen_seed_protocol.json": "8ff51e793ee1a4791531af5dc6440ffd774582242b41a6009ab0d5153a2218a0",
+    "archive/pdd/PDD-3C_seed/geometry_audit.py": "c7d85071caefc331f4b11dde2fa1e62c756697a6652175abab36aa471400edbb",
+    "archive/pdd/PDD-3C_seed/geometry_pairing_audit.json": "639bc422bcd3bb0a789b4636d8f16d2a848ceaa62a36060337939c216cce8247",
+    "archive/pdd/PDD-3C_seed/geometry_variant_plan.json": "217fd5a2b6b7af111316d2ff1a50c6501c8d3a01819266983e53a6f83d833402",
+    "archive/pdd/PDD-3C_seed/launch.log": "7ca6f432e415a6da4c83506a9387948957ba55865db5e229154143f43509a333",
+    "archive/pdd/PDD-3C_seed/offline_evaluation.log": "0e417c3944103450d9ae99d1d0f9ee426e7080c0768d34450c71e6e5b9ade4eb",
+    "archive/pdd/PDD-3C_seed/offline_staging.log": "ca8fc781688d0ba6284378ccd98970e966953175c86bf5c637be1997045e7a47",
+    "archive/pdd/PDD-3C_seed/paired_seed_effects.csv": "9daa8c1795a12a4798f7aee5a8fc16f0e3e1be5124ccca10e2a05a12441ac507",
+    "archive/pdd/PDD-3C_seed/PDD-3C_随机种子鲁棒性实验报告.md": "5994485ee74c665119e1546d80347689fff444d2bfb37881982050413e6aa7ec",
+    "archive/pdd/PDD-3C_seed/per_seed_classes.csv": "cd91be0d753c09db0532be6c1ba4b6d2b6309c509ba56ab8efb247168d72c55b",
+    "archive/pdd/PDD-3C_seed/per_seed_metrics.csv": "53f2c6f8872e5683c09132ed07d0558ec4699ff88081d32d921e512e33c4e49a",
+    "archive/pdd/PDD-3C_seed/plot_seeds.py": "4bd4d477827bd64c49330e2867f90e13a46fc49423b011bffbab921402bc4edc",
+    "archive/pdd/PDD-3C_seed/protection_and_semantic_changes.json": "75fc7aafe8b51656ba27c6f8126240351e05343c5354f35a279ad64d9691ce25",
+    "archive/pdd/PDD-3C_seed/random_state_audit.json": "95fb2a529bbf07dd5a1753ab1ac880090a674dbac37c2e67897ebe6fbc5d45fb",
+    "archive/pdd/PDD-3C_seed/resource_summary.json": "69a32896289cdc27394f0d6a539a497b9f57551477a5702732308d84a2547785",
+    "archive/pdd/PDD-3C_seed/robustness_manifest.json": "5a8d52cecabf12c4906854cfe411ecc1b4c2f9dc1f75c67d6a5d0f16129a2ba2",
+    "archive/pdd/PDD-3C_seed/run_seeds.py": "fce685b08ec02c82bb42401db525c6683bb3456f9983dac14850723711c9e670",
+    "archive/pdd/PDD-3C_seed/topology_seed_results.json": "d0518bf4ffad40e9cea896d6fb34281b16fafeacfbb58afc5cc68e3d7fd02359",
+    "archive/pdd/PDD-3C_seed/variance_vs_gain.json": "2dc59fc95a06acf8cb9a201cde66c0f3c288b1c373dc51d6cc8bb65763fe6354",
+    "archive/pdd/PDD-3C_seed/verify_delivery.py": "e4f4db7e5d3b01ab67c85420b1c7c182eece63cae173ebf42dfd754e701f73eb",
+    "archive/pdd/PDD-3C_seed/within_scene_protection_summary.csv": "78a53af1b14ce4e2d7200bf799ec34e73339067dbe22d99daf5dc0e2663796a5",
+    "archive/pdd/PDD-3C_seed/within_scene_seed_summary.csv": "022188e3b581450895930e530f14f5e85aca90d05326a96863cd47ac2f72eaec",
+    "archive/pdd/PDD-3C_seed/within_scene_topology_summary.csv": "56657d6134d26934bdb41f3c0aa0410b15767edac0c5cecffaa610b248967fe1",
+    "archive/pdd/PDD-3C_seed/write_report.py": "1cd4f10f0056a8c8643bce9d83ea5c88822e378a261ead8784e491bb9fab5087",
+    "archive/pdd/PDD-3C_seed/figures/figure_manifest.json": "aa5e9ba890d9bbda0e5ac3339d8fd2a25a7123da212e4f106698e290361fe1ec",
+    "archive/pdd/PDD-3C_seed/tests/delivery_verification.log": "0b3b7ab2613d0d3e29f4b2170c80ad461132212d1ad155ea4a8cfb03f8486731",
+    "archive/pdd/PDD-3C_seed/tests/test_run.log": "6975418dc5fe5efa4931ed3538ccc5eaa88357a3fb002fa26dc595fc52d2706e",
+    "archive/pdd/PDD-3C_seed/tests/test_seed.py": "749043f4867b4125579380a5144a2786bfc791aa98810f08d93592061338fe87",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-01-Town07_Light-001424-20261023/experiment.json": "ee0d9a4351c6dff4277e12977b112c1ad3f2f3982114557010b4198e2e12d398",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-01-Town07_Light-001424-20261023/offline_stage_completion.json": "53e7986efb35d318fe4fa0452eb3e680ba5dd573c60bf84691e67b20f62a6dfc",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-01-Town07_Light-001424-20261023/request.json": "dd667fd93ca4d41f475510a3043524ee8eaefcfeae692a8a87633b251de91987",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-01-Town07_Light-001424-20261023-logs/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-01-Town07_Light-001424-20261023-logs/stdout.log": "861f0c1c889a85c25c7097507f67370dec15b638077c1a8dc168528d13001618",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-02-Town07_Light-001424-20261031/experiment.json": "e3a42f42aea00a020bcc5d33b391609bf2df1db956fd9bc091a4488d95231195",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-02-Town07_Light-001424-20261031/offline_stage_completion.json": "ad0e168afb9bc347e3415a0b303cee7a04616c822d3030c9e3462b19d00b996c",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-02-Town07_Light-001424-20261031/request.json": "470fd3bd912553dfa8fc9a682c8478c65f1d1075fd436d69a5c0a07281b0c845",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-02-Town07_Light-001424-20261031-logs/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-02-Town07_Light-001424-20261031-logs/stdout.log": "ad80abc208a138498725923efddf1ba80488a43af0b44f7c1cc8c66297b916a3",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-03-Town10_Light-000204-20261023/experiment.json": "81f74becf2812fe620d143f926d63a79e952b8a9c788a79c1639c8fa7daa24c4",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-03-Town10_Light-000204-20261023/offline_stage_completion.json": "cbb53337bb1d67386b82cc69bef56de0e8b8c39869eca1e61abd4f140d572307",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-03-Town10_Light-000204-20261023/request.json": "26d61bd9dfadd276620ad6e8638d040299a1d21eb106d5ea1ababe8dbe435be5",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-03-Town10_Light-000204-20261023-logs/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-03-Town10_Light-000204-20261023-logs/stdout.log": "8d3f4d2026a472f559bba068937aba4deffa1bdfcf9d4ae58de345678016c6f9",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-04-Town10_Light-000204-20261031/experiment.json": "9ebc7b68597839667a04ba0b8de0569136435f93d54b2b463a3e6081a82d2561",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-04-Town10_Light-000204-20261031/offline_stage_completion.json": "a29e85f9e983b4f5d2ce8108fa07b947ba5e48944c50772329075600470b5ada",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-04-Town10_Light-000204-20261031/request.json": "c44b38df05907b8e5f28114e9fe185fb5604b75d8f199e523e8921744ace8897",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-04-Town10_Light-000204-20261031-logs/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-04-Town10_Light-000204-20261031-logs/stdout.log": "c531b9ddf9475f437ebd7a3f7cba06e72c765a910b4b80e26d841ff87dedc263",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-05-Town10_Light-000370-20261023/experiment.json": "39600e8334264cfafadf6dfc4ced1e2370faaee9db2272d71e29ffc4ea329e0a",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-05-Town10_Light-000370-20261023/offline_stage_completion.json": "e97deabc8d2e1c37a2339cc18be85c21b97d0b564b4da0d6a0386dd07fb7c8d0",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-05-Town10_Light-000370-20261023/request.json": "a2d913486b80fa8ab0512614320846956619c30907d8f26cfdf3716d9815846e",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-05-Town10_Light-000370-20261023-logs/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-05-Town10_Light-000370-20261023-logs/stdout.log": "811f8a65cd21999579a9f2202b12fbb853fd42506ad8e32e43a4879d3666523a",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-06-Town10_Light-000370-20261031/experiment.json": "a0b118a5bcb58d695805c444e8f8df271850eedf920a15f479dbac47756dd0d1",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-06-Town10_Light-000370-20261031/offline_stage_completion.json": "707781df43df48b872f860fa8074a1ec4cfcfe37b8c3e8282e6d6822d99822a0",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-06-Town10_Light-000370-20261031/request.json": "3606955bce802707fdc18378ea5ae1cc4143efd7871848d0a1a1aea06f947e02",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-06-Town10_Light-000370-20261031-logs/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-06-Town10_Light-000370-20261031-logs/stdout.log": "298625e4cd46faef43264d664f7c4c8dfff414dec340bd7ef490a6b82dc1aeff",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-06-Town10_Light-000370-20261031/offline/offline_records.json": "e66278bcb1878ff31e523c83d70fbdf144abd67c276c2d929f1717247c492f2c",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-06-Town10_Light-000370-20261031/offline/overlap_conflicts.json": "90b9b57ed53ba46d4a05bb69d6b68a4b24b54ccd47f56827c49c3329e03154e6",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-06-Town10_Light-000370-20261031/s2/config.yaml": "c769d1ceb80da22570badd9864226baa14d4aa843a2edad709f0d6620f116cef",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-06-Town10_Light-000370-20261031/s2/metrics.json": "4270cd0f4b1d35ebad8c93dc1d7ef172138c33896e2f97d58ec2b7b9153b6061",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-06-Town10_Light-000370-20261031/s2/run.log": "a73347c6fa050322d5d1b2b5ea99241cd72afc4786f874ef70c2e2755429ff6c",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-06-Town10_Light-000370-20261031/s3-seam-v2/comparison.json": "b70b311b51e98c466c77e7497343a29e1e14bd92707fdab19a3b651b5ff3c5e9",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-06-Town10_Light-000370-20261031/s3-seam-v2/config.yaml": "c72db063b9aa03561749fc87869f22faf5d264b7d57349a7652f5101af25a714",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-06-Town10_Light-000370-20261031/s3-seam-v2/metrics.json": "eb66bc67685e7b9c5da13f582ccb0a2c8d7c2f0e9fbc016c223a29a32ea17008",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-06-Town10_Light-000370-20261031/s3-seam-v2/run.log": "d4d7a8adb43f306bc0a281a749ab80af9bf52936737b7bae5ab48f35f9c61d18",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-06-Town10_Light-000370-20261031/s3-seam-v2/runtime.json": "aecc8837400d937635f0c9d381f4b5aa6f5550d89cd3f43466175fa1a99dd700",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-06-Town10_Light-000370-20261031/s3-v3/metrics.json": "56d19fe74d830bee824d7314c04c2c974b856eab4d7071d91c8bb09bbe92f517",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-05-Town10_Light-000370-20261023/offline/offline_records.json": "5e1a2dc7485792db01813e87fd562695f0495f55cc184946a9915ffbb8166379",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-05-Town10_Light-000370-20261023/offline/overlap_conflicts.json": "736e4751b1d914ed4ff3c1277a61d94f18e27b09885ff18fe1fbd178ab13e51e",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-05-Town10_Light-000370-20261023/s2/config.yaml": "0c0b77bad2cd39c2e7d871cc2634c59475f3f134bd586193993502f52fbe9c88",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-05-Town10_Light-000370-20261023/s2/metrics.json": "5ee8881ae3b4969418b35e76c3b1c0a8e5d9e42b51e4b5cfde1016cc56c0d95a",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-05-Town10_Light-000370-20261023/s2/run.log": "7d2405f11f132f550c001009bf32bc02c2f0a94ec4df01e19415d0daf67f77a2",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-05-Town10_Light-000370-20261023/s3-seam-v2/comparison.json": "f7d3f99bc32adff5685d9715a569acfb16e1fe7da23ad49058618428bae5c6b6",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-05-Town10_Light-000370-20261023/s3-seam-v2/config.yaml": "45a810d4f4a57fa4f760b8b62c88c9ec208f18726cae60052ad043271c67bef8",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-05-Town10_Light-000370-20261023/s3-seam-v2/metrics.json": "5781aa3fe8e5f756333e5200e568c8004cf68fea5eeeaf0c64af97569a2c324c",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-05-Town10_Light-000370-20261023/s3-seam-v2/run.log": "4050e8e1a31a0b1813ccc720cda20b617883b52e1311c2b8337876f2474cddb1",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-05-Town10_Light-000370-20261023/s3-seam-v2/runtime.json": "b289b268803473bcbcca75e7c0b4ef90993598ba661af6602c84df5d06e2309c",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-05-Town10_Light-000370-20261023/s3-v3/metrics.json": "1653fac78a366f439e5c305f458fbb0ba4a2119e5e0bae8683a7f5f7e671edcc",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-04-Town10_Light-000204-20261031/offline/offline_records.json": "d183e86c6251bf56561d05a24ba00437531fc44103be2bf4d90b744efad6b2ae",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-04-Town10_Light-000204-20261031/offline/overlap_conflicts.json": "1bbb98e415af6af6b4418834e7705d07811bad6b7b7540b941efde4d964ca321",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-04-Town10_Light-000204-20261031/s2/config.yaml": "e245411fb753873387304e29a4e378efc7450c92828e1ebd308229d9208151c5",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-04-Town10_Light-000204-20261031/s2/metrics.json": "c9061b7a4eeb815928026e8608033cc8c34f9fa0e41f3c2405bff4ef77c223ae",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-04-Town10_Light-000204-20261031/s2/run.log": "a73347c6fa050322d5d1b2b5ea99241cd72afc4786f874ef70c2e2755429ff6c",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-04-Town10_Light-000204-20261031/s3-seam-v2/comparison.json": "5df031cfd0a47984b63aa1c782660792b376f2da14894004a922747e9f71c936",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-04-Town10_Light-000204-20261031/s3-seam-v2/config.yaml": "6b70fa3ff14edea327a21df998c9492207a411b2664b9591f133b171f2ef8316",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-04-Town10_Light-000204-20261031/s3-seam-v2/metrics.json": "e8aab7de778ce0ff004d3587f894e305dfc322f45a8482fa545c35902c90b7a2",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-04-Town10_Light-000204-20261031/s3-seam-v2/run.log": "97b118ec022147471a3f8ee1b5eae7d58580823ea460e1319a6a6fbd9c47596f",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-04-Town10_Light-000204-20261031/s3-seam-v2/runtime.json": "d708577406e7441dc869865c7db9108ee4ff3c1ee7de719b160ad49550582090",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-04-Town10_Light-000204-20261031/s3-v3/metrics.json": "134f97bfce92021939286bb9e3e61d982fa561928e8bb142d0a964195acab005",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-03-Town10_Light-000204-20261023/offline/offline_records.json": "b0b39ad0026083ff68138396e60181a788c0a9ebc521a7c7793ba477a456c35d",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-03-Town10_Light-000204-20261023/offline/overlap_conflicts.json": "4cbe43170ec288c76ffdfad39ae5fbeea5bc2da9e47a59b1ae6e9145943b9607",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-03-Town10_Light-000204-20261023/s2/config.yaml": "38e72bcbceabacb590ca28e74d3d4490de98417d67586a3ae23c6f52a3d91c24",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-03-Town10_Light-000204-20261023/s2/metrics.json": "dede3e4fb6b3ae5bc7b61b5ef3a56aa3617b534933f186d30ef5e0fe6ee3988c",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-03-Town10_Light-000204-20261023/s2/run.log": "7d2405f11f132f550c001009bf32bc02c2f0a94ec4df01e19415d0daf67f77a2",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-03-Town10_Light-000204-20261023/s3-seam-v2/comparison.json": "a9950b16877ff70d9800ec3c673d4ed5f53932abe2d61ce5a91e94ae733ff99b",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-03-Town10_Light-000204-20261023/s3-seam-v2/config.yaml": "42e3e521309e35d4254edf36fdab4aba6d176db61959acd3981d67a42a8d3c76",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-03-Town10_Light-000204-20261023/s3-seam-v2/metrics.json": "10c4cbaeee12f0ff2ac48f54e33824d0be7c738089be733f3703b3aec8d058c4",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-03-Town10_Light-000204-20261023/s3-seam-v2/run.log": "1732e4c4cfd8d701d135bf3fdeac075255cf075503e0e292181668fb438468a4",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-03-Town10_Light-000204-20261023/s3-seam-v2/runtime.json": "103412a2003e78c5ff7a02429ffceca0cafb569bdb0159149683d91b2a87ad21",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-03-Town10_Light-000204-20261023/s3-v3/metrics.json": "8d4c302158766cf101dc13263e7d32cc2bd3cdb134b8f764a062826ef712d3f0",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-02-Town07_Light-001424-20261031/offline/offline_records.json": "48968393c04a16c3254a5ae0fdb5ab8f8a2a5564bfc8274a54497c92e18f6cf0",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-02-Town07_Light-001424-20261031/offline/overlap_conflicts.json": "9e9ede0c4c19219fe84b132be042e3ecaf5e999b2f784b451006e5c1b84f2926",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-02-Town07_Light-001424-20261031/s2/config.yaml": "c006d422583f285063924e6eb7b4351b32b3ebb293a7909c07df48b796349f39",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-02-Town07_Light-001424-20261031/s2/metrics.json": "c1f16ec514580bb481cfd5fd6a73bc7a22641a960397fa162436c0cc6fa4e085",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-02-Town07_Light-001424-20261031/s2/run.log": "a73347c6fa050322d5d1b2b5ea99241cd72afc4786f874ef70c2e2755429ff6c",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-02-Town07_Light-001424-20261031/s3-seam-v2/comparison.json": "e76f2de94fe15643229c73e4d837d2a35d2a01e2de415a9a27d8d7b64f5b5ace",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-02-Town07_Light-001424-20261031/s3-seam-v2/config.yaml": "c2be78b414585996d64cd261164e551ebf2ee162cbacd4fbb668a494d90e24cc",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-02-Town07_Light-001424-20261031/s3-seam-v2/metrics.json": "49feda0926e97d9c505c22230d9c8e5a0645ce5c6708091c89f338e558d6e35b",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-02-Town07_Light-001424-20261031/s3-seam-v2/run.log": "f498176b9f34bf6add1ce3542b2a6539dbefd24f1f741cb0c2201387b3a85e65",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-02-Town07_Light-001424-20261031/s3-seam-v2/runtime.json": "94958fcc8acff00f4397b6d45e781bb31a627a4921c51c17197a97da46921bf2",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-02-Town07_Light-001424-20261031/s3-v3/metrics.json": "e98f1ebeb34ab45c0ca6592ee076bd5cc4e24006350df2175bd2665e325eb101",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-01-Town07_Light-001424-20261023/offline/offline_records.json": "4df224b99a61dbd9098b172f2c093bcbcf7835dd49f65f193b5b3abce8501230",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-01-Town07_Light-001424-20261023/offline/overlap_conflicts.json": "2d42870864e6631d3c9526b475d29c9d0f78adebd3c451f6bf76debd5fd81d5b",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-01-Town07_Light-001424-20261023/s2/config.yaml": "1f84d6b7b25cce0510102a5d8c7779336c7a4f0bf374a7bb5e6eb4a330b7d802",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-01-Town07_Light-001424-20261023/s2/metrics.json": "7077cb4401e69047ae152e2561fd93e03c2514766beb420932449a0d54de2c5a",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-01-Town07_Light-001424-20261023/s2/run.log": "7d2405f11f132f550c001009bf32bc02c2f0a94ec4df01e19415d0daf67f77a2",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-01-Town07_Light-001424-20261023/s3-seam-v2/comparison.json": "ca8e1d30f76af126e8efdb454f0b4672f94d08bad319e0eccbdc31707362d33e",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-01-Town07_Light-001424-20261023/s3-seam-v2/config.yaml": "bd8a84f07366d93cb05ef0efb18b1e54e2f604d3994079ee986dd8c2ddda1365",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-01-Town07_Light-001424-20261023/s3-seam-v2/metrics.json": "f62c1347b53bac78eafd865d9da0ac90bd464679b3380be31bd2962fc50d0a28",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-01-Town07_Light-001424-20261023/s3-seam-v2/run.log": "de7d29f9607d3e874ced98a738d395da15e40e94cb65477067168a0334fd745b",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-01-Town07_Light-001424-20261023/s3-seam-v2/runtime.json": "357c9d92fe30915920cffd7de2b60908fcf343701e2af97bf7c71fc5a7fc0045",
+    "archive/pdd/PDD-3C_seed/runs/seed-c0dd448e0-01-Town07_Light-001424-20261023/s3-v3/metrics.json": "5cd42d1b56ac10577cc7f4402e5a1e0a6e520416e320edb1ca6380068ca62cc4",
+    "archive/pdd/PDD-3C_geometry_pilot/coverage_comparison.json": "ef0ba0f58ba716c186035573f473706f613a79aa2ecdc5ce9f62af11c69ba7ae",
+    "archive/pdd/PDD-3C_geometry_pilot/delivery_verification.json": "49b7372e6de02883ff82c2b7783fadd4ed338b227274829eb5aab0b6bbcdf9b8",
+    "archive/pdd/PDD-3C_geometry_pilot/e2_status.json": "ea91f10a26f8d189412482cd71666b7cfeb9e316b287aa9c102d2d1bc348c52e",
+    "archive/pdd/PDD-3C_geometry_pilot/evaluate_geometry.py": "a9ffd683bc5fce3216e67343d31c3ac0e4239b8b877538711ece0b7882747f4d",
+    "archive/pdd/PDD-3C_geometry_pilot/evaluation_check.json": "1cf305f83bcb18a686fb9edaed11a8d607f08f2e9c875a781d201dde866c682f",
+    "archive/pdd/PDD-3C_geometry_pilot/geometry_effects.json": "04367700e687fc2252cc83de8b6ef3617263d179673bad2c27bfc6cf3b4c2f7b",
+    "archive/pdd/PDD-3C_geometry_pilot/geometry_manifest.json": "65b27af977e6a069f5551c3d2d786f5fc762e2eb82233dd5aaa662dc17312a3e",
+    "archive/pdd/PDD-3C_geometry_pilot/model_pairing_verification.json": "cb36f0ec74f8992cef4c884800f1120de11b7a7141dd377b6d197ed5c2952a2c",
+    "archive/pdd/PDD-3C_geometry_pilot/PDD-3C_拼块几何试跑报告.md": "6032b2f2cbf84d2692a888a01deddcf41723750338da1999192df1917b49e73e",
+    "archive/pdd/PDD-3C_geometry_pilot/per_layout_metrics.csv": "808925c3b6b01293b7bdc7f98ee4e8bbd35a94319ef069633a26ec3194286b38",
+    "archive/pdd/PDD-3C_geometry_pilot/plot_geometry.py": "56776c1ac5d239c09f3b6690914ba2ef4bed6f1252a69d2c2f39486d74f24d08",
+    "archive/pdd/PDD-3C_geometry_pilot/preflight.log": "7a7ea11ee370bce1b562d6be62f5a20dde191c6c60ce6b3e026479e3c07c154d",
+    "archive/pdd/PDD-3C_geometry_pilot/protocol.py": "d250d01539685d0edf763662a718583b61c020a7a5490b23b245cf02e7c1b1df",
+    "archive/pdd/PDD-3C_geometry_pilot/R0_attempt.json": "813b410e5734ed5034cd1bd97189b9bdd35eedcea73d3e081dd865ccf9aa574a",
+    "archive/pdd/PDD-3C_geometry_pilot/random_adapter.py": "00402a7125182f3a69362df285e06ec2b10c078576f57a7769009e06473c54cf",
+    "archive/pdd/PDD-3C_geometry_pilot/random_pairing_protocol.json": "a3b70deace7d2d4dfb33a51aee6eee3f50a2f0f6e37c0b8175ea40b2dcd71716",
+    "archive/pdd/PDD-3C_geometry_pilot/random_sampler_audit.json": "9d7716433a1c2745acca9666748d3350d653239097732df610bc972bd5acd6a5",
+    "archive/pdd/PDD-3C_geometry_pilot/resource_summary.json": "12c71263989f29a25880a6cdc623abb69f520d67f207795b658361c046fcbba2",
+    "archive/pdd/PDD-3C_geometry_pilot/run_r0.py": "12588394c3234a66a123cd1e9fe6e7d32c40e2c6b8142a5383e6ef0ef5fd5421",
+    "archive/pdd/PDD-3C_geometry_pilot/run_shared.py": "fe50e7227b056ab5ad88e9459e684194af6e99fdc548add30fb4ca3711e8b43e",
+    "archive/pdd/PDD-3C_geometry_pilot/sample_shared.py": "cff6b1f169db308c447b0a6de30f952deb9c1cf7e40d61b146de4b088eb6f374",
+    "archive/pdd/PDD-3C_geometry_pilot/shared_launch.log": "e4b57b59931ce220748e209163e0b11441e173953e09c52001a4935ebcfdedd2",
+    "archive/pdd/PDD-3C_geometry_pilot/topology_geometry_results.json": "bd6cbdc5dbecdd99b3cc90ffab5335d2897606250f4e1aa5d37a673dac7157cb",
+    "archive/pdd/PDD-3C_geometry_pilot/verify_delivery.py": "7ecdc48733441dc9a15ef44a836df6b3512d8d1615133667de59fa351ede608a",
+    "archive/pdd/PDD-3C_geometry_pilot/write_report.py": "a805a7d314feb363cfe7422aecd118790863d300f2b8517121dc81eecb8bf5a4",
+    "archive/pdd/PDD-3C_geometry_pilot/figures/figure_manifest.json": "b088213b68260c58f09d19c9ffb0a4331d47e8dcb2f78322b42654f8cc9a708b",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/G0.log": "1147c6b3ce30ef0cc1ff4248c9dd1353de893eb0a05a34088d0e0ea44d8b590e",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/G1.log": "a639f1b3974b4706e50ceef470321739f56481672c4cebfc34d03431577d7ba1",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/G2.log": "44ad79f154fe2870cb0ce65c2dca7b37f8cfef83808d4d6cdb01a4b578083b99",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/R0.log": "1778697286408b02ff7eabfb206599f4b108c84578e4c7d03e249a44be7b2804",
+    "archive/pdd/PDD-3C_geometry_pilot/tests/cpu_preflight.log": "c953915c165fbaee637c219f200c1770592a161ec9f639d10df2bcbb62efafff",
+    "archive/pdd/PDD-3C_geometry_pilot/tests/delivery_verification.log": "2ecfa7ec31fe668a2f6260e98825a2bddd39cd4e28715e0798dd262c9fd8455b",
+    "archive/pdd/PDD-3C_geometry_pilot/tests/model_smoke.json": "e9fd69140b09b206e57ea77d0a4dbacb4395567fee3cde818b0b70774928a613",
+    "archive/pdd/PDD-3C_geometry_pilot/tests/model_smoke.log": "27a30a7d092fe725dae815a55cc2356f370d78cc0ac9a79e17621babcf29b87d",
+    "archive/pdd/PDD-3C_geometry_pilot/tests/model_smoke.py": "94a11c19c1c347a215981cb9ec3b483677e7af359d000631959ae967cc2d42bd",
+    "archive/pdd/PDD-3C_geometry_pilot/tests/test_geometry.py": "13ee94d288abc1e34f272b9b73893f435a9dfd3eeb5ac0c05d08a3ead4f477c0",
+    "archive/pdd/PDD-3C_geometry_pilot/tests/test_run.log": "1a7ea6051ff1bb62ee48ff4b38c1b27d4f3d353c47cdb91b50dbf0f1cf32ab78",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/G0/runtime_config.json": "0590b4c6efc5d484976d8590cf57edf777edf36d86a1e836b5245aa08bfa3d21",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/G0/sample_manifest.json": "730f47052df0e031ca0820c1c1dba64836315aba5d2973f88900f9d573b089e2",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/G0/tile_progress.jsonl": "7d61aec7c4fa86ddc84c36ca55125d06f966d2be6428d12bbbe143129c7d789d",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/G0/uniform_regions_sha256.json": "022bac779d739bc4bf1dfa89643823524a600983a34d6b0de138942b60a2f407",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/G1/runtime_config.json": "62739b05ee782d5469a5acb3b24eb00acb8512e1473584058c870c477229df18",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/G1/sample_manifest.json": "14313efb755f72c8a43f66b101d49b7cb891581685ce8248c697d684ef1cf2fd",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/G1/tile_progress.jsonl": "3d2b9436389232acc378d7c8e62210be65a8a229f4972b30bf2995b820656cd3",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/G1/uniform_regions_sha256.json": "3c81cdc48011877d9a3c4fe425af1afed59068385d84d04c963f7cae4252c8de",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/G2/runtime_config.json": "8b2aa1a7c9cefaede198c7bf11c84a8f4c616a3ee33150c96bf940000df6bd24",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/G2/sample_manifest.json": "d6765dbed423e011a5110dee9bcdec588704e2636ddd0faebbf93d6f8a61c272",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/G2/tile_progress.jsonl": "7a5885bb776163a5447b842615aa96d809b060307d83373750275667f718d394",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/G2/uniform_regions_sha256.json": "b97573e257513e753972f7c26635ec0f9f3880d20758d50e5a4903d5e66425d7",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/R0/comparison.json": "e71b5e25348637217e00378b1c0f647f65c6f4ae246a76273ac01a677f8b6a2c",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/R0/config.yaml": "debeab659dbe6d65417163e41dc492e4b41d53f50d57c921dbfd63d35ad1027f",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/R0/metrics.json": "f5201909ffa1af9c8b0b10c2d18b554db5467cd4b774c17a3e8461c197fab84a",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/R0/run.log": "e80ca6e0ec17f4369a79453d08a5bd97ef018848d42f8e1456b11e2410776d2a",
+    "archive/pdd/PDD-3C_geometry_pilot/runs/R0/runtime.json": "3bdeba1541d9644640e643ec99d21fa275e17704b9bfcaea37e35400d1fd71a3"
+  },
+  "layouts": {
+    "G0": {
+      "starts": [
+        0,
+        64,
+        128
+      ],
+      "phase": 0,
+      "stride": 64,
+      "tile_count": 9,
+      "linear_overlap_width_fine": 64,
+      "coverage_histogram_xy": {
+        "1": 16384,
+        "2": 32768,
+        "4": 16384
+      },
+      "coverage_total_xy": 65536,
+      "windows": [
+        {
+          "id": 0,
+          "origin_xy": [
+            0,
+            128
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            128
+          ],
+          "fine_global_hi_exclusive": [
+            128,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            0,
+            32
+          ],
+          "S2_clip_lo": [
+            0,
+            32
+          ],
+          "S2_clip_hi": [
+            32,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 1,
+          "origin_xy": [
+            64,
+            128
+          ],
+          "fine_global_lo_inclusive": [
+            64,
+            128
+          ],
+          "fine_global_hi_exclusive": [
+            192,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            16,
+            32
+          ],
+          "S2_clip_lo": [
+            16,
+            32
+          ],
+          "S2_clip_hi": [
+            48,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 2,
+          "origin_xy": [
+            128,
+            128
+          ],
+          "fine_global_lo_inclusive": [
+            128,
+            128
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            32,
+            32
+          ],
+          "S2_clip_lo": [
+            32,
+            32
+          ],
+          "S2_clip_hi": [
+            64,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 3,
+          "origin_xy": [
+            0,
+            64
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            64
+          ],
+          "fine_global_hi_exclusive": [
+            128,
+            192
+          ],
+          "S2_pre_pad_origin_xy": [
+            0,
+            16
+          ],
+          "S2_clip_lo": [
+            0,
+            16
+          ],
+          "S2_clip_hi": [
+            32,
+            48
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 4,
+          "origin_xy": [
+            64,
+            64
+          ],
+          "fine_global_lo_inclusive": [
+            64,
+            64
+          ],
+          "fine_global_hi_exclusive": [
+            192,
+            192
+          ],
+          "S2_pre_pad_origin_xy": [
+            16,
+            16
+          ],
+          "S2_clip_lo": [
+            16,
+            16
+          ],
+          "S2_clip_hi": [
+            48,
+            48
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 5,
+          "origin_xy": [
+            128,
+            64
+          ],
+          "fine_global_lo_inclusive": [
+            128,
+            64
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            192
+          ],
+          "S2_pre_pad_origin_xy": [
+            32,
+            16
+          ],
+          "S2_clip_lo": [
+            32,
+            16
+          ],
+          "S2_clip_hi": [
+            64,
+            48
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 6,
+          "origin_xy": [
+            0,
+            0
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            128,
+            128
+          ],
+          "S2_pre_pad_origin_xy": [
+            0,
+            0
+          ],
+          "S2_clip_lo": [
+            0,
+            0
+          ],
+          "S2_clip_hi": [
+            32,
+            32
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 7,
+          "origin_xy": [
+            64,
+            0
+          ],
+          "fine_global_lo_inclusive": [
+            64,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            192,
+            128
+          ],
+          "S2_pre_pad_origin_xy": [
+            16,
+            0
+          ],
+          "S2_clip_lo": [
+            16,
+            0
+          ],
+          "S2_clip_hi": [
+            48,
+            32
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 8,
+          "origin_xy": [
+            128,
+            0
+          ],
+          "fine_global_lo_inclusive": [
+            128,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            128
+          ],
+          "S2_pre_pad_origin_xy": [
+            32,
+            0
+          ],
+          "S2_clip_lo": [
+            32,
+            0
+          ],
+          "S2_clip_hi": [
+            64,
+            32
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        }
+      ],
+      "owner_edge_segments": 1024,
+      "seam_band_xy": 4032,
+      "control_band_xy": 3520,
+      "ownership_scope": "static F00 owners from frozen weight and clipped placement; no predictions for variants"
+    },
+    "G1": {
+      "starts": [
+        -48,
+        16,
+        80,
+        144
+      ],
+      "phase": 16,
+      "stride": 64,
+      "tile_count": 16,
+      "linear_overlap_width_fine": 64,
+      "coverage_histogram_xy": {
+        "1": 4096,
+        "2": 24576,
+        "4": 36864
+      },
+      "coverage_total_xy": 65536,
+      "windows": [
+        {
+          "id": 0,
+          "origin_xy": [
+            -48,
+            144
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            144
+          ],
+          "fine_global_hi_exclusive": [
+            80,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            -12,
+            36
+          ],
+          "S2_clip_lo": [
+            0,
+            36
+          ],
+          "S2_clip_hi": [
+            20,
+            64
+          ],
+          "padding_fine_low_xy": [
+            48,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            16
+          ]
+        },
+        {
+          "id": 1,
+          "origin_xy": [
+            16,
+            144
+          ],
+          "fine_global_lo_inclusive": [
+            16,
+            144
+          ],
+          "fine_global_hi_exclusive": [
+            144,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            4,
+            36
+          ],
+          "S2_clip_lo": [
+            4,
+            36
+          ],
+          "S2_clip_hi": [
+            36,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            16
+          ]
+        },
+        {
+          "id": 2,
+          "origin_xy": [
+            80,
+            144
+          ],
+          "fine_global_lo_inclusive": [
+            80,
+            144
+          ],
+          "fine_global_hi_exclusive": [
+            208,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            20,
+            36
+          ],
+          "S2_clip_lo": [
+            20,
+            36
+          ],
+          "S2_clip_hi": [
+            52,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            16
+          ]
+        },
+        {
+          "id": 3,
+          "origin_xy": [
+            144,
+            144
+          ],
+          "fine_global_lo_inclusive": [
+            144,
+            144
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            36,
+            36
+          ],
+          "S2_clip_lo": [
+            36,
+            36
+          ],
+          "S2_clip_hi": [
+            64,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            16,
+            16
+          ]
+        },
+        {
+          "id": 4,
+          "origin_xy": [
+            -48,
+            80
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            80
+          ],
+          "fine_global_hi_exclusive": [
+            80,
+            208
+          ],
+          "S2_pre_pad_origin_xy": [
+            -12,
+            20
+          ],
+          "S2_clip_lo": [
+            0,
+            20
+          ],
+          "S2_clip_hi": [
+            20,
+            52
+          ],
+          "padding_fine_low_xy": [
+            48,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 5,
+          "origin_xy": [
+            16,
+            80
+          ],
+          "fine_global_lo_inclusive": [
+            16,
+            80
+          ],
+          "fine_global_hi_exclusive": [
+            144,
+            208
+          ],
+          "S2_pre_pad_origin_xy": [
+            4,
+            20
+          ],
+          "S2_clip_lo": [
+            4,
+            20
+          ],
+          "S2_clip_hi": [
+            36,
+            52
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 6,
+          "origin_xy": [
+            80,
+            80
+          ],
+          "fine_global_lo_inclusive": [
+            80,
+            80
+          ],
+          "fine_global_hi_exclusive": [
+            208,
+            208
+          ],
+          "S2_pre_pad_origin_xy": [
+            20,
+            20
+          ],
+          "S2_clip_lo": [
+            20,
+            20
+          ],
+          "S2_clip_hi": [
+            52,
+            52
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 7,
+          "origin_xy": [
+            144,
+            80
+          ],
+          "fine_global_lo_inclusive": [
+            144,
+            80
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            208
+          ],
+          "S2_pre_pad_origin_xy": [
+            36,
+            20
+          ],
+          "S2_clip_lo": [
+            36,
+            20
+          ],
+          "S2_clip_hi": [
+            64,
+            52
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            16,
+            0
+          ]
+        },
+        {
+          "id": 8,
+          "origin_xy": [
+            -48,
+            16
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            16
+          ],
+          "fine_global_hi_exclusive": [
+            80,
+            144
+          ],
+          "S2_pre_pad_origin_xy": [
+            -12,
+            4
+          ],
+          "S2_clip_lo": [
+            0,
+            4
+          ],
+          "S2_clip_hi": [
+            20,
+            36
+          ],
+          "padding_fine_low_xy": [
+            48,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 9,
+          "origin_xy": [
+            16,
+            16
+          ],
+          "fine_global_lo_inclusive": [
+            16,
+            16
+          ],
+          "fine_global_hi_exclusive": [
+            144,
+            144
+          ],
+          "S2_pre_pad_origin_xy": [
+            4,
+            4
+          ],
+          "S2_clip_lo": [
+            4,
+            4
+          ],
+          "S2_clip_hi": [
+            36,
+            36
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 10,
+          "origin_xy": [
+            80,
+            16
+          ],
+          "fine_global_lo_inclusive": [
+            80,
+            16
+          ],
+          "fine_global_hi_exclusive": [
+            208,
+            144
+          ],
+          "S2_pre_pad_origin_xy": [
+            20,
+            4
+          ],
+          "S2_clip_lo": [
+            20,
+            4
+          ],
+          "S2_clip_hi": [
+            52,
+            36
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 11,
+          "origin_xy": [
+            144,
+            16
+          ],
+          "fine_global_lo_inclusive": [
+            144,
+            16
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            144
+          ],
+          "S2_pre_pad_origin_xy": [
+            36,
+            4
+          ],
+          "S2_clip_lo": [
+            36,
+            4
+          ],
+          "S2_clip_hi": [
+            64,
+            36
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            16,
+            0
+          ]
+        },
+        {
+          "id": 12,
+          "origin_xy": [
+            -48,
+            -48
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            80,
+            80
+          ],
+          "S2_pre_pad_origin_xy": [
+            -12,
+            -12
+          ],
+          "S2_clip_lo": [
+            0,
+            0
+          ],
+          "S2_clip_hi": [
+            20,
+            20
+          ],
+          "padding_fine_low_xy": [
+            48,
+            48
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 13,
+          "origin_xy": [
+            16,
+            -48
+          ],
+          "fine_global_lo_inclusive": [
+            16,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            144,
+            80
+          ],
+          "S2_pre_pad_origin_xy": [
+            4,
+            -12
+          ],
+          "S2_clip_lo": [
+            4,
+            0
+          ],
+          "S2_clip_hi": [
+            36,
+            20
+          ],
+          "padding_fine_low_xy": [
+            0,
+            48
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 14,
+          "origin_xy": [
+            80,
+            -48
+          ],
+          "fine_global_lo_inclusive": [
+            80,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            208,
+            80
+          ],
+          "S2_pre_pad_origin_xy": [
+            20,
+            -12
+          ],
+          "S2_clip_lo": [
+            20,
+            0
+          ],
+          "S2_clip_hi": [
+            52,
+            20
+          ],
+          "padding_fine_low_xy": [
+            0,
+            48
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 15,
+          "origin_xy": [
+            144,
+            -48
+          ],
+          "fine_global_lo_inclusive": [
+            144,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            80
+          ],
+          "S2_pre_pad_origin_xy": [
+            36,
+            -12
+          ],
+          "S2_clip_lo": [
+            36,
+            0
+          ],
+          "S2_clip_hi": [
+            64,
+            20
+          ],
+          "padding_fine_low_xy": [
+            0,
+            48
+          ],
+          "padding_fine_high_xy": [
+            16,
+            0
+          ]
+        }
+      ],
+      "owner_edge_segments": 1536,
+      "seam_band_xy": 6000,
+      "control_band_xy": 4848,
+      "ownership_scope": "static F00 owners from frozen weight and clipped placement; no predictions for variants"
+    },
+    "G2": {
+      "starts": [
+        0,
+        48,
+        96,
+        144
+      ],
+      "phase": 0,
+      "stride": 48,
+      "tile_count": 16,
+      "linear_overlap_width_fine": 80,
+      "coverage_histogram_xy": {
+        "1": 6400,
+        "2": 17920,
+        "3": 10240,
+        "4": 12544,
+        "6": 14336,
+        "9": 4096
+      },
+      "coverage_total_xy": 65536,
+      "windows": [
+        {
+          "id": 0,
+          "origin_xy": [
+            0,
+            144
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            144
+          ],
+          "fine_global_hi_exclusive": [
+            128,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            0,
+            36
+          ],
+          "S2_clip_lo": [
+            0,
+            36
+          ],
+          "S2_clip_hi": [
+            32,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            16
+          ]
+        },
+        {
+          "id": 1,
+          "origin_xy": [
+            48,
+            144
+          ],
+          "fine_global_lo_inclusive": [
+            48,
+            144
+          ],
+          "fine_global_hi_exclusive": [
+            176,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            12,
+            36
+          ],
+          "S2_clip_lo": [
+            12,
+            36
+          ],
+          "S2_clip_hi": [
+            44,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            16
+          ]
+        },
+        {
+          "id": 2,
+          "origin_xy": [
+            96,
+            144
+          ],
+          "fine_global_lo_inclusive": [
+            96,
+            144
+          ],
+          "fine_global_hi_exclusive": [
+            224,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            24,
+            36
+          ],
+          "S2_clip_lo": [
+            24,
+            36
+          ],
+          "S2_clip_hi": [
+            56,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            16
+          ]
+        },
+        {
+          "id": 3,
+          "origin_xy": [
+            144,
+            144
+          ],
+          "fine_global_lo_inclusive": [
+            144,
+            144
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            256
+          ],
+          "S2_pre_pad_origin_xy": [
+            36,
+            36
+          ],
+          "S2_clip_lo": [
+            36,
+            36
+          ],
+          "S2_clip_hi": [
+            64,
+            64
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            16,
+            16
+          ]
+        },
+        {
+          "id": 4,
+          "origin_xy": [
+            0,
+            96
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            96
+          ],
+          "fine_global_hi_exclusive": [
+            128,
+            224
+          ],
+          "S2_pre_pad_origin_xy": [
+            0,
+            24
+          ],
+          "S2_clip_lo": [
+            0,
+            24
+          ],
+          "S2_clip_hi": [
+            32,
+            56
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 5,
+          "origin_xy": [
+            48,
+            96
+          ],
+          "fine_global_lo_inclusive": [
+            48,
+            96
+          ],
+          "fine_global_hi_exclusive": [
+            176,
+            224
+          ],
+          "S2_pre_pad_origin_xy": [
+            12,
+            24
+          ],
+          "S2_clip_lo": [
+            12,
+            24
+          ],
+          "S2_clip_hi": [
+            44,
+            56
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 6,
+          "origin_xy": [
+            96,
+            96
+          ],
+          "fine_global_lo_inclusive": [
+            96,
+            96
+          ],
+          "fine_global_hi_exclusive": [
+            224,
+            224
+          ],
+          "S2_pre_pad_origin_xy": [
+            24,
+            24
+          ],
+          "S2_clip_lo": [
+            24,
+            24
+          ],
+          "S2_clip_hi": [
+            56,
+            56
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 7,
+          "origin_xy": [
+            144,
+            96
+          ],
+          "fine_global_lo_inclusive": [
+            144,
+            96
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            224
+          ],
+          "S2_pre_pad_origin_xy": [
+            36,
+            24
+          ],
+          "S2_clip_lo": [
+            36,
+            24
+          ],
+          "S2_clip_hi": [
+            64,
+            56
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            16,
+            0
+          ]
+        },
+        {
+          "id": 8,
+          "origin_xy": [
+            0,
+            48
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            48
+          ],
+          "fine_global_hi_exclusive": [
+            128,
+            176
+          ],
+          "S2_pre_pad_origin_xy": [
+            0,
+            12
+          ],
+          "S2_clip_lo": [
+            0,
+            12
+          ],
+          "S2_clip_hi": [
+            32,
+            44
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 9,
+          "origin_xy": [
+            48,
+            48
+          ],
+          "fine_global_lo_inclusive": [
+            48,
+            48
+          ],
+          "fine_global_hi_exclusive": [
+            176,
+            176
+          ],
+          "S2_pre_pad_origin_xy": [
+            12,
+            12
+          ],
+          "S2_clip_lo": [
+            12,
+            12
+          ],
+          "S2_clip_hi": [
+            44,
+            44
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 10,
+          "origin_xy": [
+            96,
+            48
+          ],
+          "fine_global_lo_inclusive": [
+            96,
+            48
+          ],
+          "fine_global_hi_exclusive": [
+            224,
+            176
+          ],
+          "S2_pre_pad_origin_xy": [
+            24,
+            12
+          ],
+          "S2_clip_lo": [
+            24,
+            12
+          ],
+          "S2_clip_hi": [
+            56,
+            44
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 11,
+          "origin_xy": [
+            144,
+            48
+          ],
+          "fine_global_lo_inclusive": [
+            144,
+            48
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            176
+          ],
+          "S2_pre_pad_origin_xy": [
+            36,
+            12
+          ],
+          "S2_clip_lo": [
+            36,
+            12
+          ],
+          "S2_clip_hi": [
+            64,
+            44
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            16,
+            0
+          ]
+        },
+        {
+          "id": 12,
+          "origin_xy": [
+            0,
+            0
+          ],
+          "fine_global_lo_inclusive": [
+            0,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            128,
+            128
+          ],
+          "S2_pre_pad_origin_xy": [
+            0,
+            0
+          ],
+          "S2_clip_lo": [
+            0,
+            0
+          ],
+          "S2_clip_hi": [
+            32,
+            32
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 13,
+          "origin_xy": [
+            48,
+            0
+          ],
+          "fine_global_lo_inclusive": [
+            48,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            176,
+            128
+          ],
+          "S2_pre_pad_origin_xy": [
+            12,
+            0
+          ],
+          "S2_clip_lo": [
+            12,
+            0
+          ],
+          "S2_clip_hi": [
+            44,
+            32
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 14,
+          "origin_xy": [
+            96,
+            0
+          ],
+          "fine_global_lo_inclusive": [
+            96,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            224,
+            128
+          ],
+          "S2_pre_pad_origin_xy": [
+            24,
+            0
+          ],
+          "S2_clip_lo": [
+            24,
+            0
+          ],
+          "S2_clip_hi": [
+            56,
+            32
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": 15,
+          "origin_xy": [
+            144,
+            0
+          ],
+          "fine_global_lo_inclusive": [
+            144,
+            0
+          ],
+          "fine_global_hi_exclusive": [
+            256,
+            128
+          ],
+          "S2_pre_pad_origin_xy": [
+            36,
+            0
+          ],
+          "S2_clip_lo": [
+            36,
+            0
+          ],
+          "S2_clip_hi": [
+            64,
+            32
+          ],
+          "padding_fine_low_xy": [
+            0,
+            0
+          ],
+          "padding_fine_high_xy": [
+            16,
+            0
+          ]
+        }
+      ],
+      "owner_edge_segments": 1536,
+      "seam_band_xy": 6000,
+      "control_band_xy": 4848,
+      "ownership_scope": "static F00 owners from frozen weight and clipped placement; no predictions for variants"
+    }
+  },
+  "scenes": {
+    "Town10_Light-000204": {
+      "scene": "Town10_Light-000204",
+      "selection": "Retained from 3C.1 prospective ordering, the two scenes remaining after 3C.2.",
+      "split": "Test",
+      "spatial_group": "Town10-PDD3A-04",
+      "scene_seed": 20261015,
+      "s2": {
+        "S2_path": "archive/pdd/PDD-3B_batch02/runs/batch02-1e31223623-01-Town10_Light-000204/s2/generated/sample/Generated/result_0_0.txt",
+        "S2_sha256": "67afb53f5637b09185f184e29efbbdc4279d4b10a2987c4a73a83f3d1f37d23c"
+      },
+      "s1": {
+        "path": "archive/pdd/PDD-3B_batch02/runs/batch02-1e31223623-01-Town10_Light-000204/real-condition/real_0.txt",
+        "sha256": "e40ad0c512b1d70bc218dae86efe541e9b1b987bce6a12e0ecd932fb58a0946d"
+      },
+      "s3": {
+        "checkpoint": {
+          "path": "weights/pdd/infere_s_2_to_s_3.tar",
+          "bytes": 687324111,
+          "sha256": "ffa9ca5f156774785663675eef82f9aaeb6a24cdb332b7bf7bd19850a459e214"
+        },
+        "config": "upstream/pdd/configs/infer_s_2_to_s_3.yaml",
+        "config_sha256": "244ac592ed3b65b9257f024188e415293ea1271575751a719a83f137b38b58c6",
+        "python": "runtime/myenv/python.exe",
+        "steps": 100,
+        "tile_shape_xyz": [
+          128,
+          128,
+          16
+        ],
+        "context_width": 8
+      },
+      "geometry": {
+        "R0": {
+          "starts": [
+            0,
+            64,
+            128
+          ],
+          "phase": 0,
+          "stride": 64,
+          "tile_count": 9,
+          "linear_overlap_width_fine": 64,
+          "coverage_histogram_xy": {
+            "1": 16384,
+            "2": 32768,
+            "4": 16384
+          },
+          "coverage_total_xy": 65536,
+          "windows": [
+            {
+              "id": 0,
+              "origin_xy": [
+                0,
+                128
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                128
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                32
+              ],
+              "S2_clip_lo": [
+                0,
+                32
+              ],
+              "S2_clip_hi": [
+                32,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 1,
+              "origin_xy": [
+                64,
+                128
+              ],
+              "fine_global_lo_inclusive": [
+                64,
+                128
+              ],
+              "fine_global_hi_exclusive": [
+                192,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                16,
+                32
+              ],
+              "S2_clip_lo": [
+                16,
+                32
+              ],
+              "S2_clip_hi": [
+                48,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 2,
+              "origin_xy": [
+                128,
+                128
+              ],
+              "fine_global_lo_inclusive": [
+                128,
+                128
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                32,
+                32
+              ],
+              "S2_clip_lo": [
+                32,
+                32
+              ],
+              "S2_clip_hi": [
+                64,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 3,
+              "origin_xy": [
+                0,
+                64
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                64
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                192
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                16
+              ],
+              "S2_clip_lo": [
+                0,
+                16
+              ],
+              "S2_clip_hi": [
+                32,
+                48
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 4,
+              "origin_xy": [
+                64,
+                64
+              ],
+              "fine_global_lo_inclusive": [
+                64,
+                64
+              ],
+              "fine_global_hi_exclusive": [
+                192,
+                192
+              ],
+              "S2_pre_pad_origin_xy": [
+                16,
+                16
+              ],
+              "S2_clip_lo": [
+                16,
+                16
+              ],
+              "S2_clip_hi": [
+                48,
+                48
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 5,
+              "origin_xy": [
+                128,
+                64
+              ],
+              "fine_global_lo_inclusive": [
+                128,
+                64
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                192
+              ],
+              "S2_pre_pad_origin_xy": [
+                32,
+                16
+              ],
+              "S2_clip_lo": [
+                32,
+                16
+              ],
+              "S2_clip_hi": [
+                64,
+                48
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 6,
+              "origin_xy": [
+                0,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                0
+              ],
+              "S2_clip_lo": [
+                0,
+                0
+              ],
+              "S2_clip_hi": [
+                32,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 7,
+              "origin_xy": [
+                64,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                64,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                192,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                16,
+                0
+              ],
+              "S2_clip_lo": [
+                16,
+                0
+              ],
+              "S2_clip_hi": [
+                48,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 8,
+              "origin_xy": [
+                128,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                128,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                32,
+                0
+              ],
+              "S2_clip_lo": [
+                32,
+                0
+              ],
+              "S2_clip_hi": [
+                64,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "owner_edge_segments": 1024,
+          "seam_band_xy": 4032,
+          "control_band_xy": 3520,
+          "ownership_scope": "static F00 owners from frozen weight and clipped placement; no predictions for variants"
+        },
+        "G0": {
+          "starts": [
+            0,
+            64,
+            128
+          ],
+          "phase": 0,
+          "stride": 64,
+          "tile_count": 9,
+          "linear_overlap_width_fine": 64,
+          "coverage_histogram_xy": {
+            "1": 16384,
+            "2": 32768,
+            "4": 16384
+          },
+          "coverage_total_xy": 65536,
+          "windows": [
+            {
+              "id": 0,
+              "origin_xy": [
+                0,
+                128
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                128
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                32
+              ],
+              "S2_clip_lo": [
+                0,
+                32
+              ],
+              "S2_clip_hi": [
+                32,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 1,
+              "origin_xy": [
+                64,
+                128
+              ],
+              "fine_global_lo_inclusive": [
+                64,
+                128
+              ],
+              "fine_global_hi_exclusive": [
+                192,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                16,
+                32
+              ],
+              "S2_clip_lo": [
+                16,
+                32
+              ],
+              "S2_clip_hi": [
+                48,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 2,
+              "origin_xy": [
+                128,
+                128
+              ],
+              "fine_global_lo_inclusive": [
+                128,
+                128
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                32,
+                32
+              ],
+              "S2_clip_lo": [
+                32,
+                32
+              ],
+              "S2_clip_hi": [
+                64,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 3,
+              "origin_xy": [
+                0,
+                64
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                64
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                192
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                16
+              ],
+              "S2_clip_lo": [
+                0,
+                16
+              ],
+              "S2_clip_hi": [
+                32,
+                48
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 4,
+              "origin_xy": [
+                64,
+                64
+              ],
+              "fine_global_lo_inclusive": [
+                64,
+                64
+              ],
+              "fine_global_hi_exclusive": [
+                192,
+                192
+              ],
+              "S2_pre_pad_origin_xy": [
+                16,
+                16
+              ],
+              "S2_clip_lo": [
+                16,
+                16
+              ],
+              "S2_clip_hi": [
+                48,
+                48
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 5,
+              "origin_xy": [
+                128,
+                64
+              ],
+              "fine_global_lo_inclusive": [
+                128,
+                64
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                192
+              ],
+              "S2_pre_pad_origin_xy": [
+                32,
+                16
+              ],
+              "S2_clip_lo": [
+                32,
+                16
+              ],
+              "S2_clip_hi": [
+                64,
+                48
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 6,
+              "origin_xy": [
+                0,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                0
+              ],
+              "S2_clip_lo": [
+                0,
+                0
+              ],
+              "S2_clip_hi": [
+                32,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 7,
+              "origin_xy": [
+                64,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                64,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                192,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                16,
+                0
+              ],
+              "S2_clip_lo": [
+                16,
+                0
+              ],
+              "S2_clip_hi": [
+                48,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 8,
+              "origin_xy": [
+                128,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                128,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                32,
+                0
+              ],
+              "S2_clip_lo": [
+                32,
+                0
+              ],
+              "S2_clip_hi": [
+                64,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "owner_edge_segments": 1024,
+          "seam_band_xy": 4032,
+          "control_band_xy": 3520,
+          "ownership_scope": "static F00 owners from frozen weight and clipped placement; no predictions for variants"
+        },
+        "G1": {
+          "starts": [
+            -48,
+            16,
+            80,
+            144
+          ],
+          "phase": 16,
+          "stride": 64,
+          "tile_count": 16,
+          "linear_overlap_width_fine": 64,
+          "coverage_histogram_xy": {
+            "1": 4096,
+            "2": 24576,
+            "4": 36864
+          },
+          "coverage_total_xy": 65536,
+          "windows": [
+            {
+              "id": 0,
+              "origin_xy": [
+                -48,
+                144
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                144
+              ],
+              "fine_global_hi_exclusive": [
+                80,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                -12,
+                36
+              ],
+              "S2_clip_lo": [
+                0,
+                36
+              ],
+              "S2_clip_hi": [
+                20,
+                64
+              ],
+              "padding_fine_low_xy": [
+                48,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                16
+              ]
+            },
+            {
+              "id": 1,
+              "origin_xy": [
+                16,
+                144
+              ],
+              "fine_global_lo_inclusive": [
+                16,
+                144
+              ],
+              "fine_global_hi_exclusive": [
+                144,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                4,
+                36
+              ],
+              "S2_clip_lo": [
+                4,
+                36
+              ],
+              "S2_clip_hi": [
+                36,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                16
+              ]
+            },
+            {
+              "id": 2,
+              "origin_xy": [
+                80,
+                144
+              ],
+              "fine_global_lo_inclusive": [
+                80,
+                144
+              ],
+              "fine_global_hi_exclusive": [
+                208,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                20,
+                36
+              ],
+              "S2_clip_lo": [
+                20,
+                36
+              ],
+              "S2_clip_hi": [
+                52,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                16
+              ]
+            },
+            {
+              "id": 3,
+              "origin_xy": [
+                144,
+                144
+              ],
+              "fine_global_lo_inclusive": [
+                144,
+                144
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                36,
+                36
+              ],
+              "S2_clip_lo": [
+                36,
+                36
+              ],
+              "S2_clip_hi": [
+                64,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                16,
+                16
+              ]
+            },
+            {
+              "id": 4,
+              "origin_xy": [
+                -48,
+                80
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                80
+              ],
+              "fine_global_hi_exclusive": [
+                80,
+                208
+              ],
+              "S2_pre_pad_origin_xy": [
+                -12,
+                20
+              ],
+              "S2_clip_lo": [
+                0,
+                20
+              ],
+              "S2_clip_hi": [
+                20,
+                52
+              ],
+              "padding_fine_low_xy": [
+                48,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 5,
+              "origin_xy": [
+                16,
+                80
+              ],
+              "fine_global_lo_inclusive": [
+                16,
+                80
+              ],
+              "fine_global_hi_exclusive": [
+                144,
+                208
+              ],
+              "S2_pre_pad_origin_xy": [
+                4,
+                20
+              ],
+              "S2_clip_lo": [
+                4,
+                20
+              ],
+              "S2_clip_hi": [
+                36,
+                52
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 6,
+              "origin_xy": [
+                80,
+                80
+              ],
+              "fine_global_lo_inclusive": [
+                80,
+                80
+              ],
+              "fine_global_hi_exclusive": [
+                208,
+                208
+              ],
+              "S2_pre_pad_origin_xy": [
+                20,
+                20
+              ],
+              "S2_clip_lo": [
+                20,
+                20
+              ],
+              "S2_clip_hi": [
+                52,
+                52
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 7,
+              "origin_xy": [
+                144,
+                80
+              ],
+              "fine_global_lo_inclusive": [
+                144,
+                80
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                208
+              ],
+              "S2_pre_pad_origin_xy": [
+                36,
+                20
+              ],
+              "S2_clip_lo": [
+                36,
+                20
+              ],
+              "S2_clip_hi": [
+                64,
+                52
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                16,
+                0
+              ]
+            },
+            {
+              "id": 8,
+              "origin_xy": [
+                -48,
+                16
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                16
+              ],
+              "fine_global_hi_exclusive": [
+                80,
+                144
+              ],
+              "S2_pre_pad_origin_xy": [
+                -12,
+                4
+              ],
+              "S2_clip_lo": [
+                0,
+                4
+              ],
+              "S2_clip_hi": [
+                20,
+                36
+              ],
+              "padding_fine_low_xy": [
+                48,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 9,
+              "origin_xy": [
+                16,
+                16
+              ],
+              "fine_global_lo_inclusive": [
+                16,
+                16
+              ],
+              "fine_global_hi_exclusive": [
+                144,
+                144
+              ],
+              "S2_pre_pad_origin_xy": [
+                4,
+                4
+              ],
+              "S2_clip_lo": [
+                4,
+                4
+              ],
+              "S2_clip_hi": [
+                36,
+                36
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 10,
+              "origin_xy": [
+                80,
+                16
+              ],
+              "fine_global_lo_inclusive": [
+                80,
+                16
+              ],
+              "fine_global_hi_exclusive": [
+                208,
+                144
+              ],
+              "S2_pre_pad_origin_xy": [
+                20,
+                4
+              ],
+              "S2_clip_lo": [
+                20,
+                4
+              ],
+              "S2_clip_hi": [
+                52,
+                36
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 11,
+              "origin_xy": [
+                144,
+                16
+              ],
+              "fine_global_lo_inclusive": [
+                144,
+                16
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                144
+              ],
+              "S2_pre_pad_origin_xy": [
+                36,
+                4
+              ],
+              "S2_clip_lo": [
+                36,
+                4
+              ],
+              "S2_clip_hi": [
+                64,
+                36
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                16,
+                0
+              ]
+            },
+            {
+              "id": 12,
+              "origin_xy": [
+                -48,
+                -48
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                80,
+                80
+              ],
+              "S2_pre_pad_origin_xy": [
+                -12,
+                -12
+              ],
+              "S2_clip_lo": [
+                0,
+                0
+              ],
+              "S2_clip_hi": [
+                20,
+                20
+              ],
+              "padding_fine_low_xy": [
+                48,
+                48
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 13,
+              "origin_xy": [
+                16,
+                -48
+              ],
+              "fine_global_lo_inclusive": [
+                16,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                144,
+                80
+              ],
+              "S2_pre_pad_origin_xy": [
+                4,
+                -12
+              ],
+              "S2_clip_lo": [
+                4,
+                0
+              ],
+              "S2_clip_hi": [
+                36,
+                20
+              ],
+              "padding_fine_low_xy": [
+                0,
+                48
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 14,
+              "origin_xy": [
+                80,
+                -48
+              ],
+              "fine_global_lo_inclusive": [
+                80,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                208,
+                80
+              ],
+              "S2_pre_pad_origin_xy": [
+                20,
+                -12
+              ],
+              "S2_clip_lo": [
+                20,
+                0
+              ],
+              "S2_clip_hi": [
+                52,
+                20
+              ],
+              "padding_fine_low_xy": [
+                0,
+                48
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 15,
+              "origin_xy": [
+                144,
+                -48
+              ],
+              "fine_global_lo_inclusive": [
+                144,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                80
+              ],
+              "S2_pre_pad_origin_xy": [
+                36,
+                -12
+              ],
+              "S2_clip_lo": [
+                36,
+                0
+              ],
+              "S2_clip_hi": [
+                64,
+                20
+              ],
+              "padding_fine_low_xy": [
+                0,
+                48
+              ],
+              "padding_fine_high_xy": [
+                16,
+                0
+              ]
+            }
+          ],
+          "owner_edge_segments": 1536,
+          "seam_band_xy": 6000,
+          "control_band_xy": 4848,
+          "ownership_scope": "static F00 owners from frozen weight and clipped placement; no predictions for variants"
+        },
+        "G2": {
+          "starts": [
+            0,
+            48,
+            96,
+            144
+          ],
+          "phase": 0,
+          "stride": 48,
+          "tile_count": 16,
+          "linear_overlap_width_fine": 80,
+          "coverage_histogram_xy": {
+            "1": 6400,
+            "2": 17920,
+            "3": 10240,
+            "4": 12544,
+            "6": 14336,
+            "9": 4096
+          },
+          "coverage_total_xy": 65536,
+          "windows": [
+            {
+              "id": 0,
+              "origin_xy": [
+                0,
+                144
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                144
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                36
+              ],
+              "S2_clip_lo": [
+                0,
+                36
+              ],
+              "S2_clip_hi": [
+                32,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                16
+              ]
+            },
+            {
+              "id": 1,
+              "origin_xy": [
+                48,
+                144
+              ],
+              "fine_global_lo_inclusive": [
+                48,
+                144
+              ],
+              "fine_global_hi_exclusive": [
+                176,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                12,
+                36
+              ],
+              "S2_clip_lo": [
+                12,
+                36
+              ],
+              "S2_clip_hi": [
+                44,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                16
+              ]
+            },
+            {
+              "id": 2,
+              "origin_xy": [
+                96,
+                144
+              ],
+              "fine_global_lo_inclusive": [
+                96,
+                144
+              ],
+              "fine_global_hi_exclusive": [
+                224,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                24,
+                36
+              ],
+              "S2_clip_lo": [
+                24,
+                36
+              ],
+              "S2_clip_hi": [
+                56,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                16
+              ]
+            },
+            {
+              "id": 3,
+              "origin_xy": [
+                144,
+                144
+              ],
+              "fine_global_lo_inclusive": [
+                144,
+                144
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                36,
+                36
+              ],
+              "S2_clip_lo": [
+                36,
+                36
+              ],
+              "S2_clip_hi": [
+                64,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                16,
+                16
+              ]
+            },
+            {
+              "id": 4,
+              "origin_xy": [
+                0,
+                96
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                96
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                224
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                24
+              ],
+              "S2_clip_lo": [
+                0,
+                24
+              ],
+              "S2_clip_hi": [
+                32,
+                56
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 5,
+              "origin_xy": [
+                48,
+                96
+              ],
+              "fine_global_lo_inclusive": [
+                48,
+                96
+              ],
+              "fine_global_hi_exclusive": [
+                176,
+                224
+              ],
+              "S2_pre_pad_origin_xy": [
+                12,
+                24
+              ],
+              "S2_clip_lo": [
+                12,
+                24
+              ],
+              "S2_clip_hi": [
+                44,
+                56
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 6,
+              "origin_xy": [
+                96,
+                96
+              ],
+              "fine_global_lo_inclusive": [
+                96,
+                96
+              ],
+              "fine_global_hi_exclusive": [
+                224,
+                224
+              ],
+              "S2_pre_pad_origin_xy": [
+                24,
+                24
+              ],
+              "S2_clip_lo": [
+                24,
+                24
+              ],
+              "S2_clip_hi": [
+                56,
+                56
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 7,
+              "origin_xy": [
+                144,
+                96
+              ],
+              "fine_global_lo_inclusive": [
+                144,
+                96
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                224
+              ],
+              "S2_pre_pad_origin_xy": [
+                36,
+                24
+              ],
+              "S2_clip_lo": [
+                36,
+                24
+              ],
+              "S2_clip_hi": [
+                64,
+                56
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                16,
+                0
+              ]
+            },
+            {
+              "id": 8,
+              "origin_xy": [
+                0,
+                48
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                48
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                176
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                12
+              ],
+              "S2_clip_lo": [
+                0,
+                12
+              ],
+              "S2_clip_hi": [
+                32,
+                44
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 9,
+              "origin_xy": [
+                48,
+                48
+              ],
+              "fine_global_lo_inclusive": [
+                48,
+                48
+              ],
+              "fine_global_hi_exclusive": [
+                176,
+                176
+              ],
+              "S2_pre_pad_origin_xy": [
+                12,
+                12
+              ],
+              "S2_clip_lo": [
+                12,
+                12
+              ],
+              "S2_clip_hi": [
+                44,
+                44
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 10,
+              "origin_xy": [
+                96,
+                48
+              ],
+              "fine_global_lo_inclusive": [
+                96,
+                48
+              ],
+              "fine_global_hi_exclusive": [
+                224,
+                176
+              ],
+              "S2_pre_pad_origin_xy": [
+                24,
+                12
+              ],
+              "S2_clip_lo": [
+                24,
+                12
+              ],
+              "S2_clip_hi": [
+                56,
+                44
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 11,
+              "origin_xy": [
+                144,
+                48
+              ],
+              "fine_global_lo_inclusive": [
+                144,
+                48
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                176
+              ],
+              "S2_pre_pad_origin_xy": [
+                36,
+                12
+              ],
+              "S2_clip_lo": [
+                36,
+                12
+              ],
+              "S2_clip_hi": [
+                64,
+                44
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                16,
+                0
+              ]
+            },
+            {
+              "id": 12,
+              "origin_xy": [
+                0,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                0
+              ],
+              "S2_clip_lo": [
+                0,
+                0
+              ],
+              "S2_clip_hi": [
+                32,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 13,
+              "origin_xy": [
+                48,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                48,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                176,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                12,
+                0
+              ],
+              "S2_clip_lo": [
+                12,
+                0
+              ],
+              "S2_clip_hi": [
+                44,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 14,
+              "origin_xy": [
+                96,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                96,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                224,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                24,
+                0
+              ],
+              "S2_clip_lo": [
+                24,
+                0
+              ],
+              "S2_clip_hi": [
+                56,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 15,
+              "origin_xy": [
+                144,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                144,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                36,
+                0
+              ],
+              "S2_clip_lo": [
+                36,
+                0
+              ],
+              "S2_clip_hi": [
+                64,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                16,
+                0
+              ]
+            }
+          ],
+          "owner_edge_segments": 1536,
+          "seam_band_xy": 6000,
+          "control_band_xy": 4848,
+          "ownership_scope": "static F00 owners from frozen weight and clipped placement; no predictions for variants"
+        }
+      },
+      "global_field": {
+        "lo_xy": [
+          -48,
+          -48
+        ],
+        "hi_xy": [
+          272,
+          272
+        ],
+        "xyz_z": [
+          0,
+          16
+        ],
+        "classes": 11,
+        "shape": [
+          1,
+          11,
+          320,
+          320,
+          16
+        ],
+        "dtype": "float32",
+        "distribution": "torch CUDA uniform [0,1)",
+        "key": "SHA256(scene seed, protocol ID, init OR reverse-timestep), fixed field layout and geometry-independent CUDA generator",
+        "id": "pdd-s3-coordinate-uniform-v1",
+        "coupling": "Shared values for all overlapping tile XYZ and class positions at a given draw site; within-tile marginals unchanged. The original sequential stream gives different draws to overlapping tiles."
+      },
+      "reference": {
+        "original_inputs": {
+          "ready": true,
+          "label": "dataset/CarlaSC/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/000204.label",
+          "label_sha256": "b5f97c1c069ac56a5e9b05727e2e23db0b5bfb800bb4c21408343ecc7b417f1c",
+          "mask": "dataset/CarlaSC/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/000204.bin",
+          "mask_sha256": "e123293d260a52b8896f23f7a7d57b0e72f7ea360193e11d66ca8f3ff5681920",
+          "fine_valid_count": 809401,
+          "scales": [
+            [
+              32,
+              32,
+              4
+            ],
+            [
+              64,
+              64,
+              8
+            ],
+            [
+              256,
+              256,
+              16
+            ]
+          ],
+          "policy": "official raw ID learning map then nonzero majority directly from the full fine reference",
+          "params": "dataset/CarlaSC/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/params.json",
+          "params_sha256": "815d5c7cabc4511745fdfc1758b4b184be61553a037981edd27f8a559f6b1d27"
+        },
+        "scales": {
+          "coarse_condition": {
+            "ref": "archive/pdd/PDD-3B_batch02/reference_inputs/Town10_Light-000204/CarlaSC_quantized_32_32_4/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/quantized/000204.npy",
+            "sha256": "5b238a5902127f53be8785fa82efcaa57588ad71f427635f5b1081b8937cc915",
+            "shape_xyz": [
+              32,
+              32,
+              4
+            ],
+            "valid_path": "archive/pdd/PDD-3B_batch02/reference_inputs/Town10_Light-000204/coarse_condition_support.npy",
+            "valid_sha256": "ef89d1af8cb24962186a872633f2a7d41c515dfa525e53abe6522996df185a4e",
+            "valid_count": 3931
+          },
+          "medium_reference": {
+            "ref": "archive/pdd/PDD-3B_batch02/reference_inputs/Town10_Light-000204/CarlaSC_quantized_64_64_8/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/quantized/000204.npy",
+            "sha256": "c02e5fdd6c5c1ccbcee691d8568a51d031e4b32eaa7ad0e7eddf7e63e3708bf7",
+            "shape_xyz": [
+              64,
+              64,
+              8
+            ],
+            "valid_path": "archive/pdd/PDD-3B_batch02/reference_inputs/Town10_Light-000204/medium_reference_support.npy",
+            "valid_sha256": "6a6e9fbe6b8ffc6fc371a6a132b8537dd3f4e3d8fc3933fb126bcd9f58882ce6",
+            "valid_count": 30592
+          },
+          "fine_reference": {
+            "ref": "archive/pdd/PDD-3B_batch02/reference_inputs/Town10_Light-000204/CarlaSC_quantized_256_256_16/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/quantized/000204.npy",
+            "sha256": "bf4b5a2c7b8ba672b21088b42eaf944761c2ad0085b673e879f92179086bc85d",
+            "shape_xyz": [
+              256,
+              256,
+              16
+            ],
+            "valid_path": "dataset/CarlaSC/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/000204.bin",
+            "valid_sha256": "e123293d260a52b8896f23f7a7d57b0e72f7ea360193e11d66ca8f3ff5681920",
+            "valid_count": 809401
+          }
+        }
+      },
+      "historical_run": "archive/pdd/PDD-3B_batch02/runs/batch02-1e31223623-01-Town10_Light-000204",
+      "historical_tiles": [
+        {
+          "tile_id": 0,
+          "origin_xy": [
+            0,
+            128
+          ],
+          "global_lo_xyz_inclusive": [
+            0,
+            128,
+            0
+          ],
+          "global_hi_xyz_exclusive": [
+            128,
+            256,
+            16
+          ],
+          "path": "archive/pdd/PDD-3B_batch02/runs/batch02-1e31223623-01-Town10_Light-000204/s3-seam-v2/generated/sample/Generated/result_0_0.txt",
+          "sha256": "d9e75543da5f93040b3bc62cc8408949616431a5b3ebb0b8064916fed34c88c8"
+        },
+        {
+          "tile_id": 1,
+          "origin_xy": [
+            64,
+            128
+          ],
+          "global_lo_xyz_inclusive": [
+            64,
+            128,
+            0
+          ],
+          "global_hi_xyz_exclusive": [
+            192,
+            256,
+            16
+          ],
+          "path": "archive/pdd/PDD-3B_batch02/runs/batch02-1e31223623-01-Town10_Light-000204/s3-seam-v2/generated/sample/Generated/result_0_1.txt",
+          "sha256": "2a18d18ff5b365b7d421ba4bef346070c12f06ec604013bd2436fb8cbb4b45b7"
+        },
+        {
+          "tile_id": 2,
+          "origin_xy": [
+            128,
+            128
+          ],
+          "global_lo_xyz_inclusive": [
+            128,
+            128,
+            0
+          ],
+          "global_hi_xyz_exclusive": [
+            256,
+            256,
+            16
+          ],
+          "path": "archive/pdd/PDD-3B_batch02/runs/batch02-1e31223623-01-Town10_Light-000204/s3-seam-v2/generated/sample/Generated/result_0_2.txt",
+          "sha256": "7c45e84002f85232ddf0d5018e177730998cdf8c8457e14e468340cb72109ef1"
+        },
+        {
+          "tile_id": 3,
+          "origin_xy": [
+            0,
+            64
+          ],
+          "global_lo_xyz_inclusive": [
+            0,
+            64,
+            0
+          ],
+          "global_hi_xyz_exclusive": [
+            128,
+            192,
+            16
+          ],
+          "path": "archive/pdd/PDD-3B_batch02/runs/batch02-1e31223623-01-Town10_Light-000204/s3-seam-v2/generated/sample/Generated/result_0_3.txt",
+          "sha256": "12767465c12ba6cd820e08aef25ca37d1a1e26919d90b55875224687dfe6a0e0"
+        },
+        {
+          "tile_id": 4,
+          "origin_xy": [
+            64,
+            64
+          ],
+          "global_lo_xyz_inclusive": [
+            64,
+            64,
+            0
+          ],
+          "global_hi_xyz_exclusive": [
+            192,
+            192,
+            16
+          ],
+          "path": "archive/pdd/PDD-3B_batch02/runs/batch02-1e31223623-01-Town10_Light-000204/s3-seam-v2/generated/sample/Generated/result_0_4.txt",
+          "sha256": "7cc1b30ea9342052c7825987afbc39f9e7dd24f4a6e58b0dddd2b403e45e7081"
+        },
+        {
+          "tile_id": 5,
+          "origin_xy": [
+            128,
+            64
+          ],
+          "global_lo_xyz_inclusive": [
+            128,
+            64,
+            0
+          ],
+          "global_hi_xyz_exclusive": [
+            256,
+            192,
+            16
+          ],
+          "path": "archive/pdd/PDD-3B_batch02/runs/batch02-1e31223623-01-Town10_Light-000204/s3-seam-v2/generated/sample/Generated/result_0_5.txt",
+          "sha256": "aec916ef73c881297b8e74561faf2a8dda78446ad2a2dfc81b8b4e094ac03b79"
+        },
+        {
+          "tile_id": 6,
+          "origin_xy": [
+            0,
+            0
+          ],
+          "global_lo_xyz_inclusive": [
+            0,
+            0,
+            0
+          ],
+          "global_hi_xyz_exclusive": [
+            128,
+            128,
+            16
+          ],
+          "path": "archive/pdd/PDD-3B_batch02/runs/batch02-1e31223623-01-Town10_Light-000204/s3-seam-v2/generated/sample/Generated/result_0_6.txt",
+          "sha256": "50b9fc3fcc3fed84af8f5240ff730f0bf608f20bcc993416b6dd3c2cbab262cc"
+        },
+        {
+          "tile_id": 7,
+          "origin_xy": [
+            64,
+            0
+          ],
+          "global_lo_xyz_inclusive": [
+            64,
+            0,
+            0
+          ],
+          "global_hi_xyz_exclusive": [
+            192,
+            128,
+            16
+          ],
+          "path": "archive/pdd/PDD-3B_batch02/runs/batch02-1e31223623-01-Town10_Light-000204/s3-seam-v2/generated/sample/Generated/result_0_7.txt",
+          "sha256": "de4d4f6e16987aa6074ebfc13c994aa387462a32bbcb0ea9f317e6aad8d15c85"
+        },
+        {
+          "tile_id": 8,
+          "origin_xy": [
+            128,
+            0
+          ],
+          "global_lo_xyz_inclusive": [
+            128,
+            0,
+            0
+          ],
+          "global_hi_xyz_exclusive": [
+            256,
+            128,
+            16
+          ],
+          "path": "archive/pdd/PDD-3B_batch02/runs/batch02-1e31223623-01-Town10_Light-000204/s3-seam-v2/generated/sample/Generated/result_0_8.txt",
+          "sha256": "f4effd502bdc01236857aac83d742a8eff143d60e1fe7a17b7afc12b1779140a"
+        }
+      ],
+      "formal_protocol_sha256": "31dd10b701d64a28a80055d0fb94682c9c336f794295de4250c063ddcae6d008",
+      "endpoint_sha256": "97a50194fff9d68f516871986d0d6e2bd20c5a2a242c2cabad910e6d69d35536",
+      "historical_sha256": {
+        "lock_sha256": "b0672e31753579509b1710a0a1d60c76c489762ea3de5b03f1026b09d3332e28",
+        "locked_files": 156,
+        "weight_files": 3,
+        "historical_files": 257
+      },
+      "sources": {
+        "archive/pdd/refine_seams.py": "259ad0c6c9fb0ad0002b1bc9e55d071305664a57618b9c39fe1d5572ee677957",
+        "archive/pdd/repair_overlap.py": "4daedbb3fe5b3e8bc31c49a38a90c83e82f08d45fc8a1c3f6b8599369262b6f4",
+        "archive/pdd/PDD-2/pdd2_fusion.py": "ffef908e044a5a5d89663490dc840f24e45bb04304fcdfbd9849e8c5b12588b9",
+        "upstream/pdd/models/conditional_diffusion/con_diffusion.py": "f0cea61c9d5b58ec82d3d7bda1ec17be6c6a262b8e5eeacaaf0643ad168e0231",
+        "upstream/pdd/models/conditional_diffusion/con_denoise.py": "d3d502e893cb920b7b4938d16b487d675a0cee3240a76bea13708f718c0d838e"
+      },
+      "materials_read": {},
+      "endpoint_source": "archive/pdd/PDD-3B_batch02/frozen_endpoint_annotations.json"
+    },
+    "Town10_Light-000370": {
+      "scene": "Town10_Light-000370",
+      "selection": "Retained from 3C.1 prospective ordering, the two scenes remaining after 3C.2.",
+      "split": "Test",
+      "spatial_group": "Town10-PDD3A-03",
+      "scene_seed": 20261015,
+      "s2": {
+        "S2_path": "archive/pdd/PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s2/generated/sample/Generated/result_0_0.txt",
+        "S2_sha256": "53350547921bd0a781709eebe5fa09f1bf0337114615930d9911928820442070"
+      },
+      "s1": {
+        "path": "archive/pdd/PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/real-condition/real_0.txt",
+        "sha256": "91f646759b73a4b86f9499690a42f3a7ac9390df47af67fa0ee9e28a4d527fa6"
+      },
+      "s3": {
+        "checkpoint": {
+          "path": "weights/pdd/infere_s_2_to_s_3.tar",
+          "bytes": 687324111,
+          "sha256": "ffa9ca5f156774785663675eef82f9aaeb6a24cdb332b7bf7bd19850a459e214"
+        },
+        "config": "upstream/pdd/configs/infer_s_2_to_s_3.yaml",
+        "config_sha256": "244ac592ed3b65b9257f024188e415293ea1271575751a719a83f137b38b58c6",
+        "python": "runtime/myenv/python.exe",
+        "steps": 100,
+        "tile_shape_xyz": [
+          128,
+          128,
+          16
+        ],
+        "context_width": 8
+      },
+      "geometry": {
+        "R0": {
+          "starts": [
+            0,
+            64,
+            128
+          ],
+          "phase": 0,
+          "stride": 64,
+          "tile_count": 9,
+          "linear_overlap_width_fine": 64,
+          "coverage_histogram_xy": {
+            "1": 16384,
+            "2": 32768,
+            "4": 16384
+          },
+          "coverage_total_xy": 65536,
+          "windows": [
+            {
+              "id": 0,
+              "origin_xy": [
+                0,
+                128
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                128
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                32
+              ],
+              "S2_clip_lo": [
+                0,
+                32
+              ],
+              "S2_clip_hi": [
+                32,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 1,
+              "origin_xy": [
+                64,
+                128
+              ],
+              "fine_global_lo_inclusive": [
+                64,
+                128
+              ],
+              "fine_global_hi_exclusive": [
+                192,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                16,
+                32
+              ],
+              "S2_clip_lo": [
+                16,
+                32
+              ],
+              "S2_clip_hi": [
+                48,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 2,
+              "origin_xy": [
+                128,
+                128
+              ],
+              "fine_global_lo_inclusive": [
+                128,
+                128
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                32,
+                32
+              ],
+              "S2_clip_lo": [
+                32,
+                32
+              ],
+              "S2_clip_hi": [
+                64,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 3,
+              "origin_xy": [
+                0,
+                64
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                64
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                192
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                16
+              ],
+              "S2_clip_lo": [
+                0,
+                16
+              ],
+              "S2_clip_hi": [
+                32,
+                48
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 4,
+              "origin_xy": [
+                64,
+                64
+              ],
+              "fine_global_lo_inclusive": [
+                64,
+                64
+              ],
+              "fine_global_hi_exclusive": [
+                192,
+                192
+              ],
+              "S2_pre_pad_origin_xy": [
+                16,
+                16
+              ],
+              "S2_clip_lo": [
+                16,
+                16
+              ],
+              "S2_clip_hi": [
+                48,
+                48
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 5,
+              "origin_xy": [
+                128,
+                64
+              ],
+              "fine_global_lo_inclusive": [
+                128,
+                64
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                192
+              ],
+              "S2_pre_pad_origin_xy": [
+                32,
+                16
+              ],
+              "S2_clip_lo": [
+                32,
+                16
+              ],
+              "S2_clip_hi": [
+                64,
+                48
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 6,
+              "origin_xy": [
+                0,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                0
+              ],
+              "S2_clip_lo": [
+                0,
+                0
+              ],
+              "S2_clip_hi": [
+                32,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 7,
+              "origin_xy": [
+                64,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                64,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                192,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                16,
+                0
+              ],
+              "S2_clip_lo": [
+                16,
+                0
+              ],
+              "S2_clip_hi": [
+                48,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 8,
+              "origin_xy": [
+                128,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                128,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                32,
+                0
+              ],
+              "S2_clip_lo": [
+                32,
+                0
+              ],
+              "S2_clip_hi": [
+                64,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "owner_edge_segments": 1024,
+          "seam_band_xy": 4032,
+          "control_band_xy": 3520,
+          "ownership_scope": "static F00 owners from frozen weight and clipped placement; no predictions for variants"
+        },
+        "G0": {
+          "starts": [
+            0,
+            64,
+            128
+          ],
+          "phase": 0,
+          "stride": 64,
+          "tile_count": 9,
+          "linear_overlap_width_fine": 64,
+          "coverage_histogram_xy": {
+            "1": 16384,
+            "2": 32768,
+            "4": 16384
+          },
+          "coverage_total_xy": 65536,
+          "windows": [
+            {
+              "id": 0,
+              "origin_xy": [
+                0,
+                128
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                128
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                32
+              ],
+              "S2_clip_lo": [
+                0,
+                32
+              ],
+              "S2_clip_hi": [
+                32,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 1,
+              "origin_xy": [
+                64,
+                128
+              ],
+              "fine_global_lo_inclusive": [
+                64,
+                128
+              ],
+              "fine_global_hi_exclusive": [
+                192,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                16,
+                32
+              ],
+              "S2_clip_lo": [
+                16,
+                32
+              ],
+              "S2_clip_hi": [
+                48,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 2,
+              "origin_xy": [
+                128,
+                128
+              ],
+              "fine_global_lo_inclusive": [
+                128,
+                128
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                32,
+                32
+              ],
+              "S2_clip_lo": [
+                32,
+                32
+              ],
+              "S2_clip_hi": [
+                64,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 3,
+              "origin_xy": [
+                0,
+                64
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                64
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                192
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                16
+              ],
+              "S2_clip_lo": [
+                0,
+                16
+              ],
+              "S2_clip_hi": [
+                32,
+                48
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 4,
+              "origin_xy": [
+                64,
+                64
+              ],
+              "fine_global_lo_inclusive": [
+                64,
+                64
+              ],
+              "fine_global_hi_exclusive": [
+                192,
+                192
+              ],
+              "S2_pre_pad_origin_xy": [
+                16,
+                16
+              ],
+              "S2_clip_lo": [
+                16,
+                16
+              ],
+              "S2_clip_hi": [
+                48,
+                48
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 5,
+              "origin_xy": [
+                128,
+                64
+              ],
+              "fine_global_lo_inclusive": [
+                128,
+                64
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                192
+              ],
+              "S2_pre_pad_origin_xy": [
+                32,
+                16
+              ],
+              "S2_clip_lo": [
+                32,
+                16
+              ],
+              "S2_clip_hi": [
+                64,
+                48
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 6,
+              "origin_xy": [
+                0,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                0
+              ],
+              "S2_clip_lo": [
+                0,
+                0
+              ],
+              "S2_clip_hi": [
+                32,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 7,
+              "origin_xy": [
+                64,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                64,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                192,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                16,
+                0
+              ],
+              "S2_clip_lo": [
+                16,
+                0
+              ],
+              "S2_clip_hi": [
+                48,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 8,
+              "origin_xy": [
+                128,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                128,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                32,
+                0
+              ],
+              "S2_clip_lo": [
+                32,
+                0
+              ],
+              "S2_clip_hi": [
+                64,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "owner_edge_segments": 1024,
+          "seam_band_xy": 4032,
+          "control_band_xy": 3520,
+          "ownership_scope": "static F00 owners from frozen weight and clipped placement; no predictions for variants"
+        },
+        "G1": {
+          "starts": [
+            -48,
+            16,
+            80,
+            144
+          ],
+          "phase": 16,
+          "stride": 64,
+          "tile_count": 16,
+          "linear_overlap_width_fine": 64,
+          "coverage_histogram_xy": {
+            "1": 4096,
+            "2": 24576,
+            "4": 36864
+          },
+          "coverage_total_xy": 65536,
+          "windows": [
+            {
+              "id": 0,
+              "origin_xy": [
+                -48,
+                144
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                144
+              ],
+              "fine_global_hi_exclusive": [
+                80,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                -12,
+                36
+              ],
+              "S2_clip_lo": [
+                0,
+                36
+              ],
+              "S2_clip_hi": [
+                20,
+                64
+              ],
+              "padding_fine_low_xy": [
+                48,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                16
+              ]
+            },
+            {
+              "id": 1,
+              "origin_xy": [
+                16,
+                144
+              ],
+              "fine_global_lo_inclusive": [
+                16,
+                144
+              ],
+              "fine_global_hi_exclusive": [
+                144,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                4,
+                36
+              ],
+              "S2_clip_lo": [
+                4,
+                36
+              ],
+              "S2_clip_hi": [
+                36,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                16
+              ]
+            },
+            {
+              "id": 2,
+              "origin_xy": [
+                80,
+                144
+              ],
+              "fine_global_lo_inclusive": [
+                80,
+                144
+              ],
+              "fine_global_hi_exclusive": [
+                208,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                20,
+                36
+              ],
+              "S2_clip_lo": [
+                20,
+                36
+              ],
+              "S2_clip_hi": [
+                52,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                16
+              ]
+            },
+            {
+              "id": 3,
+              "origin_xy": [
+                144,
+                144
+              ],
+              "fine_global_lo_inclusive": [
+                144,
+                144
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                36,
+                36
+              ],
+              "S2_clip_lo": [
+                36,
+                36
+              ],
+              "S2_clip_hi": [
+                64,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                16,
+                16
+              ]
+            },
+            {
+              "id": 4,
+              "origin_xy": [
+                -48,
+                80
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                80
+              ],
+              "fine_global_hi_exclusive": [
+                80,
+                208
+              ],
+              "S2_pre_pad_origin_xy": [
+                -12,
+                20
+              ],
+              "S2_clip_lo": [
+                0,
+                20
+              ],
+              "S2_clip_hi": [
+                20,
+                52
+              ],
+              "padding_fine_low_xy": [
+                48,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 5,
+              "origin_xy": [
+                16,
+                80
+              ],
+              "fine_global_lo_inclusive": [
+                16,
+                80
+              ],
+              "fine_global_hi_exclusive": [
+                144,
+                208
+              ],
+              "S2_pre_pad_origin_xy": [
+                4,
+                20
+              ],
+              "S2_clip_lo": [
+                4,
+                20
+              ],
+              "S2_clip_hi": [
+                36,
+                52
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 6,
+              "origin_xy": [
+                80,
+                80
+              ],
+              "fine_global_lo_inclusive": [
+                80,
+                80
+              ],
+              "fine_global_hi_exclusive": [
+                208,
+                208
+              ],
+              "S2_pre_pad_origin_xy": [
+                20,
+                20
+              ],
+              "S2_clip_lo": [
+                20,
+                20
+              ],
+              "S2_clip_hi": [
+                52,
+                52
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 7,
+              "origin_xy": [
+                144,
+                80
+              ],
+              "fine_global_lo_inclusive": [
+                144,
+                80
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                208
+              ],
+              "S2_pre_pad_origin_xy": [
+                36,
+                20
+              ],
+              "S2_clip_lo": [
+                36,
+                20
+              ],
+              "S2_clip_hi": [
+                64,
+                52
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                16,
+                0
+              ]
+            },
+            {
+              "id": 8,
+              "origin_xy": [
+                -48,
+                16
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                16
+              ],
+              "fine_global_hi_exclusive": [
+                80,
+                144
+              ],
+              "S2_pre_pad_origin_xy": [
+                -12,
+                4
+              ],
+              "S2_clip_lo": [
+                0,
+                4
+              ],
+              "S2_clip_hi": [
+                20,
+                36
+              ],
+              "padding_fine_low_xy": [
+                48,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 9,
+              "origin_xy": [
+                16,
+                16
+              ],
+              "fine_global_lo_inclusive": [
+                16,
+                16
+              ],
+              "fine_global_hi_exclusive": [
+                144,
+                144
+              ],
+              "S2_pre_pad_origin_xy": [
+                4,
+                4
+              ],
+              "S2_clip_lo": [
+                4,
+                4
+              ],
+              "S2_clip_hi": [
+                36,
+                36
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 10,
+              "origin_xy": [
+                80,
+                16
+              ],
+              "fine_global_lo_inclusive": [
+                80,
+                16
+              ],
+              "fine_global_hi_exclusive": [
+                208,
+                144
+              ],
+              "S2_pre_pad_origin_xy": [
+                20,
+                4
+              ],
+              "S2_clip_lo": [
+                20,
+                4
+              ],
+              "S2_clip_hi": [
+                52,
+                36
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 11,
+              "origin_xy": [
+                144,
+                16
+              ],
+              "fine_global_lo_inclusive": [
+                144,
+                16
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                144
+              ],
+              "S2_pre_pad_origin_xy": [
+                36,
+                4
+              ],
+              "S2_clip_lo": [
+                36,
+                4
+              ],
+              "S2_clip_hi": [
+                64,
+                36
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                16,
+                0
+              ]
+            },
+            {
+              "id": 12,
+              "origin_xy": [
+                -48,
+                -48
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                80,
+                80
+              ],
+              "S2_pre_pad_origin_xy": [
+                -12,
+                -12
+              ],
+              "S2_clip_lo": [
+                0,
+                0
+              ],
+              "S2_clip_hi": [
+                20,
+                20
+              ],
+              "padding_fine_low_xy": [
+                48,
+                48
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 13,
+              "origin_xy": [
+                16,
+                -48
+              ],
+              "fine_global_lo_inclusive": [
+                16,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                144,
+                80
+              ],
+              "S2_pre_pad_origin_xy": [
+                4,
+                -12
+              ],
+              "S2_clip_lo": [
+                4,
+                0
+              ],
+              "S2_clip_hi": [
+                36,
+                20
+              ],
+              "padding_fine_low_xy": [
+                0,
+                48
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 14,
+              "origin_xy": [
+                80,
+                -48
+              ],
+              "fine_global_lo_inclusive": [
+                80,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                208,
+                80
+              ],
+              "S2_pre_pad_origin_xy": [
+                20,
+                -12
+              ],
+              "S2_clip_lo": [
+                20,
+                0
+              ],
+              "S2_clip_hi": [
+                52,
+                20
+              ],
+              "padding_fine_low_xy": [
+                0,
+                48
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 15,
+              "origin_xy": [
+                144,
+                -48
+              ],
+              "fine_global_lo_inclusive": [
+                144,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                80
+              ],
+              "S2_pre_pad_origin_xy": [
+                36,
+                -12
+              ],
+              "S2_clip_lo": [
+                36,
+                0
+              ],
+              "S2_clip_hi": [
+                64,
+                20
+              ],
+              "padding_fine_low_xy": [
+                0,
+                48
+              ],
+              "padding_fine_high_xy": [
+                16,
+                0
+              ]
+            }
+          ],
+          "owner_edge_segments": 1536,
+          "seam_band_xy": 6000,
+          "control_band_xy": 4848,
+          "ownership_scope": "static F00 owners from frozen weight and clipped placement; no predictions for variants"
+        },
+        "G2": {
+          "starts": [
+            0,
+            48,
+            96,
+            144
+          ],
+          "phase": 0,
+          "stride": 48,
+          "tile_count": 16,
+          "linear_overlap_width_fine": 80,
+          "coverage_histogram_xy": {
+            "1": 6400,
+            "2": 17920,
+            "3": 10240,
+            "4": 12544,
+            "6": 14336,
+            "9": 4096
+          },
+          "coverage_total_xy": 65536,
+          "windows": [
+            {
+              "id": 0,
+              "origin_xy": [
+                0,
+                144
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                144
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                36
+              ],
+              "S2_clip_lo": [
+                0,
+                36
+              ],
+              "S2_clip_hi": [
+                32,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                16
+              ]
+            },
+            {
+              "id": 1,
+              "origin_xy": [
+                48,
+                144
+              ],
+              "fine_global_lo_inclusive": [
+                48,
+                144
+              ],
+              "fine_global_hi_exclusive": [
+                176,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                12,
+                36
+              ],
+              "S2_clip_lo": [
+                12,
+                36
+              ],
+              "S2_clip_hi": [
+                44,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                16
+              ]
+            },
+            {
+              "id": 2,
+              "origin_xy": [
+                96,
+                144
+              ],
+              "fine_global_lo_inclusive": [
+                96,
+                144
+              ],
+              "fine_global_hi_exclusive": [
+                224,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                24,
+                36
+              ],
+              "S2_clip_lo": [
+                24,
+                36
+              ],
+              "S2_clip_hi": [
+                56,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                16
+              ]
+            },
+            {
+              "id": 3,
+              "origin_xy": [
+                144,
+                144
+              ],
+              "fine_global_lo_inclusive": [
+                144,
+                144
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                256
+              ],
+              "S2_pre_pad_origin_xy": [
+                36,
+                36
+              ],
+              "S2_clip_lo": [
+                36,
+                36
+              ],
+              "S2_clip_hi": [
+                64,
+                64
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                16,
+                16
+              ]
+            },
+            {
+              "id": 4,
+              "origin_xy": [
+                0,
+                96
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                96
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                224
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                24
+              ],
+              "S2_clip_lo": [
+                0,
+                24
+              ],
+              "S2_clip_hi": [
+                32,
+                56
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 5,
+              "origin_xy": [
+                48,
+                96
+              ],
+              "fine_global_lo_inclusive": [
+                48,
+                96
+              ],
+              "fine_global_hi_exclusive": [
+                176,
+                224
+              ],
+              "S2_pre_pad_origin_xy": [
+                12,
+                24
+              ],
+              "S2_clip_lo": [
+                12,
+                24
+              ],
+              "S2_clip_hi": [
+                44,
+                56
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 6,
+              "origin_xy": [
+                96,
+                96
+              ],
+              "fine_global_lo_inclusive": [
+                96,
+                96
+              ],
+              "fine_global_hi_exclusive": [
+                224,
+                224
+              ],
+              "S2_pre_pad_origin_xy": [
+                24,
+                24
+              ],
+              "S2_clip_lo": [
+                24,
+                24
+              ],
+              "S2_clip_hi": [
+                56,
+                56
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 7,
+              "origin_xy": [
+                144,
+                96
+              ],
+              "fine_global_lo_inclusive": [
+                144,
+                96
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                224
+              ],
+              "S2_pre_pad_origin_xy": [
+                36,
+                24
+              ],
+              "S2_clip_lo": [
+                36,
+                24
+              ],
+              "S2_clip_hi": [
+                64,
+                56
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                16,
+                0
+              ]
+            },
+            {
+              "id": 8,
+              "origin_xy": [
+                0,
+                48
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                48
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                176
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                12
+              ],
+              "S2_clip_lo": [
+                0,
+                12
+              ],
+              "S2_clip_hi": [
+                32,
+                44
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 9,
+              "origin_xy": [
+                48,
+                48
+              ],
+              "fine_global_lo_inclusive": [
+                48,
+                48
+              ],
+              "fine_global_hi_exclusive": [
+                176,
+                176
+              ],
+              "S2_pre_pad_origin_xy": [
+                12,
+                12
+              ],
+              "S2_clip_lo": [
+                12,
+                12
+              ],
+              "S2_clip_hi": [
+                44,
+                44
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 10,
+              "origin_xy": [
+                96,
+                48
+              ],
+              "fine_global_lo_inclusive": [
+                96,
+                48
+              ],
+              "fine_global_hi_exclusive": [
+                224,
+                176
+              ],
+              "S2_pre_pad_origin_xy": [
+                24,
+                12
+              ],
+              "S2_clip_lo": [
+                24,
+                12
+              ],
+              "S2_clip_hi": [
+                56,
+                44
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 11,
+              "origin_xy": [
+                144,
+                48
+              ],
+              "fine_global_lo_inclusive": [
+                144,
+                48
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                176
+              ],
+              "S2_pre_pad_origin_xy": [
+                36,
+                12
+              ],
+              "S2_clip_lo": [
+                36,
+                12
+              ],
+              "S2_clip_hi": [
+                64,
+                44
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                16,
+                0
+              ]
+            },
+            {
+              "id": 12,
+              "origin_xy": [
+                0,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                0,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                128,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                0,
+                0
+              ],
+              "S2_clip_lo": [
+                0,
+                0
+              ],
+              "S2_clip_hi": [
+                32,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 13,
+              "origin_xy": [
+                48,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                48,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                176,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                12,
+                0
+              ],
+              "S2_clip_lo": [
+                12,
+                0
+              ],
+              "S2_clip_hi": [
+                44,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 14,
+              "origin_xy": [
+                96,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                96,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                224,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                24,
+                0
+              ],
+              "S2_clip_lo": [
+                24,
+                0
+              ],
+              "S2_clip_hi": [
+                56,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 15,
+              "origin_xy": [
+                144,
+                0
+              ],
+              "fine_global_lo_inclusive": [
+                144,
+                0
+              ],
+              "fine_global_hi_exclusive": [
+                256,
+                128
+              ],
+              "S2_pre_pad_origin_xy": [
+                36,
+                0
+              ],
+              "S2_clip_lo": [
+                36,
+                0
+              ],
+              "S2_clip_hi": [
+                64,
+                32
+              ],
+              "padding_fine_low_xy": [
+                0,
+                0
+              ],
+              "padding_fine_high_xy": [
+                16,
+                0
+              ]
+            }
+          ],
+          "owner_edge_segments": 1536,
+          "seam_band_xy": 6000,
+          "control_band_xy": 4848,
+          "ownership_scope": "static F00 owners from frozen weight and clipped placement; no predictions for variants"
+        }
+      },
+      "global_field": {
+        "lo_xy": [
+          -48,
+          -48
+        ],
+        "hi_xy": [
+          272,
+          272
+        ],
+        "xyz_z": [
+          0,
+          16
+        ],
+        "classes": 11,
+        "shape": [
+          1,
+          11,
+          320,
+          320,
+          16
+        ],
+        "dtype": "float32",
+        "distribution": "torch CUDA uniform [0,1)",
+        "key": "SHA256(scene seed, protocol ID, init OR reverse-timestep), fixed field layout and geometry-independent CUDA generator",
+        "id": "pdd-s3-coordinate-uniform-v1",
+        "coupling": "Shared values for all overlapping tile XYZ and class positions at a given draw site; within-tile marginals unchanged. The original sequential stream gives different draws to overlapping tiles."
+      },
+      "reference": {
+        "original_inputs": {
+          "ready": true,
+          "label": "dataset/CarlaSC/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/000370.label",
+          "label_sha256": "8b88b43876fc0f39ca9fe35d00ab974baaab0df7cd26f7461cd557abded59cda",
+          "mask": "dataset/CarlaSC/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/000370.bin",
+          "mask_sha256": "c419382a95255da80ee058b60ea1ca12aa81a1e64cf249b510ecb876841b7284",
+          "fine_valid_count": 834637,
+          "scales": [
+            [
+              32,
+              32,
+              4
+            ],
+            [
+              64,
+              64,
+              8
+            ],
+            [
+              256,
+              256,
+              16
+            ]
+          ],
+          "policy": "official raw ID learning map then nonzero majority directly from the full fine reference"
+        },
+        "scales": {
+          "coarse_condition": {
+            "ref": "archive/pdd/PDD-3A/reference_inputs/Town10_Light-000370/CarlaSC_quantized_32_32_4/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/quantized/000370.npy",
+            "sha256": "3c8bee601bb3c04047b54640600d094d1690a7283836224bbedbe49848ee2dd3",
+            "shape_xyz": [
+              32,
+              32,
+              4
+            ],
+            "class_counts": [
+              2777,
+              315,
+              0,
+              32,
+              4,
+              18,
+              379,
+              72,
+              443,
+              26,
+              30
+            ],
+            "valid_count": 3975,
+            "valid_path": "archive/pdd/PDD-3A/reference_inputs/Town10_Light-000370/32_32_4-support.npy",
+            "valid_sha256": "2a2e84a6465153d87b10269ae5c285cc968b8590df5b2723033a37f684b64fa2"
+          },
+          "medium_reference": {
+            "ref": "archive/pdd/PDD-3A/reference_inputs/Town10_Light-000370/CarlaSC_quantized_64_64_8/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/quantized/000370.npy",
+            "sha256": "3c46933869bd7fa02f12e793cef0957c3c7235bedbf971f07fd7e6560d5b57dd",
+            "shape_xyz": [
+              64,
+              64,
+              8
+            ],
+            "class_counts": [
+              26453,
+              1343,
+              0,
+              117,
+              14,
+              60,
+              1526,
+              538,
+              2459,
+              113,
+              145
+            ],
+            "valid_count": 31076,
+            "valid_path": "archive/pdd/PDD-3A/reference_inputs/Town10_Light-000370/64_64_8-support.npy",
+            "valid_sha256": "d3674629f547de486caae71a9df1caae61ebe2a01a49b5851812c9adb4878c12"
+          },
+          "fine_reference": {
+            "ref": "archive/pdd/PDD-3A/reference_inputs/Town10_Light-000370/CarlaSC_quantized_256_256_16/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/quantized/000370.npy",
+            "sha256": "41298b4582b978b8983d508ff8136cf38ea5264151bb28c0115bd59863e421a4",
+            "shape_xyz": [
+              256,
+              256,
+              16
+            ],
+            "class_counts": [
+              953960,
+              12073,
+              0,
+              853,
+              126,
+              242,
+              38238,
+              6249,
+              34302,
+              1296,
+              1237
+            ],
+            "valid_count": 834637,
+            "valid_path": "dataset/CarlaSC/Cartesian/Test/Town10_Light/cartesian/evaluation_fine/000370.bin",
+            "valid_sha256": "c419382a95255da80ee058b60ea1ca12aa81a1e64cf249b510ecb876841b7284"
+          }
+        }
+      },
+      "historical_run": "archive/pdd/PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370",
+      "historical_tiles": [
+        {
+          "tile_id": 0,
+          "origin_xy": [
+            0,
+            128
+          ],
+          "global_lo_xyz_inclusive": [
+            0,
+            128,
+            0
+          ],
+          "global_hi_xyz_exclusive": [
+            128,
+            256,
+            16
+          ],
+          "path": "archive/pdd/PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s3-seam-v2/generated/sample/Generated/result_0_0.txt",
+          "sha256": "f9f684cf05a9af7b96d4b7612896d9d549183b2ec4c9295a4791cb3cf85f5dac"
+        },
+        {
+          "tile_id": 1,
+          "origin_xy": [
+            64,
+            128
+          ],
+          "global_lo_xyz_inclusive": [
+            64,
+            128,
+            0
+          ],
+          "global_hi_xyz_exclusive": [
+            192,
+            256,
+            16
+          ],
+          "path": "archive/pdd/PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s3-seam-v2/generated/sample/Generated/result_0_1.txt",
+          "sha256": "9272806b1aeb53b348b28623b6a01062a99123040146608ff8ff02a9aeaca9fd"
+        },
+        {
+          "tile_id": 2,
+          "origin_xy": [
+            128,
+            128
+          ],
+          "global_lo_xyz_inclusive": [
+            128,
+            128,
+            0
+          ],
+          "global_hi_xyz_exclusive": [
+            256,
+            256,
+            16
+          ],
+          "path": "archive/pdd/PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s3-seam-v2/generated/sample/Generated/result_0_2.txt",
+          "sha256": "40dbaecf1f01a4046f4e828a978332ebcb0862fa69e825c98144013f3fdac64d"
+        },
+        {
+          "tile_id": 3,
+          "origin_xy": [
+            0,
+            64
+          ],
+          "global_lo_xyz_inclusive": [
+            0,
+            64,
+            0
+          ],
+          "global_hi_xyz_exclusive": [
+            128,
+            192,
+            16
+          ],
+          "path": "archive/pdd/PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s3-seam-v2/generated/sample/Generated/result_0_3.txt",
+          "sha256": "705738cf45408fa1dacb015207d1f2851332ce8d9c264bd5ce0cab655e3689d0"
+        },
+        {
+          "tile_id": 4,
+          "origin_xy": [
+            64,
+            64
+          ],
+          "global_lo_xyz_inclusive": [
+            64,
+            64,
+            0
+          ],
+          "global_hi_xyz_exclusive": [
+            192,
+            192,
+            16
+          ],
+          "path": "archive/pdd/PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s3-seam-v2/generated/sample/Generated/result_0_4.txt",
+          "sha256": "3f057269f663d98f019b5f285d1840ac2db198ad0a09909e8e2e6f4e5fbca958"
+        },
+        {
+          "tile_id": 5,
+          "origin_xy": [
+            128,
+            64
+          ],
+          "global_lo_xyz_inclusive": [
+            128,
+            64,
+            0
+          ],
+          "global_hi_xyz_exclusive": [
+            256,
+            192,
+            16
+          ],
+          "path": "archive/pdd/PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s3-seam-v2/generated/sample/Generated/result_0_5.txt",
+          "sha256": "76a862fb72d304a36811039693fd91eae825331cb8f8ee255552c0c3c79a59cc"
+        },
+        {
+          "tile_id": 6,
+          "origin_xy": [
+            0,
+            0
+          ],
+          "global_lo_xyz_inclusive": [
+            0,
+            0,
+            0
+          ],
+          "global_hi_xyz_exclusive": [
+            128,
+            128,
+            16
+          ],
+          "path": "archive/pdd/PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s3-seam-v2/generated/sample/Generated/result_0_6.txt",
+          "sha256": "fc284f98c08446914201b894913f229fe30ae6584627c7525c3e2ba48d7df819"
+        },
+        {
+          "tile_id": 7,
+          "origin_xy": [
+            64,
+            0
+          ],
+          "global_lo_xyz_inclusive": [
+            64,
+            0,
+            0
+          ],
+          "global_hi_xyz_exclusive": [
+            192,
+            128,
+            16
+          ],
+          "path": "archive/pdd/PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s3-seam-v2/generated/sample/Generated/result_0_7.txt",
+          "sha256": "c6d218a3b71d24f0363f5d294cf50b5e99fd57940006e9e6b275246b5120bef5"
+        },
+        {
+          "tile_id": 8,
+          "origin_xy": [
+            128,
+            0
+          ],
+          "global_lo_xyz_inclusive": [
+            128,
+            0,
+            0
+          ],
+          "global_hi_xyz_exclusive": [
+            256,
+            128,
+            16
+          ],
+          "path": "archive/pdd/PDD-3B_batch01/runs/batch01-7bd963413a-03-Town10_Light-000370/s3-seam-v2/generated/sample/Generated/result_0_8.txt",
+          "sha256": "b407a13c43b25c43233c4687dab397419d83e7b2013f44cbac63b7ab23c18b83"
+        }
+      ],
+      "formal_protocol_sha256": "31dd10b701d64a28a80055d0fb94682c9c336f794295de4250c063ddcae6d008",
+      "endpoint_sha256": "97a50194fff9d68f516871986d0d6e2bd20c5a2a242c2cabad910e6d69d35536",
+      "historical_sha256": {
+        "lock_sha256": "b0672e31753579509b1710a0a1d60c76c489762ea3de5b03f1026b09d3332e28",
+        "locked_files": 156,
+        "weight_files": 3,
+        "historical_files": 257
+      },
+      "sources": {
+        "archive/pdd/refine_seams.py": "259ad0c6c9fb0ad0002b1bc9e55d071305664a57618b9c39fe1d5572ee677957",
+        "archive/pdd/repair_overlap.py": "4daedbb3fe5b3e8bc31c49a38a90c83e82f08d45fc8a1c3f6b8599369262b6f4",
+        "archive/pdd/PDD-2/pdd2_fusion.py": "ffef908e044a5a5d89663490dc840f24e45bb04304fcdfbd9849e8c5b12588b9",
+        "upstream/pdd/models/conditional_diffusion/con_diffusion.py": "f0cea61c9d5b58ec82d3d7bda1ec17be6c6a262b8e5eeacaaf0643ad168e0231",
+        "upstream/pdd/models/conditional_diffusion/con_denoise.py": "d3d502e893cb920b7b4938d16b487d675a0cee3240a76bea13708f718c0d838e"
+      },
+      "materials_read": {},
+      "endpoint_source": "archive/pdd/PDD-3B_batch02/frozen_endpoint_annotations.json"
+    }
+  },
+  "S2_runs_authorized": 0
+}

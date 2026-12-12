@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "window_count_planned": 5,
+  "completed_windows": 5,
+  "native_tiles": 45,
+  "fusion_groups": 25,
+  "endpoint_pairs_planned": 26,
+  "endpoints_evaluated": 130,
+  "unit": "audited spatial group, one window per group",
+  "protocol_sha256": "31dd10b701d64a28a80055d0fb94682c9c336f794295de4250c063ddcae6d008",
+  "sources": {
+    "archive/pdd/PDD-3B_batch01/formal_batch_manifest.json": "7bd571f0efa16bccb78c7473bed693f4ffa28e6e67afdd93099c29a67791900d",
+    "archive/pdd/PDD-3B_batch01/per_window_metrics.csv": "3b0b0ab6495d48a1aeadee6c2e82027953596f42cd869d9b543ba50d32ad01fa",
+    "archive/pdd/PDD-3B_batch01/endpoint_results.json": "13b01d0005811241e5b3d6eeb7bcec438f29d8f7926b97d4c83ae33f75551c6f",
+    "archive/pdd/PDD-3B_batch02/formal_batch_manifest.json": "3ffa578ddcf6a59193dedbb6089f97e229bb550a8c602789cdccbdc0ca75f779",
+    "archive/pdd/PDD-3B_batch02/per_window_metrics.csv": "82809ee179196de5082af116cb77537558acaf7cf4588d6cd2c535ba63545704",
+    "archive/pdd/PDD-3B_batch02/endpoint_results.json": "94c1d879e39d4259f3441e9ffe533a60aa77775425d422e78ea4f24dd915b95f"
+  }
+}

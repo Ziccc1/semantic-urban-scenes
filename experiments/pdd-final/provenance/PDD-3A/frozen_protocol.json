@@ -1,0 +1,313 @@
+{
+  "id": "PDD-3A-20261211-v1",
+  "state": "method_and_A_list_frozen_pending_user_admission",
+  "contract": "No formal inference until explicit user review; a missing gate stops its affected stage.",
+  "screen": {
+    "source_commit": "68ad6f95fdcb940cf5f326666f9a0aab849e8889",
+    "gate": "Strict >5 m minimum of native projected and SSD heading-only SAT distances across all archived hypotheses",
+    "counts": {
+      "PDD3A_windows": 3,
+      "spatial_groups": 3,
+      "within_group_repeats": 0
+    },
+    "split": {
+      "Town07": "Official Val. Released configs name CarlaSC Train for training; no checkpoint per-frame training manifest.",
+      "Town10": "Official Test. Report separately from Town07."
+    },
+    "selection": "Priority, all located development anchors, native raw reference and mask completeness, prior pilot exclusion, town coverage and worst gap. Model metrics are not read by selection.",
+    "formal_windows": [
+      "Town07_Light-001424",
+      "Town10_Light-000609",
+      "Town10_Light-000370"
+    ],
+    "group_ids": {
+      "Town07_Light-001424": "Town07-PDD3A-01",
+      "Town10_Light-000609": "Town10-PDD3A-02",
+      "Town10_Light-000370": "Town10-PDD3A-03"
+    },
+    "holdout": "PDD method-level holdout only. The A list has known same-frame or spatial exposure in SSD.",
+    "candidates_sha256": "898dace1654e705fc5906de15be94969c975f278719e388b696b9660954af5fc",
+    "reference_inputs_sha256": "45df934617463b91e4906317149ebb74e9b616164272dbb2c6734070c89f6413"
+  },
+  "sampling": {
+    "input": "Real coarse from full Finer labels plus official learning map via original prepare_pyramid.py. Unknown/valid masks are evaluation assets. Independently save input and do not sample random S1.",
+    "shape_xyz": {
+      "S1": [
+        32,
+        32,
+        4
+      ],
+      "S2": [
+        64,
+        64,
+        8
+      ],
+      "S3": [
+        256,
+        256,
+        16
+      ]
+    },
+    "tile_shape_xyz": [
+      128,
+      128,
+      16
+    ],
+    "tile_starts_each_axis": [
+      0,
+      64,
+      128
+    ],
+    "tile_order": "descending Y, ascending X; read historical context for 8 fine-cell strips",
+    "denoising_steps_per_stage": 100,
+    "main_seed": 20261015,
+    "S3_seed_offset": 2000000,
+    "stage_order": [
+      "S2",
+      "S3",
+      "fixed-five-group replay"
+    ],
+    "deterministic": true,
+    "python": "runtime/myenv/python.exe",
+    "seed_repeats": [
+      20261023,
+      20261031
+    ],
+    "seed_subset": "After Stage B approval, one window per approved group first, round robin by city and reference road topology, max 20. Additional same-group draws remain repetitions.",
+    "geometry_plan_sha256": "253395c819c072c842a4b660e24a9daaa8da40a8a16fe327701c84591ffc9fff",
+    "weights": {
+      "s1": {
+        "path": "weights/pdd/infere_s_1.tar",
+        "bytes": 687373220,
+        "sha256": "818931725ac8b1b497c5e0fca57ca56293629e4902eaff9d6df2b9d3238d4a61"
+      },
+      "s2": {
+        "path": "weights/pdd/infere_s_1_to_s_2.tar",
+        "bytes": 687373156,
+        "sha256": "530a41ec772d00e2882c3046155c60df3ed4eab5e8f98b2901e5ea1e9c08e3ec"
+      },
+      "s3": {
+        "path": "weights/pdd/infere_s_2_to_s_3.tar",
+        "bytes": 687324111,
+        "sha256": "ffa9ca5f156774785663675eef82f9aaeb6a24cdb332b7bf7bd19850a459e214"
+      }
+    }
+  },
+  "fusion": {
+    "exact_config": {
+      "protocol_id": "PDD-2-dev-20261210",
+      "team_main": "68ad6f95fdcb940cf5f326666f9a0aab849e8889",
+      "cases": [
+        "town07",
+        "20261015"
+      ],
+      "layout": "PDD-1 indomain9; preserve archived tile order and source offsets; XY tiling, each tile retains full Z",
+      "groups": {
+        "F00": {
+          "base": "historical center",
+          "road_constraint": false
+        },
+        "F10": {
+          "base": "edge distance weighted vote",
+          "road_constraint": false
+        },
+        "F01": {
+          "base": "historical center",
+          "road_constraint": true
+        },
+        "F11": {
+          "base": "edge distance weighted vote",
+          "road_constraint": true
+        },
+        "V3-reference": {
+          "base": "historical center",
+          "road_constraint": "historical V3, uses only archived S2 road mask"
+        }
+      },
+      "weighted_vote": {
+        "dimensions": [
+          "X",
+          "Y"
+        ],
+        "weight": "1 + min(x, width-1-x, y, height-1-y) in tile-local XY; full-Z XY edge distance in cell-center layers",
+        "floor": 1,
+        "maximum_for_128_square": 64,
+        "normalization": "No intermediate normalization. Dividing all label sums at a voxel by the same positive total vote weight is equivalent and is not used.",
+        "votes": "One categorical vote per tile and XYZ position, including free label 0. No class probabilities or confidence.",
+        "tie": "Keep the PDD-1 center label if it is tied for maximum, otherwise choose the smallest tied label. Integer weights ensure reproducible ties."
+      },
+      "road_constraint": {
+        "candidate_xy": "Any road label over Z in the frozen S1 input, expanded by physical XY cell containment, intersected with the archived S2-derived road-column mask from PDD-1. S1 is real coarse for Town07 and generated coarse for the free sample.",
+        "existing_kernel": "Unmodified repair_overlap.support_repair; strict_stack=false. Historical V3 is the same kernel and parameters with the S2-derived mask alone.",
+        "allow": "G2 or F10 fully empty column, >=3 fine XY cells inside candidate mask, in an 8-connected component of at most 16 cells, at least 2 cells from the scene border, 8-neighbor ring at least 80% base road columns.",
+        "native_support": "Copy an entire road-only native column; each assigned column needs at least one selected road height with support from >=2 covering tiles (same or adjacent Z). All emitted road voxels must be members of a raw road column at their exact XYZ.",
+        "protect": "All columns with any existing nonzero label, and every column outside the rule's eligible area. Neither truth nor SSD inputs are arguments of the fusion or repair functions.",
+        "seam": "Eligible edits are allowed outside the evaluation seam band. Report seam, control and outside-candidate/eligible/protected changes separately."
+      },
+      "evaluation": {
+        "domains": [
+          "all",
+          "G2_seam",
+          "G2_control",
+          "historical_seam",
+          "G2_outside_seam",
+          "ssd_branch"
+        ],
+        "bands": "Reuse PDD-1 archived G2 owner seam <=0.4m and fixed 1.6–2.0m control bands; no boundary updates by treatment. The historical band is diagnostic only.",
+        "native_support": "A fine voxel has road support if >=1 covering raw tile predicts class 6 at its exact XYZ. For truth-road and truth-nonroad retention divide by the corresponding supported valid voxels. Precision/recall use TP/(TP+FP) and TP/(TP+FN). Zero denominator is null.",
+        "reference_473": "Use the exact archived PDD-1 mask scale_ssd_branch_road_G2_center_selection_with_raw_support. Count every group on this same 473-element denominator.",
+        "class_scope": "Town07 within the native fine valid mask; free sample geometry, source support and condition agreement only. mIoU and zero-GT handling are unchanged from PDD-1.",
+        "condition_xy_iou": "S1 road or archived S2 road versus a fused road footprint. For Town07 apply fine-valid XYZ before deriving footprint and then use only XY with any valid fine voxel; for free use complete coverage. This is agreement with input, not accuracy.",
+        "timing": "Three in-memory CPU repeats per base or repair kernel, median. For constrained variants report base plus repair (sum of medians); also report repair component separately. Timings exclude parsing and writing."
+      },
+      "effects": {
+        "contrasts": [
+          "F10-F00",
+          "F01-F00",
+          "F11-F01",
+          "F11-F10",
+          "F11-F00",
+          "F11-F10-F01+F00"
+        ],
+        "scale": "For fractional rates report raw difference and percentage-point difference. Simple contrasts also report relative percent (difference/base × 100) if nonzero base. Relative percent is undefined for the interaction. For counts and time report absolute differences in original units.",
+        "scope": "Two development examples only; no independence claim, pooling or significance test."
+      }
+    },
+    "sha256": "a3a4f65406e41381d82c4df30dea88f8cbed872b25e44b4759ba3e5a2bfe04f6",
+    "reference_473_scope": "Only the archived Town07 Heavy 000000 development counterfactual. Never use its mask on a new window.",
+    "all_groups": "Share actual S2 and all nine native S3 tiles, coverage, label mapping, validity and seam/control arrays. Record raw tensor/array and native content hashes."
+  },
+  "evaluation": {
+    "geometry": {
+      "axes": [
+        "x",
+        "y",
+        "z"
+      ],
+      "origin_xyz_m": [
+        -25.6,
+        -25.6,
+        -2.0
+      ],
+      "maximum_xyz_m": [
+        25.6,
+        25.6,
+        1.0
+      ],
+      "fine_xyz_step_m": [
+        0.2,
+        0.2,
+        0.1875
+      ],
+      "medium_xyz_step_m": [
+        0.8,
+        0.8,
+        0.375
+      ],
+      "coarse_xyz_step_m": [
+        1.6,
+        1.6,
+        0.75
+      ]
+    },
+    "road_classes": {
+      "road": 6,
+      "free": 0,
+      "official_raw_learning_map": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 6,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 2,
+        "12": 5,
+        "13": 3,
+        "14": 7,
+        "15": 3,
+        "16": 3,
+        "17": 2,
+        "18": 5,
+        "19": 3,
+        "20": 3,
+        "21": 3,
+        "22": 7
+      }
+    },
+    "required_metrics": [
+      "Road TP, FP, FN, IoU, Precision, Recall",
+      "Occupancy IoU",
+      "Semantic mIoU",
+      "Vehicle IoU and Recall",
+      "per-class labels, losses and road error coordinates",
+      "Coarse and medium-to-fine footprint agreement",
+      "seam and matched-control IoU",
+      "native road support retention overall and within truth road and truth non-road",
+      "path connectivity, false connection, endpoint failure and length error",
+      "S2 and S3 sampling costs, offline fusion costs, peak device memory and artifacts"
+    ],
+    "domains": "Original fine valid mask and PDD-2 fixed F00 owner-seam and control bands. No SSD zone or developer-only branch is applied by raw index to a different frame.",
+    "topology": {
+      "rules": {
+        "id": "E1-PDD-development-v1",
+        "source_revision": "68ad6f95fdcb940cf5f326666f9a0aab849e8889",
+        "label": 6,
+        "endpoint_radius_m": 0.8,
+        "endpoint_distance": "Euclidean XY distance from physical endpoint to voxel center. Nearest wins, ties lexicographic XY. 4 fine cells or 2 SSD cells nominally; never carry indices between grids.",
+        "window": "Half-open metric box, centers inside. Crop before matching and routing. Report local connectivity only.",
+        "projection": "Any valid road voxel over Z. XY unknown when all Z are invalid. Endpoints and paths require valid road.",
+        "search": "SSD-compatible four-neighbor BFS; length uses physical XY step lengths. Return path coordinates.",
+        "guards": "If a failed route would connect through unknown cells, report unknown ambiguity. If a projected route cannot connect in a z-aware graph with at most one fine Z slice change per XY step, or projected path crosses XY columns with road tiers separated by three or more Z layers, report vertical ambiguity. Reference mismatch is excluded. No inference of road continuation beyond the search box.",
+        "denominators": "Connected success and erroneous connection are divided by reference-verified, prediction-decidable pairs of each expected relation. Unmatched valid endpoint failures and matched disconnected cases are separate. Indeterminate excluded with counts. Empty denominators are null.",
+        "detour": "When matched paths exist on both sides, flag length ratio >1.25 with excess >2.0 m. Always retain signed error and matched endpoint displacement.",
+        "counterfactual": "For each variant remove only the exact recovered PDD-1 473-set voxels, keep all other output fixed and rerun annotated paths. Report loss of route or length change and route proximity, distinguishing 3D recovery from XY footprint changes.",
+        "scope": "Two development examples; Town07 endpoint annotation uses reference only. Existing SSD branch ROI is post-hoc. Free example is descriptive only. Shared-grid/official E1 needs cross-review and SSD handoff."
+      },
+      "annotations_sha256": "aa0195248d602420d9ae4d18a917b732809e5679b3819fc185bd209edb6bfe13",
+      "annotation_counts": {
+        "Town07_Light-001424": {
+          "connected": 4,
+          "disconnected": 4
+        },
+        "Town10_Light-000609": {
+          "connected": 4,
+          "disconnected": 0
+        },
+        "Town10_Light-000370": {
+          "connected": 4,
+          "disconnected": 0
+        }
+      },
+      "strata": "After endpoints are locked and every group scored, optionally tabulate by F00 connected, matched-disconnected, unmatched and indeterminate. No strata change denominators or the frozen pair list.",
+      "cross_review_status": "Reference-only computational checks complete. Retain explicit zero denominators where there is no decidable separated reference probe."
+    },
+    "history_counterfactual": {
+      "source": "archive/pdd/PDD-3_preflight/topology_cases.json",
+      "sha256": "3e8c2349cc41eff8479944b3eca9a9c08a1fe8f52cd9e5988fc63b400df054b3",
+      "F11_restored": 64,
+      "historical_lost_denominator": 473,
+      "status_or_length_changes": 0
+    },
+    "zero_and_failure": "Undefined rates are null with integer numerator and denominator. Failed/missing/timeout rows and invalid references retained separately. Unmatched with valid support is a failure bucket. No imputation.",
+    "condition_consistency_scope": "Reference agreement is descriptive for each window and is not used for admission or prediction postprocessing."
+  },
+  "operations": {
+    "review_required": true,
+    "execution_status": "not_started",
+    "per_window_timeout_seconds": 600,
+    "resource_source_sha256": "2952e73c772009870f7dc1e188b0cbd53682c0b26a06dbc153dfc3c16f9e92a0",
+    "stop_conditions": [
+      "GPU OOM",
+      "coordinate or hash mismatch",
+      "missing raw inputs",
+      "historical replay mismatch"
+    ],
+    "transaction": "One unique output folder per window/seed/geometry; hash and record each completed stage, resume only matching inputs, keep failed attempts, never silently replace a window.",
+    "statistics": "Per-window paired effects, first grouped within space then shown by town and density. Record window n, group n, repeats, paired denominators, improve/tie/decline and failures. No inferential p-values for the planned small groups."
+  }
+}

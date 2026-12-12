@@ -1,0 +1,36 @@
+{
+  "000204_G0_first": {
+    "stdout_stderr": {
+      "bytes": 305,
+      "sha256": "21d7748df42df71406b2e97206ad89c98c7c323f7a09d94adbaa267b8f16ffbb"
+    },
+    "exit_code": null,
+    "cause": "unknown",
+    "committed_tiles": 5,
+    "frozen_native_files_checked": 17
+  },
+  "000204_G0_retry": {
+    "exit_code": 0,
+    "status": "passed",
+    "output_fingerprint": "3def8eea479c8dd962376c520905828863f93763f1b32e22215813806ef12d9b",
+    "stdout": {
+      "bytes": 549,
+      "sha256": "1147c6b3ce30ef0cc1ff4248c9dd1353de893eb0a05a34088d0e0ea44d8b590e"
+    },
+    "stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "000370_G0": {
+    "exit_code": null,
+    "launcher_wall_s": null,
+    "rechecked_tiles": 9,
+    "xy_covered": 65536,
+    "sampler_seconds": 113.7630511,
+    "peak_allocation_MiB": 875.97998046875,
+    "sample_manifest_sha256": "e0d26ab6a7806c71ab095b92be59924f71ca3c17a8964f13e113576f02998ecf",
+    "coverage_sha256": "e1b290e9b5ba251201101091ecab2497048c7d7fd80b4dc2db4bceceb873533a",
+    "actual_random_input_sha256": "022bac779d739bc4bf1dfa89643823524a600983a34d6b0de138942b60a2f407"
+  }
+}

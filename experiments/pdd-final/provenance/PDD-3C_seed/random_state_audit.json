@@ -1,0 +1,598 @@
+{
+  "source_files": {
+    "archive/pdd/run_pdd.py": "7d50a2430f0b4c1d6b04cc4fe4c3bec28fc03462b5c6e212c8e9a3284a9e5d37",
+    "archive/pdd/refine_seams.py": "259ad0c6c9fb0ad0002b1bc9e55d071305664a57618b9c39fe1d5572ee677957",
+    "upstream/pdd/models/conditional_diffusion/con_diffusion.py": "f0cea61c9d5b58ec82d3d7bda1ec17be6c6a262b8e5eeacaaf0643ad168e0231",
+    "upstream/pdd/launch.py": "6c76697399bc23b9356724e087d50760ac3deef5adce1d585bc37134344a8188",
+    "upstream/pdd/models/latent_diffusion/stage2/gen_diffusion.py": "24e245a9d94c9ba7ba0c00cdae68432212b8ffd07ae4314f00c223ae604e20cb"
+  },
+  "S2": "Separate frozen launch process. Python random, NumPy, PyTorch CPU and CUDA seeds all initialized to the scene seed before official main.",
+  "S3": "Separate frozen refine process. All four RNG APIs use scene seed+2000000 once, before model construction. Nine tile calls consume a continuing RNG stream. No tile-specific reseed.",
+  "tile_sequence_xy": [
+    [
+      0,
+      128
+    ],
+    [
+      64,
+      128
+    ],
+    [
+      128,
+      128
+    ],
+    [
+      0,
+      64
+    ],
+    [
+      64,
+      64
+    ],
+    [
+      128,
+      64
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      64,
+      0
+    ],
+    [
+      128,
+      0
+    ]
+  ],
+  "stage_seed_offset": 2000000,
+  "draw_sites_in_S3": [
+    {
+      "line": 171,
+      "code": "uniform = torch.rand_like(logits)"
+    },
+    {
+      "line": 209,
+      "code": "t = torch.randint(0, self.num_timesteps, (b,), device=device).long()"
+    }
+  ],
+  "determinism": "torch deterministic algorithms, cuDNN deterministic, benchmark false, CUBLAS_WORKSPACE_CONFIG=:4096:8",
+  "evidence_limit": "Original sampler exports configured seeds, tile order and step markers, not serialized per-tile RNG states or random tensors. No runtime instrumentation was inserted.",
+  "runs": {
+    "Town07_Light-001424:20261023": {
+      "S2_seed": 20261023,
+      "S3_stream_seed": 22261023,
+      "s2_log_sha256": "7d2405f11f132f550c001009bf32bc02c2f0a94ec4df01e19415d0daf67f77a2",
+      "s3_config_sha256": "bd8a84f07366d93cb05ef0efb18b1e54e2f604d3994079ee986dd8c2ddda1365",
+      "tiles": [
+        {
+          "index": 0,
+          "origin_xy": [
+            0,
+            128
+          ],
+          "logged_tile_number": 1,
+          "reseeded": false
+        },
+        {
+          "index": 1,
+          "origin_xy": [
+            64,
+            128
+          ],
+          "logged_tile_number": 2,
+          "reseeded": false
+        },
+        {
+          "index": 2,
+          "origin_xy": [
+            128,
+            128
+          ],
+          "logged_tile_number": 3,
+          "reseeded": false
+        },
+        {
+          "index": 3,
+          "origin_xy": [
+            0,
+            64
+          ],
+          "logged_tile_number": 4,
+          "reseeded": false
+        },
+        {
+          "index": 4,
+          "origin_xy": [
+            64,
+            64
+          ],
+          "logged_tile_number": 5,
+          "reseeded": false
+        },
+        {
+          "index": 5,
+          "origin_xy": [
+            128,
+            64
+          ],
+          "logged_tile_number": 6,
+          "reseeded": false
+        },
+        {
+          "index": 6,
+          "origin_xy": [
+            0,
+            0
+          ],
+          "logged_tile_number": 7,
+          "reseeded": false
+        },
+        {
+          "index": 7,
+          "origin_xy": [
+            64,
+            0
+          ],
+          "logged_tile_number": 8,
+          "reseeded": false
+        },
+        {
+          "index": 8,
+          "origin_xy": [
+            128,
+            0
+          ],
+          "logged_tile_number": 9,
+          "reseeded": false
+        }
+      ]
+    },
+    "Town07_Light-001424:20261031": {
+      "S2_seed": 20261031,
+      "S3_stream_seed": 22261031,
+      "s2_log_sha256": "a73347c6fa050322d5d1b2b5ea99241cd72afc4786f874ef70c2e2755429ff6c",
+      "s3_config_sha256": "c2be78b414585996d64cd261164e551ebf2ee162cbacd4fbb668a494d90e24cc",
+      "tiles": [
+        {
+          "index": 0,
+          "origin_xy": [
+            0,
+            128
+          ],
+          "logged_tile_number": 1,
+          "reseeded": false
+        },
+        {
+          "index": 1,
+          "origin_xy": [
+            64,
+            128
+          ],
+          "logged_tile_number": 2,
+          "reseeded": false
+        },
+        {
+          "index": 2,
+          "origin_xy": [
+            128,
+            128
+          ],
+          "logged_tile_number": 3,
+          "reseeded": false
+        },
+        {
+          "index": 3,
+          "origin_xy": [
+            0,
+            64
+          ],
+          "logged_tile_number": 4,
+          "reseeded": false
+        },
+        {
+          "index": 4,
+          "origin_xy": [
+            64,
+            64
+          ],
+          "logged_tile_number": 5,
+          "reseeded": false
+        },
+        {
+          "index": 5,
+          "origin_xy": [
+            128,
+            64
+          ],
+          "logged_tile_number": 6,
+          "reseeded": false
+        },
+        {
+          "index": 6,
+          "origin_xy": [
+            0,
+            0
+          ],
+          "logged_tile_number": 7,
+          "reseeded": false
+        },
+        {
+          "index": 7,
+          "origin_xy": [
+            64,
+            0
+          ],
+          "logged_tile_number": 8,
+          "reseeded": false
+        },
+        {
+          "index": 8,
+          "origin_xy": [
+            128,
+            0
+          ],
+          "logged_tile_number": 9,
+          "reseeded": false
+        }
+      ]
+    },
+    "Town10_Light-000204:20261023": {
+      "S2_seed": 20261023,
+      "S3_stream_seed": 22261023,
+      "s2_log_sha256": "7d2405f11f132f550c001009bf32bc02c2f0a94ec4df01e19415d0daf67f77a2",
+      "s3_config_sha256": "42e3e521309e35d4254edf36fdab4aba6d176db61959acd3981d67a42a8d3c76",
+      "tiles": [
+        {
+          "index": 0,
+          "origin_xy": [
+            0,
+            128
+          ],
+          "logged_tile_number": 1,
+          "reseeded": false
+        },
+        {
+          "index": 1,
+          "origin_xy": [
+            64,
+            128
+          ],
+          "logged_tile_number": 2,
+          "reseeded": false
+        },
+        {
+          "index": 2,
+          "origin_xy": [
+            128,
+            128
+          ],
+          "logged_tile_number": 3,
+          "reseeded": false
+        },
+        {
+          "index": 3,
+          "origin_xy": [
+            0,
+            64
+          ],
+          "logged_tile_number": 4,
+          "reseeded": false
+        },
+        {
+          "index": 4,
+          "origin_xy": [
+            64,
+            64
+          ],
+          "logged_tile_number": 5,
+          "reseeded": false
+        },
+        {
+          "index": 5,
+          "origin_xy": [
+            128,
+            64
+          ],
+          "logged_tile_number": 6,
+          "reseeded": false
+        },
+        {
+          "index": 6,
+          "origin_xy": [
+            0,
+            0
+          ],
+          "logged_tile_number": 7,
+          "reseeded": false
+        },
+        {
+          "index": 7,
+          "origin_xy": [
+            64,
+            0
+          ],
+          "logged_tile_number": 8,
+          "reseeded": false
+        },
+        {
+          "index": 8,
+          "origin_xy": [
+            128,
+            0
+          ],
+          "logged_tile_number": 9,
+          "reseeded": false
+        }
+      ]
+    },
+    "Town10_Light-000204:20261031": {
+      "S2_seed": 20261031,
+      "S3_stream_seed": 22261031,
+      "s2_log_sha256": "a73347c6fa050322d5d1b2b5ea99241cd72afc4786f874ef70c2e2755429ff6c",
+      "s3_config_sha256": "6b70fa3ff14edea327a21df998c9492207a411b2664b9591f133b171f2ef8316",
+      "tiles": [
+        {
+          "index": 0,
+          "origin_xy": [
+            0,
+            128
+          ],
+          "logged_tile_number": 1,
+          "reseeded": false
+        },
+        {
+          "index": 1,
+          "origin_xy": [
+            64,
+            128
+          ],
+          "logged_tile_number": 2,
+          "reseeded": false
+        },
+        {
+          "index": 2,
+          "origin_xy": [
+            128,
+            128
+          ],
+          "logged_tile_number": 3,
+          "reseeded": false
+        },
+        {
+          "index": 3,
+          "origin_xy": [
+            0,
+            64
+          ],
+          "logged_tile_number": 4,
+          "reseeded": false
+        },
+        {
+          "index": 4,
+          "origin_xy": [
+            64,
+            64
+          ],
+          "logged_tile_number": 5,
+          "reseeded": false
+        },
+        {
+          "index": 5,
+          "origin_xy": [
+            128,
+            64
+          ],
+          "logged_tile_number": 6,
+          "reseeded": false
+        },
+        {
+          "index": 6,
+          "origin_xy": [
+            0,
+            0
+          ],
+          "logged_tile_number": 7,
+          "reseeded": false
+        },
+        {
+          "index": 7,
+          "origin_xy": [
+            64,
+            0
+          ],
+          "logged_tile_number": 8,
+          "reseeded": false
+        },
+        {
+          "index": 8,
+          "origin_xy": [
+            128,
+            0
+          ],
+          "logged_tile_number": 9,
+          "reseeded": false
+        }
+      ]
+    },
+    "Town10_Light-000370:20261023": {
+      "S2_seed": 20261023,
+      "S3_stream_seed": 22261023,
+      "s2_log_sha256": "7d2405f11f132f550c001009bf32bc02c2f0a94ec4df01e19415d0daf67f77a2",
+      "s3_config_sha256": "45a810d4f4a57fa4f760b8b62c88c9ec208f18726cae60052ad043271c67bef8",
+      "tiles": [
+        {
+          "index": 0,
+          "origin_xy": [
+            0,
+            128
+          ],
+          "logged_tile_number": 1,
+          "reseeded": false
+        },
+        {
+          "index": 1,
+          "origin_xy": [
+            64,
+            128
+          ],
+          "logged_tile_number": 2,
+          "reseeded": false
+        },
+        {
+          "index": 2,
+          "origin_xy": [
+            128,
+            128
+          ],
+          "logged_tile_number": 3,
+          "reseeded": false
+        },
+        {
+          "index": 3,
+          "origin_xy": [
+            0,
+            64
+          ],
+          "logged_tile_number": 4,
+          "reseeded": false
+        },
+        {
+          "index": 4,
+          "origin_xy": [
+            64,
+            64
+          ],
+          "logged_tile_number": 5,
+          "reseeded": false
+        },
+        {
+          "index": 5,
+          "origin_xy": [
+            128,
+            64
+          ],
+          "logged_tile_number": 6,
+          "reseeded": false
+        },
+        {
+          "index": 6,
+          "origin_xy": [
+            0,
+            0
+          ],
+          "logged_tile_number": 7,
+          "reseeded": false
+        },
+        {
+          "index": 7,
+          "origin_xy": [
+            64,
+            0
+          ],
+          "logged_tile_number": 8,
+          "reseeded": false
+        },
+        {
+          "index": 8,
+          "origin_xy": [
+            128,
+            0
+          ],
+          "logged_tile_number": 9,
+          "reseeded": false
+        }
+      ]
+    },
+    "Town10_Light-000370:20261031": {
+      "S2_seed": 20261031,
+      "S3_stream_seed": 22261031,
+      "s2_log_sha256": "a73347c6fa050322d5d1b2b5ea99241cd72afc4786f874ef70c2e2755429ff6c",
+      "s3_config_sha256": "c72db063b9aa03561749fc87869f22faf5d264b7d57349a7652f5101af25a714",
+      "tiles": [
+        {
+          "index": 0,
+          "origin_xy": [
+            0,
+            128
+          ],
+          "logged_tile_number": 1,
+          "reseeded": false
+        },
+        {
+          "index": 1,
+          "origin_xy": [
+            64,
+            128
+          ],
+          "logged_tile_number": 2,
+          "reseeded": false
+        },
+        {
+          "index": 2,
+          "origin_xy": [
+            128,
+            128
+          ],
+          "logged_tile_number": 3,
+          "reseeded": false
+        },
+        {
+          "index": 3,
+          "origin_xy": [
+            0,
+            64
+          ],
+          "logged_tile_number": 4,
+          "reseeded": false
+        },
+        {
+          "index": 4,
+          "origin_xy": [
+            64,
+            64
+          ],
+          "logged_tile_number": 5,
+          "reseeded": false
+        },
+        {
+          "index": 5,
+          "origin_xy": [
+            128,
+            64
+          ],
+          "logged_tile_number": 6,
+          "reseeded": false
+        },
+        {
+          "index": 6,
+          "origin_xy": [
+            0,
+            0
+          ],
+          "logged_tile_number": 7,
+          "reseeded": false
+        },
+        {
+          "index": 7,
+          "origin_xy": [
+            64,
+            0
+          ],
+          "logged_tile_number": 8,
+          "reseeded": false
+        },
+        {
+          "index": 8,
+          "origin_xy": [
+            128,
+            0
+          ],
+          "logged_tile_number": 9,
+          "reseeded": false
+        }
+      ]
+    }
+  }
+}
