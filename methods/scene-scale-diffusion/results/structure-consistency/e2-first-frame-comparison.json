@@ -1,0 +1,102 @@
+{
+  "scope": "One previously selected diagnostic region. Aggregate public scoring deferred.",
+  "sample_id": "Town07_Heavy-000000",
+  "frame": {
+    "archive_url": "https://curly-dataset-public.s3.us-east-2.amazonaws.com/CARLA/val_cartesian.zip",
+    "archive_members": {
+      "velodyne.bin": "Cartesian/Val/Town07_Heavy/cartesian/velodyne/000000.bin",
+      "ground_truth.label": "Cartesian/Val/Town07_Heavy/cartesian/evaluation/000000.label",
+      "eval_counts.bin": "Cartesian/Val/Town07_Heavy/cartesian/evaluation/000000.bin",
+      "params.json": "Cartesian/Val/Town07_Heavy/cartesian/evaluation/params.json"
+    },
+    "scene": "Cartesian/Val/Town07_Heavy/cartesian",
+    "frame": "000000"
+  },
+  "pdd_states": {
+    "S1": {
+      "id": "Town07_Heavy-000000/S1",
+      "source": {
+        "path": "PDD-1/evidence/town07.npz",
+        "sha256": "ad4f16622c65e983402fb9627c2d08713ba645874325c79b6a0fe98de6f71bbd",
+        "array": "S1"
+      },
+      "url": "grids/4c50dd0c5ec0cf74921e3e12.u8.gz",
+      "shape": [
+        32,
+        32,
+        4
+      ],
+      "decoded_sha256": "4c50dd0c5ec0cf74921e3e12150fb98fb5d08f9ec9bf24957d264f00ec92817d"
+    },
+    "S2": {
+      "id": "Town07_Heavy-000000/S2",
+      "source": {
+        "path": "PDD-1/evidence/town07.npz",
+        "sha256": "ad4f16622c65e983402fb9627c2d08713ba645874325c79b6a0fe98de6f71bbd",
+        "array": "S2"
+      },
+      "url": "grids/f83ff03b3b14943927f93129.u8.gz",
+      "shape": [
+        64,
+        64,
+        8
+      ],
+      "decoded_sha256": "f83ff03b3b14943927f9312986163af2fbe4553b1fa77af8ffc501c60c0bab69"
+    },
+    "S3": {
+      "id": "Town07_Heavy-000000/S3",
+      "source": {
+        "path": "PDD-1/evidence/town07.npz",
+        "sha256": "ad4f16622c65e983402fb9627c2d08713ba645874325c79b6a0fe98de6f71bbd",
+        "array": "G3"
+      },
+      "url": "grids/8608dd4785d20c271b08092c.u8.gz",
+      "shape": [
+        256,
+        256,
+        16
+      ],
+      "decoded_sha256": "8608dd4785d20c271b08092c98e2a74df631dc456f868976534b2e1a949fbb60"
+    },
+    "GT": {
+      "id": "Town07_Heavy-000000/GT",
+      "source": {
+        "path": "PDD-1/evidence/town07.npz",
+        "sha256": "ad4f16622c65e983402fb9627c2d08713ba645874325c79b6a0fe98de6f71bbd",
+        "array": "fine_truth"
+      },
+      "url": "grids/71cd87eb2c8240f5d21e282b.u8.gz",
+      "shape": [
+        256,
+        256,
+        16
+      ],
+      "decoded_sha256": "71cd87eb2c8240f5d21e282b24bced636cf28b484eb438333f13ecb8292bc6eb"
+    }
+  },
+  "projected_shared_valid_ssd_voxels": 115203,
+  "pdd_s1_matches_reconstructed_input": true,
+  "pdd_gt_matches_native_reference": true,
+  "roi_xy_bounds_upper_exclusive": [
+    43,
+    72,
+    1,
+    39
+  ],
+  "roi_projection": "Apply each native valid mask, project any road onto XY at SSD pitch, then restrict to shared XY support. SSD LiDAR is unlabeled.",
+  "roi_column_counts": {
+    "SSD LiDAR hits": 473,
+    "SSD prediction": 0,
+    "SSD reference": 570,
+    "PDD fine reference": 623,
+    "PDD S1 coarse input": 600,
+    "PDD S2 medium prediction": 636,
+    "PDD S3 fine prediction (V3)": 640
+  },
+  "roi_road_columns_overlapping_pdd_fine_reference": {
+    "SSD prediction": 0,
+    "PDD S1 coarse input": 576,
+    "PDD S2 medium prediction": 598,
+    "PDD S3 fine prediction (V3)": 595
+  }
+}

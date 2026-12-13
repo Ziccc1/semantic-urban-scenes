@@ -1,0 +1,442 @@
+{
+  "scope": "One paired E2 window; no pooling with other methods or frames.",
+  "frame": {
+    "archive_url": "https://curly-dataset-public.s3.us-east-2.amazonaws.com/CARLA/test_cartesian.zip",
+    "archive_members": {
+      "velodyne.bin": "Cartesian/Test/Town10_Light/cartesian/velodyne/000609.bin",
+      "ground_truth.label": "Cartesian/Test/Town10_Light/cartesian/evaluation/000609.label",
+      "eval_counts.bin": "Cartesian/Test/Town10_Light/cartesian/evaluation/000609.bin",
+      "params.json": "Cartesian/Test/Town10_Light/cartesian/evaluation/params.json"
+    },
+    "scene": "Cartesian/Test/Town10_Light/cartesian",
+    "frame": "000609"
+  },
+  "inputs": {
+    "ssd": "Original sparse LiDAR hits",
+    "pdd": "Scene-derived coarse semantic grid"
+  },
+  "ssd_seed": 42,
+  "pdd_seed": 20261015,
+  "pdd_bundle_sha256": "b363f4d3598ccf570ba0e6eb46efb64eb4b897a765a04a30b88929f09445722a",
+  "pdd_fine_source": {
+    "id": "Town10_Light-000609/V3-reference",
+    "source": {
+      "path": "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609/offline/V3-reference.npy",
+      "sha256": "d1803a9a1e25da30ce8df539ed229a9defd8107a6c85ab8f95fda94c337a50a3"
+    },
+    "url": "grids/05be90005a0cfc7b16c4bdd3.u8.gz",
+    "shape": [
+      256,
+      256,
+      16
+    ],
+    "decoded_sha256": "05be90005a0cfc7b16c4bdd36e72250666d1a9935e71c70657f8b5c073def0fa"
+  },
+  "common_grid": {
+    "shape_xyz": [
+      128,
+      128,
+      8
+    ],
+    "origin_xyz_m": [
+      -25.600000381469727,
+      -25.600000381469727,
+      -2.0
+    ],
+    "upper_xyz_m": [
+      25.600000381469727,
+      25.600000381469727,
+      1.0
+    ],
+    "valid_voxels": 105652,
+    "projection": "Mask fine cells before taking the most frequent nonzero label in each 2x2x2 block, ties go to the lowest ID. Both predictions use the projected fine reference; free excluded from semantic mIoU, classes with empty union skipped."
+  },
+  "native_grid_scores": {
+    "ssd_final_on_native_reference": {
+      "valid_voxels": 105652,
+      "occupancy_iou": 0.8107712927988303,
+      "occupancy_counts": {
+        "intersection": 13308,
+        "union": 16414,
+        "iou": 0.8107712927988303
+      },
+      "semantic_miou": 0.37322765855377443,
+      "classes_in_miou": 10,
+      "road_iou": 0.8461446072543839,
+      "per_class": {
+        "building": {
+          "intersection": 1323,
+          "union": 2414,
+          "iou": 0.548053024026512
+        },
+        "barrier": {
+          "intersection": 0,
+          "union": 452,
+          "iou": 0.0
+        },
+        "other": {
+          "intersection": 185,
+          "union": 476,
+          "iou": 0.38865546218487396
+        },
+        "pedestrian": {
+          "intersection": 0,
+          "union": 9,
+          "iou": 0.0
+        },
+        "pole": {
+          "intersection": 85,
+          "union": 198,
+          "iou": 0.4292929292929293
+        },
+        "road": {
+          "intersection": 7045,
+          "union": 8326,
+          "iou": 0.8461446072543839
+        },
+        "ground": {
+          "intersection": 0,
+          "union": 209,
+          "iou": 0.0
+        },
+        "sidewalk": {
+          "intersection": 2776,
+          "union": 4923,
+          "iou": 0.563883810684542
+        },
+        "vegetation": {
+          "intersection": 286,
+          "union": 867,
+          "iou": 0.32987312572087657
+        },
+        "vehicle": {
+          "intersection": 57,
+          "union": 91,
+          "iou": 0.6263736263736264
+        }
+      }
+    },
+    "pdd_medium_on_native_reference": {
+      "valid_voxels": 26894,
+      "occupancy_iou": 0.7483619621037719,
+      "occupancy_counts": {
+        "intersection": 4226,
+        "union": 5647,
+        "iou": 0.7483619621037719
+      },
+      "semantic_miou": 0.47138214379112353,
+      "classes_in_miou": 10,
+      "road_iou": 0.9760421657882128,
+      "per_class": {
+        "building": {
+          "intersection": 639,
+          "union": 1242,
+          "iou": 0.5144927536231884
+        },
+        "barrier": {
+          "intersection": 85,
+          "union": 113,
+          "iou": 0.7522123893805309
+        },
+        "other": {
+          "intersection": 102,
+          "union": 307,
+          "iou": 0.3322475570032573
+        },
+        "pedestrian": {
+          "intersection": 5,
+          "union": 11,
+          "iou": 0.45454545454545453
+        },
+        "pole": {
+          "intersection": 5,
+          "union": 144,
+          "iou": 0.034722222222222224
+        },
+        "road": {
+          "intersection": 2037,
+          "union": 2087,
+          "iou": 0.9760421657882128
+        },
+        "ground": {
+          "intersection": 7,
+          "union": 52,
+          "iou": 0.1346153846153846
+        },
+        "sidewalk": {
+          "intersection": 881,
+          "union": 1425,
+          "iou": 0.6182456140350877
+        },
+        "vegetation": {
+          "intersection": 195,
+          "union": 407,
+          "iou": 0.47911547911547914
+        },
+        "vehicle": {
+          "intersection": 38,
+          "union": 91,
+          "iou": 0.4175824175824176
+        }
+      }
+    },
+    "pdd_fine_on_native_reference": {
+      "valid_voxels": 759568,
+      "occupancy_iou": 0.4825642567262889,
+      "occupancy_counts": {
+        "intersection": 38526,
+        "union": 79836,
+        "iou": 0.4825642567262889
+      },
+      "semantic_miou": 0.22676724207093293,
+      "classes_in_miou": 10,
+      "road_iou": 0.5761216802555666,
+      "per_class": {
+        "building": {
+          "intersection": 2202,
+          "union": 10860,
+          "iou": 0.20276243093922652
+        },
+        "barrier": {
+          "intersection": 431,
+          "union": 1009,
+          "iou": 0.4271555996035679
+        },
+        "other": {
+          "intersection": 225,
+          "union": 1945,
+          "iou": 0.11568123393316196
+        },
+        "pedestrian": {
+          "intersection": 10,
+          "union": 109,
+          "iou": 0.09174311926605505
+        },
+        "pole": {
+          "intersection": 4,
+          "union": 626,
+          "iou": 0.006389776357827476
+        },
+        "road": {
+          "intersection": 24166,
+          "union": 41946,
+          "iou": 0.5761216802555666
+        },
+        "ground": {
+          "intersection": 38,
+          "union": 590,
+          "iou": 0.06440677966101695
+        },
+        "sidewalk": {
+          "intersection": 9168,
+          "union": 19404,
+          "iou": 0.47247990105132964
+        },
+        "vegetation": {
+          "intersection": 570,
+          "union": 4185,
+          "iou": 0.13620071684587814
+        },
+        "vehicle": {
+          "intersection": 130,
+          "union": 744,
+          "iou": 0.17473118279569894
+        }
+      }
+    }
+  },
+  "common_grid_scores": {
+    "ssd_final": {
+      "valid_voxels": 105652,
+      "occupancy_iou": 0.8135903449064806,
+      "occupancy_counts": {
+        "intersection": 14224,
+        "union": 17483,
+        "iou": 0.8135903449064806
+      },
+      "semantic_miou": 0.36807470480995313,
+      "classes_in_miou": 10,
+      "road_iou": 0.8600686634308038,
+      "per_class": {
+        "building": {
+          "intersection": 1362,
+          "union": 2569,
+          "iou": 0.5301673803036201
+        },
+        "barrier": {
+          "intersection": 0,
+          "union": 453,
+          "iou": 0.0
+        },
+        "other": {
+          "intersection": 219,
+          "union": 601,
+          "iou": 0.3643926788685524
+        },
+        "pedestrian": {
+          "intersection": 0,
+          "union": 12,
+          "iou": 0.0
+        },
+        "pole": {
+          "intersection": 88,
+          "union": 204,
+          "iou": 0.43137254901960786
+        },
+        "road": {
+          "intersection": 7265,
+          "union": 8447,
+          "iou": 0.8600686634308038
+        },
+        "ground": {
+          "intersection": 0,
+          "union": 230,
+          "iou": 0.0
+        },
+        "sidewalk": {
+          "intersection": 3203,
+          "union": 5574,
+          "iou": 0.574632221026193
+        },
+        "vegetation": {
+          "intersection": 347,
+          "union": 957,
+          "iou": 0.3625914315569488
+        },
+        "vehicle": {
+          "intersection": 63,
+          "union": 113,
+          "iou": 0.5575221238938053
+        }
+      }
+    },
+    "pdd_fine_projected": {
+      "valid_voxels": 105652,
+      "occupancy_iou": 0.6220155544678305,
+      "occupancy_counts": {
+        "intersection": 11437,
+        "union": 18387,
+        "iou": 0.6220155544678305
+      },
+      "semantic_miou": 0.329714367265815,
+      "classes_in_miou": 10,
+      "road_iou": 0.7778844999399688,
+      "per_class": {
+        "building": {
+          "intersection": 905,
+          "union": 2830,
+          "iou": 0.3197879858657244
+        },
+        "barrier": {
+          "intersection": 145,
+          "union": 261,
+          "iou": 0.5555555555555556
+        },
+        "other": {
+          "intersection": 120,
+          "union": 626,
+          "iou": 0.19169329073482427
+        },
+        "pedestrian": {
+          "intersection": 7,
+          "union": 30,
+          "iou": 0.23333333333333334
+        },
+        "pole": {
+          "intersection": 5,
+          "union": 233,
+          "iou": 0.02145922746781116
+        },
+        "road": {
+          "intersection": 6479,
+          "union": 8329,
+          "iou": 0.7778844999399688
+        },
+        "ground": {
+          "intersection": 19,
+          "union": 158,
+          "iou": 0.12025316455696203
+        },
+        "sidewalk": {
+          "intersection": 2844,
+          "union": 5220,
+          "iou": 0.5448275862068965
+        },
+        "vegetation": {
+          "intersection": 270,
+          "union": 1074,
+          "iou": 0.25139664804469275
+        },
+        "vehicle": {
+          "intersection": 59,
+          "union": 210,
+          "iou": 0.28095238095238095
+        }
+      }
+    },
+    "native_ssd_reference_vs_projected_fine_reference": {
+      "valid_voxels": 105652,
+      "occupancy_iou": 0.8845258871436882,
+      "occupancy_counts": {
+        "intersection": 15205,
+        "union": 17190,
+        "iou": 0.8845258871436882
+      },
+      "semantic_miou": 0.7973768452641204,
+      "classes_in_miou": 10,
+      "road_iou": 0.9553322842270912,
+      "per_class": {
+        "building": {
+          "intersection": 1999,
+          "union": 2249,
+          "iou": 0.8888394842152068
+        },
+        "barrier": {
+          "intersection": 215,
+          "union": 224,
+          "iou": 0.9598214285714286
+        },
+        "other": {
+          "intersection": 306,
+          "union": 479,
+          "iou": 0.6388308977035491
+        },
+        "pedestrian": {
+          "intersection": 9,
+          "union": 12,
+          "iou": 0.75
+        },
+        "pole": {
+          "intersection": 91,
+          "union": 114,
+          "iou": 0.7982456140350878
+        },
+        "road": {
+          "intersection": 7892,
+          "union": 8261,
+          "iou": 0.9553322842270912
+        },
+        "ground": {
+          "intersection": 126,
+          "union": 165,
+          "iou": 0.7636363636363637
+        },
+        "sidewalk": {
+          "intersection": 3765,
+          "union": 5029,
+          "iou": 0.7486577848478823
+        },
+        "vegetation": {
+          "intersection": 541,
+          "union": 728,
+          "iou": 0.7431318681318682
+        },
+        "vehicle": {
+          "intersection": 80,
+          "union": 110,
+          "iou": 0.7272727272727273
+        }
+      }
+    }
+  }
+}
