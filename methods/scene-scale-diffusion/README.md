@@ -188,7 +188,7 @@ CarlaSC 主实验、CarlaOcc 外部验证和 E2 对齐的结果索引见 [SSD �
 | Town07 Heavy `000000` 占据 IoU | 80.08% | 79.77% | 58.65% | 78.51% | 43.69% |
 | Town10 Medium `000000` 占据 IoU | 82.52% | 81.57% | 36.74% | 77.80% | 20.45% |
 
-正式 90–120 窗批次待核对不同交通序列的共同地图坐标和重叠区后再冻结清单。当下的序列内位姿可以排除同一路线的开发近邻，跨交通序列的空间独立性尚未核验。E2 已生成 Town07 Heavy `000000` 的 SSD 原生输出。PDD 侧目前可查同帧的成果图，需配对的实际粗输入、原生输出、坐标变换和有效掩码才能完成逐体素对齐。[PDD 同帧成果](../pdd/results/real-coarse-town07.png)
+正式 90–120 窗批次待核对不同交通序列的共同地图坐标和重叠区后再冻结清单。当下的序列内位姿可以排除同一路线的开发近邻，跨交通序列的空间独立性尚未核验。E2 已生成 Town07 Heavy `000000` 的 SSD 原生输出，后续用 PR #10 的 PDD 数组完成了同位置首帧对照。[首帧对照](#e2-同帧原生参考对齐)
 
 ### 六路线验证与跨序列坐标核验
 
@@ -303,7 +303,19 @@ Light `000449` 避开两端组的原始计时为 9,291.55 秒。单独复跑耗�
 
 从官方 CarlaSC Finer 档案提取 Town07 Heavy `000000` 的参考标签和二值有效区。核对两套参考的笛卡尔原点、轴向、物理边界和重映射标签。PDD 网格为 `256 × 256 × 16`，SSD 网格为 `128 × 128 × 8`，覆盖同一 **51.2 × 51.2 × 3 m** 体积。把高分辨率有效区按 `2 × 2 × 2` 子体素投到 SSD 网格后，两套掩码完全相同，均有 **115,203** 个有效体素。按官方的非空标签多数规则重建了 PDD `32 × 32 × 4` 的真实粗条件。高分辨率参考降到 SSD 网格后的参考间占据 IoU 为 **90.25%**，道路 IoU 为 **82.81%**。配对评分需在各自的原生参考上解释这部分分辨率差异。[公开数据](https://umich-curly.github.io/CarlaSC.github.io/download/) · [PDD 官方预处理](https://github.com/yuhengliu02/pyramid-discrete-diffusion/blob/964fca4bd56485e67e283ab56bc78bd11188bff6/Tools/data_process/carla_process.py)
 
-在同视角图中用橙框标出一个诊断用路口支路。SSD 原生参考中有 **570** 个道路列，PDD 高分辨率参考投影后有 **596** 个，重建的 PDD 粗条件有 **600** 个。SSD 预测在该框内无道路列。PDD 条件输入与参考已备齐，PDD 同帧预测仍缺。公开的中、细尺度权重各约 687 MB，Drive 连接器的单文件上限为 256 MiB，本机直连官方 Drive 分享地址超时。[同位置道路图](results/structure-consistency/e2-reference-preview.png) · [坐标、掩码和量化记录](results/structure-consistency/e2-reference-audit.json)
+首轮对齐核验在图中固定了一个支路框，并记录了逐体素量化后投影的参考道路。PR #10 随后补齐了同帧 PDD 的 S1 条件、S2 预测和 S3 V3 预测。复核通过后，首帧图按各网格的有效区先投影道路列、再在共同 XY 网格上并排显示，保留原有支路框。该框内，SSD 预测没有道路列，PDD 的 S1、S2、S3 都保留可见支路。公共评分留待统一开展。[首帧七图对照](results/structure-consistency/e2-first-frame-comparison.png) · [逐阶段记录](results/structure-consistency/e2-first-frame-comparison.json) · [原始对齐核验](results/structure-consistency/e2-reference-audit.json)
+
+Town10 Light `000609` 复用 SSD 原始 LiDAR 推理与 PDD 已归档的 S1、S2 和 S3 V3 输出。细尺度有效区投影后与 SSD 掩码逐格一致，共 **105,652** 个共同有效体素。原生评分使用各自尺度的参考。共同评分先剔除无效细体素，再用 `2 × 2 × 2` 块的非空多数标签，把 PDD 预测和细真值投到 SSD 网格，两份预测共用投影后的细真值。[逐类评分与来源](results/structure-consistency/e2-town10-light-000609.json) · [同位置七图](results/structure-consistency/e2-town10-light-000609.png) · [评分脚本](score_e2_town10.py)
+
+| 评分网格 | 预测 | 占据 IoU | 语义 mIoU | 道路 IoU |
+|---|---|---:|---:|---:|
+| 原生 | SSD | 81.08% | 37.32% | 84.61% |
+| 原生 | PDD S2 | 74.84% | 47.14% | 97.60% |
+| 原生 | PDD S3 V3 | 48.26% | 22.68% | 57.61% |
+| 共同 SSD 网格 | SSD | 81.36% | 36.81% | 86.01% |
+| 共同 SSD 网格 | PDD S3 V3 | 62.20% | 32.97% | 77.79% |
+
+共同网格上，两套参考之间的占据 IoU 为 **88.45%**、道路 IoU 为 **95.53%**，说明有效区相同的情况下，离散标签仍有差异。原生 SSD 和 PDD S3 评分分别与原运行和 PDD 归档逐窗表一致。图中 PDD S2 的主路和右侧分支在 S3 中仍可见，但交汇附近和下方路段更零碎。结论限于该窗和两种方法各自使用的输入。
 
 ### 复算与网页实跑
 

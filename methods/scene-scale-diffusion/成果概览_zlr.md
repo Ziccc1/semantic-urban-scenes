@@ -111,7 +111,11 @@
 
 结构补充实验的条件模型使用 `conditional_discrete_diffusion.tar`，本地 SHA-256 为 `896c45d969d4e170a2f8e896a394deee843e0e4889c91c6be0299c1795086923`。上游版本为 `a23745f37eddedefbf9b6069a0af8ec8b4d0f830`，扩散步数为 100。常规配对使用模型种子 42 和缺测种子 0，CarlaSC 模型随机性复验另用种子 43、44。原生数组和运行日志保存在本地 `outputs/scene-scale-diffusion/structure-consistency/`，交接时可按结果 JSON 中的窗口、观测档位和方向编号查找。[运行说明](README.md) · [CarlaOcc 适配脚本](adapt_carlaocc.py) · [端点对照脚本](endpoint_exposure.py) · [方向复验脚本](carlaocc_direction_replication.py)
 
-**E2 暂挂。** Town07 Heavy `000000` 已完成 SSD 原生预测、PDD 粗条件重建和参考网格对齐，得到 **115,203** 个共同有效体素。仍缺 PDD 同帧的原生中尺度和细尺度预测数组，拿到后才能完成模型间配对评分。[对齐核验](results/structure-consistency/e2-reference-audit.json) · [参考和 SSD 预测对照图](results/structure-consistency/e2-reference-preview.png)
+**E2 首帧同位置对照已完成。** Town07 Heavy `000000` 使用 PR #10 发布的 PDD S1、S2、S3 和细尺度参考数组，与同帧 SSD 原生观测及预测对齐。S1 与本地重建的粗条件完全一致，PDD 细尺度参考也与本地核验过的参考完全一致。共同有效区投到 SSD 网格上有 **115,203** 个体素。[对齐核验](results/structure-consistency/e2-reference-audit.json) · [首帧对照图](results/structure-consistency/e2-first-frame-comparison.png) · [逐阶段记录](results/structure-consistency/e2-first-frame-comparison.json)
+
+在先前固定的支路框内，SSD 预测没有道路列。PDD 的粗条件已经包含该支路，中、细尺度预测仍能看到它，分别与细尺度参考重合 **598** 和 **595** 个俯视道路列。这里按原生有效体素先取俯视道路、再投到共同 XY 网格，展示的是选定支路的结构变化。两种模型各自使用原有输入，公共评分和多窗对照留待组内统一开展。[复算脚本](compare_e2_first_frame.py)
+
+**Town10 Light `000609` 配对评分已完成。** 在 **105,652** 个共同有效体素上，以投影后的细尺度真值为共同参考，SSD 与 PDD S3 V3 的占据 IoU 分别为 **81.36%**、**62.20%**，道路 IoU 分别为 **86.01%**、**77.79%**。原生尺度分数另外记录。两种方法输入各异，该窗评分单独报告。[完整评分](results/structure-consistency/e2-town10-light-000609.json) · [同位置对照图](results/structure-consistency/e2-town10-light-000609.png) · [评分口径与逐阶段表](README.md#e2-同帧原生参考对齐)
 
 ## 队友可以直接接收哪些文件
 
