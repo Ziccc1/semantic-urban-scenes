@@ -6,8 +6,9 @@
     "verified_member_access": null,
     "request_route": "向 PDD 归档维护人按下列原包名称申请。取得材料后按 SHA256.json 和复核脚本检验。"
   },
-  "e2_common_domain_verified": false,
-  "public_evaluation_completed": false,
+  "score_report": "methods/scene-scale-diffusion/results/structure-consistency/e2-four-window-scores.json",
+  "e2_common_domain_verified": true,
+  "public_evaluation_completed": true,
   "windows": {
     "Town07_Heavy-000000": {
       "index": "Town07_Heavy-000000.json",
@@ -18,8 +19,8 @@
         "pdd_material_prepared": true,
         "shared_archive_uploaded": false,
         "shared_archive_access_verified": null,
-        "common_mask_verified": false,
-        "public_evaluation_completed": false
+        "common_mask_verified": true,
+        "public_evaluation_completed": true
       },
       "carlasc_member_directory": "Cartesian/Val/Town07_Heavy/cartesian/evaluation_fine",
       "owner_archive": {
@@ -61,8 +62,8 @@
         "pdd_material_prepared": true,
         "shared_archive_uploaded": false,
         "shared_archive_access_verified": null,
-        "common_mask_verified": false,
-        "public_evaluation_completed": false
+        "common_mask_verified": true,
+        "public_evaluation_completed": true
       },
       "carlasc_member_directory": "Cartesian/Val/Town07_Light/cartesian/evaluation_fine",
       "owner_archive": {
@@ -104,8 +105,8 @@
         "pdd_material_prepared": true,
         "shared_archive_uploaded": false,
         "shared_archive_access_verified": null,
-        "common_mask_verified": false,
-        "public_evaluation_completed": false
+        "common_mask_verified": true,
+        "public_evaluation_completed": true
       },
       "carlasc_member_directory": "Cartesian/Test/Town10_Medium/cartesian/evaluation_fine",
       "owner_archive": {
@@ -147,8 +148,8 @@
         "pdd_material_prepared": true,
         "shared_archive_uploaded": false,
         "shared_archive_access_verified": null,
-        "common_mask_verified": false,
-        "public_evaluation_completed": false
+        "common_mask_verified": true,
+        "public_evaluation_completed": true
       },
       "carlasc_member_directory": "Cartesian/Test/Town10_Light/cartesian/evaluation_fine",
       "owner_archive": {

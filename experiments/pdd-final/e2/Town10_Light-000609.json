@@ -28,9 +28,9 @@
     "pdd_generated_xy": 65536,
     "pdd_generated_xyz": 1048576,
     "pdd_fine_support_on_ssd_grid": 105652,
-    "shared_valid_xyz": null,
-    "shared_elementwise_verified": null,
-    "pair_scored": false,
+    "shared_valid_xyz": 105652,
+    "shared_elementwise_verified": true,
+    "pair_scored": true,
     "existing_material": {
       "e2_arrays": "PDD-3B_batch01/e2_inputs/Town10_Light-000609",
       "run_archive": "PDD-3B_batch01/runs/batch01-7bd963413a-02-Town10_Light-000609",
@@ -390,7 +390,7 @@
     "pdd_material_prepared": true,
     "shared_archive_uploaded": false,
     "shared_archive_access_verified": null,
-    "common_mask_verified": false,
-    "public_evaluation_completed": false
+    "common_mask_verified": true,
+    "public_evaluation_completed": true
   }
 }
