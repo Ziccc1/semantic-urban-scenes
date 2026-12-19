@@ -15,9 +15,11 @@
 
 PDD 原生网格沿右手 XYZ 且 +Z 向上，局部米制边界为 `[-25.6,-25.6,-2]` 至 `[25.6,25.6,1]`。S1、S2、S3 体素尺寸分别为 `[1.6,1.6,0.75]`、`[0.8,0.8,0.375]`、`[0.2,0.2,0.1875]` m。原生学习映射见老包和冻结正式协议。 [冻结协议](../provenance/PDD-3A/frozen_protocol.json)
 
-PDD 有效域来自 CarlaSC Finer 的原生掩码，掩码 0 表示未知。S3 生成覆盖以九块坐标复算。投影到 SSD 格子时，每组对齐的 `2×2×2` 子格内任一 PDD 有效格即形成支持。语义投影在有效非空子格中取众数，同票取较小 ID。共同评价域需先核对 SSD 同帧的轴序、边界、标签映射和有效掩码，再逐元素计算 `SSD 有效域 & 对齐后的 PDD 支持域`。四窗的共同域核验与公共评分均待完成。
+PDD 有效域来自 CarlaSC Finer 的原生掩码，掩码 0 表示未知。S3 生成覆盖以九块坐标复算。投影到 SSD 格子时，每组对齐的 `2×2×2` 子格内任一 PDD 有效格即形成支持。语义投影在有效非空子格中取众数，同票取较小 ID。共同评价域需先核对 SSD 同帧的轴序、边界、标签映射和有效掩码，再逐元素计算 `SSD 有效域 & 对齐后的 PDD 支持域`。四窗的共同域核验与配对评分已完成，见[配对结果与范围](../E2_交接状态.md)。
 
-在含 NumPy 的环境中，从仓库根目录核查仓库资产。收到三个 ZIP 后可增加 `--zip-dir <含三个 ZIP 的目录>` 参数，独立复核 ZIP 字节、成员哈希、PDD 有效域与投影。
+总索引的 `score_report` 指向仓库根目录下的联合评分 JSON，按 `windows[样本 ID]` 读取 `support` 和 `common_grid_scores`。各窗交接包未内嵌联合掩码和分数，`common_mask` 与 `paired_scores` 保留为空。
+
+以下脚本只核查 PDD 资产，输出中的 `shared_mask_verified` 与 `scoring_executed` 仅表示本次脚本执行范围。核对已发布的联合评分见[评测复核命令](../benchmark/protocol.md)。从仓库根目录运行，需 NumPy。收到三个 ZIP 后可增加 `--zip-dir <含三个 ZIP 的目录>` 参数，独立复核 ZIP 字节、成员哈希、PDD 有效域与投影。
 
 ```powershell
 python -B experiments/pdd-final/e2/verify.py --repo .

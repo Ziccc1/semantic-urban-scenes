@@ -1,0 +1,10 @@
+source,dataset,table,condition,method,scales,miou_voxel,ma_voxel,miou_point,ma_point,miou,ma,f3d,mmd,url
+paper,CarlaSC,1,point_cloud,DiscreteDiff,s4,0.3855,0.5997,0.2841,0.4406,,,0.357,0.261,https://yuheng.ink/project-page/pyramid-discrete-diffusion/papers/Pyramid_Diffusion_for_Fine_3D_Large_Scene_Generation.pdf#page=8
+paper,CarlaSC,1,coarse_scene,DiscreteDiff,s4,0.5252,0.7723,0.2793,0.4313,,,0.359,0.284,https://yuheng.ink/project-page/pyramid-discrete-diffusion/papers/Pyramid_Diffusion_for_Fine_3D_Large_Scene_Generation.pdf#page=8
+paper,CarlaSC,1,coarse_scene,P-DiscreteDiff,s1>s2>s4,0.5575,0.7870,0.2978,0.4661,,,0.342,0.274,https://yuheng.ink/project-page/pyramid-discrete-diffusion/papers/Pyramid_Diffusion_for_Fine_3D_Large_Scene_Generation.pdf#page=8
+paper,CarlaSC,4,coarse_scene,pyramid_ablation,s1>s4,0.525,,0.279,,,,0.36,0.28,https://yuheng.ink/project-page/pyramid-discrete-diffusion/papers/Pyramid_Diffusion_for_Fine_3D_Large_Scene_Generation.pdf#page=9
+paper,CarlaSC,4,coarse_scene,pyramid_ablation,s1>s2>s4,0.558,,0.298,,,,0.34,0.27,https://yuheng.ink/project-page/pyramid-discrete-diffusion/papers/Pyramid_Diffusion_for_Fine_3D_Large_Scene_Generation.pdf#page=9
+paper,CarlaSC,4,coarse_scene,pyramid_ablation,s1>s2>s3>s4,0.559,,0.296,,,,0.34,0.28,https://yuheng.ink/project-page/pyramid-discrete-diffusion/papers/Pyramid_Diffusion_for_Fine_3D_Large_Scene_Generation.pdf#page=9
+paper,CarlaSC,5,unconditional,P-DiscreteDiff,s1,,,,,0.180,0.427,0.29,0.16,https://yuheng.ink/project-page/pyramid-discrete-diffusion/papers/Pyramid_Diffusion_for_Fine_3D_Large_Scene_Generation.pdf#page=12
+paper,CarlaSC,5,unconditional,P-DiscreteDiff,s2,,,,,0.437,0.668,0.29,0.18,https://yuheng.ink/project-page/pyramid-discrete-diffusion/papers/Pyramid_Diffusion_for_Fine_3D_Large_Scene_Generation.pdf#page=12
+paper,CarlaSC,5,unconditional,P-DiscreteDiff,s4,,,,,0.680,0.857,0.32,0.23,https://yuheng.ink/project-page/pyramid-discrete-diffusion/papers/Pyramid_Diffusion_for_Fine_3D_Large_Scene_Generation.pdf#page=12

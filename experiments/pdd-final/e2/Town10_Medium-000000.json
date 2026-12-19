@@ -28,9 +28,9 @@
     "pdd_generated_xy": 65536,
     "pdd_generated_xyz": 1048576,
     "pdd_fine_support_on_ssd_grid": 105282,
-    "shared_valid_xyz": null,
-    "shared_elementwise_verified": null,
-    "pair_scored": false,
+    "shared_valid_xyz": 105282,
+    "shared_elementwise_verified": true,
+    "pair_scored": true,
     "package": "PDD_E2_Town10_Medium_000000.zip",
     "package_sha256": "ee943d793d4e0d0fa546f3a8cb0ef6257b52f2cff2b4af8c3a13e4dc07bf4889",
     "package_bytes": 942889,
@@ -392,7 +392,7 @@
     "pdd_material_prepared": true,
     "shared_archive_uploaded": false,
     "shared_archive_access_verified": null,
-    "common_mask_verified": false,
-    "public_evaluation_completed": false
+    "common_mask_verified": true,
+    "public_evaluation_completed": true
   }
 }

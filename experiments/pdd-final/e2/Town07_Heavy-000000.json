@@ -296,7 +296,7 @@
     "pdd_material_prepared": true,
     "shared_archive_uploaded": false,
     "shared_archive_access_verified": null,
-    "common_mask_verified": false,
-    "public_evaluation_completed": false
+    "common_mask_verified": true,
+    "public_evaluation_completed": true
   }
 }
