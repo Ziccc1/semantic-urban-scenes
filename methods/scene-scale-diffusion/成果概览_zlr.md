@@ -1,6 +1,6 @@
 # Scene-Scale Diffusion 成果与交接
 
-贡献者 `zlr2005` · 更新于 2026-12-10
+贡献者 `zlr2005` · [基础评测、缺测与端点复核](../../experiments/ssd-final/summary.md)
 
 已使用官方公开权重完成 CarlaSC 上的 **14 个种子无条件生成、5 帧语义场景补全评估、2 个平台样例包导出**。下面的图片、指标、代码和样例入口可用于平台接入、组内汇报及报告撰写。
 
@@ -113,7 +113,7 @@
 
 **E2 首帧同位置对照已完成。** Town07 Heavy `000000` 使用 PR #10 发布的 PDD S1、S2、S3 和细尺度参考数组，与同帧 SSD 原生观测及预测对齐。S1 与本地重建的粗条件完全一致，PDD 细尺度参考也与本地核验过的参考完全一致。共同有效区投到 SSD 网格上有 **115,203** 个体素。[对齐核验](results/structure-consistency/e2-reference-audit.json) · [首帧对照图](results/structure-consistency/e2-first-frame-comparison.png) · [逐阶段记录](results/structure-consistency/e2-first-frame-comparison.json)
 
-在先前固定的支路框内，SSD 预测没有道路列。PDD 的粗条件已经包含该支路，中、细尺度预测仍能看到它，分别与细尺度参考重合 **598** 和 **595** 个俯视道路列。这里按原生有效体素先取俯视道路、再投到共同 XY 网格，展示的是选定支路的结构变化。两种模型各自使用原有输入，公共评分和多窗对照留待组内统一开展。[复算脚本](compare_e2_first_frame.py)
+在先前固定的支路框内，SSD 预测没有道路列。PDD 的粗条件已经包含该支路，中、细尺度预测仍能看到它，分别与细尺度参考重合 **598** 和 **595** 个俯视道路列。这里按原生有效体素先取俯视道路、再投到共同 XY 网格，展示的是选定支路的结构变化。PR #12 已完成四窗共同有效域核验及配对评分。[四窗报告](results/structure-consistency/e2-four-window-scores.md) · [SSD 评测交付](../../experiments/ssd-final/README.md) [复算脚本](compare_e2_first_frame.py)
 
 **Town10 Light `000609` 配对评分已完成。** 在 **105,652** 个共同有效体素上，以投影后的细尺度真值为共同参考，SSD 与 PDD S3 V3 的占据 IoU 分别为 **81.36%**、**62.20%**，道路 IoU 分别为 **86.01%**、**77.79%**。原生尺度分数另外记录。两种方法输入各异，该窗评分单独报告。[完整评分](results/structure-consistency/e2-town10-light-000609.json) · [同位置对照图](results/structure-consistency/e2-town10-light-000609.png) · [评分口径与逐阶段表](README.md#e2-同帧原生参考对齐)
 

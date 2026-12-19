@@ -1,0 +1,6 @@
+source,dataset,method,occupancy_iou,semantic_miou,road_iou,tables,url
+paper,CarlaSC Test,LMSCNet SS,0.8598,0.4253,,3,https://arxiv.org/pdf/2301.00527#page=5
+paper,CarlaSC Test,SSCNet Full,0.8069,0.4191,,3,https://arxiv.org/pdf/2301.00527#page=5
+paper,CarlaSC Test,MotionSC T=1,0.8646,0.4631,,3,https://arxiv.org/pdf/2301.00527#page=5
+paper,CarlaSC Test,Our network w/o Diffusion,0.8070,0.3994,0.8902,3+4,https://arxiv.org/pdf/2301.00527#page=6
+paper,CarlaSC Test,Discrete Diffusion,0.8061,0.4583,0.8457,3+4,https://arxiv.org/pdf/2301.00527#page=6

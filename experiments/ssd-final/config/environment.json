@@ -1,0 +1,8 @@
+{
+  "base_commit": "b4f0d118763d046979a857ee3caf90930268edf6",
+  "upstream_revision_recorded": "a23745f37eddedefbf9b6069a0af8ec8b4d0f830",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "sampling_timer": "perf_counter around model.sample through CPU numpy conversion, excludes model loading and file IO",
+  "verification": "CPU, Python >=3.10, NumPy, Pillow, PyYAML"
+}

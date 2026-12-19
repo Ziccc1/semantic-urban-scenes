@@ -1,0 +1,39 @@
+{
+  "checkpoint": "conditional_discrete_diffusion.tar",
+  "sha256": "896c45d969d4e170a2f8e896a394deee843e0e4889c91c6be0299c1795086923",
+  "unconditional_inventory_only": {
+    "name": "discrete_diffusion.tar",
+    "sha256": "8454fe3d747f4dfd1335a402cd552b0a2fa4439b824b865ee73d9eb0e685e580"
+  },
+  "steps": 100,
+  "batch_size": 1,
+  "seed": 42,
+  "repeat_seeds": [
+    43,
+    44
+  ],
+  "thinning_seed": 0,
+  "retained_percent": [
+    100,
+    50,
+    25
+  ],
+  "endpoint_radius_m": 0.8,
+  "neighbors": 4,
+  "candidates_per_run": 1,
+  "shape_xyz": [
+    128,
+    128,
+    8
+  ],
+  "origin_m": [
+    -25.6,
+    -25.6,
+    -2
+  ],
+  "voxel_m": [
+    0.4,
+    0.4,
+    0.375
+  ]
+}
