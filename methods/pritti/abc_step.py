@@ -4,18 +4,24 @@ import time
 import numpy as np
 import torch
 
+MIN_MISSING_RUN_COLUMNS = 4
+
 
 def road(raster):
     return np.asarray(raster.road.data)
 
 
 def check(previous, candidate):
-    old, new = road(previous)[0], road(candidate)[127]
+    return check_roads(road(previous), road(candidate))
+
+
+def check_roads(previous, candidate):
+    old, new = previous[0], candidate[127]
     old_valid, new_valid = np.isfinite(old), np.isfinite(new)
     missing = old_valid & ~new_valid
     indices = np.flatnonzero(missing)
     missing_runs = np.split(indices, np.flatnonzero(np.diff(indices) > 1) + 1)
-    runs = [run for run in missing_runs if len(run) >= 4]
+    runs = [run for run in missing_runs if len(run) >= MIN_MISSING_RUN_COLUMNS]
     both = old_valid & new_valid
     metrics = {
         "crossing_columns": int(both.sum()),
@@ -51,7 +57,12 @@ def run_step(pipeline, condition, keep, labels, config, cfg, previous, strategy,
     candidates = []
     if save_candidate:
         save_candidate("first", first, initial, None)
-    if runs and strategy in ("D", "E"):
+    lightweight = None
+    checked_raster = None
+    if runs and strategy == "F":
+        from road_repair_inference import repair_raster
+        checked_raster, lightweight = repair_raster(previous, initial, first[2][0], pipeline.decoder.config)
+    if runs and strategy in ("D", "E", "F") and checked_raster is None:
         from candidate_selection import evaluate_candidates
         result, candidates, repair_mask = evaluate_candidates(
             first, initial, before, runs, keep, seed, strategy,
@@ -78,7 +89,7 @@ def run_step(pipeline, condition, keep, labels, config, cfg, previous, strategy,
             result, adopted = candidate, True
         if strategy == "C":
             kept_delta = float((candidate[0][0] - latent[0]).abs()[mask[0].bool()].max().item())
-    final = decode(result)
+    final = checked_raster if checked_raster is not None else decode(result)
     after, _ = check(previous, final)
     torch.cuda.synchronize()
     record = {
@@ -86,8 +97,13 @@ def run_step(pipeline, condition, keep, labels, config, cfg, previous, strategy,
         "calls": calls, "adopted_retry": adopted, "first": before, "final": after,
         "seconds": time.perf_counter() - start, "repair_kept_latent_max_delta": kept_delta,
     }
-    if strategy in ("D", "E"):
+    if strategy in ("D", "E", "F"):
         record["candidates"] = candidates
         record["selected"] = next((item["id"] for item in candidates if item["selected"]), "first")
         record["retry_seed"] = None
+    if strategy == "F":
+        record["lightweight"] = lightweight
+        record["road_repair_reencoded"] = False
+        if checked_raster is not None:
+            record["selected"] = "unet"
     return result, final, record, repair_mask

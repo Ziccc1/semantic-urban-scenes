@@ -1,0 +1,19 @@
+{
+  "task": "pilot",
+  "cases": [
+    {
+      "id": "2905",
+      "latent": "outputs/pritti-outpaint/val-latents-fixed/latent_cache/2013_05_28_drive_0005_sync/val/2905/lvae_latent.gz",
+      "first": "outputs/pritti-outpaint/batch-100/attempts/screen-c4b43kb3/outputs/visualizations/seed_0/scene_0_step_1/adopted_latent.pt"
+    },
+    {
+      "id": "2964",
+      "latent": "outputs/pritti-outpaint/val-latents-fixed/latent_cache/2013_05_28_drive_0009_sync/val/2964/lvae_latent.gz",
+      "first": "outputs/pritti-outpaint/batch-100/attempts/screen-ud04cujb/outputs/visualizations/seed_0/scene_0_step_1/adopted_latent.pt"
+    },
+    {
+      "id": "11227",
+      "latent": "outputs/pritti-outpaint/val-latents-fixed/latent_cache/2013_05_28_drive_0000_sync/val/11227/lvae_latent.gz"
+    }
+  ]
+}

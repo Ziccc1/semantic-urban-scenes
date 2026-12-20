@@ -15,6 +15,14 @@ from pritti.autoencoder.modeling.models.lvae.lvae_wrapper import LVAEDecoderWrap
 from pritti.diffusion.modeling.ldm_pipeline import LDMPipeline
 
 
+def load_pipeline(checkpoint):
+    return LDMPipeline(
+        decoder=LVAEDecoderWrapper.from_pretrained(checkpoint / "decoder", local_files_only=True),
+        transformer=DiTTransformer2DModel.from_pretrained(checkpoint / "transformer", local_files_only=True),
+        scheduler=DDPMScheduler.from_pretrained(checkpoint / "scheduler", local_files_only=True),
+    ).to("cuda")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("checkpoint", type=Path)
@@ -27,17 +35,7 @@ def main():
 
     torch.manual_seed(0)
     torch.cuda.reset_peak_memory_stats()
-    pipeline = LDMPipeline(
-        decoder=LVAEDecoderWrapper.from_pretrained(
-            args.checkpoint / "decoder", local_files_only=True
-        ),
-        transformer=DiTTransformer2DModel.from_pretrained(
-            args.checkpoint / "transformer", local_files_only=True
-        ),
-        scheduler=DDPMScheduler.from_pretrained(
-            args.checkpoint / "scheduler", local_files_only=True
-        ),
-    ).to("cuda")
+    pipeline = load_pipeline(args.checkpoint)
     torch.cuda.synchronize()
     start = time.perf_counter()
     captured = {}

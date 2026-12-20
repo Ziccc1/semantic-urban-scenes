@@ -32,7 +32,25 @@ run() {
         experiment_uid=2025.06.03.17.23.30
 }
 
-if [[ "$mode" == batch-item ]]; then
+if [[ "$mode" == lightweight ]]; then
+    sample="${2:?Provide sequence/val/frame}"
+    export PRITTI_ROAD_REPAIR_WEIGHTS="${3:?Provide the road U-Net checkpoint}"
+    case "$PRITTI_ROAD_REPAIR_WEIGHTS" in
+        /*) ;;
+        *) PRITTI_ROAD_REPAIR_WEIGHTS="$PWD/$PRITTI_ROAD_REPAIR_WEIGHTS" ;;
+    esac
+    test -f "$PRITTI_ROAD_REPAIR_WEIGHTS"
+    input="$PRITTI_EXP_ROOT/lightweight-inputs/${sample//\//_}"
+    test -f "$latents/$sample/lvae_latent.gz"
+    mkdir -p "$input/$sample"
+    cp -n "$latents/$sample/lvae_latent.gz" "$input/$sample/lvae_latent.gz"
+    output="${4:?Provide output path}"
+    case "$output" in
+        /*) ;;
+        *) output="$PWD/$output" ;;
+    esac
+    run F "$input" 1 1 "$output"
+elif [[ "$mode" == batch-item ]]; then
     strategy="${2:?Provide A or E}"
     [[ "$strategy" == A || "$strategy" == E ]]
     run "$strategy" "${3:?Provide input cache}" "${6:-1}" "${4:?Provide step count}" "${5:?Provide output path}"
@@ -113,6 +131,6 @@ elif [[ "$mode" == full ]]; then
     done
     "$python" "$repo/methods/pritti/render_candidate_report.py" "$result"
 else
-    echo "Usage: $0 screen [COUNT] | compare SEQUENCE/val/FRAME | full SEQUENCE/val/FRAME [SEEDS_PER_MASK]" >&2
+    echo "Usage: $0 screen [COUNT] | compare SEQUENCE/val/FRAME | full SEQUENCE/val/FRAME [SEEDS_PER_MASK] | lightweight SEQUENCE/val/FRAME CHECKPOINT OUTPUT" >&2
     exit 2
 fi
