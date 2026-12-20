@@ -1,0 +1,9 @@
+﻿sample,seed,strategy,step,written,targets,kept,retention
+0010-2813,0,display_only,5,False,10,,
+0010-2813,0,feedback,5,True,10,,
+0010-3129,0,display_only,3,False,8,,
+0010-3129,0,feedback,3,True,8,,
+0009-11304,0,display_only,4,False,4,1,0.25
+0009-11304,0,feedback,4,True,4,1,0.25
+0010-2623,0,display_only,2,False,3,,
+0010-2623,0,feedback,2,False,3,,

@@ -1,0 +1,4 @@
+﻿sample,seed,step,targets,display_only,feedback,paired_observation,delta_pp
+0010-2813,0,5,10,,,False,
+0010-3129,0,3,8,,,False,
+0009-11304,0,4,4,1,1,True,0.0

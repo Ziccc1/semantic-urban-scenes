@@ -1,0 +1,53 @@
+{
+  "strategy": "F",
+  "first_seed": 0,
+  "retry_seed": null,
+  "calls": 1,
+  "adopted_retry": false,
+  "first": {
+    "crossing_columns": 28,
+    "missing_columns": 20,
+    "longest_missing_run_m": 2.75,
+    "road_height_p95_m": 0.4395286560058594
+  },
+  "final": {
+    "crossing_columns": 36,
+    "missing_columns": 12,
+    "longest_missing_run_m": 1.5,
+    "road_height_p95_m": 0.4385490417480469
+  },
+  "seconds": 179.846617616,
+  "repair_kept_latent_max_delta": null,
+  "candidates": [],
+  "selected": "unet",
+  "lightweight": {
+    "before": {
+      "crossing_columns": 28,
+      "missing_columns": 20,
+      "longest_missing_run_m": 2.75,
+      "road_height_p95_m": 0.4395286560058594
+    },
+    "candidate": {
+      "crossing_columns": 36,
+      "missing_columns": 12,
+      "longest_missing_run_m": 1.5,
+      "road_height_p95_m": 0.4385490417480469
+    },
+    "after": {
+      "crossing_columns": 36,
+      "missing_columns": 12,
+      "longest_missing_run_m": 1.5,
+      "road_height_p95_m": 0.4385490417480469
+    },
+    "adopted": true,
+    "reason": "improved",
+    "added_cells": 102,
+    "blocked_merge_components": 0,
+    "new_building_overlap": 0,
+    "protected_changes": 0,
+    "seconds": 0.019419670003117062
+  },
+  "road_repair_reencoded": false,
+  "sample": "outputs/pritti-outpaint/lightweight-inputs/2013_05_28_drive_0006_sync_val_4136/2013_05_28_drive_0006_sync/val/4136",
+  "step": 1
+}

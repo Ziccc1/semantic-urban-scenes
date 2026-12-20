@@ -1,0 +1,13 @@
+{
+  "baseline": {
+    "reaches_far_edge": false,
+    "far_edge_connected_columns": 0,
+    "farthest_reachable_x_m": 158.75
+  },
+  "gated": {
+    "reaches_far_edge": true,
+    "far_edge_connected_columns": 9,
+    "farthest_reachable_x_m": 224.0
+  },
+  "connectivity": "4-neighbor finite road cells"
+}

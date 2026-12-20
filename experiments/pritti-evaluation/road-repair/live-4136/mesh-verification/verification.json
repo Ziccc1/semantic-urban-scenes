@@ -1,0 +1,21 @@
+{
+  "frame": "4136",
+  "diffusion_calls": 1,
+  "first": {
+    "crossing_columns": 28,
+    "missing_columns": 20,
+    "longest_missing_run_m": 2.75,
+    "road_height_p95_m": 0.4395286560058594
+  },
+  "final": {
+    "crossing_columns": 36,
+    "missing_columns": 12,
+    "longest_missing_run_m": 1.5,
+    "road_height_p95_m": 0.4385490417480469
+  },
+  "new_raster_cells_in_exported_road_mesh": 102,
+  "new_cells_at_first_generated_row": 8,
+  "new_road_surface_triangles_touching_edited_cells": 183,
+  "triangles_joining_two_blocks_before": 0,
+  "triangles_joining_two_blocks_after": 0
+}

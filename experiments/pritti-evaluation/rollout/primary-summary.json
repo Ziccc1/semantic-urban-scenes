@@ -1,0 +1,31 @@
+{
+  "display_only": {
+    "n": 40,
+    "generated_224": 14,
+    "plane_224": 13,
+    "height_224": 12,
+    "calls": 213,
+    "writes": 0,
+    "observable_repairs": 1,
+    "kept": 1,
+    "targets": 4
+  },
+  "feedback": {
+    "n": 40,
+    "generated_224": 14,
+    "plane_224": 13,
+    "height_224": 12,
+    "calls": 213,
+    "writes": 3,
+    "observable_repairs": 1,
+    "kept": 1,
+    "targets": 4
+  },
+  "first_write": {
+    "pairs_with_write": 3,
+    "observable_pairs": 1,
+    "targets": 4,
+    "display_only": 1,
+    "feedback": 1
+  }
+}

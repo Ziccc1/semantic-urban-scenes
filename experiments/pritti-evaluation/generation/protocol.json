@@ -1,0 +1,9 @@
+{
+  "batch": 96,
+  "size": 50000,
+  "seed_policy": "torch+numpy+python: batch start ID",
+  "steps": 250,
+  "guidance": 1.0,
+  "model": "ldm_b",
+  "version": "72d65ece5109b7eaa221ac4884d51c737f4d68b8b30cad703b4021ce65b4d226"
+}

@@ -1,0 +1,106 @@
+{
+  "sequences": {
+    "2013_05_28_drive_0009_sync": 0,
+    "2013_05_28_drive_0010_sync": 11
+  },
+  "eligible_cached_frames": 11,
+  "world_blocks_128m": 1,
+  "separation_from_known_screen_m": 64,
+  "minimum_cached_original_road_columns": 4,
+  "pilot_frames_excluded": [
+    "2013_05_28_drive_0009_sync/val/7816",
+    "2013_05_28_drive_0009_sync/val/3592",
+    "2013_05_28_drive_0010_sync/val/3233",
+    "2013_05_28_drive_0010_sync/val/432"
+  ],
+  "candidates": [
+    {
+      "sample": "2013_05_28_drive_0010_sync/val/930",
+      "original_road_columns": 54,
+      "xy_m": [
+        -2340.063715,
+        791.3355519
+      ]
+    },
+    {
+      "sample": "2013_05_28_drive_0010_sync/val/931",
+      "original_road_columns": 54,
+      "xy_m": [
+        -2339.427287,
+        790.0843863
+      ]
+    },
+    {
+      "sample": "2013_05_28_drive_0010_sync/val/932",
+      "original_road_columns": 55,
+      "xy_m": [
+        -2338.794298,
+        788.8402231
+      ]
+    },
+    {
+      "sample": "2013_05_28_drive_0010_sync/val/933",
+      "original_road_columns": 55,
+      "xy_m": [
+        -2338.159198,
+        787.598586
+      ]
+    },
+    {
+      "sample": "2013_05_28_drive_0010_sync/val/934",
+      "original_road_columns": 56,
+      "xy_m": [
+        -2337.521934,
+        786.3671913
+      ]
+    },
+    {
+      "sample": "2013_05_28_drive_0010_sync/val/935",
+      "original_road_columns": 57,
+      "xy_m": [
+        -2336.876446,
+        785.1491149
+      ]
+    },
+    {
+      "sample": "2013_05_28_drive_0010_sync/val/936",
+      "original_road_columns": 56,
+      "xy_m": [
+        -2336.220848,
+        783.9377272
+      ]
+    },
+    {
+      "sample": "2013_05_28_drive_0010_sync/val/937",
+      "original_road_columns": 57,
+      "xy_m": [
+        -2335.551153,
+        782.7371809
+      ]
+    },
+    {
+      "sample": "2013_05_28_drive_0010_sync/val/938",
+      "original_road_columns": 57,
+      "xy_m": [
+        -2334.868155,
+        781.54399
+      ]
+    },
+    {
+      "sample": "2013_05_28_drive_0010_sync/val/939",
+      "original_road_columns": 57,
+      "xy_m": [
+        -2334.173484,
+        780.3562212
+      ]
+    },
+    {
+      "sample": "2013_05_28_drive_0010_sync/val/940",
+      "original_road_columns": 57,
+      "xy_m": [
+        -2333.458671,
+        779.1803325
+      ]
+    }
+  ]
+}

@@ -1,0 +1,811 @@
+{
+  "task": "rollout",
+  "steps": 5,
+  "strategies": [
+    "display_only",
+    "feedback"
+  ],
+  "pair_conditions": true,
+  "cases": [
+    {
+      "id": "0009-4678",
+      "source": "2013_05_28_drive_0009_sync/train/4678",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/4678",
+      "space_block": [
+        -21,
+        1
+      ],
+      "xy_m": [
+        -2598.122761,
+        255.1684856
+      ],
+      "road_type_hint": "straight",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 22,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-9676",
+      "source": "2013_05_28_drive_0009_sync/train/9676",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/9676",
+      "space_block": [
+        -20,
+        -1
+      ],
+      "xy_m": [
+        -2519.329728,
+        -83.00896577
+      ],
+      "road_type_hint": "straight",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 28,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-4309",
+      "source": "2013_05_28_drive_0009_sync/train/4309",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/4309",
+      "space_block": [
+        -21,
+        0
+      ],
+      "xy_m": [
+        -2651.833894,
+        33.68846108
+      ],
+      "road_type_hint": "straight",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 24,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0010-2813",
+      "source": "2013_05_28_drive_0010_sync/train/2813",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0010_sync/train/2813",
+      "space_block": [
+        -11,
+        12
+      ],
+      "xy_m": [
+        -1378.499268,
+        1590.952374
+      ],
+      "road_type_hint": "straight",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 47,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0010-1065",
+      "source": "2013_05_28_drive_0010_sync/train/1065",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0010_sync/train/1065",
+      "space_block": [
+        -17,
+        5
+      ],
+      "xy_m": [
+        -2168.658846,
+        757.8570337
+      ],
+      "road_type_hint": "straight",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 36,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-442",
+      "source": "2013_05_28_drive_0009_sync/train/442",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/442",
+      "space_block": [
+        -19,
+        -2
+      ],
+      "xy_m": [
+        -2410.492332,
+        -194.6232675
+      ],
+      "road_type_hint": "straight",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 23,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-13043",
+      "source": "2013_05_28_drive_0009_sync/train/13043",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/13043",
+      "space_block": [
+        -20,
+        1
+      ],
+      "xy_m": [
+        -2556.222435,
+        148.6670053
+      ],
+      "road_type_hint": "straight",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 23,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0010-3129",
+      "source": "2013_05_28_drive_0010_sync/train/3129",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0010_sync/train/3129",
+      "space_block": [
+        -11,
+        15
+      ],
+      "xy_m": [
+        -1391.194596,
+        1933.813423
+      ],
+      "road_type_hint": "straight",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 46,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-11304",
+      "source": "2013_05_28_drive_0009_sync/train/11304",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/11304",
+      "space_block": [
+        -22,
+        -2
+      ],
+      "xy_m": [
+        -2797.689116,
+        -133.9813034
+      ],
+      "road_type_hint": "curve",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 25,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-1949",
+      "source": "2013_05_28_drive_0009_sync/train/1949",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/1949",
+      "space_block": [
+        -23,
+        -3
+      ],
+      "xy_m": [
+        -2856.018386,
+        -274.1081225
+      ],
+      "road_type_hint": "curve",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 28,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-12066",
+      "source": "2013_05_28_drive_0009_sync/train/12066",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/12066",
+      "space_block": [
+        -23,
+        0
+      ],
+      "xy_m": [
+        -2865.921581,
+        16.2175233
+      ],
+      "road_type_hint": "curve",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 23,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0010-777",
+      "source": "2013_05_28_drive_0010_sync/train/777",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0010_sync/train/777",
+      "space_block": [
+        -19,
+        7
+      ],
+      "xy_m": [
+        -2422.040192,
+        985.3227906
+      ],
+      "road_type_hint": "curve",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 30,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-8124",
+      "source": "2013_05_28_drive_0009_sync/train/8124",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/8124",
+      "space_block": [
+        -20,
+        0
+      ],
+      "xy_m": [
+        -2500.078838,
+        34.23562386
+      ],
+      "road_type_hint": "curve",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 44,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0010-102",
+      "source": "2013_05_28_drive_0010_sync/train/102",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0010_sync/train/102",
+      "space_block": [
+        -22,
+        5
+      ],
+      "xy_m": [
+        -2756.528189,
+        736.1517452
+      ],
+      "road_type_hint": "curve",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 35,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0010-997",
+      "source": "2013_05_28_drive_0010_sync/train/997",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0010_sync/train/997",
+      "space_block": [
+        -18,
+        5
+      ],
+      "xy_m": [
+        -2268.097829,
+        732.7813822
+      ],
+      "road_type_hint": "curve",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 38,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0010-958",
+      "source": "2013_05_28_drive_0010_sync/train/958",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0010_sync/train/958",
+      "space_block": [
+        -19,
+        5
+      ],
+      "xy_m": [
+        -2318.597203,
+        758.986794
+      ],
+      "road_type_hint": "curve",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 45,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0010-1268",
+      "source": "2013_05_28_drive_0010_sync/train/1268",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0010_sync/train/1268",
+      "space_block": [
+        -15,
+        6
+      ],
+      "xy_m": [
+        -1899.423937,
+        868.4700823
+      ],
+      "road_type_hint": "junction",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 57,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-13705",
+      "source": "2013_05_28_drive_0009_sync/train/13705",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/13705",
+      "space_block": [
+        -20,
+        4
+      ],
+      "xy_m": [
+        -2475.959622,
+        522.3513486
+      ],
+      "road_type_hint": "junction",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 10,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0010-2623",
+      "source": "2013_05_28_drive_0010_sync/train/2623",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0010_sync/train/2623",
+      "space_block": [
+        -11,
+        10
+      ],
+      "xy_m": [
+        -1349.933155,
+        1392.818124
+      ],
+      "road_type_hint": "junction",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 72,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-7217",
+      "source": "2013_05_28_drive_0009_sync/train/7217",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/7217",
+      "space_block": [
+        -23,
+        -1
+      ],
+      "xy_m": [
+        -2842.673472,
+        -111.9888862
+      ],
+      "road_type_hint": "junction",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 84,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-1259",
+      "source": "2013_05_28_drive_0009_sync/train/1259",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/1259",
+      "space_block": [
+        -22,
+        2
+      ],
+      "xy_m": [
+        -2790.345267,
+        344.8273158
+      ],
+      "road_type_hint": "junction",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 24,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0010-208",
+      "source": "2013_05_28_drive_0010_sync/train/208",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0010_sync/train/208",
+      "space_block": [
+        -21,
+        6
+      ],
+      "xy_m": [
+        -2678.349402,
+        837.7502034
+      ],
+      "road_type_hint": "junction",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 94,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0010-1259",
+      "source": "2013_05_28_drive_0010_sync/train/1259",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0010_sync/train/1259",
+      "space_block": [
+        -15,
+        6
+      ],
+      "xy_m": [
+        -1911.150261,
+        863.2211694
+      ],
+      "road_type_hint": "junction",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 75,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-2581",
+      "source": "2013_05_28_drive_0009_sync/train/2581",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/2581",
+      "space_block": [
+        -20,
+        -3
+      ],
+      "xy_m": [
+        -2486.862243,
+        -269.4839889
+      ],
+      "road_type_hint": "possible_end",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 0,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-6610",
+      "source": "2013_05_28_drive_0009_sync/train/6610",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/6610",
+      "space_block": [
+        -24,
+        0
+      ],
+      "xy_m": [
+        -2969.937371,
+        118.2781243
+      ],
+      "road_type_hint": "straight",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 27,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-5785",
+      "source": "2013_05_28_drive_0009_sync/train/5785",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/5785",
+      "space_block": [
+        -23,
+        1
+      ],
+      "xy_m": [
+        -2872.087851,
+        147.6200104
+      ],
+      "road_type_hint": "straight",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 22,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-2847",
+      "source": "2013_05_28_drive_0009_sync/train/2847",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/2847",
+      "space_block": [
+        -21,
+        -4
+      ],
+      "xy_m": [
+        -2563.621392,
+        -451.7243504
+      ],
+      "road_type_hint": "curve",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 25,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-353",
+      "source": "2013_05_28_drive_0009_sync/train/353",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/353",
+      "space_block": [
+        -19,
+        -3
+      ],
+      "xy_m": [
+        -2423.068377,
+        -279.0222894
+      ],
+      "road_type_hint": "curve",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 5,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-13698",
+      "source": "2013_05_28_drive_0009_sync/train/13698",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/13698",
+      "space_block": [
+        -20,
+        4
+      ],
+      "xy_m": [
+        -2472.807693,
+        513.7063184
+      ],
+      "road_type_hint": "junction",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 8,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-9731",
+      "source": "2013_05_28_drive_0009_sync/train/9731",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/9731",
+      "space_block": [
+        -20,
+        -1
+      ],
+      "xy_m": [
+        -2471.908029,
+        -53.97275326
+      ],
+      "road_type_hint": "junction",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 33,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-13317",
+      "source": "2013_05_28_drive_0009_sync/train/13317",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/13317",
+      "space_block": [
+        -20,
+        1
+      ],
+      "xy_m": [
+        -2497.104487,
+        229.9062987
+      ],
+      "road_type_hint": "junction",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 67,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-2721",
+      "source": "2013_05_28_drive_0009_sync/train/2721",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/2721",
+      "space_block": [
+        -20,
+        -3
+      ],
+      "xy_m": [
+        -2471.842133,
+        -338.0369053
+      ],
+      "road_type_hint": "straight",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 25,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-13631",
+      "source": "2013_05_28_drive_0009_sync/train/13631",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/13631",
+      "space_block": [
+        -20,
+        3
+      ],
+      "xy_m": [
+        -2502.378672,
+        429.8991302
+      ],
+      "road_type_hint": "curve",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 32,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-11348",
+      "source": "2013_05_28_drive_0009_sync/train/11348",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/11348",
+      "space_block": [
+        -22,
+        -2
+      ],
+      "xy_m": [
+        -2768.20117,
+        -154.2769309
+      ],
+      "road_type_hint": "junction",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 96,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-181",
+      "source": "2013_05_28_drive_0009_sync/train/181",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/181",
+      "space_block": [
+        -20,
+        -4
+      ],
+      "xy_m": [
+        -2554.708605,
+        -440.3377043
+      ],
+      "road_type_hint": "straight",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 24,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-2419",
+      "source": "2013_05_28_drive_0009_sync/train/2419",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/2419",
+      "space_block": [
+        -21,
+        -3
+      ],
+      "xy_m": [
+        -2573.713436,
+        -266.1614199
+      ],
+      "road_type_hint": "curve",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 45,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-6669",
+      "source": "2013_05_28_drive_0009_sync/train/6669",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/6669",
+      "space_block": [
+        -24,
+        0
+      ],
+      "xy_m": [
+        -2962.095122,
+        79.45269638
+      ],
+      "road_type_hint": "junction",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 22,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0010-701",
+      "source": "2013_05_28_drive_0010_sync/train/701",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0010_sync/train/701",
+      "space_block": [
+        -19,
+        8
+      ],
+      "xy_m": [
+        -2410.926179,
+        1081.358259
+      ],
+      "road_type_hint": "straight",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 56,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0009-3152",
+      "source": "2013_05_28_drive_0009_sync/train/3152",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0009_sync/train/3152",
+      "space_block": [
+        -23,
+        -3
+      ],
+      "xy_m": [
+        -2821.317264,
+        -328.0939909
+      ],
+      "road_type_hint": "curve",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 40,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    },
+    {
+      "id": "0010-741",
+      "source": "2013_05_28_drive_0010_sync/train/741",
+      "features": "outputs/pritti-3d/cache/autoencoder_cache/2013_05_28_drive_0010_sync/train/741",
+      "space_block": [
+        -19,
+        8
+      ],
+      "xy_m": [
+        -2416.659451,
+        1032.015244
+      ],
+      "road_type_hint": "junction",
+      "road_type_reviewed": false,
+      "near_edge_road_cells": 108,
+      "seeds": [
+        0
+      ],
+      "score_candidates": false
+    }
+  ]
+}

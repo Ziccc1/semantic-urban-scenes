@@ -1,0 +1,11 @@
+{
+  "seed": 208,
+  "samples": [
+    "2013_05_28_drive_0009_sync/val/7816",
+    "2013_05_28_drive_0009_sync/val/3592",
+    "2013_05_28_drive_0010_sync/val/3233",
+    "2013_05_28_drive_0010_sync/val/432"
+  ],
+  "min_distance_from_known_screen_m": 64,
+  "min_inter_sample_distance_m": 100
+}

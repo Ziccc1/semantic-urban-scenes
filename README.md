@@ -2,6 +2,12 @@
 
 四种方法的代表功能复现、PrITTI 连续扩展对照，以及读取离线样例的三维展示平台。
 
+## 实验与复核
+
+[四方法实验总报告](docs/results/README.md) · [PrITTI 生成基准与五步外扩](experiments/pritti-evaluation/README.md) · [答辩内容提纲](docs/defense/defense-discussion.md)
+
+在仓库根目录执行 `python -B experiments/pritti-evaluation/verify.py`，可复核抽样编号、40 对起点的可达性、扩散调用和写回保留记录。执行 `python -B scripts/audit_course_results.py` 可复核四方法历史报告主表。
+
 ## 查看最终网页
 
 用可旋转三维页面查看和展示。在仓库根目录执行 `python -m http.server 8000`，浏览器打开 `http://127.0.0.1:8000/docs/`，进入「探索生成的街区」后选择方法。启动命令、端口和页面操作见 [三维展示打开方式](docs/三维展示打开方式.md)。
