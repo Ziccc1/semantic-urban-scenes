@@ -1,0 +1,33 @@
+{
+  "renderer": "pyrender",
+  "versions": {
+    "pyrender": "0.1.45",
+    "trimesh": "5.2.2"
+  },
+  "resolution_hw": [
+    1440,
+    2048
+  ],
+  "camera": {
+    "type": "orthographic",
+    "xmag": 44.08888888888889,
+    "ymag": 31.0,
+    "eye": [
+      62,
+      -58,
+      46
+    ],
+    "target": [
+      25.6,
+      0,
+      1
+    ],
+    "equal_pixel_scale": true
+  },
+  "max_voxels_per_class": 0,
+  "formal_metrics_eligible": true,
+  "image_count": 815,
+  "invalid_voxels": "masked when a sibling .invalid file exists",
+  "resolution_source": "SemCity paper Table 1 states 1440 x 2048.",
+  "disclosure": "Paper does not publish camera parameters; this is the frozen project protocol, not an author-supplied renderer."
+}

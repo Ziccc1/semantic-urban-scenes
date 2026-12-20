@@ -1,0 +1,107 @@
+{
+  "levels": [
+    {
+      "overlap_pct": 0,
+      "windows": 24,
+      "pairs": 72,
+      "direct_miou": 0.4255386887311802,
+      "sequential_miou": 0.3985800222102969,
+      "worse_windows": 19,
+      "by_scene_pp": {
+        "road": -1.850092914808655,
+        "building": -2.9169326676528406,
+        "mixed": -3.320574373803469
+      },
+      "delta_pp": -2.695866652088321,
+      "delta_pp_ci95": [
+        -4.101605168070426,
+        -1.469418781948743
+      ],
+      "vs_adjacent_pp": 0.0,
+      "vs_adjacent_pp_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "overlap_pct": 25,
+      "windows": 24,
+      "pairs": 72,
+      "direct_miou": 0.4255386887311802,
+      "sequential_miou": 0.3830592279883351,
+      "worse_windows": 22,
+      "by_scene_pp": {
+        "road": -4.076511893033542,
+        "building": -6.250600751143439,
+        "mixed": -2.416725578676554
+      },
+      "delta_pp": -4.247946074284512,
+      "delta_pp_ci95": [
+        -6.441770250793883,
+        -2.101987793357413
+      ],
+      "vs_adjacent_pp": -1.55207942219619,
+      "vs_adjacent_pp_ci95": [
+        -2.8578458652016447,
+        0.07039247342634358
+      ]
+    },
+    {
+      "overlap_pct": 50,
+      "windows": 24,
+      "pairs": 72,
+      "direct_miou": 0.4255386887311802,
+      "sequential_miou": 0.3851697529555275,
+      "worse_windows": 20,
+      "by_scene_pp": {
+        "road": -3.8677220041786766,
+        "building": -5.954730413083697,
+        "mixed": -2.2882283154334457
+      },
+      "delta_pp": -4.036893577565273,
+      "delta_pp_ci95": [
+        -6.283844227429416,
+        -2.075925840179763
+      ],
+      "vs_adjacent_pp": -1.3410269254769511,
+      "vs_adjacent_pp_ci95": [
+        -2.7799290008675106,
+        0.1430723733511878
+      ]
+    },
+    {
+      "overlap_pct": 75,
+      "windows": 24,
+      "pairs": 72,
+      "direct_miou": 0.4255386887311802,
+      "sequential_miou": 0.3846998248656716,
+      "worse_windows": 23,
+      "by_scene_pp": {
+        "road": -3.9090442846753803,
+        "building": -4.700069160196161,
+        "mixed": -3.6425457147810305
+      },
+      "delta_pp": -4.083886386550858,
+      "delta_pp_ci95": [
+        -5.479590873558117,
+        -2.74919043264018
+      ],
+      "vs_adjacent_pp": -1.388019734462536,
+      "vs_adjacent_pp_ci95": [
+        -2.494687587361171,
+        -0.3049176828400615
+      ]
+    }
+  ],
+  "blocks": 12,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 2024,
+  "matched_replays": 12,
+  "replay_mismatches": 0,
+  "peak_bytes": 5612029440,
+  "seconds": 3639.8932063463144,
+  "protected_changed": 0,
+  "protected_valid": 3065190,
+  "outside_union_raw": 0,
+  "outside_b_second_raw": 0
+}

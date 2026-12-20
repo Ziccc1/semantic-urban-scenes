@@ -1,0 +1,5690 @@
+{
+  "schema": "semcity-fixed-b-v1",
+  "source_sha256": "9b15d42fafb2eb67c9fd37385ae2cfd0130a9798858c41477ce161ba74433d94",
+  "seed_pairs": [
+    [
+      0,
+      100
+    ],
+    [
+      1,
+      101
+    ],
+    [
+      2,
+      102
+    ]
+  ],
+  "ae_sha256": "f1a58fdc49815f4d7091e36686725ad5f8cb9ba89920454a7df85c8bea30cb3b",
+  "diffusion_sha256": "f42f2aa5a9829107bc66e82c687ed34a39b9249ee63bfa876cc25792c2c1e0a0",
+  "diffusion_steps": 100,
+  "jump": 20,
+  "resampling": 5,
+  "precision": "fp32",
+  "tasks": [
+    {
+      "sample_id": "08-000285",
+      "spatial_block": "seq08-002",
+      "scene_type": "road",
+      "condition": "08/voxels/000285.label",
+      "invalid": "08/voxels/000285.invalid",
+      "pct": 0,
+      "a": [
+        [
+          80,
+          112
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19763,
+        "b": 19989,
+        "a_only": 19763,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000285/disjoint/pair-0/direct-b.label",
+          "sha256": "d34d15c307dfcca6f0e8272b57083e3ea6d4b3d67b74d203f53f9c8b9f486c7f"
+        },
+        {
+          "path": "sequential-formal/08-000285/disjoint/pair-1/direct-b.label",
+          "sha256": "44e3e3d122dd5ea165fc8d6d310d3546e5a084a507cd787303e9e5b3fbcf6972"
+        },
+        {
+          "path": "sequential-formal/08-000285/disjoint/pair-2/direct-b.label",
+          "sha256": "29ae2648ad6748427bfe7ad45234bd5efaa15b76c48a1b7baee9efc176a00c40"
+        }
+      ],
+      "condition_sha256": "0ee1051b67020d18ed27ff99a34da3db6036f2681b8d37550bdddc24b5932fdf",
+      "invalid_sha256": "866231cb39b378c538606bf3213df31f26bd0c33c2a882d15f10a52fa85c0cbe",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000285",
+      "spatial_block": "seq08-002",
+      "scene_type": "road",
+      "condition": "08/voxels/000285.label",
+      "invalid": "08/voxels/000285.invalid",
+      "pct": 25,
+      "a": [
+        [
+          72,
+          104
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19839,
+        "b": 19989,
+        "a_only": 14860,
+        "overlap": 4979
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000285/disjoint/pair-0/direct-b.label",
+          "sha256": "d34d15c307dfcca6f0e8272b57083e3ea6d4b3d67b74d203f53f9c8b9f486c7f"
+        },
+        {
+          "path": "sequential-formal/08-000285/disjoint/pair-1/direct-b.label",
+          "sha256": "44e3e3d122dd5ea165fc8d6d310d3546e5a084a507cd787303e9e5b3fbcf6972"
+        },
+        {
+          "path": "sequential-formal/08-000285/disjoint/pair-2/direct-b.label",
+          "sha256": "29ae2648ad6748427bfe7ad45234bd5efaa15b76c48a1b7baee9efc176a00c40"
+        }
+      ],
+      "condition_sha256": "0ee1051b67020d18ed27ff99a34da3db6036f2681b8d37550bdddc24b5932fdf",
+      "invalid_sha256": "866231cb39b378c538606bf3213df31f26bd0c33c2a882d15f10a52fa85c0cbe",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000285",
+      "spatial_block": "seq08-002",
+      "scene_type": "road",
+      "condition": "08/voxels/000285.label",
+      "invalid": "08/voxels/000285.invalid",
+      "pct": 50,
+      "a": [
+        [
+          64,
+          96
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19896,
+        "b": 19989,
+        "a_only": 9917,
+        "overlap": 9979
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000285/disjoint/pair-0/direct-b.label",
+          "sha256": "d34d15c307dfcca6f0e8272b57083e3ea6d4b3d67b74d203f53f9c8b9f486c7f"
+        },
+        {
+          "path": "sequential-formal/08-000285/disjoint/pair-1/direct-b.label",
+          "sha256": "44e3e3d122dd5ea165fc8d6d310d3546e5a084a507cd787303e9e5b3fbcf6972"
+        },
+        {
+          "path": "sequential-formal/08-000285/disjoint/pair-2/direct-b.label",
+          "sha256": "29ae2648ad6748427bfe7ad45234bd5efaa15b76c48a1b7baee9efc176a00c40"
+        }
+      ],
+      "condition_sha256": "0ee1051b67020d18ed27ff99a34da3db6036f2681b8d37550bdddc24b5932fdf",
+      "invalid_sha256": "866231cb39b378c538606bf3213df31f26bd0c33c2a882d15f10a52fa85c0cbe",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000285",
+      "spatial_block": "seq08-002",
+      "scene_type": "road",
+      "condition": "08/voxels/000285.label",
+      "invalid": "08/voxels/000285.invalid",
+      "pct": 75,
+      "a": [
+        [
+          56,
+          88
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19945,
+        "b": 19989,
+        "a_only": 4965,
+        "overlap": 14980
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000285/disjoint/pair-0/direct-b.label",
+          "sha256": "d34d15c307dfcca6f0e8272b57083e3ea6d4b3d67b74d203f53f9c8b9f486c7f"
+        },
+        {
+          "path": "sequential-formal/08-000285/disjoint/pair-1/direct-b.label",
+          "sha256": "44e3e3d122dd5ea165fc8d6d310d3546e5a084a507cd787303e9e5b3fbcf6972"
+        },
+        {
+          "path": "sequential-formal/08-000285/disjoint/pair-2/direct-b.label",
+          "sha256": "29ae2648ad6748427bfe7ad45234bd5efaa15b76c48a1b7baee9efc176a00c40"
+        }
+      ],
+      "condition_sha256": "0ee1051b67020d18ed27ff99a34da3db6036f2681b8d37550bdddc24b5932fdf",
+      "invalid_sha256": "866231cb39b378c538606bf3213df31f26bd0c33c2a882d15f10a52fa85c0cbe",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000305",
+      "spatial_block": "seq08-002",
+      "scene_type": "road",
+      "condition": "08/voxels/000305.label",
+      "invalid": "08/voxels/000305.invalid",
+      "pct": 0,
+      "a": [
+        [
+          56,
+          88
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          24,
+          56
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19304,
+        "b": 20105,
+        "a_only": 19304,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000305/overlap/pair-0/direct-b.label",
+          "sha256": "3552c9b6851b48f0c2c910ea88fd2c851a0f9e8d1f43ba8b4ff4a581dbc50c60"
+        },
+        {
+          "path": "sequential-formal/08-000305/overlap/pair-1/direct-b.label",
+          "sha256": "9825e407f491c2dcbdf44c57ab2df1269dea696c011ae970221c292c0be853bb"
+        },
+        {
+          "path": "sequential-formal/08-000305/overlap/pair-2/direct-b.label",
+          "sha256": "f17292ab6f8db136b1c740a3339fa7d4f311060424142735c97dfa39b06b83e0"
+        }
+      ],
+      "condition_sha256": "068eb15fbef7c7a16e1590c3afe934756a40d5f5380927b1bfa5a0e3063ef9ba",
+      "invalid_sha256": "c8a49f4adca1453ee58070a30d9c5b3ff88d69b5cb875538c21f45f72fa6dcae",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000305",
+      "spatial_block": "seq08-002",
+      "scene_type": "road",
+      "condition": "08/voxels/000305.label",
+      "invalid": "08/voxels/000305.invalid",
+      "pct": 25,
+      "a": [
+        [
+          48,
+          80
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          24,
+          56
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19496,
+        "b": 20105,
+        "a_only": 14489,
+        "overlap": 5007
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000305/overlap/pair-0/direct-b.label",
+          "sha256": "3552c9b6851b48f0c2c910ea88fd2c851a0f9e8d1f43ba8b4ff4a581dbc50c60"
+        },
+        {
+          "path": "sequential-formal/08-000305/overlap/pair-1/direct-b.label",
+          "sha256": "9825e407f491c2dcbdf44c57ab2df1269dea696c011ae970221c292c0be853bb"
+        },
+        {
+          "path": "sequential-formal/08-000305/overlap/pair-2/direct-b.label",
+          "sha256": "f17292ab6f8db136b1c740a3339fa7d4f311060424142735c97dfa39b06b83e0"
+        }
+      ],
+      "condition_sha256": "068eb15fbef7c7a16e1590c3afe934756a40d5f5380927b1bfa5a0e3063ef9ba",
+      "invalid_sha256": "c8a49f4adca1453ee58070a30d9c5b3ff88d69b5cb875538c21f45f72fa6dcae",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000305",
+      "spatial_block": "seq08-002",
+      "scene_type": "road",
+      "condition": "08/voxels/000305.label",
+      "invalid": "08/voxels/000305.invalid",
+      "pct": 50,
+      "a": [
+        [
+          40,
+          72
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          24,
+          56
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19633,
+        "b": 20105,
+        "a_only": 9605,
+        "overlap": 10028
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000305/overlap/pair-0/direct-b.label",
+          "sha256": "3552c9b6851b48f0c2c910ea88fd2c851a0f9e8d1f43ba8b4ff4a581dbc50c60"
+        },
+        {
+          "path": "sequential-formal/08-000305/overlap/pair-1/direct-b.label",
+          "sha256": "9825e407f491c2dcbdf44c57ab2df1269dea696c011ae970221c292c0be853bb"
+        },
+        {
+          "path": "sequential-formal/08-000305/overlap/pair-2/direct-b.label",
+          "sha256": "f17292ab6f8db136b1c740a3339fa7d4f311060424142735c97dfa39b06b83e0"
+        }
+      ],
+      "condition_sha256": "068eb15fbef7c7a16e1590c3afe934756a40d5f5380927b1bfa5a0e3063ef9ba",
+      "invalid_sha256": "c8a49f4adca1453ee58070a30d9c5b3ff88d69b5cb875538c21f45f72fa6dcae",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000305",
+      "spatial_block": "seq08-002",
+      "scene_type": "road",
+      "condition": "08/voxels/000305.label",
+      "invalid": "08/voxels/000305.invalid",
+      "pct": 75,
+      "a": [
+        [
+          32,
+          64
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          24,
+          56
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19884,
+        "b": 20105,
+        "a_only": 4823,
+        "overlap": 15061
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000305/overlap/pair-0/direct-b.label",
+          "sha256": "3552c9b6851b48f0c2c910ea88fd2c851a0f9e8d1f43ba8b4ff4a581dbc50c60"
+        },
+        {
+          "path": "sequential-formal/08-000305/overlap/pair-1/direct-b.label",
+          "sha256": "9825e407f491c2dcbdf44c57ab2df1269dea696c011ae970221c292c0be853bb"
+        },
+        {
+          "path": "sequential-formal/08-000305/overlap/pair-2/direct-b.label",
+          "sha256": "f17292ab6f8db136b1c740a3339fa7d4f311060424142735c97dfa39b06b83e0"
+        }
+      ],
+      "condition_sha256": "068eb15fbef7c7a16e1590c3afe934756a40d5f5380927b1bfa5a0e3063ef9ba",
+      "invalid_sha256": "c8a49f4adca1453ee58070a30d9c5b3ff88d69b5cb875538c21f45f72fa6dcae",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000370",
+      "spatial_block": "seq08-003",
+      "scene_type": "road",
+      "condition": "08/voxels/000370.label",
+      "invalid": "08/voxels/000370.invalid",
+      "pct": 0,
+      "a": [
+        [
+          80,
+          112
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18934,
+        "b": 19486,
+        "a_only": 18934,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000370/disjoint/pair-0/direct-b.label",
+          "sha256": "82a3adb2cf41af0483edd5f4066b030050d5861129d118f78209c103e7017d11"
+        },
+        {
+          "path": "sequential-formal/08-000370/disjoint/pair-1/direct-b.label",
+          "sha256": "82bedf1a582a0eb408c2400e86aac47cbaabc921d818225f22db406ee41f0114"
+        },
+        {
+          "path": "sequential-formal/08-000370/disjoint/pair-2/direct-b.label",
+          "sha256": "7de8aa6413536a0ae6191782383437043584979345e1435989079112ada330f5"
+        }
+      ],
+      "condition_sha256": "661bc9f95fc13e373199b686d07e57cb5a293c2caf1c143c7bf0aa5bf4aec623",
+      "invalid_sha256": "d746efbabf6059ef4cbc2435a4a6f126bd58879042ec242c0057b1eed543deae",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000370",
+      "spatial_block": "seq08-003",
+      "scene_type": "road",
+      "condition": "08/voxels/000370.label",
+      "invalid": "08/voxels/000370.invalid",
+      "pct": 25,
+      "a": [
+        [
+          72,
+          104
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19084,
+        "b": 19486,
+        "a_only": 14251,
+        "overlap": 4833
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000370/disjoint/pair-0/direct-b.label",
+          "sha256": "82a3adb2cf41af0483edd5f4066b030050d5861129d118f78209c103e7017d11"
+        },
+        {
+          "path": "sequential-formal/08-000370/disjoint/pair-1/direct-b.label",
+          "sha256": "82bedf1a582a0eb408c2400e86aac47cbaabc921d818225f22db406ee41f0114"
+        },
+        {
+          "path": "sequential-formal/08-000370/disjoint/pair-2/direct-b.label",
+          "sha256": "7de8aa6413536a0ae6191782383437043584979345e1435989079112ada330f5"
+        }
+      ],
+      "condition_sha256": "661bc9f95fc13e373199b686d07e57cb5a293c2caf1c143c7bf0aa5bf4aec623",
+      "invalid_sha256": "d746efbabf6059ef4cbc2435a4a6f126bd58879042ec242c0057b1eed543deae",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000370",
+      "spatial_block": "seq08-003",
+      "scene_type": "road",
+      "condition": "08/voxels/000370.label",
+      "invalid": "08/voxels/000370.invalid",
+      "pct": 50,
+      "a": [
+        [
+          64,
+          96
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19225,
+        "b": 19486,
+        "a_only": 9532,
+        "overlap": 9693
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000370/disjoint/pair-0/direct-b.label",
+          "sha256": "82a3adb2cf41af0483edd5f4066b030050d5861129d118f78209c103e7017d11"
+        },
+        {
+          "path": "sequential-formal/08-000370/disjoint/pair-1/direct-b.label",
+          "sha256": "82bedf1a582a0eb408c2400e86aac47cbaabc921d818225f22db406ee41f0114"
+        },
+        {
+          "path": "sequential-formal/08-000370/disjoint/pair-2/direct-b.label",
+          "sha256": "7de8aa6413536a0ae6191782383437043584979345e1435989079112ada330f5"
+        }
+      ],
+      "condition_sha256": "661bc9f95fc13e373199b686d07e57cb5a293c2caf1c143c7bf0aa5bf4aec623",
+      "invalid_sha256": "d746efbabf6059ef4cbc2435a4a6f126bd58879042ec242c0057b1eed543deae",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000370",
+      "spatial_block": "seq08-003",
+      "scene_type": "road",
+      "condition": "08/voxels/000370.label",
+      "invalid": "08/voxels/000370.invalid",
+      "pct": 75,
+      "a": [
+        [
+          56,
+          88
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          108,
+          128
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19361,
+        "b": 19486,
+        "a_only": 4789,
+        "overlap": 14572
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000370/disjoint/pair-0/direct-b.label",
+          "sha256": "82a3adb2cf41af0483edd5f4066b030050d5861129d118f78209c103e7017d11"
+        },
+        {
+          "path": "sequential-formal/08-000370/disjoint/pair-1/direct-b.label",
+          "sha256": "82bedf1a582a0eb408c2400e86aac47cbaabc921d818225f22db406ee41f0114"
+        },
+        {
+          "path": "sequential-formal/08-000370/disjoint/pair-2/direct-b.label",
+          "sha256": "7de8aa6413536a0ae6191782383437043584979345e1435989079112ada330f5"
+        }
+      ],
+      "condition_sha256": "661bc9f95fc13e373199b686d07e57cb5a293c2caf1c143c7bf0aa5bf4aec623",
+      "invalid_sha256": "d746efbabf6059ef4cbc2435a4a6f126bd58879042ec242c0057b1eed543deae",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000390",
+      "spatial_block": "seq08-003",
+      "scene_type": "road",
+      "condition": "08/voxels/000390.label",
+      "invalid": "08/voxels/000390.invalid",
+      "pct": 0,
+      "a": [
+        [
+          120,
+          152
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          88,
+          120
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18816,
+        "b": 20317,
+        "a_only": 18816,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000390/overlap/pair-0/direct-b.label",
+          "sha256": "e8862244a1b5100fe6c3f88a374bd689dbbf5fa1cf9eb292c8f9dd0ebd93c7c4"
+        },
+        {
+          "path": "sequential-formal/08-000390/overlap/pair-1/direct-b.label",
+          "sha256": "6c85d8cf908cd0f23686de83cb739a0c746c77c92791fcb45cbea16e3392ee0d"
+        },
+        {
+          "path": "sequential-formal/08-000390/overlap/pair-2/direct-b.label",
+          "sha256": "3619de03f69be0faba2c508278d9e260d8333bbb2b3f60c532b4899448af1cef"
+        }
+      ],
+      "condition_sha256": "baa5d10447432aa61b2fac5f8a7f56fc869fce8d6c86e5c8178dbf10bf96b145",
+      "invalid_sha256": "b8af81ee46b44ff2b8f249186c252bdfe8cd067709d7f29a1c3accb9ab941f1f",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000390",
+      "spatial_block": "seq08-003",
+      "scene_type": "road",
+      "condition": "08/voxels/000390.label",
+      "invalid": "08/voxels/000390.invalid",
+      "pct": 25,
+      "a": [
+        [
+          112,
+          144
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          88,
+          120
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18986,
+        "b": 20317,
+        "a_only": 13949,
+        "overlap": 5037
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000390/overlap/pair-0/direct-b.label",
+          "sha256": "e8862244a1b5100fe6c3f88a374bd689dbbf5fa1cf9eb292c8f9dd0ebd93c7c4"
+        },
+        {
+          "path": "sequential-formal/08-000390/overlap/pair-1/direct-b.label",
+          "sha256": "6c85d8cf908cd0f23686de83cb739a0c746c77c92791fcb45cbea16e3392ee0d"
+        },
+        {
+          "path": "sequential-formal/08-000390/overlap/pair-2/direct-b.label",
+          "sha256": "3619de03f69be0faba2c508278d9e260d8333bbb2b3f60c532b4899448af1cef"
+        }
+      ],
+      "condition_sha256": "baa5d10447432aa61b2fac5f8a7f56fc869fce8d6c86e5c8178dbf10bf96b145",
+      "invalid_sha256": "b8af81ee46b44ff2b8f249186c252bdfe8cd067709d7f29a1c3accb9ab941f1f",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000390",
+      "spatial_block": "seq08-003",
+      "scene_type": "road",
+      "condition": "08/voxels/000390.label",
+      "invalid": "08/voxels/000390.invalid",
+      "pct": 50,
+      "a": [
+        [
+          104,
+          136
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          88,
+          120
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19328,
+        "b": 20317,
+        "a_only": 9207,
+        "overlap": 10121
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000390/overlap/pair-0/direct-b.label",
+          "sha256": "e8862244a1b5100fe6c3f88a374bd689dbbf5fa1cf9eb292c8f9dd0ebd93c7c4"
+        },
+        {
+          "path": "sequential-formal/08-000390/overlap/pair-1/direct-b.label",
+          "sha256": "6c85d8cf908cd0f23686de83cb739a0c746c77c92791fcb45cbea16e3392ee0d"
+        },
+        {
+          "path": "sequential-formal/08-000390/overlap/pair-2/direct-b.label",
+          "sha256": "3619de03f69be0faba2c508278d9e260d8333bbb2b3f60c532b4899448af1cef"
+        }
+      ],
+      "condition_sha256": "baa5d10447432aa61b2fac5f8a7f56fc869fce8d6c86e5c8178dbf10bf96b145",
+      "invalid_sha256": "b8af81ee46b44ff2b8f249186c252bdfe8cd067709d7f29a1c3accb9ab941f1f",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000390",
+      "spatial_block": "seq08-003",
+      "scene_type": "road",
+      "condition": "08/voxels/000390.label",
+      "invalid": "08/voxels/000390.invalid",
+      "pct": 75,
+      "a": [
+        [
+          96,
+          128
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          88,
+          120
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19923,
+        "b": 20317,
+        "a_only": 4701,
+        "overlap": 15222
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000390/overlap/pair-0/direct-b.label",
+          "sha256": "e8862244a1b5100fe6c3f88a374bd689dbbf5fa1cf9eb292c8f9dd0ebd93c7c4"
+        },
+        {
+          "path": "sequential-formal/08-000390/overlap/pair-1/direct-b.label",
+          "sha256": "6c85d8cf908cd0f23686de83cb739a0c746c77c92791fcb45cbea16e3392ee0d"
+        },
+        {
+          "path": "sequential-formal/08-000390/overlap/pair-2/direct-b.label",
+          "sha256": "3619de03f69be0faba2c508278d9e260d8333bbb2b3f60c532b4899448af1cef"
+        }
+      ],
+      "condition_sha256": "baa5d10447432aa61b2fac5f8a7f56fc869fce8d6c86e5c8178dbf10bf96b145",
+      "invalid_sha256": "b8af81ee46b44ff2b8f249186c252bdfe8cd067709d7f29a1c3accb9ab941f1f",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000545",
+      "spatial_block": "seq08-004",
+      "scene_type": "road",
+      "condition": "08/voxels/000545.label",
+      "invalid": "08/voxels/000545.invalid",
+      "pct": 0,
+      "a": [
+        [
+          80,
+          112
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18964,
+        "b": 19258,
+        "a_only": 18964,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000545/disjoint/pair-0/direct-b.label",
+          "sha256": "4cc8602c8498024771f994177e479afdc08a211cf29a19dd15b2682cad2a9134"
+        },
+        {
+          "path": "sequential-formal/08-000545/disjoint/pair-1/direct-b.label",
+          "sha256": "ebf3e8f9e1033be01e78b1e409aec7dcdb38280740bfc17f3bd08b8e03023102"
+        },
+        {
+          "path": "sequential-formal/08-000545/disjoint/pair-2/direct-b.label",
+          "sha256": "a339c0f9b8cc65b339364d808f30d9b8fc09c63c35a49ab8ca895e6f03e11e2a"
+        }
+      ],
+      "condition_sha256": "19db1029c2c06086c2a896a5b0854e74eb44eed5dc267412605a79b168a235c8",
+      "invalid_sha256": "047577321f058663ae690df1934b6399aa91b009643b3ee74df7f6ac93d4b122",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000545",
+      "spatial_block": "seq08-004",
+      "scene_type": "road",
+      "condition": "08/voxels/000545.label",
+      "invalid": "08/voxels/000545.invalid",
+      "pct": 25,
+      "a": [
+        [
+          72,
+          104
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18877,
+        "b": 19258,
+        "a_only": 14169,
+        "overlap": 4708
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000545/disjoint/pair-0/direct-b.label",
+          "sha256": "4cc8602c8498024771f994177e479afdc08a211cf29a19dd15b2682cad2a9134"
+        },
+        {
+          "path": "sequential-formal/08-000545/disjoint/pair-1/direct-b.label",
+          "sha256": "ebf3e8f9e1033be01e78b1e409aec7dcdb38280740bfc17f3bd08b8e03023102"
+        },
+        {
+          "path": "sequential-formal/08-000545/disjoint/pair-2/direct-b.label",
+          "sha256": "a339c0f9b8cc65b339364d808f30d9b8fc09c63c35a49ab8ca895e6f03e11e2a"
+        }
+      ],
+      "condition_sha256": "19db1029c2c06086c2a896a5b0854e74eb44eed5dc267412605a79b168a235c8",
+      "invalid_sha256": "047577321f058663ae690df1934b6399aa91b009643b3ee74df7f6ac93d4b122",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000545",
+      "spatial_block": "seq08-004",
+      "scene_type": "road",
+      "condition": "08/voxels/000545.label",
+      "invalid": "08/voxels/000545.invalid",
+      "pct": 50,
+      "a": [
+        [
+          64,
+          96
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18904,
+        "b": 19258,
+        "a_only": 9380,
+        "overlap": 9524
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000545/disjoint/pair-0/direct-b.label",
+          "sha256": "4cc8602c8498024771f994177e479afdc08a211cf29a19dd15b2682cad2a9134"
+        },
+        {
+          "path": "sequential-formal/08-000545/disjoint/pair-1/direct-b.label",
+          "sha256": "ebf3e8f9e1033be01e78b1e409aec7dcdb38280740bfc17f3bd08b8e03023102"
+        },
+        {
+          "path": "sequential-formal/08-000545/disjoint/pair-2/direct-b.label",
+          "sha256": "a339c0f9b8cc65b339364d808f30d9b8fc09c63c35a49ab8ca895e6f03e11e2a"
+        }
+      ],
+      "condition_sha256": "19db1029c2c06086c2a896a5b0854e74eb44eed5dc267412605a79b168a235c8",
+      "invalid_sha256": "047577321f058663ae690df1934b6399aa91b009643b3ee74df7f6ac93d4b122",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000545",
+      "spatial_block": "seq08-004",
+      "scene_type": "road",
+      "condition": "08/voxels/000545.label",
+      "invalid": "08/voxels/000545.invalid",
+      "pct": 75,
+      "a": [
+        [
+          56,
+          88
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19023,
+        "b": 19258,
+        "a_only": 4662,
+        "overlap": 14361
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000545/disjoint/pair-0/direct-b.label",
+          "sha256": "4cc8602c8498024771f994177e479afdc08a211cf29a19dd15b2682cad2a9134"
+        },
+        {
+          "path": "sequential-formal/08-000545/disjoint/pair-1/direct-b.label",
+          "sha256": "ebf3e8f9e1033be01e78b1e409aec7dcdb38280740bfc17f3bd08b8e03023102"
+        },
+        {
+          "path": "sequential-formal/08-000545/disjoint/pair-2/direct-b.label",
+          "sha256": "a339c0f9b8cc65b339364d808f30d9b8fc09c63c35a49ab8ca895e6f03e11e2a"
+        }
+      ],
+      "condition_sha256": "19db1029c2c06086c2a896a5b0854e74eb44eed5dc267412605a79b168a235c8",
+      "invalid_sha256": "047577321f058663ae690df1934b6399aa91b009643b3ee74df7f6ac93d4b122",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000590",
+      "spatial_block": "seq08-004",
+      "scene_type": "road",
+      "condition": "08/voxels/000590.label",
+      "invalid": "08/voxels/000590.invalid",
+      "pct": 0,
+      "a": [
+        [
+          64,
+          96
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          32,
+          64
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19174,
+        "b": 19616,
+        "a_only": 19174,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000590/overlap/pair-0/direct-b.label",
+          "sha256": "66c3df740600ac30df2060a1053569fdfc5607ff6dacb8756e01fd7b8ccaaa81"
+        },
+        {
+          "path": "sequential-formal/08-000590/overlap/pair-1/direct-b.label",
+          "sha256": "310f3e9c4da7f971e48e77718d8a934d44065394f34d85c03a542ffb79d25467"
+        },
+        {
+          "path": "sequential-formal/08-000590/overlap/pair-2/direct-b.label",
+          "sha256": "b17f9461f9e31794b22ce264f7ce41e0c44dad61f2e7d024c7ce6b9c4bda61c0"
+        }
+      ],
+      "condition_sha256": "2e6dbae89c2f5ffc08c7641a6d3769bae9865b5c6f85a04f95096367cdbf13e5",
+      "invalid_sha256": "2edc7652cce59d9d08ebc539e1a2474408a0227fee5e47459a7c1977256e751e",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000590",
+      "spatial_block": "seq08-004",
+      "scene_type": "road",
+      "condition": "08/voxels/000590.label",
+      "invalid": "08/voxels/000590.invalid",
+      "pct": 25,
+      "a": [
+        [
+          56,
+          88
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          32,
+          64
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19217,
+        "b": 19616,
+        "a_only": 14401,
+        "overlap": 4816
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000590/overlap/pair-0/direct-b.label",
+          "sha256": "66c3df740600ac30df2060a1053569fdfc5607ff6dacb8756e01fd7b8ccaaa81"
+        },
+        {
+          "path": "sequential-formal/08-000590/overlap/pair-1/direct-b.label",
+          "sha256": "310f3e9c4da7f971e48e77718d8a934d44065394f34d85c03a542ffb79d25467"
+        },
+        {
+          "path": "sequential-formal/08-000590/overlap/pair-2/direct-b.label",
+          "sha256": "b17f9461f9e31794b22ce264f7ce41e0c44dad61f2e7d024c7ce6b9c4bda61c0"
+        }
+      ],
+      "condition_sha256": "2e6dbae89c2f5ffc08c7641a6d3769bae9865b5c6f85a04f95096367cdbf13e5",
+      "invalid_sha256": "2edc7652cce59d9d08ebc539e1a2474408a0227fee5e47459a7c1977256e751e",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000590",
+      "spatial_block": "seq08-004",
+      "scene_type": "road",
+      "condition": "08/voxels/000590.label",
+      "invalid": "08/voxels/000590.invalid",
+      "pct": 50,
+      "a": [
+        [
+          48,
+          80
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          32,
+          64
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19313,
+        "b": 19616,
+        "a_only": 9602,
+        "overlap": 9711
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000590/overlap/pair-0/direct-b.label",
+          "sha256": "66c3df740600ac30df2060a1053569fdfc5607ff6dacb8756e01fd7b8ccaaa81"
+        },
+        {
+          "path": "sequential-formal/08-000590/overlap/pair-1/direct-b.label",
+          "sha256": "310f3e9c4da7f971e48e77718d8a934d44065394f34d85c03a542ffb79d25467"
+        },
+        {
+          "path": "sequential-formal/08-000590/overlap/pair-2/direct-b.label",
+          "sha256": "b17f9461f9e31794b22ce264f7ce41e0c44dad61f2e7d024c7ce6b9c4bda61c0"
+        }
+      ],
+      "condition_sha256": "2e6dbae89c2f5ffc08c7641a6d3769bae9865b5c6f85a04f95096367cdbf13e5",
+      "invalid_sha256": "2edc7652cce59d9d08ebc539e1a2474408a0227fee5e47459a7c1977256e751e",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000590",
+      "spatial_block": "seq08-004",
+      "scene_type": "road",
+      "condition": "08/voxels/000590.label",
+      "invalid": "08/voxels/000590.invalid",
+      "pct": 75,
+      "a": [
+        [
+          40,
+          72
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          32,
+          64
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19472,
+        "b": 19616,
+        "a_only": 4802,
+        "overlap": 14670
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000590/overlap/pair-0/direct-b.label",
+          "sha256": "66c3df740600ac30df2060a1053569fdfc5607ff6dacb8756e01fd7b8ccaaa81"
+        },
+        {
+          "path": "sequential-formal/08-000590/overlap/pair-1/direct-b.label",
+          "sha256": "310f3e9c4da7f971e48e77718d8a934d44065394f34d85c03a542ffb79d25467"
+        },
+        {
+          "path": "sequential-formal/08-000590/overlap/pair-2/direct-b.label",
+          "sha256": "b17f9461f9e31794b22ce264f7ce41e0c44dad61f2e7d024c7ce6b9c4bda61c0"
+        }
+      ],
+      "condition_sha256": "2e6dbae89c2f5ffc08c7641a6d3769bae9865b5c6f85a04f95096367cdbf13e5",
+      "invalid_sha256": "2edc7652cce59d9d08ebc539e1a2474408a0227fee5e47459a7c1977256e751e",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000860",
+      "spatial_block": "seq08-006",
+      "scene_type": "road",
+      "condition": "08/voxels/000860.label",
+      "invalid": "08/voxels/000860.invalid",
+      "pct": 0,
+      "a": [
+        [
+          80,
+          112
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18988,
+        "b": 19095,
+        "a_only": 18988,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000860/disjoint/pair-0/direct-b.label",
+          "sha256": "0b9f5885a53f2bf04cc3c06e1878876033a2650b1a67dc26b0b283646753cec3"
+        },
+        {
+          "path": "sequential-formal/08-000860/disjoint/pair-1/direct-b.label",
+          "sha256": "33f790f600cf2d8ecfb5b3ec319580684b99ed8bcaff6e508766fee4fe356fc2"
+        },
+        {
+          "path": "sequential-formal/08-000860/disjoint/pair-2/direct-b.label",
+          "sha256": "481297964852c9e29967b26d4aa5cf871d2814addd61bbf38b822407ba1cbce2"
+        }
+      ],
+      "condition_sha256": "8aea545dac28bdda0d8c5d7815accacd597a973d9df1dcc85f87770939a9258c",
+      "invalid_sha256": "b5b37fa9142580fb5ce8af42912bd17138696d8f0aeb0cf91f830e039b836596",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000860",
+      "spatial_block": "seq08-006",
+      "scene_type": "road",
+      "condition": "08/voxels/000860.label",
+      "invalid": "08/voxels/000860.invalid",
+      "pct": 25,
+      "a": [
+        [
+          72,
+          104
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19054,
+        "b": 19095,
+        "a_only": 14284,
+        "overlap": 4770
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000860/disjoint/pair-0/direct-b.label",
+          "sha256": "0b9f5885a53f2bf04cc3c06e1878876033a2650b1a67dc26b0b283646753cec3"
+        },
+        {
+          "path": "sequential-formal/08-000860/disjoint/pair-1/direct-b.label",
+          "sha256": "33f790f600cf2d8ecfb5b3ec319580684b99ed8bcaff6e508766fee4fe356fc2"
+        },
+        {
+          "path": "sequential-formal/08-000860/disjoint/pair-2/direct-b.label",
+          "sha256": "481297964852c9e29967b26d4aa5cf871d2814addd61bbf38b822407ba1cbce2"
+        }
+      ],
+      "condition_sha256": "8aea545dac28bdda0d8c5d7815accacd597a973d9df1dcc85f87770939a9258c",
+      "invalid_sha256": "b5b37fa9142580fb5ce8af42912bd17138696d8f0aeb0cf91f830e039b836596",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000860",
+      "spatial_block": "seq08-006",
+      "scene_type": "road",
+      "condition": "08/voxels/000860.label",
+      "invalid": "08/voxels/000860.invalid",
+      "pct": 50,
+      "a": [
+        [
+          64,
+          96
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19056,
+        "b": 19095,
+        "a_only": 9486,
+        "overlap": 9570
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000860/disjoint/pair-0/direct-b.label",
+          "sha256": "0b9f5885a53f2bf04cc3c06e1878876033a2650b1a67dc26b0b283646753cec3"
+        },
+        {
+          "path": "sequential-formal/08-000860/disjoint/pair-1/direct-b.label",
+          "sha256": "33f790f600cf2d8ecfb5b3ec319580684b99ed8bcaff6e508766fee4fe356fc2"
+        },
+        {
+          "path": "sequential-formal/08-000860/disjoint/pair-2/direct-b.label",
+          "sha256": "481297964852c9e29967b26d4aa5cf871d2814addd61bbf38b822407ba1cbce2"
+        }
+      ],
+      "condition_sha256": "8aea545dac28bdda0d8c5d7815accacd597a973d9df1dcc85f87770939a9258c",
+      "invalid_sha256": "b5b37fa9142580fb5ce8af42912bd17138696d8f0aeb0cf91f830e039b836596",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000860",
+      "spatial_block": "seq08-006",
+      "scene_type": "road",
+      "condition": "08/voxels/000860.label",
+      "invalid": "08/voxels/000860.invalid",
+      "pct": 75,
+      "a": [
+        [
+          56,
+          88
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19071,
+        "b": 19095,
+        "a_only": 4709,
+        "overlap": 14362
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000860/disjoint/pair-0/direct-b.label",
+          "sha256": "0b9f5885a53f2bf04cc3c06e1878876033a2650b1a67dc26b0b283646753cec3"
+        },
+        {
+          "path": "sequential-formal/08-000860/disjoint/pair-1/direct-b.label",
+          "sha256": "33f790f600cf2d8ecfb5b3ec319580684b99ed8bcaff6e508766fee4fe356fc2"
+        },
+        {
+          "path": "sequential-formal/08-000860/disjoint/pair-2/direct-b.label",
+          "sha256": "481297964852c9e29967b26d4aa5cf871d2814addd61bbf38b822407ba1cbce2"
+        }
+      ],
+      "condition_sha256": "8aea545dac28bdda0d8c5d7815accacd597a973d9df1dcc85f87770939a9258c",
+      "invalid_sha256": "b5b37fa9142580fb5ce8af42912bd17138696d8f0aeb0cf91f830e039b836596",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000905",
+      "spatial_block": "seq08-006",
+      "scene_type": "road",
+      "condition": "08/voxels/000905.label",
+      "invalid": "08/voxels/000905.invalid",
+      "pct": 0,
+      "a": [
+        [
+          56,
+          88
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          24,
+          56
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19332,
+        "b": 19813,
+        "a_only": 19332,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000905/overlap/pair-0/direct-b.label",
+          "sha256": "d5d6a9f543e883101a33e6090fbfc27e4ca7651919a63a37cf3e3bf7ed584ab7"
+        },
+        {
+          "path": "sequential-formal/08-000905/overlap/pair-1/direct-b.label",
+          "sha256": "ef44cfa3a77ceb0e35eace13370b402ee95e7a6c8bc13c0fd36ff7ca25962d78"
+        },
+        {
+          "path": "sequential-formal/08-000905/overlap/pair-2/direct-b.label",
+          "sha256": "1b96f71e481b340908814b17fbb6f55b7142ea832ff82e33c75dbfe663e26e5d"
+        }
+      ],
+      "condition_sha256": "58f5dca6bbbd4a6f3fb07cef6735845e8b967015660f76e18078ae7c5e5dbe9e",
+      "invalid_sha256": "1d78a56a70b7c1ba98889d52186235188019a7fbb075990049ea6be5f6c20f13",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000905",
+      "spatial_block": "seq08-006",
+      "scene_type": "road",
+      "condition": "08/voxels/000905.label",
+      "invalid": "08/voxels/000905.invalid",
+      "pct": 25,
+      "a": [
+        [
+          48,
+          80
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          24,
+          56
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19458,
+        "b": 19813,
+        "a_only": 14532,
+        "overlap": 4926
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000905/overlap/pair-0/direct-b.label",
+          "sha256": "d5d6a9f543e883101a33e6090fbfc27e4ca7651919a63a37cf3e3bf7ed584ab7"
+        },
+        {
+          "path": "sequential-formal/08-000905/overlap/pair-1/direct-b.label",
+          "sha256": "ef44cfa3a77ceb0e35eace13370b402ee95e7a6c8bc13c0fd36ff7ca25962d78"
+        },
+        {
+          "path": "sequential-formal/08-000905/overlap/pair-2/direct-b.label",
+          "sha256": "1b96f71e481b340908814b17fbb6f55b7142ea832ff82e33c75dbfe663e26e5d"
+        }
+      ],
+      "condition_sha256": "58f5dca6bbbd4a6f3fb07cef6735845e8b967015660f76e18078ae7c5e5dbe9e",
+      "invalid_sha256": "1d78a56a70b7c1ba98889d52186235188019a7fbb075990049ea6be5f6c20f13",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000905",
+      "spatial_block": "seq08-006",
+      "scene_type": "road",
+      "condition": "08/voxels/000905.label",
+      "invalid": "08/voxels/000905.invalid",
+      "pct": 50,
+      "a": [
+        [
+          40,
+          72
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          24,
+          56
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19596,
+        "b": 19813,
+        "a_only": 9718,
+        "overlap": 9878
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000905/overlap/pair-0/direct-b.label",
+          "sha256": "d5d6a9f543e883101a33e6090fbfc27e4ca7651919a63a37cf3e3bf7ed584ab7"
+        },
+        {
+          "path": "sequential-formal/08-000905/overlap/pair-1/direct-b.label",
+          "sha256": "ef44cfa3a77ceb0e35eace13370b402ee95e7a6c8bc13c0fd36ff7ca25962d78"
+        },
+        {
+          "path": "sequential-formal/08-000905/overlap/pair-2/direct-b.label",
+          "sha256": "1b96f71e481b340908814b17fbb6f55b7142ea832ff82e33c75dbfe663e26e5d"
+        }
+      ],
+      "condition_sha256": "58f5dca6bbbd4a6f3fb07cef6735845e8b967015660f76e18078ae7c5e5dbe9e",
+      "invalid_sha256": "1d78a56a70b7c1ba98889d52186235188019a7fbb075990049ea6be5f6c20f13",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-000905",
+      "spatial_block": "seq08-006",
+      "scene_type": "road",
+      "condition": "08/voxels/000905.label",
+      "invalid": "08/voxels/000905.invalid",
+      "pct": 75,
+      "a": [
+        [
+          32,
+          64
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          24,
+          56
+        ],
+        [
+          112,
+          132
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19709,
+        "b": 19813,
+        "a_only": 4871,
+        "overlap": 14838
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-000905/overlap/pair-0/direct-b.label",
+          "sha256": "d5d6a9f543e883101a33e6090fbfc27e4ca7651919a63a37cf3e3bf7ed584ab7"
+        },
+        {
+          "path": "sequential-formal/08-000905/overlap/pair-1/direct-b.label",
+          "sha256": "ef44cfa3a77ceb0e35eace13370b402ee95e7a6c8bc13c0fd36ff7ca25962d78"
+        },
+        {
+          "path": "sequential-formal/08-000905/overlap/pair-2/direct-b.label",
+          "sha256": "1b96f71e481b340908814b17fbb6f55b7142ea832ff82e33c75dbfe663e26e5d"
+        }
+      ],
+      "condition_sha256": "58f5dca6bbbd4a6f3fb07cef6735845e8b967015660f76e18078ae7c5e5dbe9e",
+      "invalid_sha256": "1d78a56a70b7c1ba98889d52186235188019a7fbb075990049ea6be5f6c20f13",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001165",
+      "spatial_block": "seq08-008",
+      "scene_type": "building",
+      "condition": "08/voxels/001165.label",
+      "invalid": "08/voxels/001165.invalid",
+      "pct": 0,
+      "a": [
+        [
+          184,
+          216
+        ],
+        [
+          168,
+          188
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          216,
+          248
+        ],
+        [
+          168,
+          188
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 12880,
+        "b": 11685,
+        "a_only": 12880,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001165/disjoint/pair-0/direct-b.label",
+          "sha256": "f82a7d7805a9e6dad3d440ff494e289c59bd07b1e01328ee6e0875ae1c691022"
+        },
+        {
+          "path": "sequential-formal/08-001165/disjoint/pair-1/direct-b.label",
+          "sha256": "b0f1dadbf014407d83d545dd92c92ab7256daff5c0fc6b69f1d68b3ad43c6160"
+        },
+        {
+          "path": "sequential-formal/08-001165/disjoint/pair-2/direct-b.label",
+          "sha256": "8e7b82f7a81cb998bd548abdbfe420b6dfe06d8932cbddbf92196e9900c3c532"
+        }
+      ],
+      "condition_sha256": "c1bbd3ba7a3fee974e67804d32d04f160564d36ecc7e0d604b33ff247f1113f3",
+      "invalid_sha256": "a5f72c44fc03d829d35a3b5422f7ab852488c3f4c80e1f0511ca2bba5d3e8b63",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001165",
+      "spatial_block": "seq08-008",
+      "scene_type": "building",
+      "condition": "08/voxels/001165.label",
+      "invalid": "08/voxels/001165.invalid",
+      "pct": 25,
+      "a": [
+        [
+          192,
+          224
+        ],
+        [
+          168,
+          188
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          216,
+          248
+        ],
+        [
+          168,
+          188
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 11955,
+        "b": 11685,
+        "a_only": 9481,
+        "overlap": 2474
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001165/disjoint/pair-0/direct-b.label",
+          "sha256": "f82a7d7805a9e6dad3d440ff494e289c59bd07b1e01328ee6e0875ae1c691022"
+        },
+        {
+          "path": "sequential-formal/08-001165/disjoint/pair-1/direct-b.label",
+          "sha256": "b0f1dadbf014407d83d545dd92c92ab7256daff5c0fc6b69f1d68b3ad43c6160"
+        },
+        {
+          "path": "sequential-formal/08-001165/disjoint/pair-2/direct-b.label",
+          "sha256": "8e7b82f7a81cb998bd548abdbfe420b6dfe06d8932cbddbf92196e9900c3c532"
+        }
+      ],
+      "condition_sha256": "c1bbd3ba7a3fee974e67804d32d04f160564d36ecc7e0d604b33ff247f1113f3",
+      "invalid_sha256": "a5f72c44fc03d829d35a3b5422f7ab852488c3f4c80e1f0511ca2bba5d3e8b63",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001165",
+      "spatial_block": "seq08-008",
+      "scene_type": "building",
+      "condition": "08/voxels/001165.label",
+      "invalid": "08/voxels/001165.invalid",
+      "pct": 50,
+      "a": [
+        [
+          200,
+          232
+        ],
+        [
+          168,
+          188
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          216,
+          248
+        ],
+        [
+          168,
+          188
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 11635,
+        "b": 11685,
+        "a_only": 6446,
+        "overlap": 5189
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001165/disjoint/pair-0/direct-b.label",
+          "sha256": "f82a7d7805a9e6dad3d440ff494e289c59bd07b1e01328ee6e0875ae1c691022"
+        },
+        {
+          "path": "sequential-formal/08-001165/disjoint/pair-1/direct-b.label",
+          "sha256": "b0f1dadbf014407d83d545dd92c92ab7256daff5c0fc6b69f1d68b3ad43c6160"
+        },
+        {
+          "path": "sequential-formal/08-001165/disjoint/pair-2/direct-b.label",
+          "sha256": "8e7b82f7a81cb998bd548abdbfe420b6dfe06d8932cbddbf92196e9900c3c532"
+        }
+      ],
+      "condition_sha256": "c1bbd3ba7a3fee974e67804d32d04f160564d36ecc7e0d604b33ff247f1113f3",
+      "invalid_sha256": "a5f72c44fc03d829d35a3b5422f7ab852488c3f4c80e1f0511ca2bba5d3e8b63",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001165",
+      "spatial_block": "seq08-008",
+      "scene_type": "building",
+      "condition": "08/voxels/001165.label",
+      "invalid": "08/voxels/001165.invalid",
+      "pct": 75,
+      "a": [
+        [
+          208,
+          240
+        ],
+        [
+          168,
+          188
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          216,
+          248
+        ],
+        [
+          168,
+          188
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 11391,
+        "b": 11685,
+        "a_only": 3050,
+        "overlap": 8341
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001165/disjoint/pair-0/direct-b.label",
+          "sha256": "f82a7d7805a9e6dad3d440ff494e289c59bd07b1e01328ee6e0875ae1c691022"
+        },
+        {
+          "path": "sequential-formal/08-001165/disjoint/pair-1/direct-b.label",
+          "sha256": "b0f1dadbf014407d83d545dd92c92ab7256daff5c0fc6b69f1d68b3ad43c6160"
+        },
+        {
+          "path": "sequential-formal/08-001165/disjoint/pair-2/direct-b.label",
+          "sha256": "8e7b82f7a81cb998bd548abdbfe420b6dfe06d8932cbddbf92196e9900c3c532"
+        }
+      ],
+      "condition_sha256": "c1bbd3ba7a3fee974e67804d32d04f160564d36ecc7e0d604b33ff247f1113f3",
+      "invalid_sha256": "a5f72c44fc03d829d35a3b5422f7ab852488c3f4c80e1f0511ca2bba5d3e8b63",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001210",
+      "spatial_block": "seq08-008",
+      "scene_type": "building",
+      "condition": "08/voxels/001210.label",
+      "invalid": "08/voxels/001210.invalid",
+      "pct": 0,
+      "a": [
+        [
+          100,
+          132
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          132,
+          164
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 14996,
+        "b": 10814,
+        "a_only": 14996,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001210/overlap/pair-0/direct-b.label",
+          "sha256": "cd4e9f9b0d96fc0e829076e13470a32f9ceadcde8016eb5ae8f47b657e164a26"
+        },
+        {
+          "path": "sequential-formal/08-001210/overlap/pair-1/direct-b.label",
+          "sha256": "c362ace0e5b245351e46640fee5c3f582e1c6abcf2457b75118c061d3f98e42c"
+        },
+        {
+          "path": "sequential-formal/08-001210/overlap/pair-2/direct-b.label",
+          "sha256": "6c9c413ef715a617954eb6c747f50fa2573ea38000b3f7cff869a952bb2b66c8"
+        }
+      ],
+      "condition_sha256": "9cb637025fe7becb1767d6f2b7a2228f7bbf8373b46fe116d2cb675ab5e5f9d7",
+      "invalid_sha256": "f1bb89ac206ba65d855ac334f3b85795d5205cf703f4ae5989d803657e8c78ac",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001210",
+      "spatial_block": "seq08-008",
+      "scene_type": "building",
+      "condition": "08/voxels/001210.label",
+      "invalid": "08/voxels/001210.invalid",
+      "pct": 25,
+      "a": [
+        [
+          108,
+          140
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          132,
+          164
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 13659,
+        "b": 10814,
+        "a_only": 10948,
+        "overlap": 2711
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001210/overlap/pair-0/direct-b.label",
+          "sha256": "cd4e9f9b0d96fc0e829076e13470a32f9ceadcde8016eb5ae8f47b657e164a26"
+        },
+        {
+          "path": "sequential-formal/08-001210/overlap/pair-1/direct-b.label",
+          "sha256": "c362ace0e5b245351e46640fee5c3f582e1c6abcf2457b75118c061d3f98e42c"
+        },
+        {
+          "path": "sequential-formal/08-001210/overlap/pair-2/direct-b.label",
+          "sha256": "6c9c413ef715a617954eb6c747f50fa2573ea38000b3f7cff869a952bb2b66c8"
+        }
+      ],
+      "condition_sha256": "9cb637025fe7becb1767d6f2b7a2228f7bbf8373b46fe116d2cb675ab5e5f9d7",
+      "invalid_sha256": "f1bb89ac206ba65d855ac334f3b85795d5205cf703f4ae5989d803657e8c78ac",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001210",
+      "spatial_block": "seq08-008",
+      "scene_type": "building",
+      "condition": "08/voxels/001210.label",
+      "invalid": "08/voxels/001210.invalid",
+      "pct": 50,
+      "a": [
+        [
+          116,
+          148
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          132,
+          164
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 12263,
+        "b": 10814,
+        "a_only": 6831,
+        "overlap": 5432
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001210/overlap/pair-0/direct-b.label",
+          "sha256": "cd4e9f9b0d96fc0e829076e13470a32f9ceadcde8016eb5ae8f47b657e164a26"
+        },
+        {
+          "path": "sequential-formal/08-001210/overlap/pair-1/direct-b.label",
+          "sha256": "c362ace0e5b245351e46640fee5c3f582e1c6abcf2457b75118c061d3f98e42c"
+        },
+        {
+          "path": "sequential-formal/08-001210/overlap/pair-2/direct-b.label",
+          "sha256": "6c9c413ef715a617954eb6c747f50fa2573ea38000b3f7cff869a952bb2b66c8"
+        }
+      ],
+      "condition_sha256": "9cb637025fe7becb1767d6f2b7a2228f7bbf8373b46fe116d2cb675ab5e5f9d7",
+      "invalid_sha256": "f1bb89ac206ba65d855ac334f3b85795d5205cf703f4ae5989d803657e8c78ac",
+      "sc4_same_a": true
+    },
+    {
+      "sample_id": "08-001210",
+      "spatial_block": "seq08-008",
+      "scene_type": "building",
+      "condition": "08/voxels/001210.label",
+      "invalid": "08/voxels/001210.invalid",
+      "pct": 75,
+      "a": [
+        [
+          124,
+          156
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          132,
+          164
+        ],
+        [
+          76,
+          96
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 11171,
+        "b": 10814,
+        "a_only": 2965,
+        "overlap": 8206
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001210/overlap/pair-0/direct-b.label",
+          "sha256": "cd4e9f9b0d96fc0e829076e13470a32f9ceadcde8016eb5ae8f47b657e164a26"
+        },
+        {
+          "path": "sequential-formal/08-001210/overlap/pair-1/direct-b.label",
+          "sha256": "c362ace0e5b245351e46640fee5c3f582e1c6abcf2457b75118c061d3f98e42c"
+        },
+        {
+          "path": "sequential-formal/08-001210/overlap/pair-2/direct-b.label",
+          "sha256": "6c9c413ef715a617954eb6c747f50fa2573ea38000b3f7cff869a952bb2b66c8"
+        }
+      ],
+      "condition_sha256": "9cb637025fe7becb1767d6f2b7a2228f7bbf8373b46fe116d2cb675ab5e5f9d7",
+      "invalid_sha256": "f1bb89ac206ba65d855ac334f3b85795d5205cf703f4ae5989d803657e8c78ac",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001535",
+      "spatial_block": "seq08-009",
+      "scene_type": "building",
+      "condition": "08/voxels/001535.label",
+      "invalid": "08/voxels/001535.invalid",
+      "pct": 0,
+      "a": [
+        [
+          116,
+          148
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          148,
+          180
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 14965,
+        "b": 11708,
+        "a_only": 14965,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001535/disjoint/pair-0/direct-b.label",
+          "sha256": "9a805e52896c6a26fc95f1e59110943d365eebd549f4a89db44d8abdf1d7e357"
+        },
+        {
+          "path": "sequential-formal/08-001535/disjoint/pair-1/direct-b.label",
+          "sha256": "0c7716d3b45d43cbb1a8044619b8d2987ecdcfe0de4d3a7f13e9719bb0c38536"
+        },
+        {
+          "path": "sequential-formal/08-001535/disjoint/pair-2/direct-b.label",
+          "sha256": "d392a8e67866f77ab75098f830b2866b50b581af0eda465d51f46cb11bcd6a76"
+        }
+      ],
+      "condition_sha256": "9ed45f06c57fd9b1ffbb674a24b0f391e67bd603800d2fae4241aba98eef7d44",
+      "invalid_sha256": "09fa14837e1a023f74f46c24a76874c7e734374cbd22079879213d9e0eb98169",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001535",
+      "spatial_block": "seq08-009",
+      "scene_type": "building",
+      "condition": "08/voxels/001535.label",
+      "invalid": "08/voxels/001535.invalid",
+      "pct": 25,
+      "a": [
+        [
+          124,
+          156
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          148,
+          180
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 13936,
+        "b": 11708,
+        "a_only": 11177,
+        "overlap": 2759
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001535/disjoint/pair-0/direct-b.label",
+          "sha256": "9a805e52896c6a26fc95f1e59110943d365eebd549f4a89db44d8abdf1d7e357"
+        },
+        {
+          "path": "sequential-formal/08-001535/disjoint/pair-1/direct-b.label",
+          "sha256": "0c7716d3b45d43cbb1a8044619b8d2987ecdcfe0de4d3a7f13e9719bb0c38536"
+        },
+        {
+          "path": "sequential-formal/08-001535/disjoint/pair-2/direct-b.label",
+          "sha256": "d392a8e67866f77ab75098f830b2866b50b581af0eda465d51f46cb11bcd6a76"
+        }
+      ],
+      "condition_sha256": "9ed45f06c57fd9b1ffbb674a24b0f391e67bd603800d2fae4241aba98eef7d44",
+      "invalid_sha256": "09fa14837e1a023f74f46c24a76874c7e734374cbd22079879213d9e0eb98169",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001535",
+      "spatial_block": "seq08-009",
+      "scene_type": "building",
+      "condition": "08/voxels/001535.label",
+      "invalid": "08/voxels/001535.invalid",
+      "pct": 50,
+      "a": [
+        [
+          132,
+          164
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          148,
+          180
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 13074,
+        "b": 11708,
+        "a_only": 7377,
+        "overlap": 5697
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001535/disjoint/pair-0/direct-b.label",
+          "sha256": "9a805e52896c6a26fc95f1e59110943d365eebd549f4a89db44d8abdf1d7e357"
+        },
+        {
+          "path": "sequential-formal/08-001535/disjoint/pair-1/direct-b.label",
+          "sha256": "0c7716d3b45d43cbb1a8044619b8d2987ecdcfe0de4d3a7f13e9719bb0c38536"
+        },
+        {
+          "path": "sequential-formal/08-001535/disjoint/pair-2/direct-b.label",
+          "sha256": "d392a8e67866f77ab75098f830b2866b50b581af0eda465d51f46cb11bcd6a76"
+        }
+      ],
+      "condition_sha256": "9ed45f06c57fd9b1ffbb674a24b0f391e67bd603800d2fae4241aba98eef7d44",
+      "invalid_sha256": "09fa14837e1a023f74f46c24a76874c7e734374cbd22079879213d9e0eb98169",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001535",
+      "spatial_block": "seq08-009",
+      "scene_type": "building",
+      "condition": "08/voxels/001535.label",
+      "invalid": "08/voxels/001535.invalid",
+      "pct": 75,
+      "a": [
+        [
+          140,
+          172
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          148,
+          180
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 12166,
+        "b": 11708,
+        "a_only": 3587,
+        "overlap": 8579
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001535/disjoint/pair-0/direct-b.label",
+          "sha256": "9a805e52896c6a26fc95f1e59110943d365eebd549f4a89db44d8abdf1d7e357"
+        },
+        {
+          "path": "sequential-formal/08-001535/disjoint/pair-1/direct-b.label",
+          "sha256": "0c7716d3b45d43cbb1a8044619b8d2987ecdcfe0de4d3a7f13e9719bb0c38536"
+        },
+        {
+          "path": "sequential-formal/08-001535/disjoint/pair-2/direct-b.label",
+          "sha256": "d392a8e67866f77ab75098f830b2866b50b581af0eda465d51f46cb11bcd6a76"
+        }
+      ],
+      "condition_sha256": "9ed45f06c57fd9b1ffbb674a24b0f391e67bd603800d2fae4241aba98eef7d44",
+      "invalid_sha256": "09fa14837e1a023f74f46c24a76874c7e734374cbd22079879213d9e0eb98169",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001650",
+      "spatial_block": "seq08-009",
+      "scene_type": "building",
+      "condition": "08/voxels/001650.label",
+      "invalid": "08/voxels/001650.invalid",
+      "pct": 0,
+      "a": [
+        [
+          104,
+          136
+        ],
+        [
+          184,
+          204
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          72,
+          104
+        ],
+        [
+          184,
+          204
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 14954,
+        "b": 13618,
+        "a_only": 14954,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001650/overlap/pair-0/direct-b.label",
+          "sha256": "614bc475a2fe98090d591e7ad6c63f0c332725944e142417a6c786c4f3eee419"
+        },
+        {
+          "path": "sequential-formal/08-001650/overlap/pair-1/direct-b.label",
+          "sha256": "bd4e8a5907cd36e179823e575f48d69cc93d89c5be54bbeb0c2cc7296a311910"
+        },
+        {
+          "path": "sequential-formal/08-001650/overlap/pair-2/direct-b.label",
+          "sha256": "dd2ea830ba539928cee7dc85ea2b0359aaa741b9d02968a18720e12052df81d3"
+        }
+      ],
+      "condition_sha256": "518aa41ef11a1544a8e5d810a19c8133009fe4fe1ca6e6c6faba3962a4226df5",
+      "invalid_sha256": "cca0de9bc742b9b0ff77bb77a6b3f621e433ef4f5a762a04dee70aedd1e46012",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001650",
+      "spatial_block": "seq08-009",
+      "scene_type": "building",
+      "condition": "08/voxels/001650.label",
+      "invalid": "08/voxels/001650.invalid",
+      "pct": 25,
+      "a": [
+        [
+          96,
+          128
+        ],
+        [
+          184,
+          204
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          72,
+          104
+        ],
+        [
+          184,
+          204
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 14588,
+        "b": 13618,
+        "a_only": 11053,
+        "overlap": 3535
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001650/overlap/pair-0/direct-b.label",
+          "sha256": "614bc475a2fe98090d591e7ad6c63f0c332725944e142417a6c786c4f3eee419"
+        },
+        {
+          "path": "sequential-formal/08-001650/overlap/pair-1/direct-b.label",
+          "sha256": "bd4e8a5907cd36e179823e575f48d69cc93d89c5be54bbeb0c2cc7296a311910"
+        },
+        {
+          "path": "sequential-formal/08-001650/overlap/pair-2/direct-b.label",
+          "sha256": "dd2ea830ba539928cee7dc85ea2b0359aaa741b9d02968a18720e12052df81d3"
+        }
+      ],
+      "condition_sha256": "518aa41ef11a1544a8e5d810a19c8133009fe4fe1ca6e6c6faba3962a4226df5",
+      "invalid_sha256": "cca0de9bc742b9b0ff77bb77a6b3f621e433ef4f5a762a04dee70aedd1e46012",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001650",
+      "spatial_block": "seq08-009",
+      "scene_type": "building",
+      "condition": "08/voxels/001650.label",
+      "invalid": "08/voxels/001650.invalid",
+      "pct": 50,
+      "a": [
+        [
+          88,
+          120
+        ],
+        [
+          184,
+          204
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          72,
+          104
+        ],
+        [
+          184,
+          204
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 14367,
+        "b": 13618,
+        "a_only": 7310,
+        "overlap": 7057
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001650/overlap/pair-0/direct-b.label",
+          "sha256": "614bc475a2fe98090d591e7ad6c63f0c332725944e142417a6c786c4f3eee419"
+        },
+        {
+          "path": "sequential-formal/08-001650/overlap/pair-1/direct-b.label",
+          "sha256": "bd4e8a5907cd36e179823e575f48d69cc93d89c5be54bbeb0c2cc7296a311910"
+        },
+        {
+          "path": "sequential-formal/08-001650/overlap/pair-2/direct-b.label",
+          "sha256": "dd2ea830ba539928cee7dc85ea2b0359aaa741b9d02968a18720e12052df81d3"
+        }
+      ],
+      "condition_sha256": "518aa41ef11a1544a8e5d810a19c8133009fe4fe1ca6e6c6faba3962a4226df5",
+      "invalid_sha256": "cca0de9bc742b9b0ff77bb77a6b3f621e433ef4f5a762a04dee70aedd1e46012",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001650",
+      "spatial_block": "seq08-009",
+      "scene_type": "building",
+      "condition": "08/voxels/001650.label",
+      "invalid": "08/voxels/001650.invalid",
+      "pct": 75,
+      "a": [
+        [
+          80,
+          112
+        ],
+        [
+          184,
+          204
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          72,
+          104
+        ],
+        [
+          184,
+          204
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 14069,
+        "b": 13618,
+        "a_only": 3655,
+        "overlap": 10414
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001650/overlap/pair-0/direct-b.label",
+          "sha256": "614bc475a2fe98090d591e7ad6c63f0c332725944e142417a6c786c4f3eee419"
+        },
+        {
+          "path": "sequential-formal/08-001650/overlap/pair-1/direct-b.label",
+          "sha256": "bd4e8a5907cd36e179823e575f48d69cc93d89c5be54bbeb0c2cc7296a311910"
+        },
+        {
+          "path": "sequential-formal/08-001650/overlap/pair-2/direct-b.label",
+          "sha256": "dd2ea830ba539928cee7dc85ea2b0359aaa741b9d02968a18720e12052df81d3"
+        }
+      ],
+      "condition_sha256": "518aa41ef11a1544a8e5d810a19c8133009fe4fe1ca6e6c6faba3962a4226df5",
+      "invalid_sha256": "cca0de9bc742b9b0ff77bb77a6b3f621e433ef4f5a762a04dee70aedd1e46012",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001725",
+      "spatial_block": "seq08-010",
+      "scene_type": "building",
+      "condition": "08/voxels/001725.label",
+      "invalid": "08/voxels/001725.invalid",
+      "pct": 0,
+      "a": [
+        [
+          124,
+          156
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          92,
+          124
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 16302,
+        "b": 12392,
+        "a_only": 16302,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001725/disjoint/pair-0/direct-b.label",
+          "sha256": "befef6e95a46739e52741ca255474eaa930103c6df8f287b6b418fcbfc1b8a91"
+        },
+        {
+          "path": "sequential-formal/08-001725/disjoint/pair-1/direct-b.label",
+          "sha256": "f63f79ce679d0beddc31ea2bacdcd71f27bd1249c7ec611243071e9c6d6ded3c"
+        },
+        {
+          "path": "sequential-formal/08-001725/disjoint/pair-2/direct-b.label",
+          "sha256": "e6809bfc528948dbc1c1a13489c736c663af4a6e694fa8995786241cd25f9813"
+        }
+      ],
+      "condition_sha256": "bbebde05eeeb83001f23df064d68ef61e36f51b8de39eb12479d7111106adba7",
+      "invalid_sha256": "d588358288ee1b7945f093af960ad223c07b2502e86b67592b40e69fc47ed2bd",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001725",
+      "spatial_block": "seq08-010",
+      "scene_type": "building",
+      "condition": "08/voxels/001725.label",
+      "invalid": "08/voxels/001725.invalid",
+      "pct": 25,
+      "a": [
+        [
+          116,
+          148
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          92,
+          124
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 15180,
+        "b": 12392,
+        "a_only": 11850,
+        "overlap": 3330
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001725/disjoint/pair-0/direct-b.label",
+          "sha256": "befef6e95a46739e52741ca255474eaa930103c6df8f287b6b418fcbfc1b8a91"
+        },
+        {
+          "path": "sequential-formal/08-001725/disjoint/pair-1/direct-b.label",
+          "sha256": "f63f79ce679d0beddc31ea2bacdcd71f27bd1249c7ec611243071e9c6d6ded3c"
+        },
+        {
+          "path": "sequential-formal/08-001725/disjoint/pair-2/direct-b.label",
+          "sha256": "e6809bfc528948dbc1c1a13489c736c663af4a6e694fa8995786241cd25f9813"
+        }
+      ],
+      "condition_sha256": "bbebde05eeeb83001f23df064d68ef61e36f51b8de39eb12479d7111106adba7",
+      "invalid_sha256": "d588358288ee1b7945f093af960ad223c07b2502e86b67592b40e69fc47ed2bd",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001725",
+      "spatial_block": "seq08-010",
+      "scene_type": "building",
+      "condition": "08/voxels/001725.label",
+      "invalid": "08/voxels/001725.invalid",
+      "pct": 50,
+      "a": [
+        [
+          108,
+          140
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          92,
+          124
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 15097,
+        "b": 12392,
+        "a_only": 8784,
+        "overlap": 6313
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001725/disjoint/pair-0/direct-b.label",
+          "sha256": "befef6e95a46739e52741ca255474eaa930103c6df8f287b6b418fcbfc1b8a91"
+        },
+        {
+          "path": "sequential-formal/08-001725/disjoint/pair-1/direct-b.label",
+          "sha256": "f63f79ce679d0beddc31ea2bacdcd71f27bd1249c7ec611243071e9c6d6ded3c"
+        },
+        {
+          "path": "sequential-formal/08-001725/disjoint/pair-2/direct-b.label",
+          "sha256": "e6809bfc528948dbc1c1a13489c736c663af4a6e694fa8995786241cd25f9813"
+        }
+      ],
+      "condition_sha256": "bbebde05eeeb83001f23df064d68ef61e36f51b8de39eb12479d7111106adba7",
+      "invalid_sha256": "d588358288ee1b7945f093af960ad223c07b2502e86b67592b40e69fc47ed2bd",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001725",
+      "spatial_block": "seq08-010",
+      "scene_type": "building",
+      "condition": "08/voxels/001725.label",
+      "invalid": "08/voxels/001725.invalid",
+      "pct": 75,
+      "a": [
+        [
+          100,
+          132
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          92,
+          124
+        ],
+        [
+          192,
+          212
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 13462,
+        "b": 12392,
+        "a_only": 4111,
+        "overlap": 9351
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001725/disjoint/pair-0/direct-b.label",
+          "sha256": "befef6e95a46739e52741ca255474eaa930103c6df8f287b6b418fcbfc1b8a91"
+        },
+        {
+          "path": "sequential-formal/08-001725/disjoint/pair-1/direct-b.label",
+          "sha256": "f63f79ce679d0beddc31ea2bacdcd71f27bd1249c7ec611243071e9c6d6ded3c"
+        },
+        {
+          "path": "sequential-formal/08-001725/disjoint/pair-2/direct-b.label",
+          "sha256": "e6809bfc528948dbc1c1a13489c736c663af4a6e694fa8995786241cd25f9813"
+        }
+      ],
+      "condition_sha256": "bbebde05eeeb83001f23df064d68ef61e36f51b8de39eb12479d7111106adba7",
+      "invalid_sha256": "d588358288ee1b7945f093af960ad223c07b2502e86b67592b40e69fc47ed2bd",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001755",
+      "spatial_block": "seq08-010",
+      "scene_type": "building",
+      "condition": "08/voxels/001755.label",
+      "invalid": "08/voxels/001755.invalid",
+      "pct": 0,
+      "a": [
+        [
+          112,
+          144
+        ],
+        [
+          220,
+          240
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          144,
+          176
+        ],
+        [
+          220,
+          240
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 9431,
+        "b": 16960,
+        "a_only": 9431,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001755/overlap/pair-0/direct-b.label",
+          "sha256": "769abb861b875091c22b997a72f968561da52e649f009027b164e7a3f5c3b5ee"
+        },
+        {
+          "path": "sequential-formal/08-001755/overlap/pair-1/direct-b.label",
+          "sha256": "a8e37a6724f76499bdb28c07b6b3710cec0964775ab8c25bfa43f7ff7d9417c5"
+        },
+        {
+          "path": "sequential-formal/08-001755/overlap/pair-2/direct-b.label",
+          "sha256": "c1a6fa778afdaa39f9d62970e67f26508be1780793c9294d8331d39bbd7c64ab"
+        }
+      ],
+      "condition_sha256": "3220ca362855fa59b55661d3f7d97b5a560514b5cefac49e15ef8dddc7e5548c",
+      "invalid_sha256": "6bb9c5a96657adfa6d7878f782477e0de803b4914e8ccd46ba3ccb20aa608938",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001755",
+      "spatial_block": "seq08-010",
+      "scene_type": "building",
+      "condition": "08/voxels/001755.label",
+      "invalid": "08/voxels/001755.invalid",
+      "pct": 25,
+      "a": [
+        [
+          120,
+          152
+        ],
+        [
+          220,
+          240
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          144,
+          176
+        ],
+        [
+          220,
+          240
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 10678,
+        "b": 16960,
+        "a_only": 7483,
+        "overlap": 3195
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001755/overlap/pair-0/direct-b.label",
+          "sha256": "769abb861b875091c22b997a72f968561da52e649f009027b164e7a3f5c3b5ee"
+        },
+        {
+          "path": "sequential-formal/08-001755/overlap/pair-1/direct-b.label",
+          "sha256": "a8e37a6724f76499bdb28c07b6b3710cec0964775ab8c25bfa43f7ff7d9417c5"
+        },
+        {
+          "path": "sequential-formal/08-001755/overlap/pair-2/direct-b.label",
+          "sha256": "c1a6fa778afdaa39f9d62970e67f26508be1780793c9294d8331d39bbd7c64ab"
+        }
+      ],
+      "condition_sha256": "3220ca362855fa59b55661d3f7d97b5a560514b5cefac49e15ef8dddc7e5548c",
+      "invalid_sha256": "6bb9c5a96657adfa6d7878f782477e0de803b4914e8ccd46ba3ccb20aa608938",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001755",
+      "spatial_block": "seq08-010",
+      "scene_type": "building",
+      "condition": "08/voxels/001755.label",
+      "invalid": "08/voxels/001755.invalid",
+      "pct": 50,
+      "a": [
+        [
+          128,
+          160
+        ],
+        [
+          220,
+          240
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          144,
+          176
+        ],
+        [
+          220,
+          240
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 12891,
+        "b": 16960,
+        "a_only": 5297,
+        "overlap": 7594
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001755/overlap/pair-0/direct-b.label",
+          "sha256": "769abb861b875091c22b997a72f968561da52e649f009027b164e7a3f5c3b5ee"
+        },
+        {
+          "path": "sequential-formal/08-001755/overlap/pair-1/direct-b.label",
+          "sha256": "a8e37a6724f76499bdb28c07b6b3710cec0964775ab8c25bfa43f7ff7d9417c5"
+        },
+        {
+          "path": "sequential-formal/08-001755/overlap/pair-2/direct-b.label",
+          "sha256": "c1a6fa778afdaa39f9d62970e67f26508be1780793c9294d8331d39bbd7c64ab"
+        }
+      ],
+      "condition_sha256": "3220ca362855fa59b55661d3f7d97b5a560514b5cefac49e15ef8dddc7e5548c",
+      "invalid_sha256": "6bb9c5a96657adfa6d7878f782477e0de803b4914e8ccd46ba3ccb20aa608938",
+      "sc4_same_a": true
+    },
+    {
+      "sample_id": "08-001755",
+      "spatial_block": "seq08-010",
+      "scene_type": "building",
+      "condition": "08/voxels/001755.label",
+      "invalid": "08/voxels/001755.invalid",
+      "pct": 75,
+      "a": [
+        [
+          136,
+          168
+        ],
+        [
+          220,
+          240
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          144,
+          176
+        ],
+        [
+          220,
+          240
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 14927,
+        "b": 16960,
+        "a_only": 2660,
+        "overlap": 12267
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001755/overlap/pair-0/direct-b.label",
+          "sha256": "769abb861b875091c22b997a72f968561da52e649f009027b164e7a3f5c3b5ee"
+        },
+        {
+          "path": "sequential-formal/08-001755/overlap/pair-1/direct-b.label",
+          "sha256": "a8e37a6724f76499bdb28c07b6b3710cec0964775ab8c25bfa43f7ff7d9417c5"
+        },
+        {
+          "path": "sequential-formal/08-001755/overlap/pair-2/direct-b.label",
+          "sha256": "c1a6fa778afdaa39f9d62970e67f26508be1780793c9294d8331d39bbd7c64ab"
+        }
+      ],
+      "condition_sha256": "3220ca362855fa59b55661d3f7d97b5a560514b5cefac49e15ef8dddc7e5548c",
+      "invalid_sha256": "6bb9c5a96657adfa6d7878f782477e0de803b4914e8ccd46ba3ccb20aa608938",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001875",
+      "spatial_block": "seq08-011",
+      "scene_type": "building",
+      "condition": "08/voxels/001875.label",
+      "invalid": "08/voxels/001875.invalid",
+      "pct": 0,
+      "a": [
+        [
+          136,
+          168
+        ],
+        [
+          72,
+          92
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          104,
+          136
+        ],
+        [
+          72,
+          92
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 14734,
+        "b": 12203,
+        "a_only": 14734,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001875/disjoint/pair-0/direct-b.label",
+          "sha256": "872fb850bef0ff95ef46ea4ff71d45ae95f0431390b38bc03e7d123aa4e78e46"
+        },
+        {
+          "path": "sequential-formal/08-001875/disjoint/pair-1/direct-b.label",
+          "sha256": "bc21fc453ac71ef53c3eda1a4208095a3aca0d9ece7cf3fa48c614f5bf457488"
+        },
+        {
+          "path": "sequential-formal/08-001875/disjoint/pair-2/direct-b.label",
+          "sha256": "cc3497b131d3f91fa97646981eebc4efc012d7cdc2b5b1e327b9becb76f51c5e"
+        }
+      ],
+      "condition_sha256": "1930369cb338e22b12696d2a1f64eb9729e1b57967abad96c0e4be14bc49fc91",
+      "invalid_sha256": "f02deb824d7dd9df05bb88ab8dd2fc0077387ae9a122e5c30fc86d57727e6f2e",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001875",
+      "spatial_block": "seq08-011",
+      "scene_type": "building",
+      "condition": "08/voxels/001875.label",
+      "invalid": "08/voxels/001875.invalid",
+      "pct": 25,
+      "a": [
+        [
+          128,
+          160
+        ],
+        [
+          72,
+          92
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          104,
+          136
+        ],
+        [
+          72,
+          92
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 13830,
+        "b": 12203,
+        "a_only": 10717,
+        "overlap": 3113
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001875/disjoint/pair-0/direct-b.label",
+          "sha256": "872fb850bef0ff95ef46ea4ff71d45ae95f0431390b38bc03e7d123aa4e78e46"
+        },
+        {
+          "path": "sequential-formal/08-001875/disjoint/pair-1/direct-b.label",
+          "sha256": "bc21fc453ac71ef53c3eda1a4208095a3aca0d9ece7cf3fa48c614f5bf457488"
+        },
+        {
+          "path": "sequential-formal/08-001875/disjoint/pair-2/direct-b.label",
+          "sha256": "cc3497b131d3f91fa97646981eebc4efc012d7cdc2b5b1e327b9becb76f51c5e"
+        }
+      ],
+      "condition_sha256": "1930369cb338e22b12696d2a1f64eb9729e1b57967abad96c0e4be14bc49fc91",
+      "invalid_sha256": "f02deb824d7dd9df05bb88ab8dd2fc0077387ae9a122e5c30fc86d57727e6f2e",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001875",
+      "spatial_block": "seq08-011",
+      "scene_type": "building",
+      "condition": "08/voxels/001875.label",
+      "invalid": "08/voxels/001875.invalid",
+      "pct": 50,
+      "a": [
+        [
+          120,
+          152
+        ],
+        [
+          72,
+          92
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          104,
+          136
+        ],
+        [
+          72,
+          92
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 12833,
+        "b": 12203,
+        "a_only": 6636,
+        "overlap": 6197
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001875/disjoint/pair-0/direct-b.label",
+          "sha256": "872fb850bef0ff95ef46ea4ff71d45ae95f0431390b38bc03e7d123aa4e78e46"
+        },
+        {
+          "path": "sequential-formal/08-001875/disjoint/pair-1/direct-b.label",
+          "sha256": "bc21fc453ac71ef53c3eda1a4208095a3aca0d9ece7cf3fa48c614f5bf457488"
+        },
+        {
+          "path": "sequential-formal/08-001875/disjoint/pair-2/direct-b.label",
+          "sha256": "cc3497b131d3f91fa97646981eebc4efc012d7cdc2b5b1e327b9becb76f51c5e"
+        }
+      ],
+      "condition_sha256": "1930369cb338e22b12696d2a1f64eb9729e1b57967abad96c0e4be14bc49fc91",
+      "invalid_sha256": "f02deb824d7dd9df05bb88ab8dd2fc0077387ae9a122e5c30fc86d57727e6f2e",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001875",
+      "spatial_block": "seq08-011",
+      "scene_type": "building",
+      "condition": "08/voxels/001875.label",
+      "invalid": "08/voxels/001875.invalid",
+      "pct": 75,
+      "a": [
+        [
+          112,
+          144
+        ],
+        [
+          72,
+          92
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          104,
+          136
+        ],
+        [
+          72,
+          92
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 12398,
+        "b": 12203,
+        "a_only": 3173,
+        "overlap": 9225
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001875/disjoint/pair-0/direct-b.label",
+          "sha256": "872fb850bef0ff95ef46ea4ff71d45ae95f0431390b38bc03e7d123aa4e78e46"
+        },
+        {
+          "path": "sequential-formal/08-001875/disjoint/pair-1/direct-b.label",
+          "sha256": "bc21fc453ac71ef53c3eda1a4208095a3aca0d9ece7cf3fa48c614f5bf457488"
+        },
+        {
+          "path": "sequential-formal/08-001875/disjoint/pair-2/direct-b.label",
+          "sha256": "cc3497b131d3f91fa97646981eebc4efc012d7cdc2b5b1e327b9becb76f51c5e"
+        }
+      ],
+      "condition_sha256": "1930369cb338e22b12696d2a1f64eb9729e1b57967abad96c0e4be14bc49fc91",
+      "invalid_sha256": "f02deb824d7dd9df05bb88ab8dd2fc0077387ae9a122e5c30fc86d57727e6f2e",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001995",
+      "spatial_block": "seq08-011",
+      "scene_type": "building",
+      "condition": "08/voxels/001995.label",
+      "invalid": "08/voxels/001995.invalid",
+      "pct": 0,
+      "a": [
+        [
+          136,
+          168
+        ],
+        [
+          180,
+          200
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          168,
+          200
+        ],
+        [
+          180,
+          200
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 14738,
+        "b": 11202,
+        "a_only": 14738,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001995/overlap/pair-0/direct-b.label",
+          "sha256": "bff77923367f6f0b4abdf0e66321d4b8dc116b1d7a522b592165b4f3885f9973"
+        },
+        {
+          "path": "sequential-formal/08-001995/overlap/pair-1/direct-b.label",
+          "sha256": "a7a16fab4202b324a7e1df77706d6fc5cd3a38b7fcaff16b26b0450eb348b9d9"
+        },
+        {
+          "path": "sequential-formal/08-001995/overlap/pair-2/direct-b.label",
+          "sha256": "1a1a8fe7cc0454d103f00f4fd597cdaf7251e4115d5347ea06e911da1f09f825"
+        }
+      ],
+      "condition_sha256": "2232c6744149100d91dc573f7ba5efd0e4cdb90c2f3bbbda51e008850a631df2",
+      "invalid_sha256": "548fc0bffaee09b78622445ffee868a6110af75b2d56589f2141333b4e7d078e",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001995",
+      "spatial_block": "seq08-011",
+      "scene_type": "building",
+      "condition": "08/voxels/001995.label",
+      "invalid": "08/voxels/001995.invalid",
+      "pct": 25,
+      "a": [
+        [
+          144,
+          176
+        ],
+        [
+          180,
+          200
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          168,
+          200
+        ],
+        [
+          180,
+          200
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 13716,
+        "b": 11202,
+        "a_only": 10982,
+        "overlap": 2734
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001995/overlap/pair-0/direct-b.label",
+          "sha256": "bff77923367f6f0b4abdf0e66321d4b8dc116b1d7a522b592165b4f3885f9973"
+        },
+        {
+          "path": "sequential-formal/08-001995/overlap/pair-1/direct-b.label",
+          "sha256": "a7a16fab4202b324a7e1df77706d6fc5cd3a38b7fcaff16b26b0450eb348b9d9"
+        },
+        {
+          "path": "sequential-formal/08-001995/overlap/pair-2/direct-b.label",
+          "sha256": "1a1a8fe7cc0454d103f00f4fd597cdaf7251e4115d5347ea06e911da1f09f825"
+        }
+      ],
+      "condition_sha256": "2232c6744149100d91dc573f7ba5efd0e4cdb90c2f3bbbda51e008850a631df2",
+      "invalid_sha256": "548fc0bffaee09b78622445ffee868a6110af75b2d56589f2141333b4e7d078e",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-001995",
+      "spatial_block": "seq08-011",
+      "scene_type": "building",
+      "condition": "08/voxels/001995.label",
+      "invalid": "08/voxels/001995.invalid",
+      "pct": 50,
+      "a": [
+        [
+          152,
+          184
+        ],
+        [
+          180,
+          200
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          168,
+          200
+        ],
+        [
+          180,
+          200
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 12042,
+        "b": 11202,
+        "a_only": 6392,
+        "overlap": 5650
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001995/overlap/pair-0/direct-b.label",
+          "sha256": "bff77923367f6f0b4abdf0e66321d4b8dc116b1d7a522b592165b4f3885f9973"
+        },
+        {
+          "path": "sequential-formal/08-001995/overlap/pair-1/direct-b.label",
+          "sha256": "a7a16fab4202b324a7e1df77706d6fc5cd3a38b7fcaff16b26b0450eb348b9d9"
+        },
+        {
+          "path": "sequential-formal/08-001995/overlap/pair-2/direct-b.label",
+          "sha256": "1a1a8fe7cc0454d103f00f4fd597cdaf7251e4115d5347ea06e911da1f09f825"
+        }
+      ],
+      "condition_sha256": "2232c6744149100d91dc573f7ba5efd0e4cdb90c2f3bbbda51e008850a631df2",
+      "invalid_sha256": "548fc0bffaee09b78622445ffee868a6110af75b2d56589f2141333b4e7d078e",
+      "sc4_same_a": true
+    },
+    {
+      "sample_id": "08-001995",
+      "spatial_block": "seq08-011",
+      "scene_type": "building",
+      "condition": "08/voxels/001995.label",
+      "invalid": "08/voxels/001995.invalid",
+      "pct": 75,
+      "a": [
+        [
+          160,
+          192
+        ],
+        [
+          180,
+          200
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          168,
+          200
+        ],
+        [
+          180,
+          200
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 11321,
+        "b": 11202,
+        "a_only": 2929,
+        "overlap": 8392
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-001995/overlap/pair-0/direct-b.label",
+          "sha256": "bff77923367f6f0b4abdf0e66321d4b8dc116b1d7a522b592165b4f3885f9973"
+        },
+        {
+          "path": "sequential-formal/08-001995/overlap/pair-1/direct-b.label",
+          "sha256": "a7a16fab4202b324a7e1df77706d6fc5cd3a38b7fcaff16b26b0450eb348b9d9"
+        },
+        {
+          "path": "sequential-formal/08-001995/overlap/pair-2/direct-b.label",
+          "sha256": "1a1a8fe7cc0454d103f00f4fd597cdaf7251e4115d5347ea06e911da1f09f825"
+        }
+      ],
+      "condition_sha256": "2232c6744149100d91dc573f7ba5efd0e4cdb90c2f3bbbda51e008850a631df2",
+      "invalid_sha256": "548fc0bffaee09b78622445ffee868a6110af75b2d56589f2141333b4e7d078e",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-002720",
+      "spatial_block": "seq08-013",
+      "scene_type": "mixed",
+      "condition": "08/voxels/002720.label",
+      "invalid": "08/voxels/002720.invalid",
+      "pct": 0,
+      "a": [
+        [
+          164,
+          196
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          196,
+          228
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18460,
+        "b": 18327,
+        "a_only": 18460,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-002720/disjoint/pair-0/direct-b.label",
+          "sha256": "d47fd25fe3ba42ce8730ac423a08aca0050b5dca7b1364e23cdb758d798f715e"
+        },
+        {
+          "path": "sequential-formal/08-002720/disjoint/pair-1/direct-b.label",
+          "sha256": "eae0d28a04b1fd0abd87b73a2f660f03856fa0dacee3b0ef2850919db2b49d8f"
+        },
+        {
+          "path": "sequential-formal/08-002720/disjoint/pair-2/direct-b.label",
+          "sha256": "63af5cacf6f5aff463ef0bb16668c8f2c0104c9d7f20ba27a3f1bc02cd6beda1"
+        }
+      ],
+      "condition_sha256": "e12d04aa3cca1a9fbccf12fcf4ba48f0f6f9ac6b07e255208c467bddb02d1f36",
+      "invalid_sha256": "068d5ff79529be4d04b860963b51684f0452ea7cfa778ae5ec055eb22f7557e4",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-002720",
+      "spatial_block": "seq08-013",
+      "scene_type": "mixed",
+      "condition": "08/voxels/002720.label",
+      "invalid": "08/voxels/002720.invalid",
+      "pct": 25,
+      "a": [
+        [
+          172,
+          204
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          196,
+          228
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18435,
+        "b": 18327,
+        "a_only": 13847,
+        "overlap": 4588
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-002720/disjoint/pair-0/direct-b.label",
+          "sha256": "d47fd25fe3ba42ce8730ac423a08aca0050b5dca7b1364e23cdb758d798f715e"
+        },
+        {
+          "path": "sequential-formal/08-002720/disjoint/pair-1/direct-b.label",
+          "sha256": "eae0d28a04b1fd0abd87b73a2f660f03856fa0dacee3b0ef2850919db2b49d8f"
+        },
+        {
+          "path": "sequential-formal/08-002720/disjoint/pair-2/direct-b.label",
+          "sha256": "63af5cacf6f5aff463ef0bb16668c8f2c0104c9d7f20ba27a3f1bc02cd6beda1"
+        }
+      ],
+      "condition_sha256": "e12d04aa3cca1a9fbccf12fcf4ba48f0f6f9ac6b07e255208c467bddb02d1f36",
+      "invalid_sha256": "068d5ff79529be4d04b860963b51684f0452ea7cfa778ae5ec055eb22f7557e4",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-002720",
+      "spatial_block": "seq08-013",
+      "scene_type": "mixed",
+      "condition": "08/voxels/002720.label",
+      "invalid": "08/voxels/002720.invalid",
+      "pct": 50,
+      "a": [
+        [
+          180,
+          212
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          196,
+          228
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18431,
+        "b": 18327,
+        "a_only": 9209,
+        "overlap": 9222
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-002720/disjoint/pair-0/direct-b.label",
+          "sha256": "d47fd25fe3ba42ce8730ac423a08aca0050b5dca7b1364e23cdb758d798f715e"
+        },
+        {
+          "path": "sequential-formal/08-002720/disjoint/pair-1/direct-b.label",
+          "sha256": "eae0d28a04b1fd0abd87b73a2f660f03856fa0dacee3b0ef2850919db2b49d8f"
+        },
+        {
+          "path": "sequential-formal/08-002720/disjoint/pair-2/direct-b.label",
+          "sha256": "63af5cacf6f5aff463ef0bb16668c8f2c0104c9d7f20ba27a3f1bc02cd6beda1"
+        }
+      ],
+      "condition_sha256": "e12d04aa3cca1a9fbccf12fcf4ba48f0f6f9ac6b07e255208c467bddb02d1f36",
+      "invalid_sha256": "068d5ff79529be4d04b860963b51684f0452ea7cfa778ae5ec055eb22f7557e4",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-002720",
+      "spatial_block": "seq08-013",
+      "scene_type": "mixed",
+      "condition": "08/voxels/002720.label",
+      "invalid": "08/voxels/002720.invalid",
+      "pct": 75,
+      "a": [
+        [
+          188,
+          220
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          196,
+          228
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18394,
+        "b": 18327,
+        "a_only": 4595,
+        "overlap": 13799
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-002720/disjoint/pair-0/direct-b.label",
+          "sha256": "d47fd25fe3ba42ce8730ac423a08aca0050b5dca7b1364e23cdb758d798f715e"
+        },
+        {
+          "path": "sequential-formal/08-002720/disjoint/pair-1/direct-b.label",
+          "sha256": "eae0d28a04b1fd0abd87b73a2f660f03856fa0dacee3b0ef2850919db2b49d8f"
+        },
+        {
+          "path": "sequential-formal/08-002720/disjoint/pair-2/direct-b.label",
+          "sha256": "63af5cacf6f5aff463ef0bb16668c8f2c0104c9d7f20ba27a3f1bc02cd6beda1"
+        }
+      ],
+      "condition_sha256": "e12d04aa3cca1a9fbccf12fcf4ba48f0f6f9ac6b07e255208c467bddb02d1f36",
+      "invalid_sha256": "068d5ff79529be4d04b860963b51684f0452ea7cfa778ae5ec055eb22f7557e4",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-002740",
+      "spatial_block": "seq08-013",
+      "scene_type": "mixed",
+      "condition": "08/voxels/002740.label",
+      "invalid": "08/voxels/002740.invalid",
+      "pct": 0,
+      "a": [
+        [
+          80,
+          112
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18354,
+        "b": 19334,
+        "a_only": 18354,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-002740/overlap/pair-0/direct-b.label",
+          "sha256": "75982f72d6410c07f98d94546a6800a3a6a36216a43727f30dfc0a6991c78aa9"
+        },
+        {
+          "path": "sequential-formal/08-002740/overlap/pair-1/direct-b.label",
+          "sha256": "6532b71f7bd53b92e04766b18945f23fb3739707fcf4d6cf8078050505e4566b"
+        },
+        {
+          "path": "sequential-formal/08-002740/overlap/pair-2/direct-b.label",
+          "sha256": "a89171dc41c955870ae7244e0f21ba76b139877d0deb8873f8faaafe8a27b815"
+        }
+      ],
+      "condition_sha256": "d66970996464b4652bc04ff377e271a79d0a57b76bdee6594c40e02b1cc492ca",
+      "invalid_sha256": "64572f1aeb391833f2c8126c45cda457ddf2bcd7639dfe58baeb6d60410cb5d7",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-002740",
+      "spatial_block": "seq08-013",
+      "scene_type": "mixed",
+      "condition": "08/voxels/002740.label",
+      "invalid": "08/voxels/002740.invalid",
+      "pct": 25,
+      "a": [
+        [
+          72,
+          104
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18788,
+        "b": 19334,
+        "a_only": 13988,
+        "overlap": 4800
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-002740/overlap/pair-0/direct-b.label",
+          "sha256": "75982f72d6410c07f98d94546a6800a3a6a36216a43727f30dfc0a6991c78aa9"
+        },
+        {
+          "path": "sequential-formal/08-002740/overlap/pair-1/direct-b.label",
+          "sha256": "6532b71f7bd53b92e04766b18945f23fb3739707fcf4d6cf8078050505e4566b"
+        },
+        {
+          "path": "sequential-formal/08-002740/overlap/pair-2/direct-b.label",
+          "sha256": "a89171dc41c955870ae7244e0f21ba76b139877d0deb8873f8faaafe8a27b815"
+        }
+      ],
+      "condition_sha256": "d66970996464b4652bc04ff377e271a79d0a57b76bdee6594c40e02b1cc492ca",
+      "invalid_sha256": "64572f1aeb391833f2c8126c45cda457ddf2bcd7639dfe58baeb6d60410cb5d7",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-002740",
+      "spatial_block": "seq08-013",
+      "scene_type": "mixed",
+      "condition": "08/voxels/002740.label",
+      "invalid": "08/voxels/002740.invalid",
+      "pct": 50,
+      "a": [
+        [
+          64,
+          96
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19083,
+        "b": 19334,
+        "a_only": 9479,
+        "overlap": 9604
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-002740/overlap/pair-0/direct-b.label",
+          "sha256": "75982f72d6410c07f98d94546a6800a3a6a36216a43727f30dfc0a6991c78aa9"
+        },
+        {
+          "path": "sequential-formal/08-002740/overlap/pair-1/direct-b.label",
+          "sha256": "6532b71f7bd53b92e04766b18945f23fb3739707fcf4d6cf8078050505e4566b"
+        },
+        {
+          "path": "sequential-formal/08-002740/overlap/pair-2/direct-b.label",
+          "sha256": "a89171dc41c955870ae7244e0f21ba76b139877d0deb8873f8faaafe8a27b815"
+        }
+      ],
+      "condition_sha256": "d66970996464b4652bc04ff377e271a79d0a57b76bdee6594c40e02b1cc492ca",
+      "invalid_sha256": "64572f1aeb391833f2c8126c45cda457ddf2bcd7639dfe58baeb6d60410cb5d7",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-002740",
+      "spatial_block": "seq08-013",
+      "scene_type": "mixed",
+      "condition": "08/voxels/002740.label",
+      "invalid": "08/voxels/002740.invalid",
+      "pct": 75,
+      "a": [
+        [
+          56,
+          88
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 19218,
+        "b": 19334,
+        "a_only": 4768,
+        "overlap": 14450
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-002740/overlap/pair-0/direct-b.label",
+          "sha256": "75982f72d6410c07f98d94546a6800a3a6a36216a43727f30dfc0a6991c78aa9"
+        },
+        {
+          "path": "sequential-formal/08-002740/overlap/pair-1/direct-b.label",
+          "sha256": "6532b71f7bd53b92e04766b18945f23fb3739707fcf4d6cf8078050505e4566b"
+        },
+        {
+          "path": "sequential-formal/08-002740/overlap/pair-2/direct-b.label",
+          "sha256": "a89171dc41c955870ae7244e0f21ba76b139877d0deb8873f8faaafe8a27b815"
+        }
+      ],
+      "condition_sha256": "d66970996464b4652bc04ff377e271a79d0a57b76bdee6594c40e02b1cc492ca",
+      "invalid_sha256": "64572f1aeb391833f2c8126c45cda457ddf2bcd7639dfe58baeb6d60410cb5d7",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-002910",
+      "spatial_block": "seq08-015",
+      "scene_type": "mixed",
+      "condition": "08/voxels/002910.label",
+      "invalid": "08/voxels/002910.invalid",
+      "pct": 0,
+      "a": [
+        [
+          152,
+          184
+        ],
+        [
+          124,
+          144
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          184,
+          216
+        ],
+        [
+          124,
+          144
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18475,
+        "b": 18561,
+        "a_only": 18475,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-002910/disjoint/pair-0/direct-b.label",
+          "sha256": "172090ff820270f056775b39144a1c8e37410c857452d34b44de6a81ef1c2284"
+        },
+        {
+          "path": "sequential-formal/08-002910/disjoint/pair-1/direct-b.label",
+          "sha256": "9ed81f8f8e850c7e47958c37ac1562599a13e4e0a8c498910718c663464933c3"
+        },
+        {
+          "path": "sequential-formal/08-002910/disjoint/pair-2/direct-b.label",
+          "sha256": "b7d58ebb57e563a3059e3f099eab7a432b665d4c1993546479ad9122aaa0d1e9"
+        }
+      ],
+      "condition_sha256": "bb5f9f0d5f688661e3101bf8e84dc4c75c4a2716236641b145f3d03134a765fe",
+      "invalid_sha256": "e1903582d90da54b5e50c8d626bedfa60fec691f20e6126025c55680cff3c6c6",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-002910",
+      "spatial_block": "seq08-015",
+      "scene_type": "mixed",
+      "condition": "08/voxels/002910.label",
+      "invalid": "08/voxels/002910.invalid",
+      "pct": 25,
+      "a": [
+        [
+          160,
+          192
+        ],
+        [
+          124,
+          144
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          184,
+          216
+        ],
+        [
+          124,
+          144
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18535,
+        "b": 18561,
+        "a_only": 13891,
+        "overlap": 4644
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-002910/disjoint/pair-0/direct-b.label",
+          "sha256": "172090ff820270f056775b39144a1c8e37410c857452d34b44de6a81ef1c2284"
+        },
+        {
+          "path": "sequential-formal/08-002910/disjoint/pair-1/direct-b.label",
+          "sha256": "9ed81f8f8e850c7e47958c37ac1562599a13e4e0a8c498910718c663464933c3"
+        },
+        {
+          "path": "sequential-formal/08-002910/disjoint/pair-2/direct-b.label",
+          "sha256": "b7d58ebb57e563a3059e3f099eab7a432b665d4c1993546479ad9122aaa0d1e9"
+        }
+      ],
+      "condition_sha256": "bb5f9f0d5f688661e3101bf8e84dc4c75c4a2716236641b145f3d03134a765fe",
+      "invalid_sha256": "e1903582d90da54b5e50c8d626bedfa60fec691f20e6126025c55680cff3c6c6",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-002910",
+      "spatial_block": "seq08-015",
+      "scene_type": "mixed",
+      "condition": "08/voxels/002910.label",
+      "invalid": "08/voxels/002910.invalid",
+      "pct": 50,
+      "a": [
+        [
+          168,
+          200
+        ],
+        [
+          124,
+          144
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          184,
+          216
+        ],
+        [
+          124,
+          144
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18501,
+        "b": 18561,
+        "a_only": 9212,
+        "overlap": 9289
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-002910/disjoint/pair-0/direct-b.label",
+          "sha256": "172090ff820270f056775b39144a1c8e37410c857452d34b44de6a81ef1c2284"
+        },
+        {
+          "path": "sequential-formal/08-002910/disjoint/pair-1/direct-b.label",
+          "sha256": "9ed81f8f8e850c7e47958c37ac1562599a13e4e0a8c498910718c663464933c3"
+        },
+        {
+          "path": "sequential-formal/08-002910/disjoint/pair-2/direct-b.label",
+          "sha256": "b7d58ebb57e563a3059e3f099eab7a432b665d4c1993546479ad9122aaa0d1e9"
+        }
+      ],
+      "condition_sha256": "bb5f9f0d5f688661e3101bf8e84dc4c75c4a2716236641b145f3d03134a765fe",
+      "invalid_sha256": "e1903582d90da54b5e50c8d626bedfa60fec691f20e6126025c55680cff3c6c6",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-002910",
+      "spatial_block": "seq08-015",
+      "scene_type": "mixed",
+      "condition": "08/voxels/002910.label",
+      "invalid": "08/voxels/002910.invalid",
+      "pct": 75,
+      "a": [
+        [
+          176,
+          208
+        ],
+        [
+          124,
+          144
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          184,
+          216
+        ],
+        [
+          124,
+          144
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18552,
+        "b": 18561,
+        "a_only": 4624,
+        "overlap": 13928
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-002910/disjoint/pair-0/direct-b.label",
+          "sha256": "172090ff820270f056775b39144a1c8e37410c857452d34b44de6a81ef1c2284"
+        },
+        {
+          "path": "sequential-formal/08-002910/disjoint/pair-1/direct-b.label",
+          "sha256": "9ed81f8f8e850c7e47958c37ac1562599a13e4e0a8c498910718c663464933c3"
+        },
+        {
+          "path": "sequential-formal/08-002910/disjoint/pair-2/direct-b.label",
+          "sha256": "b7d58ebb57e563a3059e3f099eab7a432b665d4c1993546479ad9122aaa0d1e9"
+        }
+      ],
+      "condition_sha256": "bb5f9f0d5f688661e3101bf8e84dc4c75c4a2716236641b145f3d03134a765fe",
+      "invalid_sha256": "e1903582d90da54b5e50c8d626bedfa60fec691f20e6126025c55680cff3c6c6",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-002935",
+      "spatial_block": "seq08-015",
+      "scene_type": "mixed",
+      "condition": "08/voxels/002935.label",
+      "invalid": "08/voxels/002935.invalid",
+      "pct": 0,
+      "a": [
+        [
+          80,
+          112
+        ],
+        [
+          144,
+          164
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          144,
+          164
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18490,
+        "b": 19028,
+        "a_only": 18490,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-002935/overlap/pair-0/direct-b.label",
+          "sha256": "4708ff0bfb43c10c87d6493f9f4b92775ebc76df77cc245684c7344d54b63be0"
+        },
+        {
+          "path": "sequential-formal/08-002935/overlap/pair-1/direct-b.label",
+          "sha256": "79f1b993d69904a686b30c0158183d0106636756b854d264ac74a5ba75b9360b"
+        },
+        {
+          "path": "sequential-formal/08-002935/overlap/pair-2/direct-b.label",
+          "sha256": "09e5b3201f26545ff3faa0ab48dd80ccb2ad36ec9fb0e03db08257763cf0b571"
+        }
+      ],
+      "condition_sha256": "d64986556d260314a9e8eff6dfe9841cd7ac64ed8c6e8da526568f57e1217ea5",
+      "invalid_sha256": "8e1718e0c5d51d68cc673a8b7e72ddce849769dcb37750e6dc83bcd7dd424851",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-002935",
+      "spatial_block": "seq08-015",
+      "scene_type": "mixed",
+      "condition": "08/voxels/002935.label",
+      "invalid": "08/voxels/002935.invalid",
+      "pct": 25,
+      "a": [
+        [
+          72,
+          104
+        ],
+        [
+          144,
+          164
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          144,
+          164
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18612,
+        "b": 19028,
+        "a_only": 13917,
+        "overlap": 4695
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-002935/overlap/pair-0/direct-b.label",
+          "sha256": "4708ff0bfb43c10c87d6493f9f4b92775ebc76df77cc245684c7344d54b63be0"
+        },
+        {
+          "path": "sequential-formal/08-002935/overlap/pair-1/direct-b.label",
+          "sha256": "79f1b993d69904a686b30c0158183d0106636756b854d264ac74a5ba75b9360b"
+        },
+        {
+          "path": "sequential-formal/08-002935/overlap/pair-2/direct-b.label",
+          "sha256": "09e5b3201f26545ff3faa0ab48dd80ccb2ad36ec9fb0e03db08257763cf0b571"
+        }
+      ],
+      "condition_sha256": "d64986556d260314a9e8eff6dfe9841cd7ac64ed8c6e8da526568f57e1217ea5",
+      "invalid_sha256": "8e1718e0c5d51d68cc673a8b7e72ddce849769dcb37750e6dc83bcd7dd424851",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-002935",
+      "spatial_block": "seq08-015",
+      "scene_type": "mixed",
+      "condition": "08/voxels/002935.label",
+      "invalid": "08/voxels/002935.invalid",
+      "pct": 50,
+      "a": [
+        [
+          64,
+          96
+        ],
+        [
+          144,
+          164
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          144,
+          164
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18729,
+        "b": 19028,
+        "a_only": 9283,
+        "overlap": 9446
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-002935/overlap/pair-0/direct-b.label",
+          "sha256": "4708ff0bfb43c10c87d6493f9f4b92775ebc76df77cc245684c7344d54b63be0"
+        },
+        {
+          "path": "sequential-formal/08-002935/overlap/pair-1/direct-b.label",
+          "sha256": "79f1b993d69904a686b30c0158183d0106636756b854d264ac74a5ba75b9360b"
+        },
+        {
+          "path": "sequential-formal/08-002935/overlap/pair-2/direct-b.label",
+          "sha256": "09e5b3201f26545ff3faa0ab48dd80ccb2ad36ec9fb0e03db08257763cf0b571"
+        }
+      ],
+      "condition_sha256": "d64986556d260314a9e8eff6dfe9841cd7ac64ed8c6e8da526568f57e1217ea5",
+      "invalid_sha256": "8e1718e0c5d51d68cc673a8b7e72ddce849769dcb37750e6dc83bcd7dd424851",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-002935",
+      "spatial_block": "seq08-015",
+      "scene_type": "mixed",
+      "condition": "08/voxels/002935.label",
+      "invalid": "08/voxels/002935.invalid",
+      "pct": 75,
+      "a": [
+        [
+          56,
+          88
+        ],
+        [
+          144,
+          164
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          48,
+          80
+        ],
+        [
+          144,
+          164
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18873,
+        "b": 19028,
+        "a_only": 4643,
+        "overlap": 14230
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-002935/overlap/pair-0/direct-b.label",
+          "sha256": "4708ff0bfb43c10c87d6493f9f4b92775ebc76df77cc245684c7344d54b63be0"
+        },
+        {
+          "path": "sequential-formal/08-002935/overlap/pair-1/direct-b.label",
+          "sha256": "79f1b993d69904a686b30c0158183d0106636756b854d264ac74a5ba75b9360b"
+        },
+        {
+          "path": "sequential-formal/08-002935/overlap/pair-2/direct-b.label",
+          "sha256": "09e5b3201f26545ff3faa0ab48dd80ccb2ad36ec9fb0e03db08257763cf0b571"
+        }
+      ],
+      "condition_sha256": "d64986556d260314a9e8eff6dfe9841cd7ac64ed8c6e8da526568f57e1217ea5",
+      "invalid_sha256": "8e1718e0c5d51d68cc673a8b7e72ddce849769dcb37750e6dc83bcd7dd424851",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-003120",
+      "spatial_block": "seq08-016",
+      "scene_type": "mixed",
+      "condition": "08/voxels/003120.label",
+      "invalid": "08/voxels/003120.invalid",
+      "pct": 0,
+      "a": [
+        [
+          136,
+          168
+        ],
+        [
+          96,
+          116
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          168,
+          200
+        ],
+        [
+          96,
+          116
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18384,
+        "b": 18592,
+        "a_only": 18384,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-003120/disjoint/pair-0/direct-b.label",
+          "sha256": "8639c4f46ffeec6f40d8c8dabd4ebbb9819fc2e5330129f9f026f2dc03adbef2"
+        },
+        {
+          "path": "sequential-formal/08-003120/disjoint/pair-1/direct-b.label",
+          "sha256": "90580c4ba386bd6ca65e6bba66466f5936d6cfc98feadf9be4e967ef91f09b6a"
+        },
+        {
+          "path": "sequential-formal/08-003120/disjoint/pair-2/direct-b.label",
+          "sha256": "885b827947da5d542447a510c4b6be03957f37e3109231f13ec1e590e1ac35b3"
+        }
+      ],
+      "condition_sha256": "44b044e6b219dbf3f54b6edb1f62be9c765a06fcafa31873df11b61a1a7a373b",
+      "invalid_sha256": "df65b16c45f40183fba8eae6ec893f7a1aeaa263d6bf40463bfe1cf82fd5d7d0",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-003120",
+      "spatial_block": "seq08-016",
+      "scene_type": "mixed",
+      "condition": "08/voxels/003120.label",
+      "invalid": "08/voxels/003120.invalid",
+      "pct": 25,
+      "a": [
+        [
+          144,
+          176
+        ],
+        [
+          96,
+          116
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          168,
+          200
+        ],
+        [
+          96,
+          116
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18552,
+        "b": 18592,
+        "a_only": 13890,
+        "overlap": 4662
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-003120/disjoint/pair-0/direct-b.label",
+          "sha256": "8639c4f46ffeec6f40d8c8dabd4ebbb9819fc2e5330129f9f026f2dc03adbef2"
+        },
+        {
+          "path": "sequential-formal/08-003120/disjoint/pair-1/direct-b.label",
+          "sha256": "90580c4ba386bd6ca65e6bba66466f5936d6cfc98feadf9be4e967ef91f09b6a"
+        },
+        {
+          "path": "sequential-formal/08-003120/disjoint/pair-2/direct-b.label",
+          "sha256": "885b827947da5d542447a510c4b6be03957f37e3109231f13ec1e590e1ac35b3"
+        }
+      ],
+      "condition_sha256": "44b044e6b219dbf3f54b6edb1f62be9c765a06fcafa31873df11b61a1a7a373b",
+      "invalid_sha256": "df65b16c45f40183fba8eae6ec893f7a1aeaa263d6bf40463bfe1cf82fd5d7d0",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-003120",
+      "spatial_block": "seq08-016",
+      "scene_type": "mixed",
+      "condition": "08/voxels/003120.label",
+      "invalid": "08/voxels/003120.invalid",
+      "pct": 50,
+      "a": [
+        [
+          152,
+          184
+        ],
+        [
+          96,
+          116
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          168,
+          200
+        ],
+        [
+          96,
+          116
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18634,
+        "b": 18592,
+        "a_only": 9296,
+        "overlap": 9338
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-003120/disjoint/pair-0/direct-b.label",
+          "sha256": "8639c4f46ffeec6f40d8c8dabd4ebbb9819fc2e5330129f9f026f2dc03adbef2"
+        },
+        {
+          "path": "sequential-formal/08-003120/disjoint/pair-1/direct-b.label",
+          "sha256": "90580c4ba386bd6ca65e6bba66466f5936d6cfc98feadf9be4e967ef91f09b6a"
+        },
+        {
+          "path": "sequential-formal/08-003120/disjoint/pair-2/direct-b.label",
+          "sha256": "885b827947da5d542447a510c4b6be03957f37e3109231f13ec1e590e1ac35b3"
+        }
+      ],
+      "condition_sha256": "44b044e6b219dbf3f54b6edb1f62be9c765a06fcafa31873df11b61a1a7a373b",
+      "invalid_sha256": "df65b16c45f40183fba8eae6ec893f7a1aeaa263d6bf40463bfe1cf82fd5d7d0",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-003120",
+      "spatial_block": "seq08-016",
+      "scene_type": "mixed",
+      "condition": "08/voxels/003120.label",
+      "invalid": "08/voxels/003120.invalid",
+      "pct": 75,
+      "a": [
+        [
+          160,
+          192
+        ],
+        [
+          96,
+          116
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          168,
+          200
+        ],
+        [
+          96,
+          116
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18646,
+        "b": 18592,
+        "a_only": 4665,
+        "overlap": 13981
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-003120/disjoint/pair-0/direct-b.label",
+          "sha256": "8639c4f46ffeec6f40d8c8dabd4ebbb9819fc2e5330129f9f026f2dc03adbef2"
+        },
+        {
+          "path": "sequential-formal/08-003120/disjoint/pair-1/direct-b.label",
+          "sha256": "90580c4ba386bd6ca65e6bba66466f5936d6cfc98feadf9be4e967ef91f09b6a"
+        },
+        {
+          "path": "sequential-formal/08-003120/disjoint/pair-2/direct-b.label",
+          "sha256": "885b827947da5d542447a510c4b6be03957f37e3109231f13ec1e590e1ac35b3"
+        }
+      ],
+      "condition_sha256": "44b044e6b219dbf3f54b6edb1f62be9c765a06fcafa31873df11b61a1a7a373b",
+      "invalid_sha256": "df65b16c45f40183fba8eae6ec893f7a1aeaa263d6bf40463bfe1cf82fd5d7d0",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-003210",
+      "spatial_block": "seq08-016",
+      "scene_type": "mixed",
+      "condition": "08/voxels/003210.label",
+      "invalid": "08/voxels/003210.invalid",
+      "pct": 0,
+      "a": [
+        [
+          168,
+          200
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          200,
+          232
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 16967,
+        "b": 16568,
+        "a_only": 16967,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-003210/overlap/pair-0/direct-b.label",
+          "sha256": "0c0832630a7b104521fe4ac097b30280402eaea71ee6e5e8be7a1ce402f3d4e1"
+        },
+        {
+          "path": "sequential-formal/08-003210/overlap/pair-1/direct-b.label",
+          "sha256": "6abda806260b8140cf710568d66e3de0c5effa62512ebe6516ca216790dc0695"
+        },
+        {
+          "path": "sequential-formal/08-003210/overlap/pair-2/direct-b.label",
+          "sha256": "6bed9e3b19f03f60c41edb470bf6f7f0ffd35fc178a58396e42050da411945b1"
+        }
+      ],
+      "condition_sha256": "7659423ad6ab1135d4c06f6b6fca59f15cb6b7165744186f2087a685a23fd9f8",
+      "invalid_sha256": "3705943585d3ada576359280e00d7816759d4a649ce8af0996770dd4383ab134",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-003210",
+      "spatial_block": "seq08-016",
+      "scene_type": "mixed",
+      "condition": "08/voxels/003210.label",
+      "invalid": "08/voxels/003210.invalid",
+      "pct": 25,
+      "a": [
+        [
+          176,
+          208
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          200,
+          232
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 16628,
+        "b": 16568,
+        "a_only": 12513,
+        "overlap": 4115
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-003210/overlap/pair-0/direct-b.label",
+          "sha256": "0c0832630a7b104521fe4ac097b30280402eaea71ee6e5e8be7a1ce402f3d4e1"
+        },
+        {
+          "path": "sequential-formal/08-003210/overlap/pair-1/direct-b.label",
+          "sha256": "6abda806260b8140cf710568d66e3de0c5effa62512ebe6516ca216790dc0695"
+        },
+        {
+          "path": "sequential-formal/08-003210/overlap/pair-2/direct-b.label",
+          "sha256": "6bed9e3b19f03f60c41edb470bf6f7f0ffd35fc178a58396e42050da411945b1"
+        }
+      ],
+      "condition_sha256": "7659423ad6ab1135d4c06f6b6fca59f15cb6b7165744186f2087a685a23fd9f8",
+      "invalid_sha256": "3705943585d3ada576359280e00d7816759d4a649ce8af0996770dd4383ab134",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-003210",
+      "spatial_block": "seq08-016",
+      "scene_type": "mixed",
+      "condition": "08/voxels/003210.label",
+      "invalid": "08/voxels/003210.invalid",
+      "pct": 50,
+      "a": [
+        [
+          184,
+          216
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          200,
+          232
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 16407,
+        "b": 16568,
+        "a_only": 8142,
+        "overlap": 8265
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-003210/overlap/pair-0/direct-b.label",
+          "sha256": "0c0832630a7b104521fe4ac097b30280402eaea71ee6e5e8be7a1ce402f3d4e1"
+        },
+        {
+          "path": "sequential-formal/08-003210/overlap/pair-1/direct-b.label",
+          "sha256": "6abda806260b8140cf710568d66e3de0c5effa62512ebe6516ca216790dc0695"
+        },
+        {
+          "path": "sequential-formal/08-003210/overlap/pair-2/direct-b.label",
+          "sha256": "6bed9e3b19f03f60c41edb470bf6f7f0ffd35fc178a58396e42050da411945b1"
+        }
+      ],
+      "condition_sha256": "7659423ad6ab1135d4c06f6b6fca59f15cb6b7165744186f2087a685a23fd9f8",
+      "invalid_sha256": "3705943585d3ada576359280e00d7816759d4a649ce8af0996770dd4383ab134",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-003210",
+      "spatial_block": "seq08-016",
+      "scene_type": "mixed",
+      "condition": "08/voxels/003210.label",
+      "invalid": "08/voxels/003210.invalid",
+      "pct": 75,
+      "a": [
+        [
+          192,
+          224
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          200,
+          232
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 16293,
+        "b": 16568,
+        "a_only": 3971,
+        "overlap": 12322
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-003210/overlap/pair-0/direct-b.label",
+          "sha256": "0c0832630a7b104521fe4ac097b30280402eaea71ee6e5e8be7a1ce402f3d4e1"
+        },
+        {
+          "path": "sequential-formal/08-003210/overlap/pair-1/direct-b.label",
+          "sha256": "6abda806260b8140cf710568d66e3de0c5effa62512ebe6516ca216790dc0695"
+        },
+        {
+          "path": "sequential-formal/08-003210/overlap/pair-2/direct-b.label",
+          "sha256": "6bed9e3b19f03f60c41edb470bf6f7f0ffd35fc178a58396e42050da411945b1"
+        }
+      ],
+      "condition_sha256": "7659423ad6ab1135d4c06f6b6fca59f15cb6b7165744186f2087a685a23fd9f8",
+      "invalid_sha256": "3705943585d3ada576359280e00d7816759d4a649ce8af0996770dd4383ab134",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-003365",
+      "spatial_block": "seq08-017",
+      "scene_type": "mixed",
+      "condition": "08/voxels/003365.label",
+      "invalid": "08/voxels/003365.invalid",
+      "pct": 0,
+      "a": [
+        [
+          108,
+          140
+        ],
+        [
+          40,
+          60
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          140,
+          172
+        ],
+        [
+          40,
+          60
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 16671,
+        "b": 16857,
+        "a_only": 16671,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-003365/disjoint/pair-0/direct-b.label",
+          "sha256": "396d3bfb14f85ac3e3802ae6e15aa48af40fcd8d2a149001d85edb17fc3c89ae"
+        },
+        {
+          "path": "sequential-formal/08-003365/disjoint/pair-1/direct-b.label",
+          "sha256": "d0131cce61b5c769659f71f2337fb8db482866dd658739680a564676b3170529"
+        },
+        {
+          "path": "sequential-formal/08-003365/disjoint/pair-2/direct-b.label",
+          "sha256": "d5e5a36549a5945fab683413b7e133653bc28d395c971b0b101d9f1087105db3"
+        }
+      ],
+      "condition_sha256": "e339eb94e7148e555fb1f8215cb8c1a1a19ed716fdfbbc4827d74369fc4f00fe",
+      "invalid_sha256": "8d1aacf0adc2de60398021ab5607a9eab8bb0dee68411ba371337a0a21020e05",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-003365",
+      "spatial_block": "seq08-017",
+      "scene_type": "mixed",
+      "condition": "08/voxels/003365.label",
+      "invalid": "08/voxels/003365.invalid",
+      "pct": 25,
+      "a": [
+        [
+          116,
+          148
+        ],
+        [
+          40,
+          60
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          140,
+          172
+        ],
+        [
+          40,
+          60
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 16401,
+        "b": 16857,
+        "a_only": 12349,
+        "overlap": 4052
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-003365/disjoint/pair-0/direct-b.label",
+          "sha256": "396d3bfb14f85ac3e3802ae6e15aa48af40fcd8d2a149001d85edb17fc3c89ae"
+        },
+        {
+          "path": "sequential-formal/08-003365/disjoint/pair-1/direct-b.label",
+          "sha256": "d0131cce61b5c769659f71f2337fb8db482866dd658739680a564676b3170529"
+        },
+        {
+          "path": "sequential-formal/08-003365/disjoint/pair-2/direct-b.label",
+          "sha256": "d5e5a36549a5945fab683413b7e133653bc28d395c971b0b101d9f1087105db3"
+        }
+      ],
+      "condition_sha256": "e339eb94e7148e555fb1f8215cb8c1a1a19ed716fdfbbc4827d74369fc4f00fe",
+      "invalid_sha256": "8d1aacf0adc2de60398021ab5607a9eab8bb0dee68411ba371337a0a21020e05",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-003365",
+      "spatial_block": "seq08-017",
+      "scene_type": "mixed",
+      "condition": "08/voxels/003365.label",
+      "invalid": "08/voxels/003365.invalid",
+      "pct": 50,
+      "a": [
+        [
+          124,
+          156
+        ],
+        [
+          40,
+          60
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          140,
+          172
+        ],
+        [
+          40,
+          60
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 16461,
+        "b": 16857,
+        "a_only": 8225,
+        "overlap": 8236
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-003365/disjoint/pair-0/direct-b.label",
+          "sha256": "396d3bfb14f85ac3e3802ae6e15aa48af40fcd8d2a149001d85edb17fc3c89ae"
+        },
+        {
+          "path": "sequential-formal/08-003365/disjoint/pair-1/direct-b.label",
+          "sha256": "d0131cce61b5c769659f71f2337fb8db482866dd658739680a564676b3170529"
+        },
+        {
+          "path": "sequential-formal/08-003365/disjoint/pair-2/direct-b.label",
+          "sha256": "d5e5a36549a5945fab683413b7e133653bc28d395c971b0b101d9f1087105db3"
+        }
+      ],
+      "condition_sha256": "e339eb94e7148e555fb1f8215cb8c1a1a19ed716fdfbbc4827d74369fc4f00fe",
+      "invalid_sha256": "8d1aacf0adc2de60398021ab5607a9eab8bb0dee68411ba371337a0a21020e05",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-003365",
+      "spatial_block": "seq08-017",
+      "scene_type": "mixed",
+      "condition": "08/voxels/003365.label",
+      "invalid": "08/voxels/003365.invalid",
+      "pct": 75,
+      "a": [
+        [
+          132,
+          164
+        ],
+        [
+          40,
+          60
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          140,
+          172
+        ],
+        [
+          40,
+          60
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 16643,
+        "b": 16857,
+        "a_only": 4098,
+        "overlap": 12545
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-003365/disjoint/pair-0/direct-b.label",
+          "sha256": "396d3bfb14f85ac3e3802ae6e15aa48af40fcd8d2a149001d85edb17fc3c89ae"
+        },
+        {
+          "path": "sequential-formal/08-003365/disjoint/pair-1/direct-b.label",
+          "sha256": "d0131cce61b5c769659f71f2337fb8db482866dd658739680a564676b3170529"
+        },
+        {
+          "path": "sequential-formal/08-003365/disjoint/pair-2/direct-b.label",
+          "sha256": "d5e5a36549a5945fab683413b7e133653bc28d395c971b0b101d9f1087105db3"
+        }
+      ],
+      "condition_sha256": "e339eb94e7148e555fb1f8215cb8c1a1a19ed716fdfbbc4827d74369fc4f00fe",
+      "invalid_sha256": "8d1aacf0adc2de60398021ab5607a9eab8bb0dee68411ba371337a0a21020e05",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-003450",
+      "spatial_block": "seq08-017",
+      "scene_type": "mixed",
+      "condition": "08/voxels/003450.label",
+      "invalid": "08/voxels/003450.invalid",
+      "pct": 0,
+      "a": [
+        [
+          148,
+          180
+        ],
+        [
+          120,
+          140
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          180,
+          212
+        ],
+        [
+          120,
+          140
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18504,
+        "b": 18297,
+        "a_only": 18504,
+        "overlap": 0
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-003450/overlap/pair-0/direct-b.label",
+          "sha256": "748c7f4d5a473aeefb2a886b1cd8ee9365c6696907ff1d0255e960baeff9733e"
+        },
+        {
+          "path": "sequential-formal/08-003450/overlap/pair-1/direct-b.label",
+          "sha256": "61137a0b806cb981286c05d3904c889e9050fd49152c472d81987e23a4d75f23"
+        },
+        {
+          "path": "sequential-formal/08-003450/overlap/pair-2/direct-b.label",
+          "sha256": "9011ddf79270e15d75302ca2b0b91dfd310564e0b1c61bcb0c40dccd26c7ac0a"
+        }
+      ],
+      "condition_sha256": "770d38badb5d91f20fdf2473802825c9dcfeca37c3c1067f381fd0767c27b449",
+      "invalid_sha256": "d737c8f155467bdf9cb1620de0c81c6cee3e89638c7bfd2fd69cc1ccdeb8a71d",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-003450",
+      "spatial_block": "seq08-017",
+      "scene_type": "mixed",
+      "condition": "08/voxels/003450.label",
+      "invalid": "08/voxels/003450.invalid",
+      "pct": 25,
+      "a": [
+        [
+          156,
+          188
+        ],
+        [
+          120,
+          140
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          180,
+          212
+        ],
+        [
+          120,
+          140
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18609,
+        "b": 18297,
+        "a_only": 13916,
+        "overlap": 4693
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-003450/overlap/pair-0/direct-b.label",
+          "sha256": "748c7f4d5a473aeefb2a886b1cd8ee9365c6696907ff1d0255e960baeff9733e"
+        },
+        {
+          "path": "sequential-formal/08-003450/overlap/pair-1/direct-b.label",
+          "sha256": "61137a0b806cb981286c05d3904c889e9050fd49152c472d81987e23a4d75f23"
+        },
+        {
+          "path": "sequential-formal/08-003450/overlap/pair-2/direct-b.label",
+          "sha256": "9011ddf79270e15d75302ca2b0b91dfd310564e0b1c61bcb0c40dccd26c7ac0a"
+        }
+      ],
+      "condition_sha256": "770d38badb5d91f20fdf2473802825c9dcfeca37c3c1067f381fd0767c27b449",
+      "invalid_sha256": "d737c8f155467bdf9cb1620de0c81c6cee3e89638c7bfd2fd69cc1ccdeb8a71d",
+      "sc4_same_a": false
+    },
+    {
+      "sample_id": "08-003450",
+      "spatial_block": "seq08-017",
+      "scene_type": "mixed",
+      "condition": "08/voxels/003450.label",
+      "invalid": "08/voxels/003450.invalid",
+      "pct": 50,
+      "a": [
+        [
+          164,
+          196
+        ],
+        [
+          120,
+          140
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          180,
+          212
+        ],
+        [
+          120,
+          140
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18580,
+        "b": 18297,
+        "a_only": 9347,
+        "overlap": 9233
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-003450/overlap/pair-0/direct-b.label",
+          "sha256": "748c7f4d5a473aeefb2a886b1cd8ee9365c6696907ff1d0255e960baeff9733e"
+        },
+        {
+          "path": "sequential-formal/08-003450/overlap/pair-1/direct-b.label",
+          "sha256": "61137a0b806cb981286c05d3904c889e9050fd49152c472d81987e23a4d75f23"
+        },
+        {
+          "path": "sequential-formal/08-003450/overlap/pair-2/direct-b.label",
+          "sha256": "9011ddf79270e15d75302ca2b0b91dfd310564e0b1c61bcb0c40dccd26c7ac0a"
+        }
+      ],
+      "condition_sha256": "770d38badb5d91f20fdf2473802825c9dcfeca37c3c1067f381fd0767c27b449",
+      "invalid_sha256": "d737c8f155467bdf9cb1620de0c81c6cee3e89638c7bfd2fd69cc1ccdeb8a71d",
+      "sc4_same_a": true
+    },
+    {
+      "sample_id": "08-003450",
+      "spatial_block": "seq08-017",
+      "scene_type": "mixed",
+      "condition": "08/voxels/003450.label",
+      "invalid": "08/voxels/003450.invalid",
+      "pct": 75,
+      "a": [
+        [
+          172,
+          204
+        ],
+        [
+          120,
+          140
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "b": [
+        [
+          180,
+          212
+        ],
+        [
+          120,
+          140
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "valid": {
+        "a": 18435,
+        "b": 18297,
+        "a_only": 4684,
+        "overlap": 13751
+      },
+      "direct": [
+        {
+          "path": "sequential-formal/08-003450/overlap/pair-0/direct-b.label",
+          "sha256": "748c7f4d5a473aeefb2a886b1cd8ee9365c6696907ff1d0255e960baeff9733e"
+        },
+        {
+          "path": "sequential-formal/08-003450/overlap/pair-1/direct-b.label",
+          "sha256": "61137a0b806cb981286c05d3904c889e9050fd49152c472d81987e23a4d75f23"
+        },
+        {
+          "path": "sequential-formal/08-003450/overlap/pair-2/direct-b.label",
+          "sha256": "9011ddf79270e15d75302ca2b0b91dfd310564e0b1c61bcb0c40dccd26c7ac0a"
+        }
+      ],
+      "condition_sha256": "770d38badb5d91f20fdf2473802825c9dcfeca37c3c1067f381fd0767c27b449",
+      "invalid_sha256": "d737c8f155467bdf9cb1620de0c81c6cee3e89638c7bfd2fd69cc1ccdeb8a71d",
+      "sc4_same_a": false
+    }
+  ]
+}
