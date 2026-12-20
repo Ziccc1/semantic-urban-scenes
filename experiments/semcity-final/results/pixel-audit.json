@@ -1,0 +1,13 @@
+{
+  "ledger_sha256": "e4567490a4ff322514b78b77cf62ef9b9206c962b10ae52fee8003a5b5c9109b",
+  "generated": {
+    "decoded": 4071,
+    "flat": [],
+    "distinct_pngs": 4071
+  },
+  "real": {
+    "decoded": 4071,
+    "flat": [],
+    "distinct_pngs": 4071
+  }
+}
