@@ -1,0 +1,28 @@
+{
+  "samples_per_set": 815,
+  "torch_fidelity": "0.4.0",
+  "options": {
+    "isc": true,
+    "fid": true,
+    "kid": true,
+    "prc": true,
+    "kid_subsets": 100,
+    "kid_subset_size": 815,
+    "rng_seed": 2020,
+    "batch_size": 64
+  },
+  "selection": "archived IDs re-rendered",
+  "device": "cpu",
+  "manifest_sha256": "9875c888da4776a980067400b05b8b02d0d8a44de1d3fb18a0d44af6d79c79b5",
+  "images_sha256": "e4567490a4ff322514b78b77cf62ef9b9206c962b10ae52fee8003a5b5c9109b",
+  "metrics": {
+    "inception_score_mean": 2.2500357850327637,
+    "inception_score_std": 0.10650443742169988,
+    "frechet_inception_distance": 53.75564871724518,
+    "kernel_inception_distance_mean": 0.03698062571397483,
+    "kernel_inception_distance_std": 2.2514077854377888e-07,
+    "precision": 0.25153374671936035,
+    "recall": 0.3570552170276642,
+    "f_score": 0.29514645146274826
+  }
+}

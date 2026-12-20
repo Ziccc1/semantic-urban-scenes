@@ -1,0 +1,58 @@
+{
+  "images_sha256": "e4567490a4ff322514b78b77cf62ef9b9206c962b10ae52fee8003a5b5c9109b",
+  "feature_device": "cuda",
+  "feature": "vgg16/fc2_relu",
+  "batch": 16,
+  "distance": "cpu/float64",
+  "k": 3,
+  "references": [
+    {
+      "stride": 5,
+      "count": 815,
+      "median_radius": 16.527470972004267,
+      "neighbors_within_3_frames": 0,
+      "total_neighbors": 2445
+    },
+    {
+      "stride": 1,
+      "count": 4071,
+      "median_radius": 12.10641574907087,
+      "neighbors_within_3_frames": 10864,
+      "total_neighbors": 12213
+    }
+  ],
+  "comparisons": [
+    {
+      "generated": 815,
+      "real": 815,
+      "precision_hits": 205,
+      "recall_hits": 291,
+      "precision": 0.25153374233128833,
+      "recall": 0.3570552147239264
+    },
+    {
+      "generated": 4071,
+      "real": 815,
+      "precision_hits": 1101,
+      "recall_hits": 284,
+      "precision": 0.27044952100221076,
+      "recall": 0.34846625766871164
+    },
+    {
+      "generated": 815,
+      "real": 4071,
+      "precision_hits": 4,
+      "recall_hits": 1446,
+      "precision": 0.0049079754601227,
+      "recall": 0.35519528371407516
+    },
+    {
+      "generated": 4071,
+      "real": 4071,
+      "precision_hits": 15,
+      "recall_hits": 1376,
+      "precision": 0.0036845983787767134,
+      "recall": 0.3380004912797838
+    }
+  ]
+}
